@@ -1,0 +1,512 @@
+{
+ "epl": [
+  {
+   "name": "Arsenal F.C.",
+   "qid": "Q9617"
+  },
+  {
+   "name": "Aston Villa F.C.",
+   "qid": "Q18711"
+  },
+  {
+   "name": "AFC Bournemouth",
+   "qid": "Q19568"
+  },
+  {
+   "name": "Brentford F.C.",
+   "qid": "Q19571"
+  },
+  {
+   "name": "Brighton & Hove Albion F.C.",
+   "qid": "Q19453"
+  },
+  {
+   "name": "Burnley F.C.",
+   "qid": "Q19458"
+  },
+  {
+   "name": "Chelsea F.C.",
+   "qid": "Q9616"
+  },
+  {
+   "name": "Crystal Palace F.C.",
+   "qid": "Q19467"
+  },
+  {
+   "name": "Everton F.C.",
+   "qid": "Q5794"
+  },
+  {
+   "name": "Fulham F.C.",
+   "qid": "Q18708"
+  },
+  {
+   "name": "Leeds United F.C.",
+   "qid": "Q1128631"
+  },
+  {
+   "name": "Liverpool F.C.",
+   "qid": "Q1130849"
+  },
+  {
+   "name": "Manchester City F.C.",
+   "qid": "Q50602"
+  },
+  {
+   "name": "Manchester United F.C.",
+   "qid": "Q18656"
+  },
+  {
+   "name": "Newcastle United F.C.",
+   "qid": "Q18716"
+  },
+  {
+   "name": "Nottingham Forest F.C.",
+   "qid": "Q19490"
+  },
+  {
+   "name": "Sunderland A.F.C.",
+   "qid": "Q18739"
+  },
+  {
+   "name": "Tottenham Hotspur F.C.",
+   "qid": "Q18741"
+  },
+  {
+   "name": "West Ham United F.C.",
+   "qid": "Q18747"
+  },
+  {
+   "name": "Wolverhampton Wanderers F.C.",
+   "qid": "Q19500"
+  }
+ ],
+ "laliga": [
+  {
+   "name": "Deportivo Alavés",
+   "qid": "Q223620"
+  },
+  {
+   "name": "Athletic Bilbao",
+   "qid": "Q8687"
+  },
+  {
+   "name": "Atlético Madrid",
+   "qid": "Q8701"
+  },
+  {
+   "name": "FC Barcelona",
+   "qid": "Q7156"
+  },
+  {
+   "name": "Real Betis",
+   "qid": "Q8723"
+  },
+  {
+   "name": "RC Celta de Vigo",
+   "qid": "Q8749"
+  },
+  {
+   "name": "Elche CF",
+   "qid": "Q10512"
+  },
+  {
+   "name": "RCD Espanyol",
+   "qid": "Q8780"
+  },
+  {
+   "name": "Getafe CF",
+   "qid": "Q8806"
+  },
+  {
+   "name": "Girona FC",
+   "qid": "Q11945"
+  },
+  {
+   "name": "Levante UD",
+   "qid": "Q8823"
+  },
+  {
+   "name": "RCD Mallorca",
+   "qid": "Q8835"
+  },
+  {
+   "name": "CA Osasuna",
+   "qid": "Q10286"
+  },
+  {
+   "name": "Rayo Vallecano",
+   "qid": "Q10300"
+  },
+  {
+   "name": "Real Madrid CF",
+   "qid": "Q8682"
+  },
+  {
+   "name": "Real Oviedo",
+   "qid": "Q271574"
+  },
+  {
+   "name": "Real Sociedad",
+   "qid": "Q10315"
+  },
+  {
+   "name": "Sevilla FC",
+   "qid": "Q10329"
+  },
+  {
+   "name": "Valencia CF",
+   "qid": "Q10333"
+  },
+  {
+   "name": "Villarreal CF",
+   "qid": "Q12297"
+  }
+ ],
+ "bundesliga": [
+  {
+   "name": "FC Augsburg",
+   "qid": "Q15755"
+  },
+  {
+   "name": "Bayer 04 Leverkusen",
+   "qid": "Q104761"
+  },
+  {
+   "name": "FC Bayern Munich",
+   "qid": "Q15789"
+  },
+  {
+   "name": "Borussia Dortmund",
+   "qid": "Q41420"
+  },
+  {
+   "name": "Borussia Mönchengladbach",
+   "qid": "Q101959"
+  },
+  {
+   "name": "Eintracht Frankfurt",
+   "qid": "Q38245"
+  },
+  {
+   "name": "SC Freiburg",
+   "qid": "Q106394"
+  },
+  {
+   "name": "Hamburger SV",
+   "qid": "Q51974"
+  },
+  {
+   "name": "1. FC Heidenheim",
+   "qid": "Q162251"
+  },
+  {
+   "name": "TSG 1899 Hoffenheim",
+   "qid": "Q22707"
+  },
+  {
+   "name": "1. FC Köln",
+   "qid": "Q104770"
+  },
+  {
+   "name": "1. FSV Mainz 05",
+   "qid": "Q105254"
+  },
+  {
+   "name": "RB Leipzig",
+   "qid": "Q702455"
+  },
+  {
+   "name": "FC St. Pauli",
+   "qid": "Q6463"
+  },
+  {
+   "name": "VfB Stuttgart",
+   "qid": "Q4512"
+  },
+  {
+   "name": "1. FC Union Berlin",
+   "qid": "Q141971"
+  },
+  {
+   "name": "SV Werder Bremen",
+   "qid": "Q51976"
+  },
+  {
+   "name": "VfL Wolfsburg",
+   "qid": "Q101859"
+  }
+ ],
+ "seriea": [
+  {
+   "name": "Atalanta BC",
+   "qid": "Q1886"
+  },
+  {
+   "name": "Bologna FC 1909",
+   "qid": "Q1893"
+  },
+  {
+   "name": "Cagliari Calcio",
+   "qid": "Q1900"
+  },
+  {
+   "name": "Como 1907",
+   "qid": "Q1120838"
+  },
+  {
+   "name": "US Cremonese",
+   "qid": "Q759482"
+  },
+  {
+   "name": "ACF Fiorentina",
+   "qid": "Q2052"
+  },
+  {
+   "name": "Genoa CFC",
+   "qid": "Q2074"
+  },
+  {
+   "name": "Hellas Verona FC",
+   "qid": "Q8639"
+  },
+  {
+   "name": "Inter Milan",
+   "qid": "Q631"
+  },
+  {
+   "name": "Juventus FC",
+   "qid": "Q1422"
+  },
+  {
+   "name": "SS Lazio",
+   "qid": "Q2609"
+  },
+  {
+   "name": "US Lecce",
+   "qid": "Q13391"
+  },
+  {
+   "name": "AC Milan",
+   "qid": "Q1543"
+  },
+  {
+   "name": "SSC Napoli",
+   "qid": "Q2641"
+  },
+  {
+   "name": "Parma Calcio 1913",
+   "qid": "Q2693"
+  },
+  {
+   "name": "Pisa SC",
+   "qid": "Q289613"
+  },
+  {
+   "name": "AS Roma",
+   "qid": "Q2739"
+  },
+  {
+   "name": "US Sassuolo",
+   "qid": "Q8603"
+  },
+  {
+   "name": "Torino FC",
+   "qid": "Q2768"
+  },
+  {
+   "name": "Udinese Calcio",
+   "qid": "Q2798"
+  }
+ ],
+ "ligue1": [
+  {
+   "name": "Angers SCO",
+   "qid": "Q845137"
+  },
+  {
+   "name": "AJ Auxerre",
+   "qid": "Q182876"
+  },
+  {
+   "name": "Stade Brestois 29",
+   "qid": "Q218372"
+  },
+  {
+   "name": "Le Havre AC",
+   "qid": "Q328658"
+  },
+  {
+   "name": "RC Lens",
+   "qid": "Q191843"
+  },
+  {
+   "name": "Lille OSC",
+   "qid": "Q19516"
+  },
+  {
+   "name": "FC Lorient",
+   "qid": "Q48911"
+  },
+  {
+   "name": "Olympique Lyonnais",
+   "qid": "Q704"
+  },
+  {
+   "name": "Olympique de Marseille",
+   "qid": "Q132885"
+  },
+  {
+   "name": "FC Metz",
+   "qid": "Q221525"
+  },
+  {
+   "name": "AS Monaco FC",
+   "qid": "Q180305"
+  },
+  {
+   "name": "FC Nantes",
+   "qid": "Q192071"
+  },
+  {
+   "name": "OGC Nice",
+   "qid": "Q185163"
+  },
+  {
+   "name": "Paris FC",
+   "qid": "Q1051013"
+  },
+  {
+   "name": "Paris Saint-Germain FC",
+   "qid": "Q483020"
+  },
+  {
+   "name": "Stade Rennais FC",
+   "qid": "Q19509"
+  },
+  {
+   "name": "RC Strasbourg Alsace",
+   "qid": "Q126334"
+  },
+  {
+   "name": "Toulouse FC",
+   "qid": "Q19518"
+  }
+ ],
+ "wsl": [
+  {
+   "name": "Arsenal W.F.C.",
+   "qid": "Q1775265"
+  },
+  {
+   "name": "Aston Villa W.F.C.",
+   "qid": "Q4811037"
+  },
+  {
+   "name": "Brighton & Hove Albion W.F.C.",
+   "qid": "Q4967588"
+  },
+  {
+   "name": "Chelsea F.C. Women",
+   "qid": "Q2422811"
+  },
+  {
+   "name": "Everton F.C. Women",
+   "qid": "Q3061505"
+  },
+  {
+   "name": "Leicester City W.F.C.",
+   "qid": "Q6519167"
+  },
+  {
+   "name": "Liverpool F.C. Women",
+   "qid": "Q588085"
+  },
+  {
+   "name": "London City Lionesses",
+   "qid": "Q65070115"
+  },
+  {
+   "name": "Manchester City W.F.C.",
+   "qid": "Q3844288"
+  },
+  {
+   "name": "Manchester United W.F.C.",
+   "qid": "Q54818167"
+  },
+  {
+   "name": "Tottenham Hotspur F.C. Women",
+   "qid": "Q14641974"
+  },
+  {
+   "name": "West Ham United F.C. Women",
+   "qid": "Q7985296"
+  }
+ ],
+ "nwsl": [
+  {
+   "name": "Angel City FC",
+   "qid": "Q97609993"
+  },
+  {
+   "name": "Bay FC",
+   "qid": "Q119010920"
+  },
+  {
+   "name": "Boston Legacy FC",
+   "qid": "Q124322952"
+  },
+  {
+   "name": "Chicago Stars FC",
+   "qid": "Q1071986"
+  },
+  {
+   "name": "Denver Summit FC",
+   "qid": "Q132067920"
+  },
+  {
+   "name": "Houston Dash",
+   "qid": "Q15303416"
+  },
+  {
+   "name": "Kansas City Current",
+   "qid": "Q104804155"
+  },
+  {
+   "name": "NJ/NY Gotham FC",
+   "qid": "Q1447181"
+  },
+  {
+   "name": "North Carolina Courage",
+   "qid": "Q28169542"
+  },
+  {
+   "name": "Orlando Pride",
+   "qid": "Q21066986"
+  },
+  {
+   "name": "Portland Thorns FC",
+   "qid": "Q1446672"
+  },
+  {
+   "name": "Racing Louisville FC",
+   "qid": "Q97079547"
+  },
+  {
+   "name": "San Diego Wave FC",
+   "qid": "Q107324446"
+  },
+  {
+   "name": "Seattle Reign FC",
+   "qid": "Q1357111"
+  },
+  {
+   "name": "Utah Royals",
+   "qid": "Q47005781"
+  },
+  {
+   "name": "Washington Spirit",
+   "qid": "Q1446108"
+  }
+ ]
+}

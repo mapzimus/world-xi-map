@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>World XI — every big-league club on the globe</title>
+  <meta name="description" content="Every top-flight club of the Premier League, La Liga, Bundesliga, Serie A, Ligue 1, Women's Super League and NWSL, plotted at its home stadium on a 3D globe.">
+  <meta property="og:title" content="World XI">
+  <meta property="og:description" content="Every big-league soccer club at its home stadium, on a 3D globe.">
+  <meta name="theme-color" content="#0b1016">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9A%BD%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./vendor/maplibre-gl.css">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./vendor/maplibre-gl.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div id="map"></div>
+
+  <header class="chrome">
+    <h1>World XI</h1>
+    <p class="lede">Every top-flight club at its home stadium — men's big five plus the WSL and NWSL, 2025–26.</p>
+  </header>
+
+  <aside class="legend" aria-label="League filters">
+    <div class="legend-group" id="legend-men">
+      <h2>Men</h2>
+    </div>
+    <div class="legend-group" id="legend-women">
+      <h2>Women</h2>
+    </div>
+  </aside>
+
+  <p id="readout" class="readout" role="status" aria-live="polite"></p>
+
+  <footer class="credit">
+    Club &amp; stadium data <a href="https://www.wikidata.org/">Wikidata</a> (CC0) ·
+    crests hotlinked from Wikipedia (trademarks of their clubs) ·
+    <a href="https://maplibre.org/">MapLibre GL</a> globe ·
+    basemap <a href="https://openfreemap.org/">OpenFreeMap</a>
+  </footer>
+
+  <div class="map-fallback">This globe needs WebGL, which didn't initialize in this browser.</div>
+</body>
+</html>
