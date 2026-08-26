@@ -508,5 +508,1271 @@
    "name": "Washington Spirit",
    "qid": "Q1446108"
   }
+ ],
+ "eredivisie": [
+  {
+   "name": "AFC Ajax",
+   "qid": "Q81888"
+  },
+  {
+   "name": "AZ Alkmaar",
+   "qid": "Q191264"
+  },
+  {
+   "name": "Excelsior Rotterdam",
+   "qid": "Q370712"
+  },
+  {
+   "name": "Feyenoord",
+   "qid": "Q134241"
+  },
+  {
+   "name": "Fortuna Sittard",
+   "qid": "Q854167"
+  },
+  {
+   "name": "Go Ahead Eagles",
+   "qid": "Q749589"
+  },
+  {
+   "name": "FC Groningen",
+   "qid": "Q24711"
+  },
+  {
+   "name": "SC Heerenveen",
+   "qid": "Q200321"
+  },
+  {
+   "name": "Heracles Almelo",
+   "qid": "Q11961"
+  },
+  {
+   "name": "NAC Breda",
+   "qid": "Q332642"
+  },
+  {
+   "name": "NEC Nijmegen",
+   "qid": "Q318348"
+  },
+  {
+   "name": "PEC Zwolle",
+   "qid": "Q269151"
+  },
+  {
+   "name": "PSV Eindhoven",
+   "qid": "Q11938"
+  },
+  {
+   "name": "Sparta Rotterdam",
+   "qid": "Q209895"
+  },
+  {
+   "name": "SC Telstar",
+   "qid": "Q1071713"
+  },
+  {
+   "name": "FC Twente",
+   "qid": "Q19603"
+  },
+  {
+   "name": "FC Utrecht",
+   "qid": "Q24680"
+  },
+  {
+   "name": "FC Volendam",
+   "qid": "Q738060"
+  }
+ ],
+ "primeira": [
+  {
+   "name": "S.L. Benfica",
+   "qid": "Q131499"
+  },
+  {
+   "name": "FC Porto",
+   "qid": "Q128446"
+  },
+  {
+   "name": "Sporting CP",
+   "qid": "Q75729"
+  },
+  {
+   "name": "S.C. Braga",
+   "qid": "Q75684"
+  },
+  {
+   "name": "Vitória S.C.",
+   "qid": "Q223450"
+  },
+  {
+   "name": "Moreirense F.C.",
+   "qid": "Q1346314"
+  },
+  {
+   "name": "F.C. Arouca",
+   "qid": "Q1386869"
+  },
+  {
+   "name": "F.C. Famalicão",
+   "qid": "Q1387105"
+  },
+  {
+   "name": "G.D. Estoril Praia",
+   "qid": "Q634829"
+  },
+  {
+   "name": "Casa Pia A.C.",
+   "qid": "Q1046440"
+  },
+  {
+   "name": "Rio Ave F.C.",
+   "qid": "Q622432"
+  },
+  {
+   "name": "C.D. Nacional",
+   "qid": "Q216459"
+  },
+  {
+   "name": "Gil Vicente F.C.",
+   "qid": "Q926438"
+  },
+  {
+   "name": "AVS Futebol SAD",
+   "qid": "Q120775987"
+  },
+  {
+   "name": "C.D. Santa Clara",
+   "qid": "Q740637"
+  },
+  {
+   "name": "C.F. Estrela da Amadora",
+   "qid": "Q838134"
+  },
+  {
+   "name": "F.C. Alverca",
+   "qid": "Q1386850"
+  },
+  {
+   "name": "C.D. Tondela",
+   "qid": "Q1023227"
+  }
+ ],
+ "scotprem": [
+  {
+   "name": "Aberdeen F.C.",
+   "qid": "Q187326"
+  },
+  {
+   "name": "Celtic F.C.",
+   "qid": "Q19593"
+  },
+  {
+   "name": "Dundee F.C.",
+   "qid": "Q335483"
+  },
+  {
+   "name": "Dundee United F.C.",
+   "qid": "Q192873"
+  },
+  {
+   "name": "Falkirk F.C.",
+   "qid": "Q219241"
+  },
+  {
+   "name": "Heart of Midlothian F.C.",
+   "qid": "Q202093"
+  },
+  {
+   "name": "Hibernian F.C.",
+   "qid": "Q192597"
+  },
+  {
+   "name": "Kilmarnock F.C.",
+   "qid": "Q210961"
+  },
+  {
+   "name": "Livingston F.C.",
+   "qid": "Q867921"
+  },
+  {
+   "name": "Motherwell F.C.",
+   "qid": "Q216523"
+  },
+  {
+   "name": "Rangers F.C.",
+   "qid": "Q19597"
+  },
+  {
+   "name": "St Mirren F.C.",
+   "qid": "Q319136"
+  }
+ ],
+ "proleague": [
+  {
+   "name": "R.S.C. Anderlecht",
+   "qid": "Q187528"
+  },
+  {
+   "name": "Royal Antwerp F.C.",
+   "qid": "Q732002"
+  },
+  {
+   "name": "Cercle Brugge K.S.V.",
+   "qid": "Q364698"
+  },
+  {
+   "name": "R. Charleroi S.C.",
+   "qid": "Q19585"
+  },
+  {
+   "name": "Club Brugge KV",
+   "qid": "Q190916"
+  },
+  {
+   "name": "F.C.V. Dender E.H.",
+   "qid": "Q1065328"
+  },
+  {
+   "name": "K.R.C. Genk",
+   "qid": "Q216032"
+  },
+  {
+   "name": "K.A.A. Gent",
+   "qid": "Q18232"
+  },
+  {
+   "name": "RAAL La Louvière",
+   "qid": "Q536651"
+  },
+  {
+   "name": "K.V. Mechelen",
+   "qid": "Q113000"
+  },
+  {
+   "name": "Oud-Heverlee Leuven",
+   "qid": "Q916199"
+  },
+  {
+   "name": "Sint-Truidense V.V.",
+   "qid": "Q138248"
+  },
+  {
+   "name": "Standard Liège",
+   "qid": "Q190561"
+  },
+  {
+   "name": "Royale Union Saint-Gilloise",
+   "qid": "Q196160"
+  },
+  {
+   "name": "K.V.C. Westerlo",
+   "qid": "Q849544"
+  },
+  {
+   "name": "S.V. Zulte Waregem",
+   "qid": "Q376635"
+  }
+ ],
+ "superlig": [
+  {
+   "name": "Alanyaspor",
+   "qid": "Q1636019"
+  },
+  {
+   "name": "Antalyaspor",
+   "qid": "Q43710"
+  },
+  {
+   "name": "İstanbul Başakşehir F.K.",
+   "qid": "Q857938"
+  },
+  {
+   "name": "Beşiktaş J.K.",
+   "qid": "Q172567"
+  },
+  {
+   "name": "Çaykur Rizespor",
+   "qid": "Q272712"
+  },
+  {
+   "name": "Eyüpspor",
+   "qid": "Q118919"
+  },
+  {
+   "name": "Fatih Karagümrük S.K.",
+   "qid": "Q1398111"
+  },
+  {
+   "name": "Fenerbahçe S.K.",
+   "qid": "Q6601875"
+  },
+  {
+   "name": "Galatasaray S.K.",
+   "qid": "Q495299"
+  },
+  {
+   "name": "Gaziantep F.K.",
+   "qid": "Q824850"
+  },
+  {
+   "name": "Gençlerbirliği S.K.",
+   "qid": "Q641373"
+  },
+  {
+   "name": "Göztepe S.K.",
+   "qid": "Q1423118"
+  },
+  {
+   "name": "Kasımpaşa S.K.",
+   "qid": "Q138230"
+  },
+  {
+   "name": "Kayserispor",
+   "qid": "Q608122"
+  },
+  {
+   "name": "Kocaelispor",
+   "qid": "Q513237"
+  },
+  {
+   "name": "Konyaspor",
+   "qid": "Q513840"
+  },
+  {
+   "name": "Samsunspor",
+   "qid": "Q430107"
+  },
+  {
+   "name": "Trabzonspor",
+   "qid": "Q192641"
+  }
+ ],
+ "championship": [
+  {
+   "name": "Birmingham City F.C.",
+   "qid": "Q19444"
+  },
+  {
+   "name": "Blackburn Rovers F.C.",
+   "qid": "Q19446"
+  },
+  {
+   "name": "Bristol City F.C.",
+   "qid": "Q19456"
+  },
+  {
+   "name": "Charlton Athletic F.C.",
+   "qid": "Q19462"
+  },
+  {
+   "name": "Coventry City F.C.",
+   "qid": "Q19580"
+  },
+  {
+   "name": "Derby County F.C.",
+   "qid": "Q19470"
+  },
+  {
+   "name": "Hull City A.F.C.",
+   "qid": "Q19477"
+  },
+  {
+   "name": "Ipswich Town F.C.",
+   "qid": "Q9653"
+  },
+  {
+   "name": "Leicester City F.C.",
+   "qid": "Q19481"
+  },
+  {
+   "name": "Middlesbrough F.C.",
+   "qid": "Q18661"
+  },
+  {
+   "name": "Millwall F.C.",
+   "qid": "Q19487"
+  },
+  {
+   "name": "Norwich City F.C.",
+   "qid": "Q18721"
+  },
+  {
+   "name": "Oxford United F.C.",
+   "qid": "Q48946"
+  },
+  {
+   "name": "Portsmouth F.C.",
+   "qid": "Q19604"
+  },
+  {
+   "name": "Preston North End F.C.",
+   "qid": "Q19612"
+  },
+  {
+   "name": "Queens Park Rangers F.C.",
+   "qid": "Q18723"
+  },
+  {
+   "name": "Sheffield United F.C.",
+   "qid": "Q19607"
+  },
+  {
+   "name": "Sheffield Wednesday F.C.",
+   "qid": "Q19498"
+  },
+  {
+   "name": "Southampton F.C.",
+   "qid": "Q18732"
+  },
+  {
+   "name": "Stoke City F.C.",
+   "qid": "Q18736"
+  },
+  {
+   "name": "Swansea City A.F.C.",
+   "qid": "Q18659"
+  },
+  {
+   "name": "Watford F.C.",
+   "qid": "Q2714"
+  },
+  {
+   "name": "West Bromwich Albion F.C.",
+   "qid": "Q18744"
+  },
+  {
+   "name": "Wrexham A.F.C.",
+   "qid": "Q18529"
+  }
+ ],
+ "mls": [
+  {
+   "name": "Atlanta United FC",
+   "qid": "Q16836317"
+  },
+  {
+   "name": "Austin FC",
+   "qid": "Q60643348"
+  },
+  {
+   "name": "Charlotte FC",
+   "qid": "Q78944434"
+  },
+  {
+   "name": "Chicago Fire FC",
+   "qid": "Q308683"
+  },
+  {
+   "name": "FC Cincinnati",
+   "qid": "Q20855983"
+  },
+  {
+   "name": "Colorado Rapids",
+   "qid": "Q642408"
+  },
+  {
+   "name": "Columbus Crew",
+   "qid": "Q457163"
+  },
+  {
+   "name": "FC Dallas",
+   "qid": "Q642291"
+  },
+  {
+   "name": "D.C. United",
+   "qid": "Q238593"
+  },
+  {
+   "name": "Houston Dynamo FC",
+   "qid": "Q328313"
+  },
+  {
+   "name": "Inter Miami CF",
+   "qid": "Q16844931"
+  },
+  {
+   "name": "LA Galaxy",
+   "qid": "Q204357"
+  },
+  {
+   "name": "Los Angeles FC",
+   "qid": "Q18380286"
+  },
+  {
+   "name": "Minnesota United FC",
+   "qid": "Q19828435"
+  },
+  {
+   "name": "CF Montréal",
+   "qid": "Q167615"
+  },
+  {
+   "name": "Nashville SC",
+   "qid": "Q47518754"
+  },
+  {
+   "name": "New England Revolution",
+   "qid": "Q309095"
+  },
+  {
+   "name": "New York City FC",
+   "qid": "Q13361030"
+  },
+  {
+   "name": "New York Red Bulls",
+   "qid": "Q204220"
+  },
+  {
+   "name": "Orlando City SC",
+   "qid": "Q15214308"
+  },
+  {
+   "name": "Philadelphia Union",
+   "qid": "Q689874"
+  },
+  {
+   "name": "Portland Timbers",
+   "qid": "Q1031200"
+  },
+  {
+   "name": "Real Salt Lake",
+   "qid": "Q391353"
+  },
+  {
+   "name": "San Diego FC",
+   "qid": "Q118945347"
+  },
+  {
+   "name": "San Jose Earthquakes",
+   "qid": "Q575370"
+  },
+  {
+   "name": "Seattle Sounders FC",
+   "qid": "Q632511"
+  },
+  {
+   "name": "Sporting Kansas City",
+   "qid": "Q329812"
+  },
+  {
+   "name": "St. Louis City SC",
+   "qid": "Q66642491"
+  },
+  {
+   "name": "Toronto FC",
+   "qid": "Q327238"
+  },
+  {
+   "name": "Vancouver Whitecaps FC",
+   "qid": "Q196107"
+  }
+ ],
+ "ligamx": [
+  {
+   "name": "Club América",
+   "qid": "Q459090"
+  },
+  {
+   "name": "Atlas F.C.",
+   "qid": "Q1023532"
+  },
+  {
+   "name": "Atlético San Luis",
+   "qid": "Q13408349"
+  },
+  {
+   "name": "Cruz Azul",
+   "qid": "Q845859"
+  },
+  {
+   "name": "C.D. Guadalajara",
+   "qid": "Q503321"
+  },
+  {
+   "name": "FC Juárez",
+   "qid": "Q20051399"
+  },
+  {
+   "name": "Club León",
+   "qid": "Q633223"
+  },
+  {
+   "name": "Mazatlán Futbol Club",
+   "qid": "Q96045907"
+  },
+  {
+   "name": "C.F. Monterrey",
+   "qid": "Q768253"
+  },
+  {
+   "name": "Club Necaxa",
+   "qid": "Q1280895"
+  },
+  {
+   "name": "C.F. Pachuca",
+   "qid": "Q736937"
+  },
+  {
+   "name": "Club Puebla",
+   "qid": "Q646596"
+  },
+  {
+   "name": "Querétaro F.C.",
+   "qid": "Q606210"
+  },
+  {
+   "name": "Santos Laguna",
+   "qid": "Q745246"
+  },
+  {
+   "name": "Club Tijuana",
+   "qid": "Q1103168"
+  },
+  {
+   "name": "Toluca FC",
+   "qid": "Q670186"
+  },
+  {
+   "name": "Tigres UANL",
+   "qid": "Q849823"
+  },
+  {
+   "name": "Pumas UNAM",
+   "qid": "Q1143000"
+  }
+ ],
+ "brasileirao": [
+  {
+   "name": "Clube Atlético Mineiro",
+   "qid": "Q270995"
+  },
+  {
+   "name": "Club Athletico Paranaense",
+   "qid": "Q506832"
+  },
+  {
+   "name": "Esporte Clube Bahia",
+   "qid": "Q198032"
+  },
+  {
+   "name": "Botafogo FR",
+   "qid": "Q80958"
+  },
+  {
+   "name": "CR Flamengo",
+   "qid": "Q17479"
+  },
+  {
+   "name": "Fluminense FC",
+   "qid": "Q80987"
+  },
+  {
+   "name": "CR Vasco da Gama",
+   "qid": "Q5014111"
+  },
+  {
+   "name": "SE Palmeiras",
+   "qid": "Q80964"
+  },
+  {
+   "name": "São Paulo FC",
+   "qid": "Q38568"
+  },
+  {
+   "name": "SC Corinthians Paulista",
+   "qid": "Q35933"
+  },
+  {
+   "name": "Cruzeiro Esporte Clube",
+   "qid": "Q188277"
+  },
+  {
+   "name": "Grêmio FBPA",
+   "qid": "Q221695"
+  },
+  {
+   "name": "SC Internacional",
+   "qid": "Q80845"
+  },
+  {
+   "name": "Mirassol Futebol Clube",
+   "qid": "Q2622870"
+  },
+  {
+   "name": "Red Bull Bragantino",
+   "qid": "Q541744"
+  },
+  {
+   "name": "Santos FC",
+   "qid": "Q80955"
+  },
+  {
+   "name": "Esporte Clube Vitória",
+   "qid": "Q274465"
+  },
+  {
+   "name": "Coritiba Foot Ball Club",
+   "qid": "Q478317"
+  },
+  {
+   "name": "Associação Chapecoense de Futebol",
+   "qid": "Q2536715"
+  },
+  {
+   "name": "Clube do Remo",
+   "qid": "Q2552872"
+  }
+ ],
+ "argprimera": [
+  {
+   "name": "Club Atlético Aldosivi",
+   "qid": "Q971490"
+  },
+  {
+   "name": "Atlético Tucumán",
+   "qid": "Q757470"
+  },
+  {
+   "name": "Club Atlético Belgrano",
+   "qid": "Q59962"
+  },
+  {
+   "name": "Central Córdoba de Santiago del Estero",
+   "qid": "Q5060684"
+  },
+  {
+   "name": "Estudiantes de La Plata",
+   "qid": "Q214940"
+  },
+  {
+   "name": "Estudiantes de Río Cuarto",
+   "qid": "Q8206935"
+  },
+  {
+   "name": "Club de Gimnasia y Esgrima La Plata",
+   "qid": "Q18640"
+  },
+  {
+   "name": "Gimnasia y Esgrima de Mendoza",
+   "qid": "Q2707037"
+  },
+  {
+   "name": "Independiente Rivadavia",
+   "qid": "Q2454482"
+  },
+  {
+   "name": "Instituto Atlético Central Córdoba",
+   "qid": "Q1421829"
+  },
+  {
+   "name": "Newell's Old Boys",
+   "qid": "Q221882"
+  },
+  {
+   "name": "Rosario Central",
+   "qid": "Q318307"
+  },
+  {
+   "name": "Club Atlético Sarmiento",
+   "qid": "Q519966"
+  },
+  {
+   "name": "Talleres de Córdoba",
+   "qid": "Q1022939"
+  },
+  {
+   "name": "Unión de Santa Fe",
+   "qid": "Q80899"
+  },
+  {
+   "name": "Argentinos Juniors",
+   "qid": "Q220621"
+  },
+  {
+   "name": "Club Atlético Banfield",
+   "qid": "Q692646"
+  },
+  {
+   "name": "Barracas Central",
+   "qid": "Q2469894"
+  },
+  {
+   "name": "Boca Juniors",
+   "qid": "Q170703"
+  },
+  {
+   "name": "Defensa y Justicia",
+   "qid": "Q1024338"
+  },
+  {
+   "name": "Deportivo Riestra",
+   "qid": "Q4382304"
+  },
+  {
+   "name": "Club Atlético Huracán",
+   "qid": "Q327172"
+  },
+  {
+   "name": "Club Atlético Independiente",
+   "qid": "Q214978"
+  },
+  {
+   "name": "Club Atlético Lanús",
+   "qid": "Q324589"
+  },
+  {
+   "name": "Club Atlético Platense",
+   "qid": "Q151907"
+  },
+  {
+   "name": "Racing Club de Avellaneda",
+   "qid": "Q276533"
+  },
+  {
+   "name": "Club Atlético River Plate",
+   "qid": "Q15799"
+  },
+  {
+   "name": "San Lorenzo de Almagro",
+   "qid": "Q218282"
+  },
+  {
+   "name": "Club Atlético Tigre",
+   "qid": "Q80886"
+  },
+  {
+   "name": "Club Atlético Vélez Sarsfield",
+   "qid": "Q215163"
+  }
+ ],
+ "saudipro": [
+  {
+   "name": "Al-Ahli Saudi FC",
+   "qid": "Q44441"
+  },
+  {
+   "name": "Al-Ittihad Club (Jeddah)",
+   "qid": "Q309480"
+  },
+  {
+   "name": "Al-Ettifaq Club",
+   "qid": "Q72844"
+  },
+  {
+   "name": "Al Fateh SC",
+   "qid": "Q2701659"
+  },
+  {
+   "name": "Al-Fayha Club",
+   "qid": "Q20081435"
+  },
+  {
+   "name": "Al-Hazem FC",
+   "qid": "Q2499905"
+  },
+  {
+   "name": "Al-Hilal Saudi FC",
+   "qid": "Q73965"
+  },
+  {
+   "name": "Al-Nassr FC",
+   "qid": "Q482764"
+  },
+  {
+   "name": "Al-Riyadh SC",
+   "qid": "Q2655899"
+  },
+  {
+   "name": "Al Shabab Club",
+   "qid": "Q2636005"
+  },
+  {
+   "name": "Al-Khaleej FC",
+   "qid": "Q2027718"
+  },
+  {
+   "name": "Al-Kholood Club",
+   "qid": "Q12247459"
+  },
+  {
+   "name": "Al-Okhdood Club",
+   "qid": "Q12247430"
+  },
+  {
+   "name": "Al-Najma SC (Saudi Arabia)",
+   "qid": "Q647556"
+  },
+  {
+   "name": "Al Qadsiah FC",
+   "qid": "Q286191"
+  },
+  {
+   "name": "Al Taawoun FC",
+   "qid": "Q2613971"
+  },
+  {
+   "name": "Damac FC",
+   "qid": "Q12247594"
+  },
+  {
+   "name": "Neom SC",
+   "qid": "Q12247491"
+  }
+ ],
+ "j1": [
+  {
+   "name": "Avispa Fukuoka",
+   "qid": "Q791164"
+  },
+  {
+   "name": "Cerezo Osaka",
+   "qid": "Q855809"
+  },
+  {
+   "name": "Fagiano Okayama",
+   "qid": "Q595489"
+  },
+  {
+   "name": "FC Machida Zelvia",
+   "qid": "Q1366905"
+  },
+  {
+   "name": "FC Tokyo",
+   "qid": "Q856619"
+  },
+  {
+   "name": "Gamba Osaka",
+   "qid": "Q738423"
+  },
+  {
+   "name": "JEF United Chiba",
+   "qid": "Q646204"
+  },
+  {
+   "name": "Kashima Antlers",
+   "qid": "Q16932"
+  },
+  {
+   "name": "Kashiwa Reysol",
+   "qid": "Q844931"
+  },
+  {
+   "name": "Kawasaki Frontale",
+   "qid": "Q874016"
+  },
+  {
+   "name": "Kyoto Sanga FC",
+   "qid": "Q1047535"
+  },
+  {
+   "name": "Mito HollyHock",
+   "qid": "Q1060184"
+  },
+  {
+   "name": "Nagoya Grampus",
+   "qid": "Q249662"
+  },
+  {
+   "name": "Sanfrecce Hiroshima",
+   "qid": "Q630279"
+  },
+  {
+   "name": "Shimizu S-Pulse",
+   "qid": "Q823384"
+  },
+  {
+   "name": "Tokyo Verdy",
+   "qid": "Q620499"
+  },
+  {
+   "name": "Urawa Red Diamonds",
+   "qid": "Q218883"
+  },
+  {
+   "name": "V-Varen Nagasaki",
+   "qid": "Q3029309"
+  },
+  {
+   "name": "Vissel Kobe",
+   "qid": "Q844271"
+  },
+  {
+   "name": "Yokohama F. Marinos",
+   "qid": "Q854932"
+  }
+ ],
+ "kleague1": [
+  {
+   "name": "FC Anyang",
+   "qid": "Q1833814"
+  },
+  {
+   "name": "Bucheon FC 1995",
+   "qid": "Q4982682"
+  },
+  {
+   "name": "Daejeon Hana Citizen",
+   "qid": "Q484584"
+  },
+  {
+   "name": "Gangwon FC",
+   "qid": "Q484569"
+  },
+  {
+   "name": "Gimcheon Sangmu FC",
+   "qid": "Q104099625"
+  },
+  {
+   "name": "Gwangju FC",
+   "qid": "Q168364"
+  },
+  {
+   "name": "Incheon United FC",
+   "qid": "Q482562"
+  },
+  {
+   "name": "Jeju SK FC",
+   "qid": "Q482617"
+  },
+  {
+   "name": "Jeonbuk Hyundai Motors",
+   "qid": "Q483152"
+  },
+  {
+   "name": "Pohang Steelers",
+   "qid": "Q169985"
+  },
+  {
+   "name": "FC Seoul",
+   "qid": "Q482406"
+  },
+  {
+   "name": "Ulsan HD FC",
+   "qid": "Q129673"
+  }
+ ],
+ "ligaf": [
+  {
+   "name": "Alhama CF",
+   "qid": "Q61862302"
+  },
+  {
+   "name": "Athletic Bilbao Women",
+   "qid": "Q780121"
+  },
+  {
+   "name": "Atlético Madrid Femenino",
+   "qid": "Q4816984"
+  },
+  {
+   "name": "FC Barcelona Femení",
+   "qid": "Q522899"
+  },
+  {
+   "name": "FC Badalona Women",
+   "qid": "Q5425034"
+  },
+  {
+   "name": "Deportivo de La Coruña Women",
+   "qid": "Q64004279"
+  },
+  {
+   "name": "DUX Logroño",
+   "qid": "Q55242431"
+  },
+  {
+   "name": "SD Eibar Women",
+   "qid": "Q6130810"
+  },
+  {
+   "name": "RCD Espanyol Women",
+   "qid": "Q592748"
+  },
+  {
+   "name": "Granada CF Women",
+   "qid": "Q16840146"
+  },
+  {
+   "name": "Levante UD Femenino",
+   "qid": "Q3558590"
+  },
+  {
+   "name": "Madrid CFF",
+   "qid": "Q16596739"
+  },
+  {
+   "name": "Real Madrid Femenino",
+   "qid": "Q96791589"
+  },
+  {
+   "name": "Real Sociedad Femenino",
+   "qid": "Q5549552"
+  },
+  {
+   "name": "Sevilla FC Women",
+   "qid": "Q5647276"
+  },
+  {
+   "name": "UD Tenerife",
+   "qid": "Q64841123"
+  }
+ ],
+ "frauenbl": [
+  {
+   "name": "SV Werder Bremen Women",
+   "qid": "Q2560150"
+  },
+  {
+   "name": "1. FC Union Berlin Women",
+   "qid": "Q162409"
+  },
+  {
+   "name": "SGS Essen",
+   "qid": "Q121968"
+  },
+  {
+   "name": "Eintracht Frankfurt Women",
+   "qid": "Q1309485"
+  },
+  {
+   "name": "SC Freiburg Women",
+   "qid": "Q820739"
+  },
+  {
+   "name": "Hamburger SV Women",
+   "qid": "Q826386"
+  },
+  {
+   "name": "TSG 1899 Hoffenheim Women",
+   "qid": "Q15849946"
+  },
+  {
+   "name": "FC Carl Zeiss Jena Women",
+   "qid": "Q106998142"
+  },
+  {
+   "name": "1. FC Köln Women",
+   "qid": "Q162289"
+  },
+  {
+   "name": "RB Leipzig Women",
+   "qid": "Q30033219"
+  },
+  {
+   "name": "Bayer 04 Leverkusen Women",
+   "qid": "Q812128"
+  },
+  {
+   "name": "FC Bayern Munich Women",
+   "qid": "Q540384"
+  },
+  {
+   "name": "1. FC Nürnberg Women",
+   "qid": "Q162350"
+  },
+  {
+   "name": "VfL Wolfsburg Women",
+   "qid": "Q285131"
+  }
+ ],
+ "serieafem": [
+  {
+   "name": "ACF Fiorentina Women",
+   "qid": "Q21211104"
+  },
+  {
+   "name": "AC Milan Women",
+   "qid": "Q55602896"
+  },
+  {
+   "name": "AS Roma Women",
+   "qid": "Q56084793"
+  },
+  {
+   "name": "FC Como Women",
+   "qid": "Q3747648"
+  },
+  {
+   "name": "Genoa CFC Women",
+   "qid": "Q117100922"
+  },
+  {
+   "name": "Inter Milan Women",
+   "qid": "Q3626866"
+  },
+  {
+   "name": "Juventus FC Women",
+   "qid": "Q17621653"
+  },
+  {
+   "name": "SS Lazio Women 2015",
+   "qid": "Q59390189"
+  },
+  {
+   "name": "Napoli Women",
+   "qid": "Q4400851"
+  },
+  {
+   "name": "Parma Calcio 2022",
+   "qid": "Q113326146"
+  },
+  {
+   "name": "Ternana Women",
+   "qid": "Q135196550"
+  },
+  {
+   "name": "US Sassuolo Calcio Women",
+   "qid": "Q28670545"
+  }
+ ],
+ "premiereligue": [
+  {
+   "name": "Dijon FCO Women",
+   "qid": "Q3027897"
+  },
+  {
+   "name": "FC Fleury 91 Women",
+   "qid": "Q39075067"
+  },
+  {
+   "name": "Le Havre AC Women",
+   "qid": "Q90842662"
+  },
+  {
+   "name": "RC Lens Féminin",
+   "qid": "Q2863575"
+  },
+  {
+   "name": "OL Lyonnes",
+   "qid": "Q1276685"
+  },
+  {
+   "name": "Olympique de Marseille Women",
+   "qid": "Q2378143"
+  },
+  {
+   "name": "Montpellier HSC Women",
+   "qid": "Q3085161"
+  },
+  {
+   "name": "FC Nantes Women",
+   "qid": "Q108819050"
+  },
+  {
+   "name": "Paris FC Women",
+   "qid": "Q48834322"
+  },
+  {
+   "name": "Paris Saint-Germain FC Women",
+   "qid": "Q3365295"
+  },
+  {
+   "name": "AS Saint-Étienne Women",
+   "qid": "Q1153841"
+  },
+  {
+   "name": "RC Strasbourg Alsace Women",
+   "qid": "Q108839634"
+  }
  ]
 }

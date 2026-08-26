@@ -1,16 +1,178 @@
 {
-  "Q132067920": {
-    "note": "Denver Summit FC: 2026 expansion side, no venue on Wikidata yet; inaugural season at Empower Field at Mile High",
-    "venue": "Empower Field at Mile High",
-    "coord": [-105.02011, 39.74389],
-    "capacity": 76125
-  },
-  "Q107324446": {
-    "note": "San Diego Wave: Snapdragon Stadium capacity missing on Wikidata",
-    "capacity": 35000
-  },
-  "Q124322952": {
-    "note": "Boston Legacy FC: White Stadium capacity (post-renovation) missing on Wikidata",
-    "capacity": 11000
-  }
+ "Q132067920": {
+  "note": "Denver Summit FC: 2026 expansion side, no venue on Wikidata yet; inaugural season at Empower Field at Mile High",
+  "venue": "Empower Field at Mile High",
+  "coord": [
+   -105.02011,
+   39.74389
+  ],
+  "capacity": 76125
+ },
+ "Q107324446": {
+  "note": "San Diego Wave: Snapdragon Stadium capacity missing on Wikidata",
+  "capacity": 35000
+ },
+ "Q124322952": {
+  "note": "Boston Legacy FC: White Stadium capacity (post-renovation) missing on Wikidata",
+  "capacity": 11000
+ },
+ "Q1046440": {
+  "note": "Casa Pia: no venue on Wikidata; league home is the Estadio Nacional (Jamor)",
+  "venue": "Estádio Nacional",
+  "coord": [
+   -9.2608,
+   38.7088
+  ],
+  "capacity": 37593
+ },
+ "Q120775987": {
+  "note": "AVS: no venue on Wikidata; plays at Estadio do CD Aves, Vila das Aves",
+  "venue": "Estádio do Clube Desportivo das Aves",
+  "coord": [
+   -8.41179,
+   41.36693
+  ],
+  "capacity": 8560
+ },
+ "Q1386850": {
+  "note": "FC Alverca: no venue on Wikidata; Complexo Desportivo FC Alverca (town-level coordinate)",
+  "venue": "Complexo Desportivo FC Alverca",
+  "coord": [
+   -9.04,
+   38.89
+  ],
+  "capacity": 5000
+ },
+ "Q536651": {
+  "note": "RAAL La Louviere: no venue on Wikidata; Stade du Tivoli (Easi Arena)",
+  "venue": "Stade du Tivoli",
+  "coord": [
+   4.20103,
+   50.47828
+  ],
+  "capacity": 8050
+ },
+ "Q118919": {
+  "note": "Eyupspor: no venue on Wikidata; plays top-flight home games at Pendik Stadium",
+  "venue": "Pendik Stadium",
+  "coord": [
+   29.22778,
+   40.88806
+  ],
+  "capacity": 13500
+ },
+ "Q96045907": {
+  "note": "Mazatlan FC: no venue on Wikidata; Estadio de Mazatlan (El Encanto)",
+  "venue": "Estadio de Mazatlán",
+  "coord": [
+   -106.38111,
+   23.27639
+  ],
+  "capacity": 25000
+ },
+ "Q2469894": {
+  "note": "Barracas Central: no venue on Wikidata; Estadio Claudio Chiqui Tapia",
+  "venue": "Estadio Claudio Chiqui Tapia",
+  "coord": [
+   -58.39639,
+   -34.64694
+  ],
+  "capacity": 4400
+ },
+ "Q2027718": {
+  "note": "Al-Khaleej: venue on Wikidata lacks P625; Prince Nayef bin Abdulaziz Stadium",
+  "venue": "Prince Nayef bin Abdulaziz Stadium",
+  "coord": [
+   49.996,
+   26.556
+  ],
+  "capacity": 26000
+ },
+ "Q12247459": {
+  "note": "Al-Kholood: no venue on Wikidata; Al-Hazem Club Stadium, Ar Rass",
+  "venue": "Al-Hazem Club Stadium",
+  "coord": [
+   43.50236,
+   25.86222
+  ],
+  "capacity": 8000
+ },
+ "Q12247491": {
+  "note": "Neom SC: no venue on Wikidata; King Khalid Sport City Stadium, Tabuk",
+  "venue": "King Khalid Sport City Stadium",
+  "coord": [
+   36.48874,
+   28.4796
+  ],
+  "capacity": 12000
+ },
+ "Q5425034": {
+  "note": "Badalona Women: no venue on Wikidata; 2025-26 home is Estadi Palamos Costa Brava",
+  "venue": "Estadi Palamós Costa Brava",
+  "coord": [
+   3.12139,
+   41.85361
+  ],
+  "capacity": 3724
+ },
+ "Q1309485": {
+  "note": "Eintracht Frankfurt women: no venue on Wikidata; Stadion am Brentanobad",
+  "venue": "Stadion am Brentanobad",
+  "coord": [
+   8.621,
+   50.125
+  ],
+  "capacity": 5500
+ },
+ "Q55602896": {
+  "note": "AC Milan Women: no venue on Wikidata; PUMA House of Football (Vismara), approximate coordinate",
+  "venue": "PUMA House of Football (Vismara)",
+  "coord": [
+   9.17528,
+   45.41111
+  ]
+ },
+ "Q3747648": {
+  "note": "Como Women: no venue on Wikidata; Stadio Ferruccio, Seregno",
+  "venue": "Stadio Ferruccio",
+  "coord": [
+   9.20821,
+   45.6356
+  ],
+  "capacity": 3510
+ },
+ "Q117100922": {
+  "note": "Genoa Women: no venue on Wikidata; plays in Montesignano, Genoa (district coordinate)",
+  "venue": "Campo di Montesignano",
+  "coord": [
+   8.98056,
+   44.45417
+  ]
+ },
+ "Q135196550": {
+  "note": "Ternana Women: no venue on Wikidata; Stadio Moreno Gubbiotti, Narni (town coordinate)",
+  "venue": "Stadio Moreno Gubbiotti",
+  "coord": [
+   12.51514,
+   42.5193
+  ]
+ },
+ "Q108819050": {
+  "note": "Nantes women: no venue on Wikidata; Stade Marcel-Saupin",
+  "venue": "Stade Marcel-Saupin",
+  "coord": [
+   -1.53833,
+   47.2125
+  ],
+  "capacity": 8033
+ },
+ "Q108839634": {
+  "note": "Strasbourg women: no venue on Wikidata; Stade de la Meinau",
+  "venue": "Stade de la Meinau",
+  "coord": [
+   7.755,
+   48.56
+  ],
+  "capacity": 26109
+ }
 }

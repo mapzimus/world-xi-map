@@ -1,10 +1,9 @@
 # World XI
 
-Every top-flight club of seven big leagues, plotted at its home stadium on an
-interactive 3D globe — club crests on league-colored markers, filterable per
-league.
+Every club of 24 big leagues, plotted at its home stadium on an interactive
+3D globe — club crests on league-colored markers, filterable per league.
 
-**Leagues (124 clubs)**
+**Leagues (432 clubs)**
 
 | League | Country | Season | Clubs |
 |---|---|---|---|
@@ -13,8 +12,28 @@ league.
 | Bundesliga | Germany | 2025–26 | 18 |
 | Serie A | Italy | 2025–26 | 20 |
 | Ligue 1 | France | 2025–26 | 18 |
+| EFL Championship | England | 2025–26 | 24 |
+| Eredivisie | Netherlands | 2025–26 | 18 |
+| Primeira Liga | Portugal | 2025–26 | 18 |
+| Scottish Premiership | Scotland | 2025–26 | 12 |
+| Belgian Pro League | Belgium | 2025–26 | 16 |
+| Süper Lig | Türkiye | 2025–26 | 18 |
+| Major League Soccer | USA & Canada | 2026 | 30 |
+| Liga MX | Mexico | 2025–26 | 18 |
+| Brasileirão Série A | Brazil | 2026 | 20 |
+| Primera División | Argentina | 2026 | 30 |
+| Saudi Pro League | Saudi Arabia | 2025–26 | 18 |
+| J1 League | Japan | 2026–27 | 20 |
+| K League 1 | South Korea | 2026 | 12 |
 | Women's Super League | England | 2025–26 | 12 |
 | National Women's Soccer League | United States | 2026 | 16 |
+| Liga F | Spain | 2025–26 | 16 |
+| Frauen-Bundesliga | Germany | 2025–26 | 14 |
+| Serie A Femminile | Italy | 2025–26 | 12 |
+| Première Ligue | France | 2025–26 | 12 |
+
+Rosters were cross-checked against each league's Wikipedia season article
+(club QIDs resolved from the articles' team links).
 
 ## How it works
 
