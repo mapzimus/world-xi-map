@@ -1,0 +1,16 @@
+{
+  "Q132067920": {
+    "note": "Denver Summit FC: 2026 expansion side, no venue on Wikidata yet; inaugural season at Empower Field at Mile High",
+    "venue": "Empower Field at Mile High",
+    "coord": [-105.02011, 39.74389],
+    "capacity": 76125
+  },
+  "Q107324446": {
+    "note": "San Diego Wave: Snapdragon Stadium capacity missing on Wikidata",
+    "capacity": 35000
+  },
+  "Q124322952": {
+    "note": "Boston Legacy FC: White Stadium capacity (post-renovation) missing on Wikidata",
+    "capacity": 11000
+  }
+}
