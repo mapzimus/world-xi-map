@@ -33,8 +33,25 @@ const LEAGUES = [
   { key: "bundesliga", label: "Bundesliga",                     country: "Germany",       gender: "men",   color: "#f0c23a", bbox: [5.5, 47.2, 15.1, 55.1] },
   { key: "seriea",     label: "Serie A",                        country: "Italy",         gender: "men",   color: "#2ec4a2", bbox: [6.5, 36.5, 18.6, 47.2] },
   { key: "ligue1",     label: "Ligue 1",                        country: "France",        gender: "men",   color: "#4aa3ff", bbox: [-5.2, 41.2, 9.7, 51.2] },
+  { key: "championship", label: "EFL Championship",             country: "England",       gender: "men",   color: "#b39ddb", bbox: [-5.3, 49.8, 2.1, 56] },
+  { key: "eredivisie", label: "Eredivisie",                     country: "Netherlands",   gender: "men",   color: "#ff8c1a", bbox: [3.2, 50.7, 7.3, 53.6] },
+  { key: "primeira",   label: "Primeira Liga",                  country: "Portugal",      gender: "men",   color: "#0e8f62", bbox: [-31.5, 32.4, -6, 42.3] },
+  { key: "scotprem",   label: "Scottish Premiership",           country: "Scotland",      gender: "men",   color: "#3d5aa8", bbox: [-7.8, 54.5, 0, 58.8] },
+  { key: "proleague",  label: "Belgian Pro League",             country: "Belgium",       gender: "men",   color: "#ad1457", bbox: [2.4, 49.4, 6.5, 51.6] },
+  { key: "superlig",   label: "Süper Lig",                      country: "Türkiye",       gender: "men",   color: "#d32f2f", bbox: [25, 35.8, 45, 42.3] },
+  { key: "mls",        label: "Major League Soccer",            country: "USA & Canada",  gender: "men",   color: "#ff7043", bbox: [-124, 25, -66, 50.5] },
+  { key: "ligamx",     label: "Liga MX",                        country: "Mexico",        gender: "men",   color: "#43a047", bbox: [-118, 17.9, -86, 33.5] },
+  { key: "brasileirao", label: "Brasileirão Série A",           country: "Brazil",        gender: "men",   color: "#fdd835", bbox: [-58, -31, -34, 0] },
+  { key: "argprimera", label: "Primera División",               country: "Argentina",     gender: "men",   color: "#8ecae6", bbox: [-69.5, -38.5, -56, -24] },
+  { key: "saudipro",   label: "Saudi Pro League",               country: "Saudi Arabia",  gender: "men",   color: "#0d9488", bbox: [34, 16, 52, 32.5] },
+  { key: "j1",         label: "J1 League",                      country: "Japan",         gender: "men",   color: "#ba68c8", bbox: [128, 31, 142, 44] },
+  { key: "kleague1",   label: "K League 1",                     country: "South Korea",   gender: "men",   color: "#00acc1", bbox: [124, 33, 131, 39] },
   { key: "wsl",        label: "Women's Super League",           country: "England",       gender: "women", color: "#ff7ab8", bbox: [-7, 49.8, 2.1, 56] },
   { key: "nwsl",       label: "National Women's Soccer League", country: "United States", gender: "women", color: "#9be15d", bbox: [-125, 24, -66, 49.5] },
+  { key: "ligaf",      label: "Liga F",                         country: "Spain",         gender: "women", color: "#ffb300", bbox: [-18.5, 27.5, 4.5, 44] },
+  { key: "frauenbl",   label: "Frauen-Bundesliga",              country: "Germany",       gender: "women", color: "#ce93d8", bbox: [5.5, 47.2, 15.1, 55.1] },
+  { key: "serieafem",  label: "Serie A Femminile",              country: "Italy",         gender: "women", color: "#66d9e8", bbox: [6.5, 36.5, 18.6, 47.2] },
+  { key: "premiereligue", label: "Première Ligue",              country: "France",        gender: "women", color: "#ffa8a8", bbox: [-5.2, 41.2, 9.7, 51.2] },
 ];
 
 const args = new Set(process.argv.slice(2));
@@ -239,7 +256,7 @@ if (!checkOnly) {
     type: "FeatureCollection",
     metadata: {
       generated: new Date().toISOString().slice(0, 10),
-      seasons: "2025-26 (Europe), 2026 (NWSL)",
+      seasons: "2025-26 Europe & Saudi Arabia · 2026 Americas & Korea · 2026-27 Japan",
       source: "Wikidata (CC0); rosters hand-curated",
       leagues: LEAGUES.map(({ key, label, country, gender, color }) => ({
         key, label, country, gender, color,
