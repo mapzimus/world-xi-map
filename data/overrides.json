@@ -430,5 +430,38 @@
    85.33,
    23.36
   ]
+ },
+ "Q104532047": {
+  "note": "Real Central New Jersey: no venue on Wikidata; Ben Cohen Field sits on the Rider University campus, geocoded from the university",
+  "venue": "Ben Cohen Field at Rider University",
+  "coord": [
+   -74.738,
+   40.28
+  ]
+ },
+ "usl2:hill-city-fc": {
+  "note": "Hill City FC: no Wikidata item; its ground is Lynchburg City Stadium, which the bare title \"City Stadium\" does not resolve to",
+  "venue": "City Stadium",
+  "coord": [
+   -79.16722,
+   37.39333
+  ]
+ },
+ "Q3930989@usl2": {
+  "note": "Real Colorado (men): the USL League Two table misspells its town as \"Meridan\"; placed on Meridian, Colorado, where the Real Colorado Soccer Complex is",
+  "venue": "Real Colorado Soccer Complex",
+  "coord": [
+   -104.85333,
+   39.54556
+  ],
+  "precision": "city"
+ },
+ "Q104879043@wleague": {
+  "note": "Morris Elite SC women: play at Union High School, not the Livingston ground the men use, so this is keyed to the W League entry alone",
+  "venue": "Union High School",
+  "coord": [
+   -74.28364,
+   40.70423
+  ]
  }
 }
