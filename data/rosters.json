@@ -2676,5 +2676,2362 @@
    "name": "Vittsjö GIK Women",
    "qid": "Q7937348"
   }
+ ],
+ "uslc": [
+  {
+   "name": "Birmingham Legion FC",
+   "qid": "Q38806632",
+   "venue": "Protective Stadium",
+   "city": "Birmingham, Alabama"
+  },
+  {
+   "name": "Brooklyn FC",
+   "qid": "Q138240237",
+   "venue": "Maimonides Park",
+   "city": "Brooklyn, New York City, New York"
+  },
+  {
+   "name": "Charleston Battery",
+   "qid": "Q1066683",
+   "venue": "Patriots Point",
+   "city": "Mount Pleasant, South Carolina"
+  },
+  {
+   "name": "Detroit City FC",
+   "qid": "Q8355144",
+   "venue": "Keyworth Stadium",
+   "city": "Hamtramck, Michigan"
+  },
+  {
+   "name": "Hartford Athletic",
+   "qid": "Q55613461",
+   "venue": "Trinity Health Stadium",
+   "city": "Hartford, Connecticut"
+  },
+  {
+   "name": "Indy Eleven",
+   "qid": "Q6023905",
+   "venue": "Carroll Stadium",
+   "city": "Indianapolis, Indiana"
+  },
+  {
+   "name": "Loudoun United FC",
+   "qid": "Q56063633",
+   "venue": "Segra Field",
+   "city": "Leesburg, Virginia"
+  },
+  {
+   "name": "Louisville City FC",
+   "qid": "Q17182219",
+   "venue": "Lynn Family Stadium",
+   "city": "Louisville, Kentucky"
+  },
+  {
+   "name": "Miami FC",
+   "qid": "Q19984972",
+   "venue": "Pitbull Stadium",
+   "city": "University Park, Florida"
+  },
+  {
+   "name": "Pittsburgh Riverhounds SC",
+   "qid": "Q570256",
+   "venue": "F.N.B. Stadium",
+   "city": "Pittsburgh, Pennsylvania"
+  },
+  {
+   "name": "Rhode Island FC",
+   "qid": "Q115802489",
+   "venue": "Centreville Bank Stadium",
+   "city": "Pawtucket, Rhode Island"
+  },
+  {
+   "name": "Sporting Club Jacksonville",
+   "qid": "Q123846321",
+   "venue": "Hodges Stadium",
+   "city": "Jacksonville, Florida"
+  },
+  {
+   "name": "Tampa Bay Rowdies",
+   "qid": "Q1046445",
+   "venue": "Al Lang Stadium",
+   "city": "St. Petersburg, Florida"
+  },
+  {
+   "name": "Colorado Springs Switchbacks FC",
+   "qid": "Q16837600",
+   "venue": "Weidner Field",
+   "city": "Colorado Springs, Colorado"
+  },
+  {
+   "name": "El Paso Locomotive FC",
+   "qid": "Q54871337",
+   "venue": "Southwest University Park",
+   "city": "El Paso, Texas"
+  },
+  {
+   "name": "Las Vegas Lights FC",
+   "qid": "Q38221432",
+   "venue": "Cashman Field",
+   "city": "Las Vegas, Nevada"
+  },
+  {
+   "name": "Lexington SC",
+   "qid": "Q111951146",
+   "venue": "Lexington SC Stadium",
+   "city": "Lexington, Kentucky"
+  },
+  {
+   "name": "Monterey Bay FC",
+   "qid": "Q105560247",
+   "venue": "Cardinale Stadium",
+   "city": "Seaside, California"
+  },
+  {
+   "name": "New Mexico United",
+   "qid": "Q55075003",
+   "venue": "Isotopes Park",
+   "city": "Albuquerque, New Mexico"
+  },
+  {
+   "name": "Oakland Roots SC",
+   "qid": "Q65966164",
+   "venue": "Oakland Coliseum",
+   "city": "Oakland, California"
+  },
+  {
+   "name": "Orange County SC",
+   "qid": "Q64884",
+   "venue": "Championship Soccer Stadium",
+   "city": "Irvine, California"
+  },
+  {
+   "name": "Phoenix Rising FC",
+   "qid": "Q111516",
+   "venue": "Phoenix Rising Stadium",
+   "city": "Phoenix, Arizona"
+  },
+  {
+   "name": "Sacramento Republic FC",
+   "qid": "Q7397036",
+   "venue": "Heart Health Park",
+   "city": "Sacramento, California"
+  },
+  {
+   "name": "San Antonio FC",
+   "qid": "Q22025437",
+   "venue": "Toyota Field",
+   "city": "San Antonio, Texas"
+  },
+  {
+   "name": "FC Tulsa",
+   "qid": "Q16858470",
+   "venue": "Oneok Field",
+   "city": "Tulsa, Oklahoma"
+  }
+ ],
+ "mlsnp": [
+  {
+   "name": "CT United FC",
+   "qid": "Q124352892",
+   "venue": "Morrone Stadium (Storrs) Reese Stadium",
+   "city": "New Haven, Connecticut"
+  },
+  {
+   "name": "Columbus Crew 2",
+   "qid": "Q109973913",
+   "venue": "Historic Crew Stadium",
+   "city": "Columbus, Ohio"
+  },
+  {
+   "name": "FC Cincinnati 2",
+   "qid": "Q110985688",
+   "venue": "NKU Soccer Stadium",
+   "city": "Highland Heights, Kentucky"
+  },
+  {
+   "name": "New England Revolution II",
+   "qid": "Q84045964",
+   "venue": "Gillette Stadium",
+   "city": "Foxborough, Massachusetts"
+  },
+  {
+   "name": "New York City FC II",
+   "qid": "Q110722697",
+   "venue": "Belson Stadium",
+   "city": "New York City, New York"
+  },
+  {
+   "name": "New York Red Bulls II",
+   "qid": "Q18913672",
+   "venue": "MSU Soccer Park at Pittser Field",
+   "city": "Montclair, New Jersey"
+  },
+  {
+   "name": "Philadelphia Union II",
+   "qid": "Q21070839",
+   "venue": "Subaru Park",
+   "city": "Chester, Pennsylvania"
+  },
+  {
+   "name": "Toronto FC II",
+   "qid": "Q19931776",
+   "venue": "York Lions Stadium",
+   "city": "Toronto, Ontario"
+  },
+  {
+   "name": "Atlanta United 2",
+   "qid": "Q47175799",
+   "venue": "Fifth Third Stadium",
+   "city": "Kennesaw, Georgia"
+  },
+  {
+   "name": "Carolina Core FC",
+   "qid": "Q115802975",
+   "venue": "Truist Point",
+   "city": "High Point, North Carolina"
+  },
+  {
+   "name": "Chattanooga FC",
+   "qid": "Q5087878",
+   "venue": "Finley Stadium",
+   "city": "Chattanooga, Tennessee"
+  },
+  {
+   "name": "Chicago Fire FC II",
+   "qid": "Q111195530",
+   "venue": "SeatGeek Stadium",
+   "city": "Bridgeview, Illinois"
+  },
+  {
+   "name": "Crown Legacy FC",
+   "qid": "Q116776963",
+   "venue": "Sportsplex at Matthews",
+   "city": "Matthews, North Carolina"
+  },
+  {
+   "name": "Huntsville City FC",
+   "qid": "Q115803091",
+   "venue": "Joe W. Davis Stadium",
+   "city": "Huntsville, Alabama"
+  },
+  {
+   "name": "Inter Miami CF II",
+   "qid": "Q84312762",
+   "venue": "Chase Stadium",
+   "city": "Fort Lauderdale, Florida"
+  },
+  {
+   "name": "Orlando City B",
+   "qid": "Q20807149",
+   "venue": "Osceola County Stadium",
+   "city": "Kissimmee, Florida"
+  },
+  {
+   "name": "Austin FC II",
+   "qid": "Q115907719",
+   "venue": "Parmer Field",
+   "city": "Austin, Texas"
+  },
+  {
+   "name": "Colorado Rapids 2",
+   "qid": "Q110764010",
+   "venue": "Dick's Sporting Goods Park (Commerce City)University of Denver Soccer Stadium",
+   "city": "Denver, Colorado"
+  },
+  {
+   "name": "Houston Dynamo 2",
+   "qid": "Q110996263",
+   "venue": "SaberCats Stadium",
+   "city": "Houston, Texas"
+  },
+  {
+   "name": "Sporting Kansas City II",
+   "qid": "Q21189793",
+   "venue": "Swope Soccer Village",
+   "city": "Kansas City, Missouri"
+  },
+  {
+   "name": "Minnesota United FC 2",
+   "qid": "Q110996637",
+   "venue": "Allianz FieldNational Sports Center (Blaine)",
+   "city": "Saint Paul, Minnesota"
+  },
+  {
+   "name": "North Texas SC",
+   "qid": "Q60761240",
+   "venue": "Texas Health Mansfield Stadium",
+   "city": "Mansfield, Texas"
+  },
+  {
+   "name": "St. Louis City 2",
+   "qid": "Q110937687",
+   "venue": "Energizer Park",
+   "city": "St. Louis, Missouri"
+  },
+  {
+   "name": "Los Angeles FC 2",
+   "qid": "Q120069118",
+   "venue": "Titan Stadium",
+   "city": "Fullerton, California"
+  },
+  {
+   "name": "Portland Timbers 2",
+   "qid": "Q18343817",
+   "venue": "Providence Park",
+   "city": "Portland, Oregon"
+  },
+  {
+   "name": "Real Monarchs",
+   "qid": "Q18157619",
+   "venue": "Zions Bank Stadium",
+   "city": "Herriman, Utah"
+  },
+  {
+   "name": "San Jose Earthquakes II",
+   "qid": "Q110996746",
+   "venue": "Saint Mary's Stadium",
+   "city": "Moraga, California"
+  },
+  {
+   "name": "Tacoma Defiance",
+   "qid": "Q18378129",
+   "venue": "Starfire Sports Stadium",
+   "city": "Tukwila, Washington"
+  },
+  {
+   "name": "Ventura County FC",
+   "qid": "Q16842924",
+   "venue": "William Rolland Stadium",
+   "city": "Thousand Oaks, California"
+  },
+  {
+   "name": "Whitecaps FC 2",
+   "qid": "Q19564744",
+   "venue": "Swangard Stadium",
+   "city": "Burnaby, British Columbia"
+  }
+ ],
+ "usl1": [
+  {
+   "name": "Athletic Club Boise",
+   "qid": "Q131176965",
+   "venue": "Stadium at Expo Idaho",
+   "city": "Garden City, Idaho"
+  },
+  {
+   "name": "AV Alta FC",
+   "qid": "Q126362350",
+   "venue": "Lancaster Municipal Stadium",
+   "city": "Lancaster, California"
+  },
+  {
+   "name": "Charlotte Independence",
+   "qid": "Q18148271",
+   "venue": "American Legion Memorial Stadium",
+   "city": "Charlotte, North Carolina"
+  },
+  {
+   "name": "Chattanooga Red Wolves SC",
+   "qid": "Q57082230",
+   "venue": "CHI Memorial Stadium",
+   "city": "East Ridge, Tennessee"
+  },
+  {
+   "name": "Corpus Christi FC",
+   "qid": "Q60750067",
+   "venue": "Corpus Christi Stadium",
+   "city": "Corpus Christi, Texas"
+  },
+  {
+   "name": "Fort Wayne FC",
+   "qid": "Q96378224",
+   "venue": "Ruoff Mortgage Stadium",
+   "city": "Fort Wayne, Indiana"
+  },
+  {
+   "name": "Forward Madison FC",
+   "qid": "Q60745055",
+   "venue": "Breese Stevens Field",
+   "city": "Madison, Wisconsin"
+  },
+  {
+   "name": "Greenville Triumph SC",
+   "qid": "Q56513279",
+   "venue": "GE Vernova Park",
+   "city": "Mauldin, South Carolina"
+  },
+  {
+   "name": "FC Naples",
+   "qid": "Q126946585",
+   "venue": "Paradise Coast Sports Complex Stadium",
+   "city": "Naples, Florida"
+  },
+  {
+   "name": "New York Cosmos",
+   "qid": "Q133270567",
+   "venue": "Hinchliffe Stadium",
+   "city": "Paterson, New Jersey"
+  },
+  {
+   "name": "One Knoxville SC",
+   "qid": "Q115816526",
+   "venue": "Covenant Health Park",
+   "city": "Knoxville, Tennessee"
+  },
+  {
+   "name": "Portland Hearts of Pine",
+   "qid": "Q125895266",
+   "venue": "Fitzpatrick Stadium",
+   "city": "Portland, Maine"
+  },
+  {
+   "name": "Richmond Kickers",
+   "qid": "Q1784644",
+   "venue": "City Stadium",
+   "city": "Richmond, Virginia"
+  },
+  {
+   "name": "Sarasota Paradise",
+   "qid": "Q123481727",
+   "venue": "Premier Sports Campus",
+   "city": "Lakewood Ranch, Florida"
+  },
+  {
+   "name": "Spokane Velocity FC",
+   "qid": "Q107448208",
+   "venue": "ONE Spokane Stadium",
+   "city": "Spokane, Washington"
+  },
+  {
+   "name": "Union Omaha",
+   "qid": "Q65066432",
+   "venue": "Morrison Stadium",
+   "city": "Omaha, Nebraska"
+  },
+  {
+   "name": "Westchester SC",
+   "qid": "Q129078095",
+   "venue": "The Stadium at Memorial Field",
+   "city": "Mount Vernon, New York"
+  }
+ ],
+ "uslsuper": [
+  {
+   "name": "Brooklyn FC",
+   "qid": "Q124053929",
+   "venue": "Maimonides Park",
+   "city": "New York City, NY"
+  },
+  {
+   "name": "Carolina Ascent FC",
+   "qid": "Q125358437",
+   "venue": "American Legion Memorial Stadium",
+   "city": "Charlotte, NC"
+  },
+  {
+   "name": "Dallas Trinity FC",
+   "qid": "Q125976450",
+   "venue": "Cotton Bowl",
+   "city": "Dallas, TX"
+  },
+  {
+   "name": "DC Power FC",
+   "qid": "Q126362464",
+   "venue": "Audi Field",
+   "city": "Washington, D.C."
+  },
+  {
+   "name": "Fort Lauderdale United FC",
+   "qid": "Q125017989",
+   "venue": "Amerant Bank Field",
+   "city": "Fort Lauderdale, FL"
+  },
+  {
+   "name": "Lexington SC",
+   "qid": "Q130279081",
+   "venue": "Lexington SC Stadium",
+   "city": "Lexington, KY"
+  },
+  {
+   "name": "Sporting Club Jacksonville",
+   "qid": "Q124060416",
+   "venue": "Hodges Stadium",
+   "city": "Jacksonville, FL"
+  },
+  {
+   "name": "Tampa Bay Sun FC",
+   "qid": "Q124031817",
+   "venue": "Suncoast Credit Union Field",
+   "city": "Tampa, FL"
+  }
+ ],
+ "usl2": [
+  {
+   "name": "AC Connecticut",
+   "qid": "Q16837618",
+   "venue": "Western Connecticut State University",
+   "city": "Danbury, Connecticut"
+  },
+  {
+   "name": "Albany Rush",
+   "qid": "Q131452630",
+   "venue": "Union College College Park Field",
+   "city": "Schenectady, New York"
+  },
+  {
+   "name": "Black Rock FC",
+   "qid": "Q65118856",
+   "venue": "Rivier University",
+   "city": "Nashua, New Hampshire"
+  },
+  {
+   "name": "Boston Bolts",
+   "qid": "Q24941100",
+   "venue": "Brandeis University",
+   "city": "Waltham, Massachusetts"
+  },
+  {
+   "name": "Boston City FC",
+   "qid": "Q28449792",
+   "venue": "Brother Gilbert Stadium at Malden Catholic High School",
+   "city": "Malden, Massachusetts"
+  },
+  {
+   "name": "Connecticut Rush",
+   "id": "usl2:connecticut-rush",
+   "venue": "Lyme-Old Lyme High School",
+   "city": "Old Saybrook, Connecticut"
+  },
+  {
+   "name": "New England Fútbol Club",
+   "qid": "Q136385760",
+   "venue": "Alumni Stadium",
+   "city": "Mendon, Massachusetts"
+  },
+  {
+   "name": "Seacoast United Phantoms",
+   "qid": "Q653323",
+   "venue": "Seacoast United Outdoor Complex",
+   "city": "Epping, New Hampshire"
+  },
+  {
+   "name": "Vermont Green FC",
+   "qid": "Q109278415",
+   "venue": "Virtue Field",
+   "city": "Burlington, Vermont"
+  },
+  {
+   "name": "Western Mass Pioneers",
+   "qid": "Q1045202",
+   "venue": "Lusitano Stadium",
+   "city": "Ludlow, Massachusetts"
+  },
+  {
+   "name": "Delaware FC",
+   "id": "usl2:delaware-fc",
+   "venue": "Abessinio Stadium",
+   "city": "Wilmington, Delaware"
+  },
+  {
+   "name": "Eagle FC",
+   "id": "usl2:eagle-fc",
+   "venue": "Mountain View High School",
+   "city": "Mechanicsburg, Pennsylvania"
+  },
+  {
+   "name": "Lehigh Valley United",
+   "qid": "Q5425158",
+   "venue": "Rocco Calvo Field",
+   "city": "Bethlehem, Pennsylvania"
+  },
+  {
+   "name": "Ocean City Nor'easters",
+   "qid": "Q7075961",
+   "venue": "Carey Stadium",
+   "city": "Ocean City, New Jersey"
+  },
+  {
+   "name": "Pennsylvania Classics AC",
+   "id": "usl2:pennsylvania-classics-ac",
+   "venue": "Spooky Nook Sports Complex",
+   "city": "Lancaster, Pennsylvania"
+  },
+  {
+   "name": "Philadelphia Lone Star FC",
+   "qid": "Q6313338",
+   "venue": "South Philadelphia Athletic Super Site",
+   "city": "Philadelphia, Pennsylvania"
+  },
+  {
+   "name": "Reading United AC",
+   "qid": "Q7300584",
+   "venue": "Don Thomas Stadium",
+   "city": "Reading, Pennsylvania"
+  },
+  {
+   "name": "Real Central New Jersey",
+   "qid": "Q104532047",
+   "venue": "Ben Cohen Field at Rider University",
+   "city": "Lawrence Township, New Jersey"
+  },
+  {
+   "name": "West Chester United SC",
+   "qid": "Q30115965",
+   "venue": "Kildare's Field",
+   "city": "West Chester, Pennsylvania"
+  },
+  {
+   "name": "Cedar Stars Rush",
+   "qid": "Q65119024",
+   "venue": "Fairleigh Dickinson University",
+   "city": "Teaneck, New Jersey"
+  },
+  {
+   "name": "Hudson Valley Hammers",
+   "id": "usl2:hudson-valley-hammers",
+   "venue": "Mount Saint Mary College",
+   "city": "Newburgh, New York"
+  },
+  {
+   "name": "Ironbound SC",
+   "id": "usl2:ironbound-sc",
+   "venue": "Eddie Moraes Stadium",
+   "city": "Newark, New Jersey"
+  },
+  {
+   "name": "Long Island Rough Riders",
+   "qid": "Q860115",
+   "venue": "Hofstra University Soccer Stadium",
+   "city": "Hempstead, New York"
+  },
+  {
+   "name": "Manhattan SC",
+   "qid": "Q65118858",
+   "venue": "Gaelic Park / Randall's Island",
+   "city": "New York City, New York"
+  },
+  {
+   "name": "Morris Elite SC",
+   "qid": "Q104879043",
+   "venue": "Livingston High School",
+   "city": "Livingston, New Jersey"
+  },
+  {
+   "name": "FC Motown",
+   "qid": "Q16958734",
+   "venue": "Ranger Stadium",
+   "city": "Morristown, New Jersey"
+  },
+  {
+   "name": "New Jersey Copa FC",
+   "qid": "Q24456703",
+   "venue": "St. Joseph High School",
+   "city": "Metuchen, New Jersey"
+  },
+  {
+   "name": "Staten Island ASC",
+   "id": "usl2:staten-island-asc",
+   "venue": "Lions for Hope Sports Complex",
+   "city": "Staten Island, New York"
+  },
+  {
+   "name": "Westchester Flames",
+   "qid": "Q738987",
+   "venue": "City Park Stadium",
+   "city": "New Rochelle, New York"
+  },
+  {
+   "name": "Annapolis Blues FC",
+   "qid": "Q120487954",
+   "venue": "Navy–Marine Corps Memorial Stadium",
+   "city": "Annapolis, Maryland"
+  },
+  {
+   "name": "Bethesda SC",
+   "id": "usl2:bethesda-sc",
+   "venue": "Maureen Hendrick's Field",
+   "city": "Bethesda, Maryland"
+  },
+  {
+   "name": "Charlottesville Blues FC",
+   "id": "usl2:charlottesville-blues-fc",
+   "venue": "St. Anne's-Belfield School",
+   "city": "Charlottesville, Virginia"
+  },
+  {
+   "name": "Christos FC",
+   "qid": "Q30115985",
+   "venue": "Under Armour Stadium",
+   "city": "Baltimore, Maryland"
+  },
+  {
+   "name": "Hill City FC",
+   "id": "usl2:hill-city-fc",
+   "venue": "City Stadium",
+   "city": "Lynchburg, Virginia"
+  },
+  {
+   "name": "Lionsbridge FC",
+   "qid": "Q42377087",
+   "venue": "TowneBank Stadium",
+   "city": "Newport News, Virginia"
+  },
+  {
+   "name": "Loudoun United FC 2",
+   "qid": "Q56063633",
+   "venue": "Segra Field",
+   "city": "Leesburg, Virginia"
+  },
+  {
+   "name": "Northern Virginia FC",
+   "qid": "Q2007180",
+   "venue": "Segra Field",
+   "city": "Leesburg, Virginia"
+  },
+  {
+   "name": "Patuxent Football Athletics",
+   "id": "usl2:patuxent-football-athletics",
+   "venue": "St. Mary's Ryken High School",
+   "city": "Leonardtown, Maryland"
+  },
+  {
+   "name": "Virginia Beach United FC",
+   "qid": "Q65119025",
+   "venue": "Virginia Beach Sportsplex",
+   "city": "Virginia Beach, Virginia"
+  },
+  {
+   "name": "Virginia Marauders FC",
+   "id": "usl2:virginia-marauders-fc",
+   "venue": "Winchester Sportsplex",
+   "city": "Winchester, Virginia"
+  },
+  {
+   "name": "Appalachian FC",
+   "qid": "Q108649360",
+   "venue": "ASU Soccer Stadium",
+   "city": "Boone, North Carolina"
+  },
+  {
+   "name": "Asheville City SC",
+   "qid": "Q28405769",
+   "venue": "UNC Asheville",
+   "city": "Asheville, North Carolina"
+  },
+  {
+   "name": "Charlotte Eagles",
+   "qid": "Q1067178",
+   "venue": "Sportsplex at Matthews",
+   "city": "Charlotte, North Carolina"
+  },
+  {
+   "name": "Charlotte Independence II",
+   "id": "usl2:charlotte-independence-ii",
+   "venue": "Manchester Meadows Soccer Complex",
+   "city": "Rock Hill, South Carolina"
+  },
+  {
+   "name": "Hickory FC",
+   "qid": "Q135448172",
+   "venue": "Moretz Stadium",
+   "city": "Hickory, North Carolina"
+  },
+  {
+   "name": "North Carolina FC U23",
+   "qid": "Q5047612",
+   "venue": "WakeMed Soccer Park",
+   "city": "Cary, North Carolina"
+  },
+  {
+   "name": "Port City FC",
+   "qid": "Q30115997",
+   "venue": "UNCW Soccer Stadium & Legion Stadium",
+   "city": "Wilmington, North Carolina"
+  },
+  {
+   "name": "Salem City FC",
+   "qid": "Q2280846",
+   "venue": "Truist Sports Park",
+   "city": "Winston-Salem, North Carolina"
+  },
+  {
+   "name": "SC United Bantams",
+   "id": "usl2:sc-united-bantams",
+   "venue": "Southeastern Freight Lines Soccer Complex",
+   "city": "Columbia, South Carolina"
+  },
+  {
+   "name": "Tobacco Road FC",
+   "qid": "Q28450032",
+   "venue": "Durham County Stadium",
+   "city": "Durham, North Carolina"
+  },
+  {
+   "name": "Wake FC",
+   "qid": "Q65118862",
+   "venue": "Ting Park",
+   "city": "Holly Springs, North Carolina"
+  },
+  {
+   "name": "Akron City FC",
+   "qid": "Q112189926",
+   "venue": "Green Street Stadium",
+   "city": "Akron, Ohio"
+  },
+  {
+   "name": "FC Buffalo",
+   "qid": "Q5424857",
+   "venue": "Coyer Field",
+   "city": "Buffalo, New York"
+  },
+  {
+   "name": "Cleveland Force SC",
+   "qid": "Q137177509",
+   "venue": "Krenzler Field",
+   "city": "Cleveland, Ohio"
+  },
+  {
+   "name": "Erie Sports Center FC",
+   "id": "usl2:erie-sports-center-fc",
+   "venue": "Erie Sports Center",
+   "city": "Erie, Pennsylvania"
+  },
+  {
+   "name": "Lorain County Leviathan FC",
+   "qid": "Q137655170",
+   "venue": "ForeFront Field",
+   "city": "Avon, Ohio"
+  },
+  {
+   "name": "Pittsburgh Riverhounds 2",
+   "qid": "Q16847692",
+   "venue": "Highmark Stadium",
+   "city": "Pittsburgh, Pennsylvania"
+  },
+  {
+   "name": "Steel City FC",
+   "qid": "Q121536522",
+   "venue": "Founder’s Field",
+   "city": "Cheswick, Pennsylvania"
+  },
+  {
+   "name": "Dayton Dutch Lions",
+   "qid": "Q1053518",
+   "venue": "DOC Stadium",
+   "city": "West Carrollton, Ohio"
+  },
+  {
+   "name": "Kings Hammer FC Columbus",
+   "qid": "Q105773040",
+   "venue": "New Albany High School",
+   "city": "Columbus, Ohio"
+  },
+  {
+   "name": "Louisville City FC U-23",
+   "id": "usl2:louisville-city-fc-u-23",
+   "venue": "Lynn Family Sports Vision & Training Center",
+   "city": "Louisville, Kentucky"
+  },
+  {
+   "name": "Northern Indiana FC",
+   "id": "usl2:northern-indiana-fc",
+   "venue": "Indiana Invaders Complex",
+   "city": "South Bend, Indiana"
+  },
+  {
+   "name": "Toledo Villa FC",
+   "qid": "Q105063525",
+   "venue": "Paul Hotmer Field",
+   "city": "Toledo, Ohio"
+  },
+  {
+   "name": "West Virginia United",
+   "qid": "Q4019106",
+   "venue": "Shawnee Sports Complex",
+   "city": "Dunbar, West Virginia"
+  },
+  {
+   "name": "AFC Ann Arbor",
+   "qid": "Q17985549",
+   "venue": "Saline Hornet Stadium",
+   "city": "Ann Arbor, Michigan"
+  },
+  {
+   "name": "Flint City Bucks",
+   "qid": "Q3856892",
+   "venue": "Atwood Stadium",
+   "city": "Flint, Michigan"
+  },
+  {
+   "name": "Kalamazoo FC",
+   "qid": "Q25238625",
+   "venue": "Soisson-Rapacz-Clason Field",
+   "city": "Kalamazoo, Michigan"
+  },
+  {
+   "name": "Lansing City Football",
+   "id": "usl2:lansing-city-football",
+   "venue": "Cougar Stadium",
+   "city": "Lansing, Michigan"
+  },
+  {
+   "name": "Midwest United FC",
+   "qid": "Q28453303",
+   "venue": "Aquinas College",
+   "city": "Grand Rapids, Michigan"
+  },
+  {
+   "name": "Oakland County FC",
+   "qid": "Q22023810",
+   "venue": "Clawson Stadium",
+   "city": "Clawson, Michigan"
+  },
+  {
+   "name": "Union FC Macomb",
+   "id": "usl2:union-fc-macomb",
+   "venue": "Romeo High School",
+   "city": "Macomb Township, Michigan"
+  },
+  {
+   "name": "Chicago Dutch Lions FC",
+   "id": "usl2:chicago-dutch-lions-fc",
+   "venue": "Dominican University",
+   "city": "River Forest, Illinois"
+  },
+  {
+   "name": "Edgewater Castle FC",
+   "qid": "Q137427247",
+   "venue": "Winnemac Park",
+   "city": "Chicago, Illinois"
+  },
+  {
+   "name": "Minneapolis City SC",
+   "qid": "Q28407143",
+   "venue": "Edor Nelson Field",
+   "city": "Minneapolis, Minnesota"
+  },
+  {
+   "name": "River Light FC",
+   "id": "usl2:river-light-fc",
+   "venue": "Vago Field",
+   "city": "Aurora, Illinois"
+  },
+  {
+   "name": "RKC Third Coast",
+   "id": "usl2:rkc-third-coast",
+   "venue": "Pritchard Park Multi-Purpose Field",
+   "city": "Racine, Wisconsin"
+  },
+  {
+   "name": "Rochester FC",
+   "qid": "Q65091316",
+   "venue": "RCTC Stadium",
+   "city": "Rochester, Minnesota"
+  },
+  {
+   "name": "Rockford Raptors FC",
+   "qid": "Q7355255",
+   "venue": "Mercyhealth Sportscore Two",
+   "city": "Rockford, Illinois"
+  },
+  {
+   "name": "St. Croix Legends",
+   "id": "usl2:st-croix-legends",
+   "venue": "Stillwater Area High School",
+   "city": "Stillwater, Minnesota"
+  },
+  {
+   "name": "Sueño FC",
+   "id": "usl2:sueno-fc",
+   "venue": "Joliet Memorial Stadium",
+   "city": "Joliet, Illinois"
+  },
+  {
+   "name": "FC Ambush",
+   "qid": "Q16850739",
+   "venue": "Missouri Baptist University",
+   "city": "Creve Coeur, Missouri"
+  },
+  {
+   "name": "Des Moines Menace",
+   "qid": "Q863492",
+   "venue": "Valley Stadium",
+   "city": "Des Moines, Iowa"
+  },
+  {
+   "name": "Peoria City",
+   "qid": "Q104834954",
+   "venue": "Shea Stadium",
+   "city": "Peoria, Illinois"
+  },
+  {
+   "name": "Santafé Wanderers FC",
+   "qid": "Q137216435",
+   "venue": "Durwood Soccer Stadium",
+   "city": "Kansas City, Kansas"
+  },
+  {
+   "name": "Springfield FC",
+   "id": "usl2:springfield-fc",
+   "venue": "Sacred Heart-Griffin High School",
+   "city": "Springfield, Illinois"
+  },
+  {
+   "name": "Sunflower State FC",
+   "qid": "Q28777992",
+   "venue": "Blue Valley Northwest High School",
+   "city": "Overland Park, Kansas"
+  },
+  {
+   "name": "Apotheos FC",
+   "qid": "Q124362450",
+   "venue": "Atlanta Silverbacks Park",
+   "city": "Atlanta, Georgia"
+  },
+  {
+   "name": "Birmingham Legion 2",
+   "id": "usl2:birmingham-legion-2",
+   "venue": "Spain Park High SchoolProtective Stadium",
+   "city": "Birmingham, Alabama"
+  },
+  {
+   "name": "Columbus United FC",
+   "id": "usl2:columbus-united-fc",
+   "venue": "A.J. McClung Memorial Stadium",
+   "city": "Columbus, Georgia"
+  },
+  {
+   "name": "Dothan United Dragons",
+   "id": "usl2:dothan-united-dragons",
+   "venue": "Rip Hewes Stadium",
+   "city": "Dothan, Alabama"
+  },
+  {
+   "name": "East Atlanta FC",
+   "qid": "Q104879078",
+   "venue": "Friends Field",
+   "city": "Atlanta, Georgia"
+  },
+  {
+   "name": "Montgomery United FC",
+   "qid": "Q134488559",
+   "venue": "Emory Folmar YMCA Championship Stadium",
+   "city": "Montgomery, Alabama"
+  },
+  {
+   "name": "SSA Swarm FC",
+   "id": "usl2:ssa-swarm-fc",
+   "venue": "North Paulding High School",
+   "city": "Dallas, Georgia"
+  },
+  {
+   "name": "Brave SC",
+   "qid": "Q23016601",
+   "venue": "Brave Sporting Complex",
+   "city": "Summerfield, Florida"
+  },
+  {
+   "name": "Brooke House FC",
+   "id": "usl2:brooke-house-fc",
+   "venue": "Showalter Field",
+   "city": "Maitland, Florida"
+  },
+  {
+   "name": "Inter Gainesville KF",
+   "id": "usl2:inter-gainesville-kf",
+   "venue": "University of Florida Southwest Recreation Center",
+   "city": "Gainesville, Florida"
+  },
+  {
+   "name": "NONA FC",
+   "id": "usl2:nona-fc",
+   "venue": "Austin Tindall Soccer Complex",
+   "city": "Orlando, Florida"
+  },
+  {
+   "name": "Shark Coast FC",
+   "id": "usl2:shark-coast-fc",
+   "venue": "New Smyrna Beach Sports Complex",
+   "city": "New Smyrna Beach, Florida"
+  },
+  {
+   "name": "Sporting JAX",
+   "qid": "Q123846321",
+   "venue": "Mandarin High School",
+   "city": "Jacksonville, Florida"
+  },
+  {
+   "name": "Brevard SC",
+   "id": "usl2:brevard-sc",
+   "venue": "Melbourne Central Catholic High School",
+   "city": "Melbourne, Florida"
+  },
+  {
+   "name": "FC Miami City",
+   "qid": "Q18712231",
+   "venue": "Central Broward Park",
+   "city": "Lauderhill, Florida"
+  },
+  {
+   "name": "Fort Lauderdale United FC",
+   "qid": "Q125017989",
+   "venue": "Beyond Bancard Field at NSU Florida",
+   "city": "Fort Lauderdale, Florida"
+  },
+  {
+   "name": "Lakeland United FC",
+   "id": "usl2:lakeland-united-fc",
+   "venue": "Bryant Stadium",
+   "city": "Lakeland, Florida"
+  },
+  {
+   "name": "Miami AC",
+   "id": "usl2:miami-ac",
+   "venue": "Tropical Park Stadium",
+   "city": "Miami, Florida"
+  },
+  {
+   "name": "Weston FC",
+   "qid": "Q104879096",
+   "venue": "Weston Regional Park",
+   "city": "Weston, Florida"
+  },
+  {
+   "name": "Hattiesburg FC",
+   "id": "usl2:hattiesburg-fc",
+   "venue": "Tatum Park Soccer Fields",
+   "city": "Hattiesburg, Mississippi"
+  },
+  {
+   "name": "Jackson Boom",
+   "id": "usl2:jackson-boom",
+   "venue": "University School of Jackson",
+   "city": "Jackson, Tennessee"
+  },
+  {
+   "name": "Little Rock Rangers",
+   "qid": "Q22023123",
+   "venue": "War Memorial Stadium",
+   "city": "Little Rock, Arkansas"
+  },
+  {
+   "name": "Louisiana Krewe FC",
+   "qid": "Q85782396",
+   "venue": "Ragin' Cajuns Soccer/Track Facility",
+   "city": "Lafayette, Louisiana"
+  },
+  {
+   "name": "Memphis FC",
+   "id": "usl2:memphis-fc",
+   "venue": "Mike Rose Soccer Complex",
+   "city": "Memphis, Tennessee"
+  },
+  {
+   "name": "Mississippi Brilla",
+   "id": "usl2:mississippi-brilla",
+   "venue": "Clinton High School",
+   "city": "Clinton, Mississippi"
+  },
+  {
+   "name": "Red River Raiders FC",
+   "id": "usl2:red-river-raiders-fc",
+   "venue": "Airline High School",
+   "city": "Shreveport, Louisiana"
+  },
+  {
+   "name": "AC Houston Sur",
+   "qid": "Q117100738",
+   "venue": "The Village School",
+   "city": "Houston, Texas"
+  },
+  {
+   "name": "AHFC Royals",
+   "qid": "Q65118867",
+   "venue": "Campbell Road Sports Park",
+   "city": "Houston, Texas"
+  },
+  {
+   "name": "Global Football Innovation Academy",
+   "id": "usl2:global-football-innovation-academy",
+   "venue": "GFI Performance Center",
+   "city": "Spring, Texas"
+  },
+  {
+   "name": "Hill Country Lobos",
+   "id": "usl2:hill-country-lobos",
+   "venue": "Bob Shelton Stadium",
+   "city": "Kyle, Texas"
+  },
+  {
+   "name": "Houston FC",
+   "qid": "Q65091186",
+   "venue": "Sorrels Field",
+   "city": "Houston, Texas"
+  },
+  {
+   "name": "Laredo Heat SC",
+   "qid": "Q3827063",
+   "venue": "PEG Energy Stadium",
+   "city": "Laredo, Texas"
+  },
+  {
+   "name": "Lonestar SC",
+   "id": "usl2:lonestar-sc",
+   "venue": "St. Andrew's Episcopal School",
+   "city": "Austin, Texas"
+  },
+  {
+   "name": "San Antonio FC 2",
+   "qid": "Q22025437",
+   "venue": "Rico's STAR Soccer Complex",
+   "city": "San Antonio, Texas"
+  },
+  {
+   "name": "Twin City Toucans FC",
+   "qid": "Q28864555",
+   "venue": "Edible Field",
+   "city": "Bryan, Texas"
+  },
+  {
+   "name": "Denton Diablos FC",
+   "qid": "Q85756389",
+   "venue": "Mean Green Soccer Stadium",
+   "city": "Denton, Texas"
+  },
+  {
+   "name": "Fort Worth Vaqueros FC",
+   "qid": "Q16957612",
+   "venue": "Doskocil Stadium",
+   "city": "Fort Worth, Texas"
+  },
+  {
+   "name": "Lubbock Matadors SC",
+   "qid": "Q120776074",
+   "venue": "Lowery Field",
+   "city": "Lubbock, Texas"
+  },
+  {
+   "name": "McKinney Chupacabras FC",
+   "id": "usl2:mckinney-chupacabras-fc",
+   "venue": "Ron Poe Stadium",
+   "city": "McKinney, Texas"
+  },
+  {
+   "name": "Texoma FC",
+   "qid": "Q124153551",
+   "venue": "Munson Stadium",
+   "city": "Sherman, Texas"
+  },
+  {
+   "name": "West Texas FC",
+   "qid": "Q7986660",
+   "venue": "Astound Broadband Stadium",
+   "city": "Midland, Texas"
+  },
+  {
+   "name": "Albion SC Colorado",
+   "id": "usl2:albion-sc-colorado",
+   "venue": "Fairview High SchoolPeak to Peak Charter School",
+   "city": "Boulder, Colorado"
+  },
+  {
+   "name": "Atlético Unión",
+   "id": "usl2:atletico-union",
+   "venue": "District 6 Stadium",
+   "city": "Greeley, Colorado"
+  },
+  {
+   "name": "Colorado International Soccer Academy",
+   "id": "usl2:colorado-international-soccer-academy",
+   "venue": "Englewood High School",
+   "city": "Aurora, Colorado"
+  },
+  {
+   "name": "Colorado Storm",
+   "id": "usl2:colorado-storm",
+   "venue": "Regis Match Pitch",
+   "city": "Denver, Colorado"
+  },
+  {
+   "name": "Flatirons FC",
+   "id": "usl2:flatirons-fc",
+   "venue": "North Stadium",
+   "city": "Arvada, Colorado"
+  },
+  {
+   "name": "Real Colorado",
+   "qid": "Q3930989",
+   "venue": "Real Colorado Soccer Complex",
+   "city": "Meridan, Colorado"
+  },
+  {
+   "name": "Utah United",
+   "qid": "Q135497473",
+   "venue": "Clyde Field",
+   "city": "Orem, Utah"
+  },
+  {
+   "name": "Ballard FC",
+   "qid": "Q109975486",
+   "venue": "Interbay Stadium /Memorial Stadium",
+   "city": "Seattle, Washington"
+  },
+  {
+   "name": "Bigfoot FC",
+   "id": "usl2:bigfoot-fc",
+   "venue": "Tahoma High School",
+   "city": "Maple Valley, Washington"
+  },
+  {
+   "name": "FC Olympia",
+   "id": "usl2:fc-olympia",
+   "venue": "Well 80 Pitch",
+   "city": "Olympia, Washington"
+  },
+  {
+   "name": "Midlakes United",
+   "qid": "Q124255366",
+   "venue": "Bellevue College Soccer Field",
+   "city": "Bellevue, Washington"
+  },
+  {
+   "name": "Portland Bangers FC",
+   "qid": "Q132675119",
+   "venue": "Lents Park",
+   "city": "Portland, Oregon"
+  },
+  {
+   "name": "Snohomish United",
+   "qid": "Q131400106",
+   "venue": "Stocker Fields",
+   "city": "Snohomish, Washington"
+  },
+  {
+   "name": "Tacoma Stars",
+   "qid": "Q7674018",
+   "venue": "Bellarmine Preparatory School",
+   "city": "Tacoma, Washington"
+  },
+  {
+   "name": "West Seattle Junction FC",
+   "qid": "Q124309284",
+   "venue": "Nino Cantu Southwest Athletic Complex",
+   "city": "Seattle, Washington"
+  },
+  {
+   "name": "Academica SC",
+   "qid": "Q65042082",
+   "venue": "Academica Field",
+   "city": "Turlock, California"
+  },
+  {
+   "name": "Almaden FC",
+   "id": "usl2:almaden-fc",
+   "venue": "Pioneer High School",
+   "city": "Almaden Valley, California"
+  },
+  {
+   "name": "Davis Legacy SC",
+   "qid": "Q123474543",
+   "venue": "Davis Legacy Stadium",
+   "city": "Davis, California"
+  },
+  {
+   "name": "Marin FC Legends",
+   "id": "usl2:marin-fc-legends",
+   "venue": "San Rafael High School",
+   "city": "Marin County, California"
+  },
+  {
+   "name": "Project 51O",
+   "qid": "Q104830604",
+   "venue": "UCSF Health Training Facility",
+   "city": "Oakland, California"
+  },
+  {
+   "name": "San Francisco City FC",
+   "qid": "Q19757454",
+   "venue": "Kezar Stadium",
+   "city": "San Francisco, California"
+  },
+  {
+   "name": "San Francisco Glens SC",
+   "qid": "Q7414045",
+   "venue": "Skyline College",
+   "city": "San Francisco, California"
+  },
+  {
+   "name": "San Juan SC",
+   "id": "usl2:san-juan-sc",
+   "venue": "Folsom Lake College",
+   "city": "Rancho Cordova, California"
+  },
+  {
+   "name": "AMSG FC",
+   "qid": "Q129485845",
+   "venue": "Boswell Stadium",
+   "city": "Westminster, California"
+  },
+  {
+   "name": "Capo FC",
+   "qid": "Q109974292",
+   "venue": "JSerra Catholic High School",
+   "city": "San Juan Capistrano, California"
+  },
+  {
+   "name": "City SC",
+   "id": "usl2:city-sc",
+   "venue": "The Stadium at Canyon Crest Academy",
+   "city": "Carlsbad, California"
+  },
+  {
+   "name": "FC Tucson",
+   "qid": "Q5425205",
+   "venue": "Kino North Sports Complex",
+   "city": "Tucson, Arizona"
+  },
+  {
+   "name": "Redlands FC",
+   "qid": "Q123010232",
+   "venue": "Redlands High School",
+   "city": "Redlands, California"
+  },
+  {
+   "name": "Southern California Eagles",
+   "qid": "Q3965603",
+   "venue": "La Mirada High School",
+   "city": "La Mirada, California"
+  },
+  {
+   "name": "Stars FC",
+   "id": "usl2:stars-fc",
+   "venue": "ACU Football Field",
+   "city": "Glendale, Arizona"
+  },
+  {
+   "name": "Ventura County Fusion",
+   "qid": "Q4009762",
+   "venue": "Ventura College",
+   "city": "Ventura, California"
+  }
+ ],
+ "npsl": [
+  {
+   "name": "FC Milwaukee Torrent",
+   "qid": "Q24185151",
+   "venue": "Hart Park",
+   "city": "Wauwatosa, Wisconsin"
+  },
+  {
+   "name": "FC Pride Elite",
+   "id": "npsl:fc-pride-elite",
+   "venue": "Lawrence Soccer Complex",
+   "city": "Indianapolis, Indiana"
+  },
+  {
+   "name": "Gio's Lions SC Chicago",
+   "id": "npsl:gio-s-lions-sc-chicago",
+   "venue": "Barda-Dowling Stadium",
+   "city": "Chicago, Illinois"
+  },
+  {
+   "name": "Michigan Rangers FC",
+   "id": "npsl:michigan-rangers-fc",
+   "venue": "Farmers Insurance Athletic Complex",
+   "city": "Grand Rapids, Michigan"
+  },
+  {
+   "name": "Southern Indiana Guardians FC",
+   "id": "npsl:southern-indiana-guardians-fc",
+   "venue": "Woehrle Field / Lou City Training Complex",
+   "city": "Floyds Knobs, Indiana"
+  },
+  {
+   "name": "Wisconsin Conquerors FC",
+   "id": "npsl:wisconsin-conquerors-fc",
+   "venue": "Kenneth & Ardyce Heiting Community Stadium",
+   "city": "Marshfield, Wisconsin"
+  },
+  {
+   "name": "Cruizers FC",
+   "id": "npsl:cruizers-fc",
+   "venue": "John Thurman Field",
+   "city": "Modesto, California"
+  },
+  {
+   "name": "El Farolito SC",
+   "id": "npsl:el-farolito-sc",
+   "venue": "Boxer Stadium",
+   "city": "San Francisco, California"
+  },
+  {
+   "name": "Oakland Stompers",
+   "id": "npsl:oakland-stompers",
+   "venue": "Raimondi Park",
+   "city": "Oakland, California"
+  },
+  {
+   "name": "Real San Jose",
+   "qid": "Q7301049",
+   "venue": "PAL Stadium",
+   "city": "San Jose, California"
+  },
+  {
+   "name": "Sun City FC",
+   "id": "npsl:sun-city-fc",
+   "venue": "Sunland Park Complex",
+   "city": "El Paso, Texas"
+  },
+  {
+   "name": "Vacaville Elite",
+   "id": "npsl:vacaville-elite",
+   "venue": "SPSV Stadium",
+   "city": "Vallejo, California"
+  },
+  {
+   "name": "Ambassadors FC Ohio",
+   "id": "npsl:ambassadors-fc-ohio",
+   "venue": "Dr. David & Winnie King Field",
+   "city": "Canton, Ohio"
+  },
+  {
+   "name": "Buffalo Stallions",
+   "qid": "Q134047009",
+   "venue": "North Tonawanda High School",
+   "city": "Buffalo, New York"
+  },
+  {
+   "name": "Cleveland SC",
+   "qid": "Q54958152",
+   "venue": "George Finnie Stadium",
+   "city": "Berea, Ohio"
+  },
+  {
+   "name": "Erie Commodores FC",
+   "qid": "Q5388263",
+   "venue": "Saxon Stadium",
+   "city": "Erie, Pennsylvania"
+  },
+  {
+   "name": "Flower City Union",
+   "qid": "Q106519173",
+   "venue": "Rochester Community Sports Complex Stadium",
+   "city": "Rochester, New York"
+  },
+  {
+   "name": "Niagara 1812",
+   "id": "npsl:niagara-1812",
+   "venue": "Niagara University",
+   "city": "Niagara Falls, New York"
+  },
+  {
+   "name": "Rochester NY FC Academy",
+   "id": "npsl:rochester-ny-fc-academy",
+   "venue": "RNYFC Athletic Complex",
+   "city": "West Henrietta, New York"
+  },
+  {
+   "name": "FC Motown",
+   "qid": "Q16958734",
+   "venue": "Ranger Stadium",
+   "city": "Madison, New Jersey"
+  },
+  {
+   "name": "Hershey FC",
+   "qid": "Q16957939",
+   "venue": "Hershey High School Stadium",
+   "city": "Hershey, Pennsylvania"
+  },
+  {
+   "name": "Jackson Lions FC",
+   "id": "npsl:jackson-lions-fc",
+   "venue": "Donovan Catholic High School",
+   "city": "Toms River, New Jersey"
+  },
+  {
+   "name": "New Jersey United AC",
+   "id": "npsl:new-jersey-united-ac",
+   "venue": "Roggy Field",
+   "city": "Holmdel, New Jersey"
+  },
+  {
+   "name": "Players Development Academy",
+   "id": "npsl:players-development-academy",
+   "venue": "Walter E. Nolan Stadium",
+   "city": "Lawrenceville, New Jersey"
+  },
+  {
+   "name": "Philadelphia Ukrainian Nationals",
+   "id": "npsl:philadelphia-ukrainian-nationals",
+   "venue": "Ukrainian American Sport Center",
+   "city": "Philadelphia, Pennsylvania"
+  },
+  {
+   "name": "West Chester Predators",
+   "id": "npsl:west-chester-predators",
+   "venue": "West Chester United Turf Field",
+   "city": "West Chester, Pennsylvania"
+  },
+  {
+   "name": "West Chester United SC",
+   "qid": "Q30115965",
+   "venue": "Ciccarone Field",
+   "city": "West Chester, Pennsylvania"
+  },
+  {
+   "name": "Alexandria Reds",
+   "id": "npsl:alexandria-reds",
+   "venue": "Limerick Field",
+   "city": "Alexandria, Virginia"
+  },
+  {
+   "name": "District Elite FC",
+   "id": "npsl:district-elite-fc",
+   "venue": "University of the District of Columbia",
+   "city": "Washington D.C."
+  },
+  {
+   "name": "DMV Elite FC",
+   "id": "npsl:dmv-elite-fc",
+   "venue": "Bladensburg High School",
+   "city": "Bladensburg, Maryland"
+  },
+  {
+   "name": "FC Frederick",
+   "qid": "Q20807492",
+   "venue": "Thomas Athletic Field",
+   "city": "Frederick, Maryland"
+  },
+  {
+   "name": "Grove Soccer United",
+   "id": "npsl:grove-soccer-united",
+   "venue": "Deep Run High School",
+   "city": "Glen Allen, Virginia"
+  },
+  {
+   "name": "Hub City FC",
+   "id": "npsl:hub-city-fc",
+   "venue": "North Hagerstown High School",
+   "city": "Hagerstown, Maryland"
+  },
+  {
+   "name": "Ristozi FC",
+   "id": "npsl:ristozi-fc",
+   "venue": "Mustang Stadium",
+   "city": "Owings Mills, Maryland"
+  },
+  {
+   "name": "Virginia Beach City FC",
+   "qid": "Q16960467",
+   "venue": "Powhatan Field",
+   "city": "Norfolk, Virginia"
+  },
+  {
+   "name": "Virginia Dream FC",
+   "qid": "Q120467625",
+   "venue": "Meridian High School",
+   "city": "Falls Church, Virginia"
+  },
+  {
+   "name": "Dakota Fusion FC",
+   "qid": "Q29096525",
+   "venue": "Jim Gotta Stadium",
+   "city": "Fargo, North Dakota"
+  },
+  {
+   "name": "Duluth FC",
+   "qid": "Q28449799",
+   "venue": "Public Schools Stadium",
+   "city": "Duluth, Minnesota"
+  },
+  {
+   "name": "Joy Athletic Club",
+   "id": "npsl:joy-athletic-club",
+   "venue": "Oriole Stadium",
+   "city": "St. Louis Park, Minnesota"
+  },
+  {
+   "name": "Minnesota Blizzard FC",
+   "id": "npsl:minnesota-blizzard-fc",
+   "venue": "Lakeville North High School Stadium",
+   "city": "Lakeville, Minnesota"
+  },
+  {
+   "name": "Sioux Falls Thunder FC",
+   "qid": "Q28449827",
+   "venue": "Harrisburg High School",
+   "city": "Sioux Falls, South Dakota"
+  },
+  {
+   "name": "Siouxland United FC",
+   "id": "npsl:siouxland-united-fc",
+   "venue": "Bishop Heelan Memorial Field",
+   "city": "Sioux City, Iowa"
+  },
+  {
+   "name": "AC Newport",
+   "id": "npsl:ac-newport",
+   "venue": "Toppa Field",
+   "city": "Newport, Rhode Island"
+  },
+  {
+   "name": "America Soccer Club New York",
+   "id": "npsl:america-soccer-club-new-york",
+   "venue": "Captains Field",
+   "city": "Long Island, New York"
+  },
+  {
+   "name": "New Haven United FC",
+   "qid": "Q135489749",
+   "venue": "Reese Stadium",
+   "city": "New Haven, Connecticut"
+  },
+  {
+   "name": "New York Shockers",
+   "id": "npsl:new-york-shockers",
+   "venue": "Afrim's Sports Park",
+   "city": "Albany, New York"
+  },
+  {
+   "name": "Osner's FC",
+   "id": "npsl:osner-s-fc",
+   "venue": "Belson Stadium",
+   "city": "Brooklyn, New York"
+  },
+  {
+   "name": "Santa Cruz FC",
+   "id": "npsl:santa-cruz-fc",
+   "venue": "Doucette Stadium",
+   "city": "Lowell, Massachusetts"
+  },
+  {
+   "name": "865 Alliance",
+   "id": "npsl:865-alliance",
+   "venue": "Clinton Dragon Stadium",
+   "city": "Knoxville, Tennessee"
+  },
+  {
+   "name": "Bristol Rhythm AFC",
+   "id": "npsl:bristol-rhythm-afc",
+   "venue": "Gene Malcolm Stadium",
+   "city": "Bristol, Virginia"
+  },
+  {
+   "name": "Burlington United FC",
+   "id": "npsl:burlington-united-fc",
+   "venue": "MacPherson Stadium",
+   "city": "Burlington, North Carolina"
+  },
+  {
+   "name": "Charlottetowne Hops FC",
+   "id": "npsl:charlottetowne-hops-fc",
+   "venue": "OrthoCarolina Sportsplex",
+   "city": "Charlotte, North Carolina"
+  },
+  {
+   "name": "Greenville United FC",
+   "id": "npsl:greenville-united-fc",
+   "venue": "John Paul II Catholic High School Athletic Campus",
+   "city": "Greenville, North Carolina"
+  },
+  {
+   "name": "Mint Hill FC",
+   "id": "npsl:mint-hill-fc",
+   "venue": "Mint Hill Veteran's Memorial Park",
+   "city": "Mint Hill, North Carolina"
+  },
+  {
+   "name": "Statesville FC",
+   "id": "npsl:statesville-fc",
+   "venue": "Statesville High School Greyhound Stadium - The Ville",
+   "city": "Statesville, North Carolina"
+  },
+  {
+   "name": "Catena FC",
+   "id": "npsl:catena-fc",
+   "venue": "TBD",
+   "city": "Salisbury, Maryland"
+  },
+  {
+   "name": "Fuego FC",
+   "qid": "Q107451882",
+   "venue": "Fresno State Soccer Stadium",
+   "city": "Fresno, California"
+  }
+ ],
+ "wleague": [
+  {
+   "name": "Annapolis Blues FC",
+   "qid": "Q120487954",
+   "venue": "Navy-Marine Corps Memorial Stadium",
+   "city": "Annapolis, Maryland"
+  },
+  {
+   "name": "Charlottesville Blues FC",
+   "id": "wleague:charlottesville-blues-fc",
+   "venue": "Theodose Stadium (Charlottesville High School)",
+   "city": "Charlottesville, Virginia"
+  },
+  {
+   "name": "Richmond Ivy SC",
+   "qid": "Q139738253",
+   "venue": "City Stadium",
+   "city": "Richmond, Virginia"
+  },
+  {
+   "name": "Virginia Atlantic FC",
+   "id": "wleague:virginia-atlantic-fc",
+   "venue": "Powhatan Stadium",
+   "city": "Norfolk, Virginia"
+  },
+  {
+   "name": "Virginia Beach United FC",
+   "qid": "Q65119025",
+   "venue": "Virginia Beach Sportsplex",
+   "city": "Virginia Beach, Virginia"
+  },
+  {
+   "name": "Virginia Development Academy",
+   "id": "wleague:virginia-development-academy",
+   "venue": "Howison Park",
+   "city": "Woodbridge, Virginia"
+  },
+  {
+   "name": "Cedar Stars Academy women",
+   "qid": "Q65122716",
+   "venue": "Capelli Sport Complex",
+   "city": "Teaneck, New Jersey"
+  },
+  {
+   "name": "Long Island Rough Riders women",
+   "id": "wleague:long-island-rough-riders-women",
+   "venue": "Mitchel Athletic Complex",
+   "city": "Uniondale, New York"
+  },
+  {
+   "name": "Manhattan SC women",
+   "qid": "Q65118858",
+   "venue": "Icahn Stadium",
+   "city": "New York, New York"
+  },
+  {
+   "name": "Morris Elite SC women",
+   "qid": "Q104879043",
+   "venue": "Union High School",
+   "city": "Union, New Jersey"
+  },
+  {
+   "name": "New Jersey Copa FC",
+   "qid": "Q24456703",
+   "venue": "St. Joseph High School",
+   "city": "Metuchen, New Jersey"
+  },
+  {
+   "name": "Paisley Athletic FC",
+   "id": "wleague:paisley-athletic-fc",
+   "venue": "Harvey Field Complex",
+   "city": "Kearny, New Jersey"
+  },
+  {
+   "name": "Eagle FC women",
+   "id": "wleague:eagle-fc-women",
+   "venue": "Mountain View High School",
+   "city": "Mechanicsburg, Pennsylvania"
+  },
+  {
+   "name": "Lancaster Inferno",
+   "qid": "Q6483210",
+   "venue": "Pucillo Field",
+   "city": "Lancaster, Pennsylvania"
+  },
+  {
+   "name": "Loudoun United FC",
+   "qid": "Q56063633",
+   "venue": "Segra Field",
+   "city": "Leesburg, Virginia"
+  },
+  {
+   "name": "Northern Virginia FC women",
+   "qid": "Q2007180",
+   "venue": "Evergreen Sportsplex",
+   "city": "Leesburg, Virginia"
+  },
+  {
+   "name": "Patuxent Football Athletics women",
+   "id": "wleague:patuxent-football-athletics-women",
+   "venue": "Calverton School",
+   "city": "Patuxent, Maryland"
+  },
+  {
+   "name": "AC Connecticut women",
+   "id": "wleague:ac-connecticut-women",
+   "venue": "Trinity Health Stadium",
+   "city": "Newtown, Connecticut"
+  },
+  {
+   "name": "Hartford Athletic",
+   "id": "wleague:hartford-athletic",
+   "venue": "Trinity Health Stadium",
+   "city": "Hartford, Connecticut"
+  },
+  {
+   "name": "Hudson Valley Crusaders",
+   "id": "wleague:hudson-valley-crusaders",
+   "venue": "Kaplan Field",
+   "city": "Newburgh, New York"
+  },
+  {
+   "name": "New England Mutiny",
+   "qid": "Q3338937",
+   "venue": "Lusitano Stadium",
+   "city": "Ludlow, Massachusetts"
+  },
+  {
+   "name": "Vermont Green FC",
+   "qid": "Q109278415",
+   "venue": "Virtue Field",
+   "city": "Burlington, Vermont"
+  },
+  {
+   "name": "FC Buffalo",
+   "qid": "Q107389162",
+   "venue": "Coyer Field",
+   "city": "Buffalo, New York"
+  },
+  {
+   "name": "Cleveland Force SC women",
+   "id": "wleague:cleveland-force-sc-women",
+   "venue": "DiSanto Field",
+   "city": "Cleveland, Ohio"
+  },
+  {
+   "name": "Erie Sport Center",
+   "id": "wleague:erie-sport-center",
+   "venue": "Erie Sports Center",
+   "city": "Erie, Pennsylvania"
+  },
+  {
+   "name": "Flower City 1872",
+   "id": "wleague:flower-city-1872",
+   "venue": "Rochester Community Sports Complex Stadium",
+   "city": "Rochester, New York"
+  },
+  {
+   "name": "Pittsburgh Riveters SC",
+   "qid": "Q130417173",
+   "venue": "Highmark Stadium",
+   "city": "Pittsburgh, Pennsylvania"
+  },
+  {
+   "name": "Steel City FC",
+   "qid": "Q121536522",
+   "venue": "Founders Field",
+   "city": "Cheswick, Pennsylvania"
+  },
+  {
+   "name": "AFC Ann Arbor women",
+   "qid": "Q17985549",
+   "venue": "Hollway Field",
+   "city": "Ann Arbor, Michigan"
+  },
+  {
+   "name": "Detroit City FC women",
+   "qid": "Q8355144",
+   "venue": "Keyworth Stadium",
+   "city": "Hamtramck, Michigan"
+  },
+  {
+   "name": "Kalamazoo FC women",
+   "qid": "Q25238625",
+   "venue": "Mayors Riverfront Park",
+   "city": "Kalamazoo, Michigan"
+  },
+  {
+   "name": "Midwest United FC women",
+   "qid": "Q28453303",
+   "venue": "Aquinas College",
+   "city": "Grand Rapids, Michigan"
+  },
+  {
+   "name": "Union FC Macomb",
+   "id": "wleague:union-fc-macomb",
+   "venue": "Barnabo Field",
+   "city": "Utica, Michigan"
+  },
+  {
+   "name": "Edgewater Castle FC",
+   "qid": "Q137427247",
+   "venue": "Winnemac Stadium",
+   "city": "Chicago, Illinois"
+  },
+  {
+   "name": "Minnesota Aurora FC",
+   "qid": "Q112958069",
+   "venue": "TCO Stadium",
+   "city": "Eagan, Minnesota"
+  },
+  {
+   "name": "Rally Madison FC",
+   "qid": "Q137572099",
+   "venue": "Breese Stevens Field",
+   "city": "Madison, Wisconsin"
+  },
+  {
+   "name": "River Light FC women",
+   "id": "wleague:river-light-fc-women",
+   "venue": "Spartan Athletic Park",
+   "city": "Aurora, Illinois"
+  },
+  {
+   "name": "RKC Third Coast women",
+   "id": "wleague:rkc-third-coast-women",
+   "venue": "Pritchard Park Multi-Purpose Field",
+   "city": "Racine, Wisconsin"
+  },
+  {
+   "name": "Rochester FC women",
+   "qid": "Q65091316",
+   "venue": "Rochester Regional Stadium",
+   "city": "Rochester, Minnesota"
+  },
+  {
+   "name": "Rockford Raptors FC",
+   "qid": "Q7355255",
+   "venue": "TBD",
+   "city": "Rockford, Illinois"
+  },
+  {
+   "name": "Sioux Falls City FC",
+   "qid": "Q125481425",
+   "venue": "Bob Young Field",
+   "city": "Sioux Falls, South Dakota"
+  },
+  {
+   "name": "Dayton Dutch Lions FC",
+   "id": "wleague:dayton-dutch-lions-fc",
+   "venue": "DOC Stadium",
+   "city": "Dayton, Ohio"
+  },
+  {
+   "name": "Indy Eleven women",
+   "qid": "Q6023905",
+   "venue": "Grand Park",
+   "city": "Indianapolis, Indiana"
+  },
+  {
+   "name": "Racing Louisville FC Academy",
+   "qid": "Q97079547",
+   "venue": "Lynn Family Sports Vision & Training Center",
+   "city": "Louisville, Kentucky"
+  },
+  {
+   "name": "Toledo Villa FC",
+   "qid": "Q105063525",
+   "venue": "Paul Hotmer Field",
+   "city": "Toledo, Ohio"
+  },
+  {
+   "name": "AHFC Royals women",
+   "qid": "Q65118867",
+   "venue": "Campbell Road Sports Park",
+   "city": "Houston, Texas"
+  },
+  {
+   "name": "Challenge SC women",
+   "id": "wleague:challenge-sc-women",
+   "venue": "TBD",
+   "city": "Tomball, Texas"
+  },
+  {
+   "name": "Hill Country Linces",
+   "qid": "Q65086885",
+   "venue": "San Marcos Baptist Academy",
+   "city": "San Marcos, Texas"
+  },
+  {
+   "name": "Lonestar SC women",
+   "id": "wleague:lonestar-sc-women",
+   "venue": "TBD",
+   "city": "Austin, Texas"
+  },
+  {
+   "name": "Lonestar San Antonio",
+   "id": "wleague:lonestar-san-antonio",
+   "venue": "TBD",
+   "city": "San Antonio, Texas"
+  },
+  {
+   "name": "Asheville City SC women",
+   "qid": "Q28405769",
+   "venue": "Greenwood Field",
+   "city": "Asheville, North Carolina"
+  },
+  {
+   "name": "Birmingham Legion WFC",
+   "id": "wleague:birmingham-legion-wfc",
+   "venue": "Dunnavant Valley Fields – Field Four",
+   "city": "Birmingham, Alabama"
+  },
+  {
+   "name": "Chattanooga Red Wolves SC women",
+   "qid": "Q57082230",
+   "venue": "CHI Memorial Stadium",
+   "city": "Chattanooga, Tennessee"
+  },
+  {
+   "name": "Swarm FC",
+   "qid": "Q104879286",
+   "venue": "Marathon Soccer Park",
+   "city": "Marietta, Georgia"
+  },
+  {
+   "name": "One Knoxville SC women",
+   "qid": "Q115816526",
+   "venue": "Covenant Health Park",
+   "city": "Knoxville, Tennessee"
+  },
+  {
+   "name": "Brevard SC Riptide",
+   "id": "wleague:brevard-sc-riptide",
+   "venue": "Melbourne Central Catholic High School",
+   "city": "Melbourne, Florida"
+  },
+  {
+   "name": "Brooke House FC",
+   "id": "wleague:brooke-house-fc",
+   "venue": "TBD",
+   "city": "Maitland, Florida"
+  },
+  {
+   "name": "FC Miami City",
+   "id": "wleague:fc-miami-city",
+   "city": "Miami, Florida"
+  },
+  {
+   "name": "Fort Lauderdale United FC",
+   "qid": "Q125017989",
+   "venue": "Beyond Bancard Field at NSU Florida",
+   "city": "Fort Lauderdale, Florida"
+  },
+  {
+   "name": "Miami AC women",
+   "id": "wleague:miami-ac-women",
+   "venue": "Miami Dade College",
+   "city": "Miami, Florida"
+  },
+  {
+   "name": "Sporting JAX",
+   "qid": "Q123846321",
+   "city": "Jacksonville, Florida"
+  },
+  {
+   "name": "TLH Reckoning",
+   "id": "wleague:tlh-reckoning",
+   "venue": "Gene Cox Stadium",
+   "city": "Tallahassee, Florida"
+  },
+  {
+   "name": "Carolina Ascent FC (W League)",
+   "qid": "Q125358437",
+   "venue": "American Legion Memorial Stadium",
+   "city": "Charlotte, North Carolina"
+  },
+  {
+   "name": "Charlotte Eagles women",
+   "id": "wleague:charlotte-eagles-women",
+   "venue": "Matthews Sportsplex",
+   "city": "Charlotte, North Carolina"
+  },
+  {
+   "name": "North Carolina Courage U23",
+   "qid": "Q125977289",
+   "venue": "WakeMed Soccer Park",
+   "city": "Cary, North Carolina"
+  },
+  {
+   "name": "North Carolina Fusion U23 women",
+   "id": "wleague:north-carolina-fusion-u23-women",
+   "venue": "Macpherson Stadium",
+   "city": "Browns Summit, North Carolina"
+  },
+  {
+   "name": "South Carolina United Bantams women",
+   "id": "wleague:south-carolina-united-bantams-women",
+   "venue": "Southeastern Freight Lines Soccer Center",
+   "city": "Columbia, South Carolina"
+  },
+  {
+   "name": "South Georgia Tormenta FC",
+   "id": "wleague:south-georgia-tormenta-fc",
+   "venue": "Optim Sports Medicine Field",
+   "city": "Statesboro, Georgia"
+  },
+  {
+   "name": "Wake FC women",
+   "qid": "Q65118862",
+   "venue": "Ting Stadium",
+   "city": "Holly Springs, North Carolina"
+  },
+  {
+   "name": "Port City FC",
+   "id": "wleague:port-city-fc",
+   "venue": "Legion Stadium",
+   "city": "Wilmington, North Carolina"
+  },
+  {
+   "name": "Albion SC Colorado",
+   "id": "wleague:albion-sc-colorado",
+   "venue": "TBD",
+   "city": "Lafayette, Colorado"
+  },
+  {
+   "name": "Colorado International Soccer Academy",
+   "id": "wleague:colorado-international-soccer-academy",
+   "venue": "TBD",
+   "city": "Parker, Colorado"
+  },
+  {
+   "name": "Colorado Storm",
+   "id": "wleague:colorado-storm",
+   "city": "Denver, Colorado"
+  },
+  {
+   "name": "Flatirons Rush",
+   "id": "wleague:flatirons-rush",
+   "venue": "Stermole Stadium",
+   "city": "Arvada, Colorado"
+  },
+  {
+   "name": "Real Colorado",
+   "qid": "Q3930989",
+   "venue": "TBD",
+   "city": "Centennial, Colorado"
+  },
+  {
+   "name": "Utah United",
+   "qid": "Q135497473",
+   "venue": "Clyde Field",
+   "city": "Orem, Utah"
+  },
+  {
+   "name": "California Storm (W League)",
+   "qid": "Q5021114",
+   "venue": "Davis Legacy Soccer Club",
+   "city": "Sacramento, California"
+  },
+  {
+   "name": "Marin FC Siren",
+   "id": "wleague:marin-fc-siren",
+   "venue": "San Rafael High School",
+   "city": "Greenbrae, California"
+  },
+  {
+   "name": "Monterey Bay Sirens",
+   "id": "wleague:monterey-bay-sirens",
+   "venue": "Cardinale Stadium",
+   "city": "Seaside, California"
+  },
+  {
+   "name": "Oakland Soul SC",
+   "qid": "Q125820630",
+   "venue": "Merritt College",
+   "city": "Oakland, California"
+  },
+  {
+   "name": "Pleasanton RAGE",
+   "id": "wleague:pleasanton-rage",
+   "venue": "Stanford Medicine Sports Complex",
+   "city": "Pleasanton, California"
+  },
+  {
+   "name": "San Juan SC",
+   "id": "wleague:san-juan-sc",
+   "venue": "Folsom Lake College",
+   "city": "Rancho Cordova, California"
+  },
+  {
+   "name": "Stockton Cargo SC",
+   "id": "wleague:stockton-cargo-sc",
+   "venue": "St. Mary's High School",
+   "city": "Stockton, California"
+  },
+  {
+   "name": "Bigfoot FC",
+   "id": "wleague:bigfoot-fc",
+   "venue": "Tahoma High School",
+   "city": "Maple Valley, Washington"
+  },
+  {
+   "name": "FC Olympia women",
+   "id": "wleague:fc-olympia-women",
+   "venue": "Well 80 Pitch",
+   "city": "Olympia, Washington"
+  },
+  {
+   "name": "Portland Cherry Bombs FC",
+   "qid": "Q136841989",
+   "venue": "Lents Park",
+   "city": "Portland, Oregon"
+  },
+  {
+   "name": "Salmon Bay FC",
+   "qid": "Q131056785",
+   "venue": "Interbay Stadium",
+   "city": "Seattle, Washington"
+  },
+  {
+   "name": "Snohomish United",
+   "qid": "Q131400106",
+   "venue": "Stocker Fields",
+   "city": "Snohomish, Washington"
+  },
+  {
+   "name": "Tacoma Galaxy",
+   "id": "wleague:tacoma-galaxy",
+   "venue": "Bellarmine Preparatory School",
+   "city": "Tacoma, Washington"
+  },
+  {
+   "name": "West Seattle Rhodies FC",
+   "id": "wleague:west-seattle-rhodies-fc",
+   "venue": "Nino Cantu Southwest Athletic Complex",
+   "city": "Seattle, Washington"
+  },
+  {
+   "name": "AMSG FC",
+   "qid": "Q129485845",
+   "venue": "Boswell Stadium",
+   "city": "Huntington Beach, California"
+  },
+  {
+   "name": "Capo FC",
+   "id": "wleague:capo-fc",
+   "venue": "JSerra Catholic High School",
+   "city": "San Juan Capistrano, California"
+  },
+  {
+   "name": "Los Angeles SC",
+   "qid": "Q3196357",
+   "venue": "Spartan Stadium",
+   "city": "La Cañada Flintridge, California"
+  },
+  {
+   "name": "SoCal Reds FC",
+   "qid": "Q74113436",
+   "venue": "TBD",
+   "city": "Irvine, California"
+  },
+  {
+   "name": "Santa Clarita Blue Heat",
+   "qid": "Q7419353",
+   "venue": "Reese Field",
+   "city": "Santa Clarita, California"
+  },
+  {
+   "name": "Southern California Dutch Lions FC",
+   "id": "wleague:southern-california-dutch-lions-fc",
+   "venue": "La Costa Canyon High School",
+   "city": "Carlsbad, California"
+  }
  ]
 }
