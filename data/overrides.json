@@ -174,5 +174,261 @@
    48.56
   ],
   "capacity": 26109
+ },
+ "Q584858": {
+  "note": "Halmstads BK: no venue on Wikidata; Örjans Vall via Wikipedia",
+  "venue": "Örjans Vall",
+  "coord": [
+   12.86639,
+   56.68417
+  ],
+  "capacity": 10873
+ },
+ "Q297906": {
+  "note": "Örgryte IS: no venue on Wikidata; Gamla Ullevi via Wikipedia",
+  "venue": "Gamla Ullevi",
+  "coord": [
+   11.9801,
+   57.7062
+  ],
+  "capacity": 18416
+ },
+ "Q123253436": {
+  "note": "Chongqing Tongliang Long F.C.: no venue on Wikidata; Longxing Football Stadium via Wikipedia",
+  "venue": "Longxing Football Stadium",
+  "coord": [
+   106.79562,
+   29.70746
+  ],
+  "capacity": 60000
+ },
+ "Q22662512": {
+  "note": "Liaoning Tieren F.C.: no venue on Wikidata; Tiexi Stadium via Wikipedia",
+  "venue": "Tiexi Stadium",
+  "coord": [
+   123.32056,
+   41.80906
+  ],
+  "capacity": 40000
+ },
+ "Q97276157": {
+  "note": "Qingdao Qingchundao F.C.: no venue on Wikidata; Guzhenkou University City Sports Center via Wikipedia",
+  "venue": "Guzhenkou University City Sports Center",
+  "coord": [
+   120.0255,
+   35.7956
+  ],
+  "capacity": 20000
+ },
+ "Q65062245": {
+  "note": "Wuhan Three Towns F.C.: no venue on Wikidata; Wuhan Sports Center via Wikipedia",
+  "venue": "Wuhan Sports Center",
+  "coord": [
+   114.16625,
+   30.50231
+  ],
+  "capacity": 54000
+ },
+ "Q27964149": {
+  "note": "Ceramica Cleopatra FC: no venue on Wikidata; Suez Canal Stadium via Wikipedia",
+  "venue": "Suez Canal Stadium",
+  "coord": [
+   32.29253,
+   30.59267
+  ],
+  "capacity": 22000
+ },
+ "Q27964157": {
+  "note": "Modern SC: no venue on Wikidata; Al Salam Stadium (Egypt) via Wikipedia",
+  "venue": "Al Salam Stadium (Egypt)",
+  "coord": [
+   31.435,
+   30.1745
+  ],
+  "capacity": 30000
+ },
+ "Q27964189": {
+  "note": "National Bank of Egypt SC: no venue on Wikidata; Cairo International Stadium via Wikipedia",
+  "venue": "Cairo International Stadium",
+  "coord": [
+   31.31222,
+   30.06917
+  ],
+  "capacity": 75000
+ },
+ "Q108330109": {
+  "note": "Marumo Gallants F.C.: no venue on Wikidata; Royal Bafokeng Stadium via Wikipedia",
+  "venue": "Royal Bafokeng Stadium",
+  "coord": [
+   27.1607,
+   -25.5786
+  ],
+  "capacity": 46000
+ },
+ "Q54471055": {
+  "note": "Orbit College F.C.: no venue on Wikidata; Olympia Park via Wikipedia",
+  "venue": "Olympia Park",
+  "coord": [
+   27.22194,
+   -25.6625
+  ],
+  "capacity": 32000
+ },
+ "Q108597219": {
+  "note": "Sekhukhune United F.C.: no venue on Wikidata; Peter Mokaba Stadium via Wikipedia",
+  "venue": "Peter Mokaba Stadium",
+  "coord": [
+   29.46877,
+   -23.92469
+  ],
+  "capacity": 43000
+ },
+ "Q135404226": {
+  "note": "Siwelele F.C.: no venue on Wikidata; Dr. Petrus Molemela Stadium via Wikipedia",
+  "venue": "Dr. Petrus Molemela Stadium",
+  "coord": [
+   26.23361,
+   -29.17417
+  ],
+  "capacity": 22000
+ },
+ "Q60755098": {
+  "note": "TS Galaxy F.C.: no venue on Wikidata; Mbombela Stadium via Wikipedia",
+  "venue": "Mbombela Stadium",
+  "coord": [
+   30.929,
+   -25.461
+  ],
+  "capacity": 43500
+ },
+ "Q66816187": {
+  "note": "Hyderabad FC: no venue on Wikidata; Jawaharlal Nehru Stadium, Delhi via Wikipedia",
+  "venue": "Jawaharlal Nehru Stadium, Delhi",
+  "coord": [
+   77.23438,
+   28.58287
+  ],
+  "capacity": 60254
+ },
+ "Q330143": {
+  "note": "Sydney FC: no venue on Wikidata; Sydney Football Stadium (2022) via Wikipedia",
+  "venue": "Sydney Football Stadium (2022)",
+  "coord": [
+   151.22528,
+   -33.88917
+  ],
+  "capacity": 42500
+ },
+ "Q65159050": {
+  "note": "Atlético San Luis (women): no venue on Wikidata; Estadio Libertad Financiera via Wikipedia",
+  "venue": "Estadio Libertad Financiera",
+  "coord": [
+   -100.95083,
+   22.13861
+  ],
+  "capacity": 25709
+ },
+ "Q39073390": {
+  "note": "Club León: no venue on Wikidata; Estadio León via Wikipedia",
+  "venue": "Estadio León",
+  "coord": [
+   -101.65778,
+   21.11556
+  ],
+  "capacity": 31297
+ },
+ "Q98097592": {
+  "note": "Mazatlán F.C. (women): no venue on Wikidata; Estadio El Encanto via Wikipedia",
+  "venue": "Estadio El Encanto",
+  "coord": [
+   -106.38111,
+   23.27639
+  ],
+  "capacity": 20195
+ },
+ "Q108770815": {
+  "note": "Newcastle Jets FC: no venue on Wikidata; Newcastle Number 2 Sports Ground via Wikipedia",
+  "venue": "Newcastle Number 2 Sports Ground",
+  "coord": [
+   151.7604,
+   -32.93045
+  ],
+  "capacity": 5000
+ },
+ "Q125535825": {
+  "note": "NAC Breda: no venue on Wikidata; Rat Verlegh Stadion via Wikipedia",
+  "venue": "Rat Verlegh Stadion",
+  "coord": [
+   4.75028,
+   51.595
+  ]
+ },
+ "Q2091765": {
+  "note": "PEC Zwolle Vrouwen: no venue on Wikidata; Sportpark Ceintuurbaan via Wikipedia",
+  "venue": "Sportpark Ceintuurbaan",
+  "coord": [
+   6.12087,
+   52.51718
+  ],
+  "capacity": 3000
+ },
+ "Q29509701": {
+  "note": "SBV Excelsior Vrouwen: no venue on Wikidata; Van Donge & De Roo Stadion via Wikipedia",
+  "venue": "Van Donge & De Roo Stadion",
+  "coord": [
+   4.52056,
+   51.91694
+  ],
+  "capacity": 4500
+ },
+ "Q276848": {
+  "note": "SC Heerenveen Vrouwen: no venue on Wikidata; Sportpark Skoatterwâld via Wikipedia",
+  "venue": "Sportpark Skoatterwâld",
+  "coord": [
+   5.94322,
+   52.95617
+  ],
+  "capacity": 3000
+ },
+ "Q85783500": {
+  "note": "Malmö FF Dam: no venue on Wikidata; Malmö Stadion via Wikipedia",
+  "venue": "Malmö Stadion",
+  "coord": [
+   12.98917,
+   55.58611
+  ],
+  "capacity": 26500
+ },
+ "Q15302807": {
+  "note": "Kahrbaa Ismailia: no venue on Wikidata; Kahrabaa Ismailia Stadium has no coordinates — Ismailia town centre",
+  "venue": "Kahrabaa Ismailia Stadium",
+  "coord": [
+   32.26667,
+   30.58333
+  ]
+ },
+ "Q28223143": {
+  "note": "Magesi FC: no venue on Wikidata; Seshego Stadium has no coordinates — Seshego township centre",
+  "venue": "Seshego Stadium",
+  "coord": [
+   29.38333,
+   -23.85
+  ]
+ },
+ "Q39057157": {
+  "note": "Richards Bay FC: no venue on Wikidata; Richards Bay Stadium has no coordinates — Richards Bay town centre",
+  "venue": "Richards Bay Stadium",
+  "coord": [
+   32.05944,
+   -28.76944
+  ]
+ },
+ "Q120664287": {
+  "note": "Inter Kashi: no venue on Wikidata; Birsa Munda Football Stadium has no coordinates — Ranchi city centre",
+  "venue": "Birsa Munda Football Stadium",
+  "coord": [
+   85.33,
+   23.36
+  ]
  }
 }
