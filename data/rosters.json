@@ -1774,5 +1774,907 @@
    "name": "RC Strasbourg Alsace Women",
    "qid": "Q108839634"
   }
+ ],
+ "eliteserien": [
+  {
+   "name": "Aalesunds FK",
+   "qid": "Q214992"
+  },
+  {
+   "name": "FK Bodø/Glimt",
+   "qid": "Q478167"
+  },
+  {
+   "name": "Fredrikstad FK",
+   "qid": "Q216131"
+  },
+  {
+   "name": "Hamarkameratene",
+   "qid": "Q1130961"
+  },
+  {
+   "name": "IK Start",
+   "qid": "Q737947"
+  },
+  {
+   "name": "KFUM-Kameratene Oslo",
+   "qid": "Q3432730"
+  },
+  {
+   "name": "Kristiansund BK",
+   "qid": "Q496190"
+  },
+  {
+   "name": "Lillestrøm SK",
+   "qid": "Q214374"
+  },
+  {
+   "name": "Molde FK",
+   "qid": "Q208552"
+  },
+  {
+   "name": "Rosenborg BK",
+   "qid": "Q186785"
+  },
+  {
+   "name": "Sandefjord Fotball",
+   "qid": "Q861524"
+  },
+  {
+   "name": "Sarpsborg 08 FF",
+   "qid": "Q1151909"
+  },
+  {
+   "name": "SK Brann",
+   "qid": "Q205685"
+  },
+  {
+   "name": "Tromsø IL",
+   "qid": "Q212490"
+  },
+  {
+   "name": "Vålerenga Fotball",
+   "qid": "Q212819"
+  },
+  {
+   "name": "Viking FK",
+   "qid": "Q211177"
+  }
+ ],
+ "allsvenskan": [
+  {
+   "name": "AIK Fotboll",
+   "qid": "Q221602"
+  },
+  {
+   "name": "BK Häcken",
+   "qid": "Q639723"
+  },
+  {
+   "name": "Degerfors IF",
+   "qid": "Q1140767"
+  },
+  {
+   "name": "Djurgårdens IF Fotboll",
+   "qid": "Q622430"
+  },
+  {
+   "name": "GAIS",
+   "qid": "Q391789"
+  },
+  {
+   "name": "Halmstads BK",
+   "qid": "Q584858"
+  },
+  {
+   "name": "Hammarby Fotboll",
+   "qid": "Q460724"
+  },
+  {
+   "name": "IF Brommapojkarna",
+   "qid": "Q754339"
+  },
+  {
+   "name": "IF Elfsborg",
+   "qid": "Q211753"
+  },
+  {
+   "name": "IFK Göteborg",
+   "qid": "Q201567"
+  },
+  {
+   "name": "IK Sirius FK",
+   "qid": "Q1471336"
+  },
+  {
+   "name": "Kalmar FF",
+   "qid": "Q644157"
+  },
+  {
+   "name": "Malmö FF",
+   "qid": "Q204881"
+  },
+  {
+   "name": "Mjällby AIF",
+   "qid": "Q749138"
+  },
+  {
+   "name": "Örgryte IS",
+   "qid": "Q297906"
+  },
+  {
+   "name": "Västerås SK Fotboll",
+   "qid": "Q1680249"
+  }
+ ],
+ "superliga": [
+  {
+   "name": "Aarhus Gymnastikforening",
+   "qid": "Q301431"
+  },
+  {
+   "name": "Brøndby IF",
+   "qid": "Q211906"
+  },
+  {
+   "name": "F.C. Copenhagen",
+   "qid": "Q188430"
+  },
+  {
+   "name": "FC Fredericia",
+   "qid": "Q388746"
+  },
+  {
+   "name": "FC Midtjylland",
+   "qid": "Q618520"
+  },
+  {
+   "name": "FC Nordsjælland",
+   "qid": "Q210025"
+  },
+  {
+   "name": "Odense Boldklub",
+   "qid": "Q211912"
+  },
+  {
+   "name": "Randers FC",
+   "qid": "Q729560"
+  },
+  {
+   "name": "Silkeborg IF",
+   "qid": "Q723489"
+  },
+  {
+   "name": "Sønderjyske Fodbold",
+   "qid": "Q3511548"
+  },
+  {
+   "name": "Vejle Boldklub",
+   "qid": "Q737936"
+  },
+  {
+   "name": "Viborg FF",
+   "qid": "Q837956"
+  }
+ ],
+ "swiss": [
+  {
+   "name": "BSC Young Boys",
+   "qid": "Q190526"
+  },
+  {
+   "name": "FC Basel",
+   "qid": "Q189671"
+  },
+  {
+   "name": "FC Lausanne-Sport",
+   "qid": "Q309456"
+  },
+  {
+   "name": "FC Lugano",
+   "qid": "Q633521"
+  },
+  {
+   "name": "FC Luzern",
+   "qid": "Q223262"
+  },
+  {
+   "name": "FC Sion",
+   "qid": "Q321061"
+  },
+  {
+   "name": "FC St. Gallen",
+   "qid": "Q659212"
+  },
+  {
+   "name": "FC Thun",
+   "qid": "Q464775"
+  },
+  {
+   "name": "FC Winterthur",
+   "qid": "Q201969"
+  },
+  {
+   "name": "FC Zürich",
+   "qid": "Q206692"
+  },
+  {
+   "name": "Grasshopper Club Zürich",
+   "qid": "Q201360"
+  },
+  {
+   "name": "Servette FC",
+   "qid": "Q219235"
+  }
+ ],
+ "austria": [
+  {
+   "name": "F.C. Blau-Weiß Linz",
+   "qid": "Q696525"
+  },
+  {
+   "name": "FC Red Bull Salzburg",
+   "qid": "Q994811"
+  },
+  {
+   "name": "FK Austria Wien",
+   "qid": "Q131209"
+  },
+  {
+   "name": "Grazer AK",
+   "qid": "Q659780"
+  },
+  {
+   "name": "LASK Linz",
+   "qid": "Q392310"
+  },
+  {
+   "name": "SC Rheindorf Altach",
+   "qid": "Q670438"
+  },
+  {
+   "name": "SK Rapid Wien",
+   "qid": "Q131215"
+  },
+  {
+   "name": "SK Sturm Graz",
+   "qid": "Q124007617"
+  },
+  {
+   "name": "SV Ried",
+   "qid": "Q457460"
+  },
+  {
+   "name": "TSV Hartberg",
+   "qid": "Q699746"
+  },
+  {
+   "name": "Wolfsberger AC",
+   "qid": "Q694484"
+  },
+  {
+   "name": "WSG Tirol",
+   "qid": "Q686659"
+  }
+ ],
+ "greece": [
+  {
+   "name": "A.E. Kifisia F.C.",
+   "qid": "Q16245443"
+  },
+  {
+   "name": "AEK Athens F.C.",
+   "qid": "Q201584"
+  },
+  {
+   "name": "Aris Thessaloniki F.C.",
+   "qid": "Q219926"
+  },
+  {
+   "name": "Asteras Tripoli F.C.",
+   "qid": "Q757320"
+  },
+  {
+   "name": "Athlitiki Enosi Larissa F.C.",
+   "qid": "Q275626"
+  },
+  {
+   "name": "Atromitos F.C.",
+   "qid": "Q757754"
+  },
+  {
+   "name": "Levadiakos F.C.",
+   "qid": "Q824450"
+  },
+  {
+   "name": "OFI Crete F.C.",
+   "qid": "Q931704"
+  },
+  {
+   "name": "Olympiacos F.C.",
+   "qid": "Q19628"
+  },
+  {
+   "name": "Panathinaikos F.C.",
+   "qid": "Q4122219"
+  },
+  {
+   "name": "Panetolikos F.C.",
+   "qid": "Q1460053"
+  },
+  {
+   "name": "Panserraikos F.C.",
+   "qid": "Q1417287"
+  },
+  {
+   "name": "PAOK FC",
+   "qid": "Q204888"
+  },
+  {
+   "name": "Volos N.F.C.",
+   "qid": "Q43375974"
+  }
+ ],
+ "aleaguem": [
+  {
+   "name": "Adelaide United Football Club",
+   "qid": "Q354059"
+  },
+  {
+   "name": "Auckland FC",
+   "qid": "Q123717355"
+  },
+  {
+   "name": "Brisbane Roar FC",
+   "qid": "Q839997"
+  },
+  {
+   "name": "Central Coast Mariners FC",
+   "qid": "Q762294"
+  },
+  {
+   "name": "Macarthur FC",
+   "qid": "Q59773416"
+  },
+  {
+   "name": "Melbourne City FC",
+   "qid": "Q748725"
+  },
+  {
+   "name": "Melbourne Victory FC",
+   "qid": "Q316789"
+  },
+  {
+   "name": "Newcastle Jets FC",
+   "qid": "Q732929"
+  },
+  {
+   "name": "Perth Glory FC",
+   "qid": "Q852033"
+  },
+  {
+   "name": "Sydney FC",
+   "qid": "Q330143"
+  },
+  {
+   "name": "Wellington Phoenix FC",
+   "qid": "Q815890"
+  },
+  {
+   "name": "Western Sydney Wanderers FC",
+   "qid": "Q999035"
+  },
+  {
+   "name": "Western United FC",
+   "qid": "Q59773336"
+  }
+ ],
+ "csl": [
+  {
+   "name": "Beijing Guoan F.C.",
+   "qid": "Q814738"
+  },
+  {
+   "name": "Chengdu Rongcheng F.C.",
+   "qid": "Q19840468"
+  },
+  {
+   "name": "Chongqing Tongliang Long F.C.",
+   "qid": "Q123253436"
+  },
+  {
+   "name": "Dalian Yingbo F.C.",
+   "qid": "Q118904181"
+  },
+  {
+   "name": "Henan F.C.",
+   "qid": "Q507444"
+  },
+  {
+   "name": "Liaoning Tieren F.C.",
+   "qid": "Q22662512"
+  },
+  {
+   "name": "Qingdao Hainiu F.C.",
+   "qid": "Q1192574"
+  },
+  {
+   "name": "Qingdao Qingchundao F.C.",
+   "qid": "Q97276157"
+  },
+  {
+   "name": "Shandong Taishan F.C.",
+   "qid": "Q1046367"
+  },
+  {
+   "name": "Shanghai Port F.C.",
+   "qid": "Q564216"
+  },
+  {
+   "name": "Shanghai Shenhua F.C.",
+   "qid": "Q725367"
+  },
+  {
+   "name": "Shenzhen Peng City F.C.",
+   "qid": "Q7507434"
+  },
+  {
+   "name": "Tianjin Jinmen Tiger F.C.",
+   "qid": "Q537552"
+  },
+  {
+   "name": "Wuhan Three Towns F.C.",
+   "qid": "Q65062245"
+  },
+  {
+   "name": "Yunnan Yukun F.C.",
+   "qid": "Q123376316"
+  },
+  {
+   "name": "Zhejiang Professional F.C.",
+   "qid": "Q79380"
+  }
+ ],
+ "egypt": [
+  {
+   "name": "Al Ahly SC",
+   "qid": "Q223566"
+  },
+  {
+   "name": "Al Ittihad Alexandria Club",
+   "qid": "Q2084802"
+  },
+  {
+   "name": "Al Masry SC",
+   "qid": "Q286490"
+  },
+  {
+   "name": "Al Mokawloon Al Arab SC",
+   "qid": "Q2073915"
+  },
+  {
+   "name": "Ceramica Cleopatra FC",
+   "qid": "Q27964149"
+  },
+  {
+   "name": "El Gouna FC",
+   "qid": "Q2658729"
+  },
+  {
+   "name": "ENPPI SC",
+   "qid": "Q1877396"
+  },
+  {
+   "name": "Ghazl El Mahalla SC",
+   "qid": "Q968592"
+  },
+  {
+   "name": "Haras El-Hodood SC",
+   "qid": "Q2274220"
+  },
+  {
+   "name": "Ismaily SC",
+   "qid": "Q1329368"
+  },
+  {
+   "name": "Kahrbaa Ismailia",
+   "qid": "Q15302807"
+  },
+  {
+   "name": "Modern SC",
+   "qid": "Q27964157"
+  },
+  {
+   "name": "National Bank of Egypt SC",
+   "qid": "Q27964189"
+  },
+  {
+   "name": "Petrojet FC",
+   "qid": "Q2274233"
+  },
+  {
+   "name": "Pharco FC",
+   "qid": "Q30116017"
+  },
+  {
+   "name": "Pyramids FC",
+   "qid": "Q18207291"
+  },
+  {
+   "name": "Smouha SC",
+   "qid": "Q3048741"
+  },
+  {
+   "name": "Tala'ea El-Gaish SC",
+   "qid": "Q2541016"
+  },
+  {
+   "name": "Wadi Degla SC",
+   "qid": "Q1966238"
+  },
+  {
+   "name": "Zamalek SC",
+   "qid": "Q286504"
+  },
+  {
+   "name": "ZED FC",
+   "qid": "Q22929915"
+  }
+ ],
+ "psl": [
+  {
+   "name": "AmaZulu F.C.",
+   "qid": "Q451635"
+  },
+  {
+   "name": "Chippa United F.C.",
+   "qid": "Q5101632"
+  },
+  {
+   "name": "Kaizer Chiefs F.C.",
+   "qid": "Q247731"
+  },
+  {
+   "name": "Lamontville Golden Arrows F.C.",
+   "qid": "Q1525804"
+  },
+  {
+   "name": "Magesi F.C.",
+   "qid": "Q28223143"
+  },
+  {
+   "name": "Mamelodi Sundowns F.C.",
+   "qid": "Q784965"
+  },
+  {
+   "name": "Maritzburg United F.C.",
+   "qid": "Q1899447"
+  },
+  {
+   "name": "Marumo Gallants F.C.",
+   "qid": "Q108330109"
+  },
+  {
+   "name": "Orbit College F.C.",
+   "qid": "Q54471055"
+  },
+  {
+   "name": "Orlando Pirates F.C.",
+   "qid": "Q607939"
+  },
+  {
+   "name": "Polokwane City F.C.",
+   "qid": "Q7225920"
+  },
+  {
+   "name": "Richards Bay F.C.",
+   "qid": "Q39057157"
+  },
+  {
+   "name": "Sekhukhune United F.C.",
+   "qid": "Q108597219"
+  },
+  {
+   "name": "Siwelele F.C.",
+   "qid": "Q135404226"
+  },
+  {
+   "name": "Stellenbosch F.C.",
+   "qid": "Q28129381"
+  },
+  {
+   "name": "TS Galaxy F.C.",
+   "qid": "Q60755098"
+  }
+ ],
+ "isl": [
+  {
+   "name": "Bengaluru FC",
+   "qid": "Q16243716"
+  },
+  {
+   "name": "Chennaiyin FC",
+   "qid": "Q17594408"
+  },
+  {
+   "name": "East Bengal FC",
+   "qid": "Q122981749"
+  },
+  {
+   "name": "FC Goa",
+   "qid": "Q16839398"
+  },
+  {
+   "name": "Hyderabad FC",
+   "qid": "Q66816187"
+  },
+  {
+   "name": "Inter Kashi",
+   "qid": "Q120664287"
+  },
+  {
+   "name": "Jamshedpur FC",
+   "qid": "Q30644987"
+  },
+  {
+   "name": "Kerala Blasters FC",
+   "qid": "Q16842784"
+  },
+  {
+   "name": "Mohammedan Sporting Club",
+   "qid": "Q1471031"
+  },
+  {
+   "name": "Mohun Bagan Super Giant",
+   "qid": "Q60762002"
+  },
+  {
+   "name": "Mumbai City FC",
+   "qid": "Q16845355"
+  },
+  {
+   "name": "NorthEast United FC",
+   "qid": "Q16840338"
+  },
+  {
+   "name": "Odisha FC",
+   "qid": "Q16838244"
+  },
+  {
+   "name": "Punjab FC",
+   "qid": "Q24185095"
+  }
+ ],
+ "ligamxfem": [
+  {
+   "name": "Atlético San Luis Women",
+   "qid": "Q65159050"
+  },
+  {
+   "name": "C.D. Guadalajara Women",
+   "qid": "Q30115953"
+  },
+  {
+   "name": "C.F. Monterrey Women",
+   "qid": "Q30115952"
+  },
+  {
+   "name": "C.F. Pachuca Women",
+   "qid": "Q30115941"
+  },
+  {
+   "name": "Club América Women",
+   "qid": "Q30115940"
+  },
+  {
+   "name": "Club Deportivo Guadalajara Femenil",
+   "qid": "Q39073385"
+  },
+  {
+   "name": "Club León Women",
+   "qid": "Q39073390"
+  },
+  {
+   "name": "Club Necaxa Femenil",
+   "qid": "Q30115945"
+  },
+  {
+   "name": "Club Puebla Women",
+   "qid": "Q60774353"
+  },
+  {
+   "name": "Club Tijuana Women",
+   "qid": "Q60829969"
+  },
+  {
+   "name": "Club Universidad Nacional Women",
+   "qid": "Q30115946"
+  },
+  {
+   "name": "Cruz Azul Women",
+   "qid": "Q30115950"
+  },
+  {
+   "name": "Deportivo Toluca Femenil",
+   "qid": "Q30115942"
+  },
+  {
+   "name": "FC Juárez Women",
+   "qid": "Q65581365"
+  },
+  {
+   "name": "Mazatlán F.C. Women",
+   "qid": "Q98097592"
+  },
+  {
+   "name": "Querétaro F.C. Women",
+   "qid": "Q61862315"
+  },
+  {
+   "name": "Santos Laguna Women",
+   "qid": "Q30911549"
+  },
+  {
+   "name": "Tigres UANL Women",
+   "qid": "Q30115947"
+  }
+ ],
+ "aleaguew": [
+  {
+   "name": "Adelaide United FC Women",
+   "qid": "Q15632679"
+  },
+  {
+   "name": "Brisbane Roar FC Women",
+   "qid": "Q15635028"
+  },
+  {
+   "name": "Canberra United FC Women",
+   "qid": "Q2936203"
+  },
+  {
+   "name": "Central Coast Mariners FC W-League Women",
+   "qid": "Q15668112"
+  },
+  {
+   "name": "Melbourne City FC Women",
+   "qid": "Q20127927"
+  },
+  {
+   "name": "Melbourne Victory FC Women",
+   "qid": "Q15636168"
+  },
+  {
+   "name": "Newcastle Jets FC Women",
+   "qid": "Q108770815"
+  },
+  {
+   "name": "Perth Glory FC Women",
+   "qid": "Q7170853"
+  },
+  {
+   "name": "Sydney FC Women",
+   "qid": "Q15649515"
+  },
+  {
+   "name": "Wellington Phoenix FC Women",
+   "qid": "Q108749647"
+  },
+  {
+   "name": "Western Sydney Wanderers FC Women",
+   "qid": "Q7988367"
+  },
+  {
+   "name": "Western United FC Women",
+   "qid": "Q113317996"
+  }
+ ],
+ "eredivisiev": [
+  {
+   "name": "ADO Den Haag Vrouwen",
+   "qid": "Q290489"
+  },
+  {
+   "name": "AFC Ajax Vrouwen",
+   "qid": "Q412433"
+  },
+  {
+   "name": "AZ Alkmaar Vrouwen",
+   "qid": "Q300302"
+  },
+  {
+   "name": "FC Twente Women",
+   "qid": "Q1387774"
+  },
+  {
+   "name": "FC Utrecht Women",
+   "qid": "Q1137788"
+  },
+  {
+   "name": "Feyenoord Rotterdam Women",
+   "qid": "Q106310017"
+  },
+  {
+   "name": "HERA United Women",
+   "qid": "Q131459704"
+  },
+  {
+   "name": "NAC Breda Women",
+   "qid": "Q125535825"
+  },
+  {
+   "name": "PEC Zwolle Vrouwen",
+   "qid": "Q2091765"
+  },
+  {
+   "name": "PSV Vrouwen",
+   "qid": "Q1874991"
+  },
+  {
+   "name": "SBV Excelsior Vrouwen",
+   "qid": "Q29509701"
+  },
+  {
+   "name": "SC Heerenveen Vrouwen",
+   "qid": "Q276848"
+  }
+ ],
+ "damallsvenskan": [
+  {
+   "name": "AIK Fotboll Dam",
+   "qid": "Q2948701"
+  },
+  {
+   "name": "BK Häcken FF Women",
+   "qid": "Q1337348"
+  },
+  {
+   "name": "Djurgårdens IF Dam",
+   "qid": "Q511765"
+  },
+  {
+   "name": "Eskilstuna United DFF",
+   "qid": "Q10489087"
+  },
+  {
+   "name": "FC Rosengård Women",
+   "qid": "Q1807026"
+  },
+  {
+   "name": "Hammarby IF DFF",
+   "qid": "Q2643852"
+  },
+  {
+   "name": "IF Brommapojkarna Women",
+   "qid": "Q85768040"
+  },
+  {
+   "name": "IFK Norrköping DFK",
+   "qid": "Q10532837"
+  },
+  {
+   "name": "IK Uppsala Fotboll Women",
+   "qid": "Q56300810"
+  },
+  {
+   "name": "Kristianstads DFF",
+   "qid": "Q1267220"
+  },
+  {
+   "name": "Malmö FF Dam",
+   "qid": "Q85783500"
+  },
+  {
+   "name": "Piteå IF Women",
+   "qid": "Q7198914"
+  },
+  {
+   "name": "Växjö DFF",
+   "qid": "Q33024869"
+  },
+  {
+   "name": "Vittsjö GIK Women",
+   "qid": "Q7937348"
+  }
  ]
 }
