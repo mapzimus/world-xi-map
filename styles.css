@@ -27,6 +27,8 @@ body {
 }
 
 .panel {
+  position: relative;
+  z-index: 5; /* MapLibre's control containers are z-index 2 */
   background: var(--panel);
   border: 1px solid var(--hair);
   border-radius: 10px;
@@ -39,6 +41,7 @@ body {
 
 .rail-left {
   position: absolute;
+  z-index: 5;
   top: 16px;
   left: 16px;
   width: 340px;
@@ -116,10 +119,13 @@ body {
 
 .legend {
   position: absolute;
+  z-index: 5;
   top: 16px;
   right: 16px;
   width: 280px;
-  max-height: calc(100vh - 32px);
+  /* stop clear of MapLibre's bottom-right control stack: the panels now paint
+     above it, so overlapping would hide the required basemap attribution */
+  max-height: calc(100vh - 150px);
   overflow-y: auto;
   padding: 10px 12px;
 }
@@ -227,6 +233,7 @@ body {
 
 .stats {
   position: absolute;
+  z-index: 5;
   left: 16px;
   bottom: 66px;
   width: 340px;
@@ -361,11 +368,17 @@ body.map-failed .map-fallback {
   .credit { display: none; }
   .maplibregl-ctrl-bottom-right .maplibregl-ctrl-group { display: none; }
 
+  /* MapLibre pins its attribution to the bottom edge, directly over the sheet
+     bar; lift it above the bar so both stay tappable */
+  .maplibregl-ctrl-bottom-right,
+  .maplibregl-ctrl-bottom-left { bottom: 58px; }
+
   .legend, .stats {
     position: fixed;
+    z-index: 6;
     left: 8px;
     right: 8px;
-    bottom: 56px;
+    bottom: 88px; /* clears the sheet bar and the attribution strip above it */
     top: auto;
     width: auto;
     max-height: 62vh;
@@ -377,6 +390,7 @@ body.map-failed .map-fallback {
 
   .sheet-bar {
     position: fixed;
+    z-index: 7;
     left: 0; right: 0; bottom: 0;
     display: flex;
     gap: 8px;
