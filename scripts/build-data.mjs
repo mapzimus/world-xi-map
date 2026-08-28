@@ -27,12 +27,17 @@ const overridesPath = path.join(root, "data", "overrides.json");
 const ENDPOINT = "https://query.wikidata.org/sparql";
 const USER_AGENT = "WorldXIMap/0.1 (https://github.com/mapzimus/world-xi-map)";
 
+// `genders` is the set a group may contain. Most groups are single-gender, so
+// a league landing in the wrong one is a build error rather than a surprise in
+// the legend. `usa` is deliberately mixed: it holds one country's whole
+// pyramid, men's and women's tiers together, which is the point of it.
 const GROUPS = [
-  { key: "top",      label: "Top men's leagues" },
-  { key: "eu",       label: "More Europe — men" },
-  { key: "americas", label: "Americas — men" },
-  { key: "rest",     label: "Asia, Africa & Pacific — men" },
-  { key: "women",    label: "Women" },
+  { key: "top",      label: "Top men's leagues",         genders: ["men"] },
+  { key: "usa",      label: "United States — the pyramid", genders: ["men", "women"] },
+  { key: "eu",       label: "More Europe — men",         genders: ["men"] },
+  { key: "americas", label: "Americas — men",            genders: ["men"] },
+  { key: "rest",     label: "Asia, Africa & Pacific — men", genders: ["men"] },
+  { key: "women",    label: "Women — rest of the world", genders: ["women"] },
 ];
 
 const LEAGUES = [
@@ -47,7 +52,17 @@ const LEAGUES = [
   { key: "scotprem",   label: "Scottish Premiership",           country: "Scotland",      gender: "men",   color: "#3d5aa8", bbox: [-7.8, 54.5, 0, 58.8], group: "eu" },
   { key: "proleague",  label: "Belgian Pro League",             country: "Belgium",       gender: "men",   color: "#ad1457", bbox: [2.4, 49.4, 6.5, 51.6], group: "eu" },
   { key: "superlig",   label: "Süper Lig",                      country: "Türkiye",       gender: "men",   color: "#d32f2f", bbox: [25, 35.8, 45, 42.3], group: "eu" },
-  { key: "mls",        label: "Major League Soccer",            country: "USA & Canada",  gender: "men",   color: "#ff7043", bbox: [-124, 25, -66, 50.5], group: "americas" },
+  // ---- United States, top to bottom. `tier` is the level in the US pyramid;
+  // it orders the legend section and is shown under each league's name.
+  { key: "mls",        label: "Major League Soccer",            country: "USA & Canada",  gender: "men",   color: "#ff7043", bbox: [-124, 25, -66, 50.5], group: "usa", tier: "D1 · men" },
+  { key: "uslc",       label: "USL Championship",               country: "United States", gender: "men",   color: "#ffa726", bbox: [-125, 24, -66, 50], group: "usa", tier: "D2 · men" },
+  { key: "mlsnp",      label: "MLS Next Pro",                   country: "United States", gender: "men",   color: "#ff8a65", bbox: [-125, 24, -66, 50], group: "usa", tier: "D3 · men" },
+  { key: "usl1",       label: "USL League One",                 country: "United States", gender: "men",   color: "#ffb74d", bbox: [-125, 24, -66, 50], group: "usa", tier: "D3 · men" },
+  { key: "usl2",       label: "USL League Two",                 country: "United States", gender: "men",   color: "#a1887f", bbox: [-125, 24, -66, 50], group: "usa", tier: "D4 · pre-professional" },
+  { key: "npsl",       label: "National Premier Soccer League", country: "United States", gender: "men",   color: "#90a4ae", bbox: [-125, 24, -66, 50], group: "usa", tier: "D4 · amateur" },
+  { key: "nwsl",       label: "National Women's Soccer League", country: "United States", gender: "women", color: "#9be15d", bbox: [-125, 24, -66, 49.5], group: "usa", tier: "D1 · women" },
+  { key: "uslsuper",   label: "USL Super League",               country: "United States", gender: "women", color: "#f06292", bbox: [-125, 24, -66, 50], group: "usa", tier: "D1 · women" },
+  { key: "wleague",    label: "USL W League",                   country: "United States", gender: "women", color: "#ce93d8", bbox: [-125, 24, -66, 50], group: "usa", tier: "pre-professional · women" },
   { key: "ligamx",     label: "Liga MX",                        country: "Mexico",        gender: "men",   color: "#43a047", bbox: [-118, 17.9, -86, 33.5], group: "americas" },
   { key: "brasileirao", label: "Brasileirão Série A",           country: "Brazil",        gender: "men",   color: "#fdd835", bbox: [-58, -31, -34, 0], group: "americas" },
   { key: "argprimera", label: "Primera División",               country: "Argentina",     gender: "men",   color: "#8ecae6", bbox: [-69.5, -38.5, -56, -24], group: "americas" },
@@ -55,7 +70,6 @@ const LEAGUES = [
   { key: "j1",         label: "J1 League",                      country: "Japan",         gender: "men",   color: "#ba68c8", bbox: [128, 31, 142, 44], group: "rest" },
   { key: "kleague1",   label: "K League 1",                     country: "South Korea",   gender: "men",   color: "#00acc1", bbox: [124, 33, 131, 39], group: "rest" },
   { key: "wsl",        label: "Women's Super League",           country: "England",       gender: "women", color: "#ff7ab8", bbox: [-7, 49.8, 2.1, 56], group: "women" },
-  { key: "nwsl",       label: "National Women's Soccer League", country: "United States", gender: "women", color: "#9be15d", bbox: [-125, 24, -66, 49.5], group: "women" },
   { key: "ligaf",      label: "Liga F",                         country: "Spain",         gender: "women", color: "#ffb300", bbox: [-18.5, 27.5, 4.5, 44], group: "women" },
   { key: "frauenbl",   label: "Frauen-Bundesliga",              country: "Germany",       gender: "women", color: "#ce93d8", bbox: [5.5, 47.2, 15.1, 55.1], group: "women" },
   { key: "serieafem",  label: "Serie A Femminile",              country: "Italy",         gender: "women", color: "#66d9e8", bbox: [6.5, 36.5, 18.6, 47.2], group: "women" },
@@ -78,9 +92,13 @@ const LEAGUES = [
 ];
 
 for (const lg of LEAGUES) {
-  if (!GROUPS.some((g) => g.key === lg.group)) throw new Error(`${lg.key}: unknown group "${lg.group}"`);
-  if ((lg.group === "women") !== (lg.gender === "women")) throw new Error(`${lg.key}: group/gender disagree`);
+  const group = GROUPS.find((g) => g.key === lg.group);
+  if (!group) throw new Error(`${lg.key}: unknown group "${lg.group}"`);
+  if (!group.genders.includes(lg.gender)) {
+    throw new Error(`${lg.key}: gender "${lg.gender}" not allowed in group "${lg.group}"`);
+  }
 }
+if (new Set(LEAGUES.map((l) => l.key)).size !== LEAGUES.length) throw new Error("duplicate league key");
 
 const args = new Set(process.argv.slice(2));
 const refresh = args.has("--refresh");
@@ -208,10 +226,102 @@ async function crestForArticle(article) {
 const commonsThumb = (fileUri) =>
   `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(decodeURIComponent(fileUri.replace("http://commons.wikimedia.org/wiki/Special:FilePath/", "")))}?width=128`;
 
+// Most of the lower US pyramid has no Wikidata item at all, let alone a P115
+// home venue, so rosters may carry `venue` and `city` read from the league's
+// Wikipedia article. Those are hints of last resort: Wikidata still wins when
+// it has an answer. A club placed from its city rather than its ground is
+// marked precision "city" so the map can say so instead of implying a stadium.
+const geoCachePath = path.join(cacheDir, "geocode.json");
+const geoCache = fs.existsSync(geoCachePath) ? JSON.parse(fs.readFileSync(geoCachePath, "utf8")) : {};
+let geoDirty = false;
+let geoSinceFlush = 0;
+
+const GEO_CACHE_V = 2;
+const round5 = (n) => Math.round(n * 1e5) / 1e5;
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+// The geocoder makes one request per title, so it needs a rate limit of its
+// own: unpaced it trips Wikipedia's "too many requests", which comes back as
+// an HTML/plain-text body rather than an error status — parse failures are
+// retried for exactly that reason.
+let lastRequest = 0;
+async function paced(minGapMs = 250) {
+  const wait = minGapMs - (Date.now() - lastRequest);
+  if (wait > 0) await sleep(wait);
+  lastRequest = Date.now();
+}
+
+async function fetchJson(url) {
+  for (let attempt = 0; ; attempt++) {
+    await paced();
+    let body = "";
+    try {
+      const r = await fetch(url, { headers: { "User-Agent": USER_AGENT } });
+      body = await r.text();
+      return JSON.parse(body);
+    } catch (e) {
+      if (attempt >= 5) throw new Error(`${url} -> ${String(e).slice(0, 80)} :: ${body.slice(0, 120)}`);
+      await sleep(3000 * 2 ** attempt);
+    }
+  }
+}
+
+// Plenty of US town and ground articles carry no {{coord}} even though the
+// matching Wikidata item has P625 — Marshfield, Wisconsin is one — so fall
+// through to Wikidata rather than sending the club to overrides.
+async function geocode(title) {
+  if (!title) return null;
+  const hit = geoCache[title];
+  if (hit && hit.v === GEO_CACHE_V && !refresh) return hit.coord;
+
+  let coord = null;
+  const wp = await fetchJson(`https://en.wikipedia.org/w/api.php?action=query&titles=${encodeURIComponent(title)}` +
+                             `&prop=coordinates&format=json&formatversion=2&redirects=1`);
+  const c = wp.query?.pages?.[0]?.coordinates?.[0];
+  if (c) coord = [round5(c.lon), round5(c.lat)];
+
+  if (!coord) {
+    const wd = await fetchJson(`https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki` +
+                               `&titles=${encodeURIComponent(title)}&props=claims&format=json`);
+    for (const [q, e] of Object.entries(wd.entities ?? {})) {
+      if (q.startsWith("-")) continue;
+      const p = e.claims?.P625?.[0]?.mainsnak?.datavalue?.value;
+      if (p) { coord = [round5(p.longitude), round5(p.latitude)]; break; }
+    }
+  }
+
+  geoCache[title] = { v: GEO_CACHE_V, coord };
+  geoDirty = true;
+  if (++geoSinceFlush >= 25) saveGeoCache();
+  return coord;
+}
+
+function saveGeoCache() {
+  if (!geoDirty) return;
+  fs.mkdirSync(cacheDir, { recursive: true });
+  fs.writeFileSync(geoCachePath, JSON.stringify(geoCache, null, 1));
+  geoDirty = false;
+  geoSinceFlush = 0;
+}
+
 const rosters = JSON.parse(fs.readFileSync(rostersPath, "utf8"));
 const overrides = fs.existsSync(overridesPath) ? JSON.parse(fs.readFileSync(overridesPath, "utf8")) : {};
 
 const inBbox = ([lng, lat], [w, s, e, n]) => lng >= w && lng <= e && lat >= s && lat <= n;
+
+// A club with a men's and a women's side — 34 of them in the US pyramid — has
+// one Wikidata item but belongs on the map once per league. Ids must stay
+// unique, so a base id used by more than one league is qualified with it.
+const idUses = new Map();
+for (const [leagueKey, roster] of Object.entries(rosters)) {
+  for (const e of roster) {
+    const base = e.id ?? e.qid;
+    if (!base) continue;
+    if (!idUses.has(base)) idUses.set(base, new Set());
+    idUses.get(base).add(leagueKey);
+  }
+}
 
 const features = [];
 const problems = [];
@@ -221,23 +331,36 @@ for (const league of LEAGUES) {
   const roster = rosters[league.key];
   if (!roster) throw new Error(`no roster for ${league.key}`);
   const details = collect(
-    (await sparql(`details-${league.key}`, detailsQuery(roster.map((r) => r.qid)))).results.bindings,
+    (await sparql(`details-${league.key}`, detailsQuery(roster.filter((r) => r.qid).map((r) => r.qid)))).results.bindings,
   );
 
-  for (const { name, qid } of roster) {
-    const club = details.get(qid) ?? { venues: [], venue: null, colors: [], logo: null };
-    const o = overrides[qid] ?? {};
-    const coord = o.coord ?? club.venue?.coord ?? null;
-    const venueName = o.venue ?? club.venue?.name ?? null;
-    const capacity = o.capacity ?? club.venue?.capacity ?? null;
+  for (const entry of roster) {
+    const { name, qid = null } = entry;
+    const base = entry.id ?? qid;
+    if (!base) throw new Error(`${league.key}: roster entry "${name}" has neither id nor qid`);
+    const id = idUses.get(base).size > 1 ? `${base}@${league.key}` : base;
+    const club = (qid && details.get(qid)) || { venues: [], venue: null, colors: [], logo: null };
+    const o = overrides[id] ?? overrides[base] ?? {};
+    let coord = o.coord ?? club.venue?.coord ?? null;
+    let precision = coord ? (o.precision ?? "venue") : null;
+    const venueName = o.venue ?? club.venue?.name ?? entry.venue ?? null;
+    const capacity = o.capacity ?? club.venue?.capacity ?? entry.capacity ?? null;
+    if (!coord && entry.venue) {
+      coord = await geocode(entry.venue);
+      if (coord) precision = "venue";
+    }
+    if (!coord && entry.city) {
+      coord = await geocode(entry.city);
+      if (coord) precision = "city";
+    }
     if (!coord) {
-      problems.push(`${league.label} / ${name} (${qid}): no coordinate (venue: ${venueName ?? "none"})`);
+      problems.push(`${league.label} / ${name} (${id}): no coordinate (venue: ${venueName ?? "none"})`);
       continue;
     }
     if (!inBbox(coord, league.bbox)) {
-      warnings.push(`${league.label} / ${name} (${qid}): coordinate ${coord} outside ${league.country} bbox`);
+      warnings.push(`${league.label} / ${name} (${id}): coordinate ${coord} outside ${league.country} bbox`);
     }
-    if (!capacity) warnings.push(`${league.label} / ${name} (${qid}): no capacity`);
+    if (!capacity) warnings.push(`${league.label} / ${name} (${id}): no capacity`);
     let crest = o.crest ?? null;
     if (!crest && club.article) crest = await crestForArticle(club.article);
     if (!crest && club.logo) crest = commonsThumb(club.logo);
@@ -245,6 +368,7 @@ for (const league of LEAGUES) {
       type: "Feature",
       geometry: { type: "Point", coordinates: coord },
       properties: {
+        id,
         qid,
         name: o.name ?? name,
         league: league.label,
@@ -252,10 +376,11 @@ for (const league of LEAGUES) {
         gender: league.gender,
         country: league.country,
         venue: venueName,
+        precision,
         capacity,
         colors: club.colors,
         crest,
-        wikidata: `https://www.wikidata.org/wiki/${qid}`,
+        wikidata: qid ? `https://www.wikidata.org/wiki/${qid}` : null,
       },
     });
   }
@@ -265,9 +390,12 @@ for (const league of LEAGUES) {
   if (missingCrests) console.log(`  ${missingCrests} without crest (will render as colored circles)`);
 }
 
-// shared stadiums are legitimate (San Siro, Stadio Olimpico) — just note them
+// Shared stadiums are legitimate (San Siro, Stadio Olimpico) — just note them.
+// Only venue-precision clubs can share a ground: two clubs placed on the same
+// city centroid are an artefact of geocoding, not tenants of one stadium.
 const byCoord = new Map();
 for (const f of features) {
+  if (f.properties.precision !== "venue") continue;
   const k = f.geometry.coordinates.join(",");
   if (!byCoord.has(k)) byCoord.set(k, []);
   byCoord.get(k).push(f.properties.name);
@@ -275,6 +403,12 @@ for (const f of features) {
 for (const [k, names] of byCoord) {
   if (names.length > 1) console.log(`shared point ${k}: ${names.join(" + ")}`);
 }
+
+const cityPlaced = features.filter((f) => f.properties.precision === "city");
+if (cityPlaced.length) {
+  console.log(`${cityPlaced.length}/${features.length} clubs placed on their city, not their ground`);
+}
+saveGeoCache();
 
 for (const w of warnings) console.warn(`WARN ${w}`);
 for (const p of problems) console.error(`FAIL ${p}`);
@@ -287,8 +421,8 @@ if (!checkOnly) {
       seasons: "2025-26 Europe & Saudi Arabia · 2026 Americas & Korea · 2026-27 Japan",
       source: "Wikidata (CC0); rosters hand-curated",
       groups: GROUPS,
-      leagues: LEAGUES.map(({ key, label, country, gender, color, group }) => ({
-        key, label, country, gender, color, group,
+      leagues: LEAGUES.map(({ key, label, country, gender, color, group, tier }) => ({
+        key, label, country, gender, color, group, ...(tier ? { tier } : {}),
         count: features.filter((f) => f.properties.leagueKey === key).length,
       })),
     },
