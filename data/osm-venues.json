@@ -16,7 +16,11 @@
     -82.38164,
     27.43457
    ],
-   "kmFromTown": 4
+   "kmFromTown": 4,
+   "town": [
+    -82.38556,
+    27.39833
+   ]
   },
   "Q131452630": null,
   "Q28449792": {
@@ -30,7 +34,11 @@
     -71.048,
     42.42774
    ],
-   "kmFromTown": 1.6
+   "kmFromTown": 1.6,
+   "town": [
+    -71.06667,
+    42.425
+   ]
   },
   "Q653323": null,
   "usl2:eagle-fc": null,
@@ -45,7 +53,11 @@
     -76.41893,
     40.106
    ],
-   "kmFromTown": 12.2
+   "kmFromTown": 12.2,
+   "town": [
+    -76.30444,
+    40.03972
+   ]
   },
   "Q6313338": null,
   "Q7300584": {
@@ -59,7 +71,11 @@
     -75.86776,
     40.31919
    ],
-   "kmFromTown": 5.6
+   "kmFromTown": 5.6,
+   "town": [
+    -75.92639,
+    40.34167
+   ]
   },
   "Q30115965@usl2": null,
   "usl2:ironbound-sc": null,
@@ -79,7 +95,11 @@
     -81.04044,
     34.07018
    ],
-   "kmFromTown": 7.8
+   "kmFromTown": 7.8,
+   "town": [
+    -81.03472,
+    34.00056
+   ]
   },
   "Q112189926": {
    "club": "Akron City FC",
@@ -92,7 +112,11 @@
     -81.52037,
     41.08852
    ],
-   "kmFromTown": 0.9
+   "kmFromTown": 0.9,
+   "town": [
+    -81.52222,
+    41.08056
+   ]
   },
   "usl2:erie-sports-center-fc": {
    "club": "Erie Sports Center FC",
@@ -105,7 +129,11 @@
     -80.0833,
     42.04356
    ],
-   "kmFromTown": 9.6
+   "kmFromTown": 9.6,
+   "town": [
+    -80.085,
+    42.12944
+   ]
   },
   "Q121536522@usl2": null,
   "usl2:louisville-city-fc-u-23": null,
@@ -120,7 +148,11 @@
     -86.34708,
     41.68664
    ],
-   "kmFromTown": 6.5
+   "kmFromTown": 6.5,
+   "town": [
+    -86.26944,
+    41.67639
+   ]
   },
   "Q105063525@usl2": {
    "club": "Toledo Villa FC",
@@ -133,7 +165,11 @@
     -83.61102,
     41.65874
    ],
-   "kmFromTown": 6.1
+   "kmFromTown": 6.1,
+   "town": [
+    -83.5378,
+    41.6528
+   ]
   },
   "Q17985549@usl2": null,
   "usl2:lansing-city-football": null,
@@ -148,7 +184,11 @@
     -83.15519,
     42.54087
    ],
-   "kmFromTown": 1.1
+   "kmFromTown": 1.1,
+   "town": [
+    -83.14639,
+    42.53333
+   ]
   },
   "Q28407143": {
    "club": "Minneapolis City SC",
@@ -161,7 +201,11 @@
     -93.23854,
     44.96504
    ],
-   "kmFromTown": 3.1
+   "kmFromTown": 3.1,
+   "town": [
+    -93.26917,
+    44.98194
+   ]
   },
   "usl2:river-light-fc": null,
   "usl2:rkc-third-coast": null,
@@ -176,7 +220,11 @@
     -92.42138,
     44.01833
    ],
-   "kmFromTown": 4.6
+   "kmFromTown": 4.6,
+   "town": [
+    -92.47859,
+    44.0143
+   ]
   },
   "Q7355255@usl2": {
    "club": "Rockford Raptors FC",
@@ -189,7 +237,11 @@
     -88.95114,
     42.32285
    ],
-   "kmFromTown": 11.7
+   "kmFromTown": 11.7,
+   "town": [
+    -89.06444,
+    42.25944
+   ]
   },
   "Q104879078": null,
   "Q134488559": {
@@ -203,7 +255,11 @@
     -86.18154,
     32.37743
    ],
-   "kmFromTown": 11.2
+   "kmFromTown": 11.2,
+   "town": [
+    -86.3,
+    32.3675
+   ]
   },
   "Q23016601": null,
   "usl2:nona-fc": null,
@@ -218,7 +274,11 @@
     -80.95298,
     29.05167
    ],
-   "kmFromTown": 3.9
+   "kmFromTown": 3.9,
+   "town": [
+    -80.92694,
+    29.02444
+   ]
   },
   "Q125017989@usl2": null,
   "Q104879096": {
@@ -232,7 +292,11 @@
     -80.4212,
     26.10461
    ],
-   "kmFromTown": 3.3
+   "kmFromTown": 3.3,
+   "town": [
+    -80.38806,
+    26.1075
+   ]
   },
   "usl2:hattiesburg-fc": null,
   "Q85782396": null,
@@ -247,7 +311,11 @@
     -95.52782,
     29.82591
    ],
-   "kmFromTown": 17.5
+   "kmFromTown": 17.5,
+   "town": [
+    -95.36528,
+    29.75667
+   ]
   },
   "usl2:global-football-innovation-academy": null,
   "usl2:hill-country-lobos": {
@@ -261,7 +329,11 @@
     -97.88909,
     30.03368
    ],
-   "kmFromTown": 5.1
+   "kmFromTown": 5.1,
+   "town": [
+    -97.87583,
+    29.98917
+   ]
   },
   "Q65091186": null,
   "usl2:lonestar-sc": {
@@ -275,7 +347,11 @@
     -97.74831,
     30.30285
    ],
-   "kmFromTown": 4
+   "kmFromTown": 4,
+   "town": [
+    -97.74306,
+    30.26722
+   ]
   },
   "Q85756389": {
    "club": "Denton Diablos FC",
@@ -288,7 +364,11 @@
     -97.16258,
     33.20029
    ],
-   "kmFromTown": 3.6
+   "kmFromTown": 3.6,
+   "town": [
+    -97.12917,
+    33.21639
+   ]
   },
   "usl2:mckinney-chupacabras-fc": {
    "club": "McKinney Chupacabras FC",
@@ -301,7 +381,11 @@
     -96.6336,
     33.20719
    ],
-   "kmFromTown": 1.2
+   "kmFromTown": 1.2,
+   "town": [
+    -96.63972,
+    33.19722
+   ]
   },
   "usl2:atletico-union": {
    "club": "Atlético Unión",
@@ -314,7 +398,11 @@
     -104.78625,
     40.43323
    ],
-   "kmFromTown": 7.2
+   "kmFromTown": 7.2,
+   "town": [
+    -104.70333,
+    40.4175
+   ]
   },
   "usl2:colorado-storm": null,
   "usl2:flatirons-fc": null,
@@ -329,7 +417,11 @@
     -104.84606,
     39.54187
    ],
-   "kmFromTown": 0.7
+   "kmFromTown": 0,
+   "town": [
+    -104.84606,
+    39.54187
+   ]
   },
   "Q135497473@usl2": {
    "club": "Utah United",
@@ -342,10 +434,30 @@
     -111.71953,
     40.27842
    ],
-   "kmFromTown": 1.6
+   "kmFromTown": 1.6,
+   "town": [
+    -111.72972,
+    40.29056
+   ]
   },
   "usl2:fc-olympia": null,
-  "Q124255366": null,
+  "Q124255366": {
+   "club": "Midlakes United",
+   "league": "usl2",
+   "venue": "Bellevue College Soccer Field",
+   "matched": "Bellevue College",
+   "osm": "way/55696671",
+   "tag": "amenity=college",
+   "coord": [
+    -122.14696,
+    47.58512
+   ],
+   "kmFromTown": 3.3,
+   "town": [
+    -122.15361,
+    47.61444
+   ]
+  },
   "Q131400106@usl2": {
    "club": "Snohomish United",
    "league": "usl2",
@@ -357,7 +469,11 @@
     -122.0847,
     47.90506
    ],
-   "kmFromTown": 1.6
+   "kmFromTown": 1.6,
+   "town": [
+    -122.09111,
+    47.91917
+   ]
   },
   "Q124309284": null,
   "Q65042082": null,
@@ -379,7 +495,11 @@
     -85.51364,
     42.84348
    ],
-   "kmFromTown": 18.3
+   "kmFromTown": 18.3,
+   "town": [
+    -85.6678,
+    42.9633
+   ]
   },
   "npsl:southern-indiana-guardians-fc": {
    "club": "Southern Indiana Guardians FC",
@@ -392,7 +512,11 @@
     -85.73297,
     38.32726
    ],
-   "kmFromTown": 12.3
+   "kmFromTown": 12.3,
+   "town": [
+    -85.87389,
+    38.32417
+   ]
   },
   "npsl:wisconsin-conquerors-fc": null,
   "npsl:sun-city-fc": {
@@ -406,7 +530,11 @@
     -106.61128,
     31.83172
    ],
-   "kmFromTown": 14.1
+   "kmFromTown": 14.1,
+   "town": [
+    -106.48861,
+    31.75917
+   ]
   },
   "npsl:vacaville-elite": null,
   "npsl:ambassadors-fc-ohio": null,
@@ -422,7 +550,11 @@
     -76.64115,
     40.27664
    ],
-   "kmFromTown": 0.9
+   "kmFromTown": 0.9,
+   "town": [
+    -76.65111,
+    40.27833
+   ]
   },
   "npsl:new-jersey-united-ac": {
    "club": "New Jersey United AC",
@@ -435,7 +567,11 @@
     -74.17702,
     40.38088
    ],
-   "kmFromTown": 0.1
+   "kmFromTown": 0.1,
+   "town": [
+    -74.1775,
+    40.38
+   ]
   },
   "npsl:players-development-academy": null,
   "npsl:philadelphia-ukrainian-nationals": null,
@@ -452,7 +588,11 @@
     -77.06171,
     38.79729
    ],
-   "kmFromTown": 2.7
+   "kmFromTown": 2.7,
+   "town": [
+    -77.05028,
+    38.82028
+   ]
   },
   "Q20807492": {
    "club": "FC Frederick",
@@ -465,7 +605,11 @@
     -77.41761,
     39.42466
    ],
-   "kmFromTown": 1.9
+   "kmFromTown": 1.9,
+   "town": [
+    -77.39722,
+    39.43111
+   ]
   },
   "Q29096525": {
    "club": "Dakota Fusion FC",
@@ -478,7 +622,11 @@
     -96.74045,
     46.8733
    ],
-   "kmFromTown": 6.6
+   "kmFromTown": 6.6,
+   "town": [
+    -96.82722,
+    46.87333
+   ]
   },
   "npsl:joy-athletic-club": null,
   "npsl:minnesota-blizzard-fc": {
@@ -492,7 +640,11 @@
     -93.2561,
     44.66368
    ],
-   "kmFromTown": 1.9
+   "kmFromTown": 1.9,
+   "town": [
+    -93.2425,
+    44.64972
+   ]
   },
   "Q28449827": {
    "club": "Sioux Falls Thunder FC",
@@ -505,7 +657,11 @@
     -96.72071,
     43.43529
    ],
-   "kmFromTown": 11.3
+   "kmFromTown": 11.3,
+   "town": [
+    -96.73167,
+    43.53639
+   ]
   },
   "npsl:siouxland-united-fc": null,
   "npsl:ac-newport": null,
@@ -521,7 +677,11 @@
     -73.82725,
     42.74333
    ],
-   "kmFromTown": 11.6
+   "kmFromTown": 11.6,
+   "town": [
+    -73.75722,
+    42.6525
+   ]
   },
   "npsl:santa-cruz-fc": null,
   "npsl:865-alliance": {
@@ -535,7 +695,11 @@
     -84.13751,
     36.09923
    ],
-   "kmFromTown": 24.6
+   "kmFromTown": 24.6,
+   "town": [
+    -83.9232,
+    35.9617
+   ]
   },
   "npsl:bristol-rhythm-afc": null,
   "npsl:charlottetowne-hops-fc": {
@@ -549,11 +713,31 @@
     -80.88774,
     35.06097
    ],
-   "kmFromTown": 18.9
+   "kmFromTown": 18.9,
+   "town": [
+    -80.84306,
+    35.22722
+   ]
   },
   "npsl:greenville-united-fc": null,
   "npsl:mint-hill-fc": null,
-  "npsl:statesville-fc": null,
+  "npsl:statesville-fc": {
+   "club": "Statesville FC",
+   "league": "npsl",
+   "venue": "Statesville High School Greyhound Stadium - The Ville",
+   "matched": "Statesville Senior High School",
+   "osm": "way/708605669",
+   "tag": "amenity=school",
+   "coord": [
+    -80.89179,
+    35.79302
+   ],
+   "kmFromTown": 2.1,
+   "town": [
+    -80.87167,
+    35.78417
+   ]
+  },
   "Q125017989@uslsuper": null,
   "wleague:charlottesville-blues-fc": null,
   "wleague:virginia-atlantic-fc": null,
@@ -568,7 +752,11 @@
     -77.38231,
     38.63418
    ],
-   "kmFromTown": 10.6
+   "kmFromTown": 10.6,
+   "town": [
+    -77.26083,
+    38.64361
+   ]
   },
   "Q65122716": null,
   "wleague:paisley-athletic-fc": null,
@@ -586,7 +774,11 @@
     -80.0833,
     42.04356
    ],
-   "kmFromTown": 9.6
+   "kmFromTown": 9.6,
+   "town": [
+    -80.085,
+    42.12944
+   ]
   },
   "Q25238625@wleague": {
    "club": "Kalamazoo FC women",
@@ -599,7 +791,11 @@
     -85.56347,
     42.29115
    ],
-   "kmFromTown": 1.8
+   "kmFromTown": 1.8,
+   "town": [
+    -85.58583,
+    42.29
+   ]
   },
   "wleague:river-light-fc-women": null,
   "wleague:rkc-third-coast-women": null,
@@ -614,7 +810,11 @@
     -92.42138,
     44.01836
    ],
-   "kmFromTown": 4.6
+   "kmFromTown": 4.6,
+   "town": [
+    -92.47859,
+    44.0143
+   ]
   },
   "Q125481425": null,
   "Q105063525@wleague": {
@@ -628,7 +828,11 @@
     -83.61102,
     41.65874
    ],
-   "kmFromTown": 6.1
+   "kmFromTown": 6.1,
+   "town": [
+    -83.5378,
+    41.6528
+   ]
   },
   "Q65118867@wleague": {
    "club": "AHFC Royals women",
@@ -641,7 +845,11 @@
     -95.52782,
     29.82591
    ],
-   "kmFromTown": 17.5
+   "kmFromTown": 17.5,
+   "town": [
+    -95.36528,
+    29.75667
+   ]
   },
   "wleague:birmingham-legion-wfc": null,
   "Q104879286": null,
@@ -657,7 +865,11 @@
     -81.04044,
     34.07018
    ],
-   "kmFromTown": 7.8
+   "kmFromTown": 7.8,
+   "town": [
+    -81.03472,
+    34.00056
+   ]
   },
   "wleague:flatirons-rush": {
    "club": "Flatirons Rush",
@@ -670,7 +882,11 @@
     -105.22867,
     39.75166
    ],
-   "kmFromTown": 11.4
+   "kmFromTown": 11.4,
+   "town": [
+    -105.235,
+    39.85444
+   ]
   },
   "Q135497473@wleague": {
    "club": "Utah United",
@@ -683,7 +899,11 @@
     -111.71953,
     40.27842
    ],
-   "kmFromTown": 1.6
+   "kmFromTown": 1.6,
+   "town": [
+    -111.72972,
+    40.29056
+   ]
   },
   "Q5021114": {
    "club": "California Storm (W League)",
@@ -696,7 +916,11 @@
     -121.66322,
     38.55614
    ],
-   "kmFromTown": 14.9
+   "kmFromTown": 14.9,
+   "town": [
+    -121.49444,
+    38.58167
+   ]
   },
   "wleague:pleasanton-rage": null,
   "wleague:fc-olympia-women": null,
@@ -711,7 +935,11 @@
     -122.0847,
     47.90506
    ],
-   "kmFromTown": 1.6
+   "kmFromTown": 1.6,
+   "town": [
+    -122.09111,
+    47.91917
+   ]
   },
   "wleague:west-seattle-rhodies-fc": null,
   "Q129485845@wleague": null,

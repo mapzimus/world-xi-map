@@ -15,6 +15,8 @@ const data = JSON.parse(fs.readFileSync(path.join(root, "data", "clubs.geojson")
 const quiet = process.argv.includes("--quiet");
 const osmPath = path.join(root, "data", "osm-venues.json");
 const osmVenues = fs.existsSync(osmPath) ? (JSON.parse(fs.readFileSync(osmPath, "utf8")).venues ?? {}) : {};
+const overridesPath = path.join(root, "data", "overrides.json");
+const overrides = fs.existsSync(overridesPath) ? JSON.parse(fs.readFileSync(overridesPath, "utf8")) : {};
 
 const features = data.features;
 const leagues = data.metadata.leagues;
@@ -100,8 +102,8 @@ for (const f of features) {
   if (!KNOWN_SOURCES.has(prop(f).source)) flag("provenance", `${prop(f).name}: source "${prop(f).source}"`);
   // an OSM-derived point is the ODbL part of this dataset; it must be listed in
   // data/osm-venues.json so the attribution can be traced back to a feature
-  if (prop(f).source === "osm" && !osmVenues[prop(f).id]) {
-    flag("provenance", `${prop(f).name}: sourced from OSM but absent from data/osm-venues.json`);
+  if (prop(f).source === "osm" && !osmVenues[prop(f).id] && overrides[prop(f).id]?.source !== "osm") {
+    flag("provenance", `${prop(f).name}: sourced from OSM but traceable to neither data/osm-venues.json nor a declared override`);
   }
   const { crest, wikidata, qid } = prop(f);
   if (crest && !/^https:\/\/(upload|commons)\.wikimedia\.org\//.test(crest)) flag("links", `${prop(f).name}: crest served from ${String(crest).slice(0, 60)}`);
