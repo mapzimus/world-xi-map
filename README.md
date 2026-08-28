@@ -133,7 +133,11 @@ and released again when a league is switched off.
   non-free, and they remain trademarks of their clubs. 873 of 1,039 clubs have
   one; the rest render as league-coloured dots.
 - **Hand fixes** live in `data/overrides.json`, keyed by club id with a `note`
-  explaining each one. They are merged last, so they survive regeneration.
+  explaining each one. They are merged last, so they survive regeneration. An
+  override may also declare `source`, so a coordinate inherited from elsewhere
+  keeps the licence it came with instead of being laundered into a generic
+  "override" — three W League sides whose table gives no ground inherit it from
+  the same club's men's entry in the same town, and say so.
 
 ### Clubs below the professional tiers
 
@@ -158,8 +162,8 @@ consequences are baked into the schema rather than hidden:
 - **`source` says where each coordinate came from** — `wikidata`, `wikipedia`,
   `osm` or `override` — so the ODbL-licensed subset of this dataset can be
   identified without guessing.
-- **`precision` says how exact each point is.** 951 clubs sit on their ground
-  (`"venue"`); **88 sit on their town** (`"city"`) because their ground is not
+- **`precision` says how exact each point is.** 956 clubs sit on their ground
+  (`"venue"`); **83 sit on their town** (`"city"`) because their ground is not
   mapped anywhere. Those are labelled as approximate in the popup, are excluded
   from the shared-stadium grouping — two clubs on one town centroid are a
   geocoding artefact, not tenants of one stadium — and never claim a ground they
@@ -171,7 +175,14 @@ High school pitches, university fields and municipal complexes are largely
 absent from Wikidata and Wikipedia but present in OpenStreetMap.
 `scripts/geocode-osm.mjs` resolves them against Nominatim and writes
 `data/osm-venues.json`, which `build-data.mjs` reads as one more coordinate
-source. **49 of the 1,039 clubs are placed from OSM.**
+source. **53 of the 1,039 clubs are placed from OSM.**
+
+A ground is searched for by name, by the name with generic tail words dropped,
+and by any institution the name embeds — "Union College College Park Field"
+finds the university even though the pitch itself is unmapped. A club already
+placed from OSM stays in scope on a re-run, measured against the town stored
+with its entry: selecting only on "still on its town" would mean a refresh
+could not see its own previous results and would silently empty the file.
 
 It is a separate on-demand step rather than part of every build: Nominatim asks
 for at most one request a second and no bulk hammering, and keeping the results

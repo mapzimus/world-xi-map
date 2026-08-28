@@ -104,7 +104,32 @@ function variants(venue) {
     trimmed = m[1];
     push(trimmed);
   }
-  return out.slice(0, 5);
+  for (const inst of institutions(venue)) push(inst);
+  return out.slice(0, 7);
+}
+
+// Many grounds are named after the campus that owns them — "Union College
+// College Park Field", "Beyond Bancard Field at NSU Florida". The campus is
+// usually in OSM even when the pitch is not, and it is the right place to
+// within a few hundred metres. Take the SHORTEST sensible phrase: matching
+// greedily produced "Union College College", which resolves to nothing, where
+// "Union College" is a university in exactly the right town.
+const INSTITUTION_WORD = /^(University|College|School|Academy|Preparatory)$/i;
+const ONLY_KEYWORDS = /^(University|College|High|School|Academy|Preparatory|\s)+$/i;
+function institutions(venue) {
+  const out = [];
+  const words = venue.split(/\s+/);
+  words.forEach((w, i) => {
+    if (!INSTITUTION_WORD.test(w)) return;
+    const start = /^School$/i.test(w) ? i - 2 : i;   // "High School" is two words
+    for (const back of [1, 2]) {
+      const phrase = words.slice(Math.max(0, start - back), i + 1)
+        .join(" ").replace(/[^\w\s'’.-]/g, "").trim();
+      if (phrase.length > 4) out.push(phrase);
+    }
+  });
+  for (const w of words) if (/^[A-Z]{3,5}$/.test(w)) out.push(w);   // UNCW, NSU
+  return [...new Set(out)].filter((x) => !ONLY_KEYWORDS.test(x)).sort((a, b) => a.length - b.length);
 }
 
 let lastRequest = 0;
@@ -128,17 +153,35 @@ async function nominatim(query) {
 
 const clubs = JSON.parse(fs.readFileSync(clubsPath, "utf8"));
 const rosters = JSON.parse(fs.readFileSync(rostersPath, "utf8"));
-const existing = !refresh && fs.existsSync(outPath) ? JSON.parse(fs.readFileSync(outPath, "utf8")) : { venues: {} };
-const resolved = { ...(existing.venues ?? {}) };
+// Always read the previous file: even on --refresh it carries the town each
+// club was searched around, which the club's own coordinate no longer gives
+// once we have moved it onto its ground.
+const previous = fs.existsSync(outPath) ? JSON.parse(fs.readFileSync(outPath, "utf8")) : { venues: {} };
+// build-data.mjs caches town lookups; entries written before `town` was stored
+// can still be measured from the right place if that cache is present
+const geoCachePath = path.join(root, ".cache", "geocode.json");
+const geoCache = fs.existsSync(geoCachePath) ? JSON.parse(fs.readFileSync(geoCachePath, "utf8")) : {};
+const cachedTown = (name) => geoCache[name]?.result?.coord ?? null;
+const previousVenues = previous.venues ?? {};
+const resolved = refresh ? {} : { ...previousVenues };
 
+// A club is in scope if it is still on its town, or if it is on its ground only
+// because this file put it there. That second half matters: selecting purely on
+// precision === "city" means a --refresh cannot see its own previous results —
+// they now read as venue-precise — so it would silently empty the file.
 const targets = [];
 for (const f of clubs.features) {
   const p = f.properties;
-  if (p.precision !== "city") continue;                 // already on its ground
+  const placedByUs = p.source === "osm";
+  if (p.precision !== "city" && !placedByUs) continue;
   if (resolved[p.id] !== undefined && !refresh) continue; // cached, hit or miss
   const entry = (rosters[p.leagueKey] ?? []).find((e) => e.name === p.name);
   if (!entry?.venue) continue;                           // nothing to search for
-  targets.push({ id: p.id, club: p.name, league: p.leagueKey, venue: entry.venue, town: f.geometry.coordinates });
+  // a club we placed sits on its ground, not its town — search around the town
+  // the league table names, which is what the distance guard is measured from
+  const remembered = previousVenues[p.id]?.town ?? (placedByUs ? cachedTown(entry.city) : null);
+  const town = placedByUs && remembered ? remembered : f.geometry.coordinates;
+  targets.push({ id: p.id, club: p.name, league: p.leagueKey, venue: entry.venue, town });
 }
 
 console.log(`${targets.length} club(s) to look up (${Object.keys(resolved).length} already cached)`);
@@ -171,6 +214,7 @@ for (const t of targets.slice(0, limit)) {
       club: t.club, league: t.league, venue: t.venue,
       matched: best.name, osm: best.osm, tag: `${best.category}=${best.type}`,
       coord: best.coord, kmFromTown: Math.round(best.km * 10) / 10,
+      town: t.town,   // remembered so a later --refresh measures from the same place
     };
     console.log(`  ok   ${t.club.slice(0, 26).padEnd(28)} ${t.venue.slice(0, 30).padEnd(32)} -> ${best.name.slice(0, 28)} (${best.osm}, ${best.km.toFixed(1)} km)`);
   } else {

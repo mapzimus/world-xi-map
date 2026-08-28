@@ -398,7 +398,10 @@ for (const league of LEAGUES) {
     const o = overrides[id] ?? overrides[base] ?? {};
     let coord = o.coord ?? club.venue?.coord ?? null;
     let precision = coord ? (o.precision ?? "venue") : null;
-    let source = coord ? (o.coord ? "override" : "wikidata") : null;
+    // An override may inherit a coordinate from elsewhere; when it declares
+    // where that came from, the licence travels with it rather than being
+    // laundered into a generic "override".
+    let source = coord ? (o.coord ? (o.source ?? "override") : "wikidata") : null;
     const venueName = cleanVenue(o.venue) ?? club.venue?.name ?? cleanVenue(entry.venue);
     const capacity = o.capacity ?? club.venue?.capacity ?? entry.capacity ?? null;
     // Resolve the ground before the town, and say which one we ended up on.

@@ -454,5 +454,32 @@
    -74.28364,
    40.70423
   ]
+ },
+ "Q7355255@wleague": {
+  "note": "Rockford Raptors FC: the W League table gives no ground. Its USL2 side Rockford Raptors FC is listed in the same town (Rockford, Illinois) at Mercyhealth Sportscore Two, and this is a single-facility club, so the ground is inherited from that entry. The coordinate is OpenStreetMap-derived, so it stays ODbL.",
+  "venue": "Mercyhealth Sportscore Two",
+  "coord": [
+   -88.95114,
+   42.32285
+  ],
+  "source": "osm"
+ },
+ "wleague:lonestar-sc-women": {
+  "note": "Lonestar SC women: the W League table gives no ground. Its USL2 side Lonestar SC is listed in the same town (Austin, Texas) at St. Andrew's Episcopal School, and this is a single-facility club, so the ground is inherited from that entry. The coordinate is OpenStreetMap-derived, so it stays ODbL.",
+  "venue": "St. Andrew's Episcopal School",
+  "coord": [
+   -97.74831,
+   30.30285
+  ],
+  "source": "osm"
+ },
+ "wleague:brooke-house-fc": {
+  "note": "Brooke House FC: the W League table gives no ground. Its USL2 side Brooke House FC is listed in the same town (Maitland, Florida) at Showalter Field, and this is a single-facility club, so the ground is inherited from that entry. The coordinate is from Wikipedia.",
+  "venue": "Showalter Field",
+  "coord": [
+   -81.31988,
+   28.59439
+  ],
+  "source": "wikipedia"
  }
 }
