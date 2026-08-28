@@ -297,6 +297,45 @@ async function geocode(title) {
   return coord;
 }
 
+const R_KM = 6371;
+const toRad = (v) => (v * Math.PI) / 180;
+function haversineKm(a, b) {
+  const dLat = toRad(b[1] - a[1]), dLon = toRad(b[0] - a[0]);
+  const h = Math.sin(dLat / 2) ** 2 +
+            Math.cos(toRad(a[1])) * Math.cos(toRad(b[1])) * Math.sin(dLon / 2) ** 2;
+  return 2 * R_KM * Math.asin(Math.min(1, Math.sqrt(h)));
+}
+
+// Last resort for a ground with no article of its own: search Wikidata by
+// label. Names like "City Stadium" or "Memorial Field" match all over the
+// world, so a hit only counts if it lands near the town the league table gives
+// for the club — without that guard this would scatter clubs across the map.
+const NEAR_TOWN_KM = 40;
+async function geocodeByLabel(label, near) {
+  if (!label || !near) return null;
+  const key = `label:${label}`;
+  const hit = geoCache[key];
+  if (hit && hit.v === GEO_CACHE_V && !refresh) return hit.coord;
+  let coord = null;
+  const found = await fetchJson(`https://www.wikidata.org/w/api.php?action=wbsearchentities` +
+    `&search=${encodeURIComponent(label)}&language=en&format=json&limit=5&type=item`);
+  const ids = (found.search ?? []).map((x) => x.id);
+  if (ids.length) {
+    const ents = await fetchJson(`https://www.wikidata.org/w/api.php?action=wbgetentities` +
+      `&ids=${ids.join("|")}&props=claims&format=json`);
+    for (const qid of ids) {
+      const p = ents.entities?.[qid]?.claims?.P625?.[0]?.mainsnak?.datavalue?.value;
+      if (!p) continue;
+      const candidate = [round5(p.longitude), round5(p.latitude)];
+      if (haversineKm(near, candidate) <= NEAR_TOWN_KM) { coord = candidate; break; }
+    }
+  }
+  geoCache[key] = { v: GEO_CACHE_V, coord };
+  geoDirty = true;
+  if (++geoSinceFlush >= 25) saveGeoCache();
+  return coord;
+}
+
 function saveGeoCache() {
   if (!geoDirty) return;
   fs.mkdirSync(cacheDir, { recursive: true });
@@ -307,6 +346,14 @@ function saveGeoCache() {
 
 const rosters = JSON.parse(fs.readFileSync(rostersPath, "utf8"));
 const overrides = fs.existsSync(overridesPath) ? JSON.parse(fs.readFileSync(overridesPath, "utf8")) : {};
+
+// Rosters are data and can be hand-edited, so the pipeline does not trust them
+// to be free of the league tables' own placeholders. "TBD" is not a stadium.
+const PLACEHOLDER_VENUE = /^(tbd|tba|n\/?a|none|unknown|-|—|–)$/i;
+const cleanVenue = (v) => {
+  const t = typeof v === "string" ? v.trim() : "";
+  return t && !PLACEHOLDER_VENUE.test(t) ? t : null;
+};
 
 const inBbox = ([lng, lat], [w, s, e, n]) => lng >= w && lng <= e && lat >= s && lat <= n;
 
@@ -343,15 +390,28 @@ for (const league of LEAGUES) {
     const o = overrides[id] ?? overrides[base] ?? {};
     let coord = o.coord ?? club.venue?.coord ?? null;
     let precision = coord ? (o.precision ?? "venue") : null;
-    const venueName = o.venue ?? club.venue?.name ?? entry.venue ?? null;
+    const venueName = cleanVenue(o.venue) ?? club.venue?.name ?? cleanVenue(entry.venue);
     const capacity = o.capacity ?? club.venue?.capacity ?? entry.capacity ?? null;
-    if (!coord && entry.venue) {
-      coord = await geocode(entry.venue);
+    // Resolve the ground before the town, and say which one we ended up on.
+    // A trailing "(Town)" is a Wikipedia disambiguator, not part of the name,
+    // so the bare name is tried too.
+    const rosterVenue = cleanVenue(entry.venue);
+    if (!coord && rosterVenue) {
+      const bare = rosterVenue.replace(/\s*\([^)]*\)\s*$/, "").trim();
+      for (const candidate of bare && bare !== rosterVenue ? [rosterVenue, bare] : [rosterVenue]) {
+        coord = await geocode(candidate);
+        if (coord) { precision = "venue"; break; }
+      }
+    }
+    // only pay for the town lookup when the ground did not resolve
+    const townCoord = !coord && entry.city ? await geocode(entry.city) : null;
+    if (!coord && rosterVenue) {
+      coord = await geocodeByLabel(rosterVenue, townCoord);
       if (coord) precision = "venue";
     }
-    if (!coord && entry.city) {
-      coord = await geocode(entry.city);
-      if (coord) precision = "city";
+    if (!coord && townCoord) {
+      coord = townCoord;
+      precision = "city";
     }
     if (!coord) {
       problems.push(`${league.label} / ${name} (${id}): no coordinate (venue: ${venueName ?? "none"})`);

@@ -1,0 +1,126 @@
+#!/usr/bin/env node
+// Check data/clubs.geojson for the defects that regeneration can introduce
+// quietly: duplicate identities, a club that drifted to the wrong continent, a
+// placeholder where a stadium name should be, an impossible capacity.
+//
+// Exits non-zero if anything is found, so it can gate a commit.
+// Usage: node scripts/audit-data.mjs [--quiet]
+
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
+const data = JSON.parse(fs.readFileSync(path.join(root, "data", "clubs.geojson"), "utf8"));
+const quiet = process.argv.includes("--quiet");
+
+const features = data.features;
+const leagues = data.metadata.leagues;
+const prop = (f) => f.properties;
+const issues = [];
+const flag = (category, message) => issues.push({ category, message });
+
+const byLeague = new Map();
+for (const f of features) {
+  if (!byLeague.has(prop(f).leagueKey)) byLeague.set(prop(f).leagueKey, []);
+  byLeague.get(prop(f).leagueKey).push(f);
+}
+
+// --- identity -------------------------------------------------------------
+const ids = features.map((f) => prop(f).id);
+for (const id of new Set(ids.filter((v, i) => ids.indexOf(v) !== i))) {
+  flag("identity", `duplicate id ${id} — the frontend keys every index by it, so one marker overwrites the other`);
+}
+for (const f of features) if (!prop(f).id) flag("identity", `${prop(f).name}: no id`);
+for (const [key, fs_] of byLeague) {
+  const names = fs_.map((f) => prop(f).name);
+  for (const n of new Set(names.filter((v, i) => names.indexOf(v) !== i))) {
+    flag("roster", `${key}: "${n}" appears twice`);
+  }
+}
+
+// --- metadata agrees with the features ------------------------------------
+for (const l of leagues) {
+  const n = (byLeague.get(l.key) ?? []).length;
+  if (n !== l.count) flag("metadata", `${l.key}: metadata says ${l.count} clubs, features have ${n}`);
+  if (n === 0) flag("metadata", `${l.key}: no clubs`);
+}
+const groupKeys = new Set(data.metadata.groups.map((g) => g.key));
+for (const l of leagues) if (!groupKeys.has(l.group)) flag("metadata", `${l.key}: unknown group "${l.group}"`);
+
+// --- geometry -------------------------------------------------------------
+const R_KM = 6371;
+const toRad = (v) => (v * Math.PI) / 180;
+const haversineKm = (a, b) => {
+  const dLat = toRad(b[1] - a[1]), dLon = toRad(b[0] - a[0]);
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(toRad(a[1])) * Math.cos(toRad(b[1])) * Math.sin(dLon / 2) ** 2;
+  return 2 * R_KM * Math.asin(Math.min(1, Math.sqrt(h)));
+};
+const median = (xs) => [...xs].sort((a, b) => a - b)[Math.floor(xs.length / 2)];
+
+for (const f of features) {
+  const [lng, lat] = f.geometry?.coordinates ?? [];
+  if (!Number.isFinite(lng) || !Number.isFinite(lat)) flag("coords", `${prop(f).name}: coordinate is not a pair of numbers`);
+  else if (lng === 0 && lat === 0) flag("coords", `${prop(f).name}: sitting on null island`);
+  else if (Math.abs(lat) > 85) flag("coords", `${prop(f).name}: latitude ${lat}`);
+}
+// a club far from its league's centre is usually a geocode that matched the
+// same stadium name on another continent
+for (const [key, fs_] of byLeague) {
+  if (fs_.length < 4) continue;
+  const centre = [median(fs_.map((f) => f.geometry.coordinates[0])), median(fs_.map((f) => f.geometry.coordinates[1]))];
+  const distances = fs_.map((f) => ({ f, km: haversineKm(centre, f.geometry.coordinates) }));
+  const typical = median(distances.map((d) => d.km)) || 1;
+  for (const { f, km } of distances) {
+    if (km > Math.max(2500, typical * 8)) {
+      flag("coords", `${key}: ${prop(f).name} is ${Math.round(km)} km from the league centre (typical ${Math.round(typical)} km)`);
+    }
+  }
+}
+
+// --- what the popup will show ---------------------------------------------
+const PLACEHOLDER = /^(tbd|tba|n\/?a|none|unknown|-|—|–)$/i;
+for (const f of features) {
+  const v = prop(f).venue;
+  if (v == null) continue; // an unknown ground is honest; the popup says so
+  if (PLACEHOLDER.test(v.trim())) flag("venue", `${prop(f).leagueKey}/${prop(f).name}: "${v}" is a placeholder, not a stadium`);
+  else if (/\)[A-Z]/.test(v) || v.length > 60) flag("venue", `${prop(f).leagueKey}/${prop(f).name}: "${v}" looks like two grounds run together`);
+}
+for (const f of features) {
+  const c = prop(f).capacity;
+  if (c == null) continue;
+  if (!Number.isInteger(c) || c <= 0) flag("capacity", `${prop(f).name}: capacity ${c}`);
+  else if (c > 120000) flag("capacity", `${prop(f).leagueKey}/${prop(f).name}: capacity ${c} is larger than any real ground`);
+}
+for (const f of features) {
+  if (!["venue", "city"].includes(prop(f).precision)) flag("precision", `${prop(f).name}: precision "${prop(f).precision}"`);
+  const { crest, wikidata, qid } = prop(f);
+  if (crest && !/^https:\/\/(upload|commons)\.wikimedia\.org\//.test(crest)) flag("links", `${prop(f).name}: crest served from ${String(crest).slice(0, 60)}`);
+  if (qid && wikidata !== `https://www.wikidata.org/wiki/${qid}`) flag("links", `${prop(f).name}: wikidata link does not match its qid`);
+  if (!qid && wikidata !== null) flag("links", `${prop(f).name}: no qid but a wikidata link`);
+}
+
+// --- report ---------------------------------------------------------------
+const counts = (key) => features.reduce((n, f) => n + (prop(f)[key] ? 1 : 0), 0);
+const cityPlaced = features.filter((f) => prop(f).precision === "city").length;
+if (!quiet) {
+  console.log(`${features.length} clubs · ${leagues.length} leagues · generated ${data.metadata.generated}`);
+  console.log(`  ${features.length - cityPlaced} on their ground, ${cityPlaced} on their town`);
+  console.log(`  ${counts("capacity")} with a capacity, ${counts("crest")} with a crest, ` +
+              `${features.filter((f) => !prop(f).qid).length} with no Wikidata item`);
+}
+if (!issues.length) {
+  console.log("no issues found");
+  process.exit(0);
+}
+const byCategory = new Map();
+for (const i of issues) {
+  if (!byCategory.has(i.category)) byCategory.set(i.category, []);
+  byCategory.get(i.category).push(i.message);
+}
+console.error(`\n${issues.length} issue(s):`);
+for (const [category, messages] of byCategory) {
+  console.error(`\n${category} (${messages.length})`);
+  for (const m of messages) console.error(`  - ${m}`);
+}
+process.exit(1);
