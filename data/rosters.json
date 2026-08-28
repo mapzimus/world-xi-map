@@ -2833,7 +2833,7 @@
   {
    "name": "CT United FC",
    "qid": "Q124352892",
-   "venue": "Morrone Stadium (Storrs) Reese Stadium",
+   "venue": "Morrone Stadium (Storrs)",
    "city": "New Haven, Connecticut"
   },
   {
@@ -2935,7 +2935,7 @@
   {
    "name": "Colorado Rapids 2",
    "qid": "Q110764010",
-   "venue": "Dick's Sporting Goods Park (Commerce City)University of Denver Soccer Stadium",
+   "venue": "Dick's Sporting Goods Park (Commerce City)",
    "city": "Denver, Colorado"
   },
   {
@@ -2953,7 +2953,7 @@
   {
    "name": "Minnesota United FC 2",
    "qid": "Q110996637",
-   "venue": "Allianz FieldNational Sports Center (Blaine)",
+   "venue": "Allianz Field",
    "city": "Saint Paul, Minnesota"
   },
   {
@@ -3307,7 +3307,7 @@
   {
    "name": "Manhattan SC",
    "qid": "Q65118858",
-   "venue": "Gaelic Park / Randall's Island",
+   "venue": "Gaelic Park",
    "city": "New York City, New York"
   },
   {
@@ -3691,7 +3691,7 @@
   {
    "name": "Birmingham Legion 2",
    "id": "usl2:birmingham-legion-2",
-   "venue": "Spain Park High SchoolProtective Stadium",
+   "venue": "Spain Park High School",
    "city": "Birmingham, Alabama"
   },
   {
@@ -3931,7 +3931,7 @@
   {
    "name": "Albion SC Colorado",
    "id": "usl2:albion-sc-colorado",
-   "venue": "Fairview High SchoolPeak to Peak Charter School",
+   "venue": "Fairview High School",
    "city": "Boulder, Colorado"
   },
   {
@@ -3973,7 +3973,7 @@
   {
    "name": "Ballard FC",
    "qid": "Q109975486",
-   "venue": "Interbay Stadium /Memorial Stadium",
+   "venue": "Interbay Stadium",
    "city": "Seattle, Washington"
   },
   {
@@ -4143,7 +4143,7 @@
   {
    "name": "Southern Indiana Guardians FC",
    "id": "npsl:southern-indiana-guardians-fc",
-   "venue": "Woehrle Field / Lou City Training Complex",
+   "venue": "Woehrle Field",
    "city": "Floyds Knobs, Indiana"
   },
   {
@@ -4445,18 +4445,6 @@
    "id": "npsl:statesville-fc",
    "venue": "Statesville High School Greyhound Stadium - The Ville",
    "city": "Statesville, North Carolina"
-  },
-  {
-   "name": "Catena FC",
-   "id": "npsl:catena-fc",
-   "venue": "TBD",
-   "city": "Salisbury, Maryland"
-  },
-  {
-   "name": "Fuego FC",
-   "qid": "Q107451882",
-   "venue": "Fresno State Soccer Stadium",
-   "city": "Fresno, California"
   }
  ],
  "wleague": [
@@ -4697,7 +4685,6 @@
   {
    "name": "Rockford Raptors FC",
    "qid": "Q7355255",
-   "venue": "TBD",
    "city": "Rockford, Illinois"
   },
   {
@@ -4739,7 +4726,6 @@
   {
    "name": "Challenge SC women",
    "id": "wleague:challenge-sc-women",
-   "venue": "TBD",
    "city": "Tomball, Texas"
   },
   {
@@ -4751,13 +4737,11 @@
   {
    "name": "Lonestar SC women",
    "id": "wleague:lonestar-sc-women",
-   "venue": "TBD",
    "city": "Austin, Texas"
   },
   {
    "name": "Lonestar San Antonio",
    "id": "wleague:lonestar-san-antonio",
-   "venue": "TBD",
    "city": "San Antonio, Texas"
   },
   {
@@ -4799,7 +4783,6 @@
   {
    "name": "Brooke House FC",
    "id": "wleague:brooke-house-fc",
-   "venue": "TBD",
    "city": "Maitland, Florida"
   },
   {
@@ -4881,13 +4864,11 @@
   {
    "name": "Albion SC Colorado",
    "id": "wleague:albion-sc-colorado",
-   "venue": "TBD",
    "city": "Lafayette, Colorado"
   },
   {
    "name": "Colorado International Soccer Academy",
    "id": "wleague:colorado-international-soccer-academy",
-   "venue": "TBD",
    "city": "Parker, Colorado"
   },
   {
@@ -4904,7 +4885,6 @@
   {
    "name": "Real Colorado",
    "qid": "Q3930989",
-   "venue": "TBD",
    "city": "Centennial, Colorado"
   },
   {
@@ -5018,7 +4998,6 @@
   {
    "name": "SoCal Reds FC",
    "qid": "Q74113436",
-   "venue": "TBD",
    "city": "Irvine, California"
   },
   {

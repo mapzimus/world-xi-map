@@ -4,7 +4,7 @@ Every club of 46 leagues, plotted at its home stadium on an interactive 3D
 globe — club crests on league-coloured markers, searchable, filterable, and
 backed by a reproducible data pipeline.
 
-**1,041 clubs across 46 leagues on five continents — including the United
+**1,039 clubs across 46 leagues on five continents — including the United
 States pyramid from MLS down to the fourth tier, men's and women's.**
 
 **Top men's leagues** — 96 clubs
@@ -17,7 +17,7 @@ States pyramid from MLS down to the fourth tier, men's and women's.**
 | Serie A | Italy | 20 |
 | Ligue 1 | France | 18 |
 
-**United States — the pyramid** — 437 clubs
+**United States — the pyramid** — 435 clubs
 
 | League | Tier | Country | Clubs |
 |---|---|---|---|
@@ -26,7 +26,7 @@ States pyramid from MLS down to the fourth tier, men's and women's.**
 | MLS Next Pro | D3 · men | United States | 30 |
 | USL League One | D3 · men | United States | 17 |
 | USL League Two | D4 · pre-professional | United States | 158 |
-| National Premier Soccer League | D4 · amateur | United States | 57 |
+| National Premier Soccer League | D4 · amateur | United States | 55 |
 | National Women's Soccer League | D1 · women | United States | 16 |
 | USL Super League | D1 · women | United States | 8 |
 | USL W League | pre-professional · women | United States | 96 |
@@ -130,14 +130,14 @@ and released again when a league is switched off.
 - **Crests** are resolved from each club's English Wikipedia infobox (falling
   back to Wikidata P154) and hotlinked from `upload.wikimedia.org` at runtime.
   Image files are deliberately **not** committed: current club crests are mostly
-  non-free, and they remain trademarks of their clubs. 874 of 1,041 clubs have
+  non-free, and they remain trademarks of their clubs. 873 of 1,039 clubs have
   one; the rest render as league-coloured dots.
 - **Hand fixes** live in `data/overrides.json`, keyed by club id with a `note`
   explaining each one. They are merged last, so they survive regeneration.
 
 ### Clubs below the professional tiers
 
-Most of the lower US pyramid is missing from Wikidata: **143 of the 1,041 clubs
+Most of the lower US pyramid is missing from Wikidata: **142 of the 1,039 clubs
 have no Wikidata item at all**, and many that do have no home venue on it. Three
 consequences are baked into the schema rather than hidden:
 
@@ -147,11 +147,15 @@ consequences are baked into the schema rather than hidden:
   in different leagues from one Wikidata item; those ids are qualified with the
   league (`Q3930989@usl2`) so each side is its own marker.
 - **Rosters may carry `venue` and `city` hints** read from the league article.
-  They are used only when Wikidata has no venue: the pipeline geocodes the
-  ground, then the town, from Wikipedia — falling back to the matching Wikidata
-  item's P625, since plenty of US town articles carry no `{{coord}}`.
-- **`precision` says how exact each point is.** 872 clubs sit on their ground
-  (`"venue"`); **169 sit on their town** (`"city"`) because their ground is not
+  They are used only when Wikidata has no venue. The pipeline then tries, in
+  order: the ground's Wikipedia article; the matching Wikidata item's P625,
+  since plenty of US town and ground articles carry no `{{coord}}`; the ground
+  without a trailing `(Town)` disambiguator; a Wikidata label search accepted
+  only if it lands within 40 km of the club's stated town — names like "City
+  Stadium" match all over the world, and without that guard the search would
+  scatter clubs across the map; and finally the town itself.
+- **`precision` says how exact each point is.** 902 clubs sit on their ground
+  (`"venue"`); **137 sit on their town** (`"city"`) because their ground is not
   mapped anywhere. Those are labelled as approximate in the popup, are excluded
   from the shared-stadium grouping — two clubs on one town centroid are a
   geocoding artefact, not tenants of one stadium — and never claim a ground they
@@ -164,15 +168,34 @@ an omitted league.
 Regenerate with:
 
 ```sh
+node scripts/build-rosters.mjs         # diff the US rosters against Wikipedia
+node scripts/build-rosters.mjs --write # apply that diff to data/rosters.json
 node scripts/build-data.mjs            # uses cached API responses in .cache/
 node scripts/build-data.mjs --refresh  # refetch everything
 node scripts/build-data.mjs --check    # verify only, don't rewrite clubs.geojson
+node scripts/audit-data.mjs            # check the committed geojson for defects
 ```
 
-The script fails if any club ends up without a coordinate, validates that every
-league declares a known `group` whose allowed genders include the league's own,
-rejects duplicate league keys, and prints a warning for every missing capacity
-and every shared stadium.
+`build-rosters.mjs` rebuilds the seven US pyramid leagues from each league
+article's current-teams table. It prints what would change and writes nothing
+unless given `--write`, so a Wikipedia edit can never silently rewrite the
+roster. It reads the ground and town out of the same table, skips clubs whose
+first season has not started yet, and keeps a cell naming two grounds from
+being welded into one name that geocodes nowhere. The European rosters are
+pinned by hand from season articles and this script does not touch them.
+
+`audit-data.mjs` reads the committed `data/clubs.geojson` and exits non-zero on
+the things regeneration can break quietly: a duplicate id (the frontend keys
+every index by it, so one marker would overwrite another), a club that has
+drifted thousands of kilometres from its league, a placeholder such as "TBD"
+sitting where a stadium name belongs, an impossible capacity, a crest served
+from somewhere other than Wikimedia. It needs no dependencies.
+
+`build-data.mjs` fails if any club ends up without a coordinate, validates that
+every league declares a known `group` whose allowed genders include the
+league's own, rejects duplicate league keys, ignores placeholder venues such as
+"TBD" rather than presenting them as stadiums, and prints a warning for every
+missing capacity and every shared stadium.
 
 ### Refreshing for a new season
 
@@ -180,9 +203,12 @@ Rosters go stale twice a year: **early August**, when European promotion and
 relegation settle, and **early February** for the calendar-year leagues (MLS,
 the US lower tiers, Brazil, Argentina, K League, the Chinese Super League,
 Scandinavia). The US summer leagues — USL League Two, NPSL, the W League — turn
-over between February and May. Re-read each league's article, update
-`data/rosters.json`, then run `node scripts/build-data.mjs --refresh` and
-re-check the per-league counts.
+over between February and May.
+
+For the US leagues, run `node scripts/build-rosters.mjs`, read the diff, then
+re-run it with `--write`. For everything else, re-read the league's new season
+article and edit `data/rosters.json` by hand. Then run
+`node scripts/build-data.mjs --refresh` and re-check the per-league counts.
 
 ## Run locally
 
