@@ -1,0 +1,720 @@
+{
+ "note": "Ground coordinates resolved from OpenStreetMap for clubs Wikidata and Wikipedia do not cover. Regenerate with scripts/geocode-osm.mjs.",
+ "licence": "Data © OpenStreetMap contributors, ODbL 1.0 — https://www.openstreetmap.org/copyright",
+ "generated": "2026-08-28",
+ "venues": {
+  "Q115907719": null,
+  "Q60750067": null,
+  "Q123481727": {
+   "club": "Sarasota Paradise",
+   "league": "usl1",
+   "venue": "Premier Sports Campus",
+   "matched": "Premier Sports Campus",
+   "osm": "way/891937554",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -82.38164,
+    27.43457
+   ],
+   "kmFromTown": 4
+  },
+  "Q131452630": null,
+  "Q28449792": {
+   "club": "Boston City FC",
+   "league": "usl2",
+   "venue": "Brother Gilbert Stadium at Malden Catholic High School",
+   "matched": "Brother Gilbert Stadium",
+   "osm": "way/413952740",
+   "tag": "leisure=pitch",
+   "coord": [
+    -71.048,
+    42.42774
+   ],
+   "kmFromTown": 1.6
+  },
+  "Q653323": null,
+  "usl2:eagle-fc": null,
+  "usl2:pennsylvania-classics-ac": {
+   "club": "Pennsylvania Classics AC",
+   "league": "usl2",
+   "venue": "Spooky Nook Sports Complex",
+   "matched": "Spooky Nook Sports",
+   "osm": "way/258505834",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -76.41893,
+    40.106
+   ],
+   "kmFromTown": 12.2
+  },
+  "Q6313338": null,
+  "Q7300584": {
+   "club": "Reading United AC",
+   "league": "usl2",
+   "venue": "Don Thomas Stadium",
+   "matched": "Don Thomas Stadium",
+   "osm": "way/956195110",
+   "tag": "leisure=stadium",
+   "coord": [
+    -75.86776,
+    40.31919
+   ],
+   "kmFromTown": 5.6
+  },
+  "Q30115965@usl2": null,
+  "usl2:ironbound-sc": null,
+  "usl2:staten-island-asc": null,
+  "usl2:bethesda-sc": null,
+  "Q30115985": null,
+  "usl2:virginia-marauders-fc": null,
+  "Q30115997": null,
+  "usl2:sc-united-bantams": {
+   "club": "SC United Bantams",
+   "league": "usl2",
+   "venue": "Southeastern Freight Lines Soccer Complex",
+   "matched": "SCUFC Southeastern Freight Lines Soccer Center",
+   "osm": "way/1180006437",
+   "tag": "leisure=park",
+   "coord": [
+    -81.04044,
+    34.07018
+   ],
+   "kmFromTown": 7.8
+  },
+  "Q112189926": {
+   "club": "Akron City FC",
+   "league": "usl2",
+   "venue": "Green Street Stadium",
+   "matched": "Green Street Stadium",
+   "osm": "way/98280421",
+   "tag": "leisure=stadium",
+   "coord": [
+    -81.52037,
+    41.08852
+   ],
+   "kmFromTown": 0.9
+  },
+  "usl2:erie-sports-center-fc": {
+   "club": "Erie Sports Center FC",
+   "league": "usl2",
+   "venue": "Erie Sports Center",
+   "matched": "Erie Sports Center",
+   "osm": "node/10677073072",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -80.0833,
+    42.04356
+   ],
+   "kmFromTown": 9.6
+  },
+  "Q121536522@usl2": null,
+  "usl2:louisville-city-fc-u-23": null,
+  "usl2:northern-indiana-fc": {
+   "club": "Northern Indiana FC",
+   "league": "usl2",
+   "venue": "Indiana Invaders Complex",
+   "matched": "Indiana Invaders Sports Complex (South)",
+   "osm": "way/1195613848",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -86.34708,
+    41.68664
+   ],
+   "kmFromTown": 6.5
+  },
+  "Q105063525@usl2": {
+   "club": "Toledo Villa FC",
+   "league": "usl2",
+   "venue": "Paul Hotmer Field",
+   "matched": "Paul Hotmer Field",
+   "osm": "way/729117506",
+   "tag": "leisure=stadium",
+   "coord": [
+    -83.61102,
+    41.65874
+   ],
+   "kmFromTown": 6.1
+  },
+  "Q17985549@usl2": null,
+  "usl2:lansing-city-football": null,
+  "Q22023810": {
+   "club": "Oakland County FC",
+   "league": "usl2",
+   "venue": "Clawson Stadium",
+   "matched": "Clawson Stadium",
+   "osm": "way/685301988",
+   "tag": "leisure=stadium",
+   "coord": [
+    -83.15519,
+    42.54087
+   ],
+   "kmFromTown": 1.1
+  },
+  "Q28407143": {
+   "club": "Minneapolis City SC",
+   "league": "usl2",
+   "venue": "Edor Nelson Field",
+   "matched": "Edor Nelson Athletic Field",
+   "osm": "way/79290586",
+   "tag": "leisure=pitch",
+   "coord": [
+    -93.23854,
+    44.96504
+   ],
+   "kmFromTown": 3.1
+  },
+  "usl2:river-light-fc": null,
+  "usl2:rkc-third-coast": null,
+  "Q65091316@usl2": {
+   "club": "Rochester FC",
+   "league": "usl2",
+   "venue": "RCTC Stadium",
+   "matched": "RCTC Football",
+   "osm": "way/139487093",
+   "tag": "leisure=pitch",
+   "coord": [
+    -92.42138,
+    44.01833
+   ],
+   "kmFromTown": 4.6
+  },
+  "Q7355255@usl2": {
+   "club": "Rockford Raptors FC",
+   "league": "usl2",
+   "venue": "Mercyhealth Sportscore Two",
+   "matched": "Mercyhealth Sportscore Two",
+   "osm": "way/1076888199",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -88.95114,
+    42.32285
+   ],
+   "kmFromTown": 11.7
+  },
+  "Q104879078": null,
+  "Q134488559": {
+   "club": "Montgomery United FC",
+   "league": "usl2",
+   "venue": "Emory Folmar YMCA Championship Stadium",
+   "matched": "Emory Folmar YMCA Championship Stadium",
+   "osm": "way/1531964636",
+   "tag": "leisure=stadium",
+   "coord": [
+    -86.18154,
+    32.37743
+   ],
+   "kmFromTown": 11.2
+  },
+  "Q23016601": null,
+  "usl2:nona-fc": null,
+  "usl2:shark-coast-fc": {
+   "club": "Shark Coast FC",
+   "league": "usl2",
+   "venue": "New Smyrna Beach Sports Complex",
+   "matched": "New Smyrna Beach Sports Complex",
+   "osm": "way/301938344",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -80.95298,
+    29.05167
+   ],
+   "kmFromTown": 3.9
+  },
+  "Q125017989@usl2": null,
+  "Q104879096": {
+   "club": "Weston FC",
+   "league": "usl2",
+   "venue": "Weston Regional Park",
+   "matched": "Weston Regional Park",
+   "osm": "way/43549562",
+   "tag": "leisure=park",
+   "coord": [
+    -80.4212,
+    26.10461
+   ],
+   "kmFromTown": 3.3
+  },
+  "usl2:hattiesburg-fc": null,
+  "Q85782396": null,
+  "Q65118867@usl2": {
+   "club": "AHFC Royals",
+   "league": "usl2",
+   "venue": "Campbell Road Sports Park",
+   "matched": "Campbell Road Sports Park",
+   "osm": "way/317610855",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -95.52782,
+    29.82591
+   ],
+   "kmFromTown": 17.5
+  },
+  "usl2:global-football-innovation-academy": null,
+  "usl2:hill-country-lobos": {
+   "club": "Hill Country Lobos",
+   "league": "usl2",
+   "venue": "Bob Shelton Stadium",
+   "matched": "Bob Shelton Stadium",
+   "osm": "way/301168121",
+   "tag": "leisure=stadium",
+   "coord": [
+    -97.88909,
+    30.03368
+   ],
+   "kmFromTown": 5.1
+  },
+  "Q65091186": null,
+  "usl2:lonestar-sc": {
+   "club": "Lonestar SC",
+   "league": "usl2",
+   "venue": "St. Andrew's Episcopal School",
+   "matched": "St Andrew's Episcopal School",
+   "osm": "way/206455622",
+   "tag": "amenity=school",
+   "coord": [
+    -97.74831,
+    30.30285
+   ],
+   "kmFromTown": 4
+  },
+  "Q85756389": {
+   "club": "Denton Diablos FC",
+   "league": "usl2",
+   "venue": "Mean Green Soccer Stadium",
+   "matched": "Mean Green Soccer Stadium (WSOC)",
+   "osm": "way/295880238",
+   "tag": "leisure=pitch",
+   "coord": [
+    -97.16258,
+    33.20029
+   ],
+   "kmFromTown": 3.6
+  },
+  "usl2:mckinney-chupacabras-fc": {
+   "club": "McKinney Chupacabras FC",
+   "league": "usl2",
+   "venue": "Ron Poe Stadium",
+   "matched": "Ron Poe Stadium",
+   "osm": "way/518402405",
+   "tag": "leisure=stadium",
+   "coord": [
+    -96.6336,
+    33.20719
+   ],
+   "kmFromTown": 1.2
+  },
+  "usl2:atletico-union": {
+   "club": "Atlético Unión",
+   "league": "usl2",
+   "venue": "District 6 Stadium",
+   "matched": "District 6 Stadium",
+   "osm": "way/202883274",
+   "tag": "leisure=pitch",
+   "coord": [
+    -104.78625,
+    40.43323
+   ],
+   "kmFromTown": 7.2
+  },
+  "usl2:colorado-storm": null,
+  "usl2:flatirons-fc": null,
+  "Q3930989@usl2": {
+   "club": "Real Colorado",
+   "league": "usl2",
+   "venue": "Real Colorado Soccer Complex",
+   "matched": "Douglas County Soccer Association / REAL Colorado",
+   "osm": "way/631377243",
+   "tag": "leisure=park",
+   "coord": [
+    -104.84606,
+    39.54187
+   ],
+   "kmFromTown": 0.7
+  },
+  "Q135497473@usl2": {
+   "club": "Utah United",
+   "league": "usl2",
+   "venue": "Clyde Field",
+   "matched": "Clyde Field",
+   "osm": "way/28376068",
+   "tag": "leisure=pitch",
+   "coord": [
+    -111.71953,
+    40.27842
+   ],
+   "kmFromTown": 1.6
+  },
+  "usl2:fc-olympia": null,
+  "Q124255366": null,
+  "Q131400106@usl2": {
+   "club": "Snohomish United",
+   "league": "usl2",
+   "venue": "Stocker Fields",
+   "matched": "Stocker Fields",
+   "osm": "relation/21049438",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -122.0847,
+    47.90506
+   ],
+   "kmFromTown": 1.6
+  },
+  "Q124309284": null,
+  "Q65042082": null,
+  "Q123474543": null,
+  "Q104830604": null,
+  "Q129485845@usl2": null,
+  "usl2:city-sc": null,
+  "usl2:stars-fc": null,
+  "npsl:fc-pride-elite": null,
+  "npsl:gio-s-lions-sc-chicago": null,
+  "npsl:michigan-rangers-fc": {
+   "club": "Michigan Rangers FC",
+   "league": "npsl",
+   "venue": "Farmers Insurance Athletic Complex",
+   "matched": "Davenport University Farmers Insurance Athletic Complex",
+   "osm": "way/437109053",
+   "tag": "amenity=university",
+   "coord": [
+    -85.51364,
+    42.84348
+   ],
+   "kmFromTown": 18.3
+  },
+  "npsl:southern-indiana-guardians-fc": {
+   "club": "Southern Indiana Guardians FC",
+   "league": "npsl",
+   "venue": "Woehrle Field",
+   "matched": "River Valley Middle School Football Field",
+   "osm": "way/486136043",
+   "tag": "leisure=pitch",
+   "coord": [
+    -85.73297,
+    38.32726
+   ],
+   "kmFromTown": 12.3
+  },
+  "npsl:wisconsin-conquerors-fc": null,
+  "npsl:sun-city-fc": {
+   "club": "Sun City FC",
+   "league": "npsl",
+   "venue": "Sunland Park Complex",
+   "matched": "City Of Sunland Sports Complex",
+   "osm": "way/473476142",
+   "tag": "leisure=park",
+   "coord": [
+    -106.61128,
+    31.83172
+   ],
+   "kmFromTown": 14.1
+  },
+  "npsl:vacaville-elite": null,
+  "npsl:ambassadors-fc-ohio": null,
+  "npsl:rochester-ny-fc-academy": null,
+  "Q16957939": {
+   "club": "Hershey FC",
+   "league": "npsl",
+   "venue": "Hershey High School Stadium",
+   "matched": "Hershey High School",
+   "osm": "way/145468393",
+   "tag": "amenity=school",
+   "coord": [
+    -76.64115,
+    40.27664
+   ],
+   "kmFromTown": 0.9
+  },
+  "npsl:new-jersey-united-ac": {
+   "club": "New Jersey United AC",
+   "league": "npsl",
+   "venue": "Roggy Field",
+   "matched": "Bob Roggy Field",
+   "osm": "way/665995992",
+   "tag": "leisure=pitch",
+   "coord": [
+    -74.17702,
+    40.38088
+   ],
+   "kmFromTown": 0.1
+  },
+  "npsl:players-development-academy": null,
+  "npsl:philadelphia-ukrainian-nationals": null,
+  "npsl:west-chester-predators": null,
+  "Q30115965@npsl": null,
+  "npsl:alexandria-reds": {
+   "club": "Alexandria Reds",
+   "league": "npsl",
+   "venue": "Limerick Field",
+   "matched": "Limerick Street Recreational Field",
+   "osm": "way/444757895",
+   "tag": "leisure=park",
+   "coord": [
+    -77.06171,
+    38.79729
+   ],
+   "kmFromTown": 2.7
+  },
+  "Q20807492": {
+   "club": "FC Frederick",
+   "league": "npsl",
+   "venue": "Thomas Athletic Field",
+   "matched": "Thomas Athletic Field",
+   "osm": "way/182993131",
+   "tag": "leisure=pitch",
+   "coord": [
+    -77.41761,
+    39.42466
+   ],
+   "kmFromTown": 1.9
+  },
+  "Q29096525": {
+   "club": "Dakota Fusion FC",
+   "league": "npsl",
+   "venue": "Jim Gotta Stadium",
+   "matched": "Jim Gotta Stadium",
+   "osm": "way/912960039",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -96.74045,
+    46.8733
+   ],
+   "kmFromTown": 6.6
+  },
+  "npsl:joy-athletic-club": null,
+  "npsl:minnesota-blizzard-fc": {
+   "club": "Minnesota Blizzard FC",
+   "league": "npsl",
+   "venue": "Lakeville North High School Stadium",
+   "matched": "Lakeville North High School",
+   "osm": "way/529143808",
+   "tag": "amenity=school",
+   "coord": [
+    -93.2561,
+    44.66368
+   ],
+   "kmFromTown": 1.9
+  },
+  "Q28449827": {
+   "club": "Sioux Falls Thunder FC",
+   "league": "npsl",
+   "venue": "Harrisburg High School",
+   "matched": "Harrisburg High School",
+   "osm": "way/742910327",
+   "tag": "amenity=school",
+   "coord": [
+    -96.72071,
+    43.43529
+   ],
+   "kmFromTown": 11.3
+  },
+  "npsl:siouxland-united-fc": null,
+  "npsl:ac-newport": null,
+  "npsl:america-soccer-club-new-york": null,
+  "npsl:new-york-shockers": {
+   "club": "New York Shockers",
+   "league": "npsl",
+   "venue": "Afrim's Sports Park",
+   "matched": "Afrim's Sports Park",
+   "osm": "way/1150979208",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -73.82725,
+    42.74333
+   ],
+   "kmFromTown": 11.6
+  },
+  "npsl:santa-cruz-fc": null,
+  "npsl:865-alliance": {
+   "club": "865 Alliance",
+   "league": "npsl",
+   "venue": "Clinton Dragon Stadium",
+   "matched": "Dragon Stadium",
+   "osm": "way/1539925990",
+   "tag": "leisure=stadium",
+   "coord": [
+    -84.13751,
+    36.09923
+   ],
+   "kmFromTown": 24.6
+  },
+  "npsl:bristol-rhythm-afc": null,
+  "npsl:charlottetowne-hops-fc": {
+   "club": "Charlottetowne Hops FC",
+   "league": "npsl",
+   "venue": "OrthoCarolina Sportsplex",
+   "matched": "CSA OrthoCarolina Sportsplex",
+   "osm": "node/5531693787",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -80.88774,
+    35.06097
+   ],
+   "kmFromTown": 18.9
+  },
+  "npsl:greenville-united-fc": null,
+  "npsl:mint-hill-fc": null,
+  "npsl:statesville-fc": null,
+  "Q125017989@uslsuper": null,
+  "wleague:charlottesville-blues-fc": null,
+  "wleague:virginia-atlantic-fc": null,
+  "wleague:virginia-development-academy": {
+   "club": "Virginia Development Academy",
+   "league": "wleague",
+   "venue": "Howison Park",
+   "matched": "Howison Homestead Park",
+   "osm": "way/302982947",
+   "tag": "leisure=park",
+   "coord": [
+    -77.38231,
+    38.63418
+   ],
+   "kmFromTown": 10.6
+  },
+  "Q65122716": null,
+  "wleague:paisley-athletic-fc": null,
+  "wleague:eagle-fc-women": null,
+  "wleague:patuxent-football-athletics-women": null,
+  "wleague:hudson-valley-crusaders": null,
+  "wleague:erie-sport-center": {
+   "club": "Erie Sport Center",
+   "league": "wleague",
+   "venue": "Erie Sports Center",
+   "matched": "Erie Sports Center",
+   "osm": "node/10677073072",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -80.0833,
+    42.04356
+   ],
+   "kmFromTown": 9.6
+  },
+  "Q25238625@wleague": {
+   "club": "Kalamazoo FC women",
+   "league": "wleague",
+   "venue": "Mayors Riverfront Park",
+   "matched": "Mayors' Riverfront Park",
+   "osm": "way/290277557",
+   "tag": "leisure=park",
+   "coord": [
+    -85.56347,
+    42.29115
+   ],
+   "kmFromTown": 1.8
+  },
+  "wleague:river-light-fc-women": null,
+  "wleague:rkc-third-coast-women": null,
+  "Q65091316@wleague": {
+   "club": "Rochester FC women",
+   "league": "wleague",
+   "venue": "Rochester Regional Stadium",
+   "matched": "UCR Regional Stadium",
+   "osm": "way/128237977",
+   "tag": "leisure=stadium",
+   "coord": [
+    -92.42138,
+    44.01836
+   ],
+   "kmFromTown": 4.6
+  },
+  "Q125481425": null,
+  "Q105063525@wleague": {
+   "club": "Toledo Villa FC",
+   "league": "wleague",
+   "venue": "Paul Hotmer Field",
+   "matched": "Paul Hotmer Field",
+   "osm": "way/729117506",
+   "tag": "leisure=stadium",
+   "coord": [
+    -83.61102,
+    41.65874
+   ],
+   "kmFromTown": 6.1
+  },
+  "Q65118867@wleague": {
+   "club": "AHFC Royals women",
+   "league": "wleague",
+   "venue": "Campbell Road Sports Park",
+   "matched": "Campbell Road Sports Park",
+   "osm": "way/317610855",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -95.52782,
+    29.82591
+   ],
+   "kmFromTown": 17.5
+  },
+  "wleague:birmingham-legion-wfc": null,
+  "Q104879286": null,
+  "Q125017989@wleague": null,
+  "wleague:south-carolina-united-bantams-women": {
+   "club": "South Carolina United Bantams women",
+   "league": "wleague",
+   "venue": "Southeastern Freight Lines Soccer Center",
+   "matched": "SCUFC Southeastern Freight Lines Soccer Center",
+   "osm": "way/1180006437",
+   "tag": "leisure=park",
+   "coord": [
+    -81.04044,
+    34.07018
+   ],
+   "kmFromTown": 7.8
+  },
+  "wleague:flatirons-rush": {
+   "club": "Flatirons Rush",
+   "league": "wleague",
+   "venue": "Stermole Stadium",
+   "matched": "Stermole Track & Field Complex/Crouch Field Events Complex",
+   "osm": "way/550338358",
+   "tag": "leisure=pitch",
+   "coord": [
+    -105.22867,
+    39.75166
+   ],
+   "kmFromTown": 11.4
+  },
+  "Q135497473@wleague": {
+   "club": "Utah United",
+   "league": "wleague",
+   "venue": "Clyde Field",
+   "matched": "Clyde Field",
+   "osm": "way/28376068",
+   "tag": "leisure=pitch",
+   "coord": [
+    -111.71953,
+    40.27842
+   ],
+   "kmFromTown": 1.6
+  },
+  "Q5021114": {
+   "club": "California Storm (W League)",
+   "league": "wleague",
+   "venue": "Davis Legacy Soccer Club",
+   "matched": "Davis Legacy Soccer Club",
+   "osm": "node/13787422706",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -121.66322,
+    38.55614
+   ],
+   "kmFromTown": 14.9
+  },
+  "wleague:pleasanton-rage": null,
+  "wleague:fc-olympia-women": null,
+  "Q131400106@wleague": {
+   "club": "Snohomish United",
+   "league": "wleague",
+   "venue": "Stocker Fields",
+   "matched": "Stocker Fields",
+   "osm": "relation/21049438",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -122.0847,
+    47.90506
+   ],
+   "kmFromTown": 1.6
+  },
+  "wleague:west-seattle-rhodies-fc": null,
+  "Q129485845@wleague": null,
+  "Q3196357": null
+ }
+}

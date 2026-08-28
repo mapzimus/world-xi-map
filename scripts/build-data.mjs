@@ -236,7 +236,7 @@ const geoCache = fs.existsSync(geoCachePath) ? JSON.parse(fs.readFileSync(geoCac
 let geoDirty = false;
 let geoSinceFlush = 0;
 
-const GEO_CACHE_V = 2;
+const GEO_CACHE_V = 3;
 const round5 = (n) => Math.round(n * 1e5) / 1e5;
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -270,31 +270,33 @@ async function fetchJson(url) {
 // Plenty of US town and ground articles carry no {{coord}} even though the
 // matching Wikidata item has P625 — Marshfield, Wisconsin is one — so fall
 // through to Wikidata rather than sending the club to overrides.
+// Returns { coord, source } so the emitted data can say where each point came
+// from — which matters now that the set mixes CC0 sources with ODbL ones.
 async function geocode(title) {
   if (!title) return null;
   const hit = geoCache[title];
-  if (hit && hit.v === GEO_CACHE_V && !refresh) return hit.coord;
+  if (hit && hit.v === GEO_CACHE_V && !refresh) return hit.result;
 
-  let coord = null;
+  let result = null;
   const wp = await fetchJson(`https://en.wikipedia.org/w/api.php?action=query&titles=${encodeURIComponent(title)}` +
                              `&prop=coordinates&format=json&formatversion=2&redirects=1`);
   const c = wp.query?.pages?.[0]?.coordinates?.[0];
-  if (c) coord = [round5(c.lon), round5(c.lat)];
+  if (c) result = { coord: [round5(c.lon), round5(c.lat)], source: "wikipedia" };
 
-  if (!coord) {
+  if (!result) {
     const wd = await fetchJson(`https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki` +
                                `&titles=${encodeURIComponent(title)}&props=claims&format=json`);
     for (const [q, e] of Object.entries(wd.entities ?? {})) {
       if (q.startsWith("-")) continue;
       const p = e.claims?.P625?.[0]?.mainsnak?.datavalue?.value;
-      if (p) { coord = [round5(p.longitude), round5(p.latitude)]; break; }
+      if (p) { result = { coord: [round5(p.longitude), round5(p.latitude)], source: "wikidata" }; break; }
     }
   }
 
-  geoCache[title] = { v: GEO_CACHE_V, coord };
+  geoCache[title] = { v: GEO_CACHE_V, result };
   geoDirty = true;
   if (++geoSinceFlush >= 25) saveGeoCache();
-  return coord;
+  return result;
 }
 
 const R_KM = 6371;
@@ -315,7 +317,7 @@ async function geocodeByLabel(label, near) {
   if (!label || !near) return null;
   const key = `label:${label}`;
   const hit = geoCache[key];
-  if (hit && hit.v === GEO_CACHE_V && !refresh) return hit.coord;
+  if (hit && hit.v === GEO_CACHE_V && !refresh) return hit.result;
   let coord = null;
   const found = await fetchJson(`https://www.wikidata.org/w/api.php?action=wbsearchentities` +
     `&search=${encodeURIComponent(label)}&language=en&format=json&limit=5&type=item`);
@@ -330,10 +332,10 @@ async function geocodeByLabel(label, near) {
       if (haversineKm(near, candidate) <= NEAR_TOWN_KM) { coord = candidate; break; }
     }
   }
-  geoCache[key] = { v: GEO_CACHE_V, coord };
+  geoCache[key] = { v: GEO_CACHE_V, result: coord ? { coord, source: "wikidata" } : null };
   geoDirty = true;
   if (++geoSinceFlush >= 25) saveGeoCache();
-  return coord;
+  return geoCache[key].result;
 }
 
 function saveGeoCache() {
@@ -346,6 +348,12 @@ function saveGeoCache() {
 
 const rosters = JSON.parse(fs.readFileSync(rostersPath, "utf8"));
 const overrides = fs.existsSync(overridesPath) ? JSON.parse(fs.readFileSync(overridesPath, "utf8")) : {};
+
+// Grounds resolved from OpenStreetMap by scripts/geocode-osm.mjs, for the clubs
+// Wikidata and Wikipedia do not carry. Kept in its own file so the ODbL part of
+// this dataset is one reviewable list rather than scattered through the output.
+const osmPath = path.join(root, "data", "osm-venues.json");
+const osmVenues = fs.existsSync(osmPath) ? (JSON.parse(fs.readFileSync(osmPath, "utf8")).venues ?? {}) : {};
 
 // Rosters are data and can be hand-edited, so the pipeline does not trust them
 // to be free of the league tables' own placeholders. "TBD" is not a stadium.
@@ -390,6 +398,7 @@ for (const league of LEAGUES) {
     const o = overrides[id] ?? overrides[base] ?? {};
     let coord = o.coord ?? club.venue?.coord ?? null;
     let precision = coord ? (o.precision ?? "venue") : null;
+    let source = coord ? (o.coord ? "override" : "wikidata") : null;
     const venueName = cleanVenue(o.venue) ?? club.venue?.name ?? cleanVenue(entry.venue);
     const capacity = o.capacity ?? club.venue?.capacity ?? entry.capacity ?? null;
     // Resolve the ground before the town, and say which one we ended up on.
@@ -399,19 +408,26 @@ for (const league of LEAGUES) {
     if (!coord && rosterVenue) {
       const bare = rosterVenue.replace(/\s*\([^)]*\)\s*$/, "").trim();
       for (const candidate of bare && bare !== rosterVenue ? [rosterVenue, bare] : [rosterVenue]) {
-        coord = await geocode(candidate);
-        if (coord) { precision = "venue"; break; }
+        const hit = await geocode(candidate);
+        if (hit) { coord = hit.coord; precision = "venue"; source = hit.source; break; }
       }
     }
     // only pay for the town lookup when the ground did not resolve
     const townCoord = !coord && entry.city ? await geocode(entry.city) : null;
     if (!coord && rosterVenue) {
-      coord = await geocodeByLabel(rosterVenue, townCoord);
-      if (coord) precision = "venue";
+      const byLabel = await geocodeByLabel(rosterVenue, townCoord?.coord ?? null);
+      if (byLabel) { coord = byLabel.coord; precision = "venue"; source = byLabel.source; }
+    }
+    const osmHit = !coord ? osmVenues[id] ?? osmVenues[base] : null;
+    if (osmHit?.coord) {
+      coord = osmHit.coord;
+      precision = "venue";
+      source = "osm";
     }
     if (!coord && townCoord) {
-      coord = townCoord;
+      coord = townCoord.coord;
       precision = "city";
+      source = townCoord.source;
     }
     if (!coord) {
       problems.push(`${league.label} / ${name} (${id}): no coordinate (venue: ${venueName ?? "none"})`);
@@ -437,6 +453,7 @@ for (const league of LEAGUES) {
         country: league.country,
         venue: venueName,
         precision,
+        source,
         capacity,
         colors: club.colors,
         crest,
@@ -479,7 +496,11 @@ if (!checkOnly) {
     metadata: {
       generated: new Date().toISOString().slice(0, 10),
       seasons: "2025-26 Europe & Saudi Arabia · 2026 Americas & Korea · 2026-27 Japan",
-      source: "Wikidata (CC0); rosters hand-curated",
+      source: "Wikidata (CC0) and Wikipedia; rosters hand-curated; some grounds from OpenStreetMap",
+      attribution: "Club and stadium data from Wikidata (CC0) and Wikipedia. " +
+                   "Grounds marked source \"osm\" are © OpenStreetMap contributors, ODbL 1.0 " +
+                   "(https://www.openstreetmap.org/copyright); as a derived database this file " +
+                   "is distributed under ODbL.",
       groups: GROUPS,
       leagues: LEAGUES.map(({ key, label, country, gender, color, group, tier }) => ({
         key, label, country, gender, color, group, ...(tier ? { tier } : {}),
