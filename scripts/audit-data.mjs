@@ -13,6 +13,8 @@ import { fileURLToPath } from "node:url";
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const data = JSON.parse(fs.readFileSync(path.join(root, "data", "clubs.geojson"), "utf8"));
 const quiet = process.argv.includes("--quiet");
+const osmPath = path.join(root, "data", "osm-venues.json");
+const osmVenues = fs.existsSync(osmPath) ? (JSON.parse(fs.readFileSync(osmPath, "utf8")).venues ?? {}) : {};
 
 const features = data.features;
 const leagues = data.metadata.leagues;
@@ -92,8 +94,15 @@ for (const f of features) {
   if (!Number.isInteger(c) || c <= 0) flag("capacity", `${prop(f).name}: capacity ${c}`);
   else if (c > 120000) flag("capacity", `${prop(f).leagueKey}/${prop(f).name}: capacity ${c} is larger than any real ground`);
 }
+const KNOWN_SOURCES = new Set(["wikidata", "wikipedia", "osm", "override"]);
 for (const f of features) {
   if (!["venue", "city"].includes(prop(f).precision)) flag("precision", `${prop(f).name}: precision "${prop(f).precision}"`);
+  if (!KNOWN_SOURCES.has(prop(f).source)) flag("provenance", `${prop(f).name}: source "${prop(f).source}"`);
+  // an OSM-derived point is the ODbL part of this dataset; it must be listed in
+  // data/osm-venues.json so the attribution can be traced back to a feature
+  if (prop(f).source === "osm" && !osmVenues[prop(f).id]) {
+    flag("provenance", `${prop(f).name}: sourced from OSM but absent from data/osm-venues.json`);
+  }
   const { crest, wikidata, qid } = prop(f);
   if (crest && !/^https:\/\/(upload|commons)\.wikimedia\.org\//.test(crest)) flag("links", `${prop(f).name}: crest served from ${String(crest).slice(0, 60)}`);
   if (qid && wikidata !== `https://www.wikidata.org/wiki/${qid}`) flag("links", `${prop(f).name}: wikidata link does not match its qid`);
@@ -108,6 +117,9 @@ if (!quiet) {
   console.log(`  ${features.length - cityPlaced} on their ground, ${cityPlaced} on their town`);
   console.log(`  ${counts("capacity")} with a capacity, ${counts("crest")} with a crest, ` +
               `${features.filter((f) => !prop(f).qid).length} with no Wikidata item`);
+  const bySource = {};
+  for (const f of features) bySource[prop(f).source] = (bySource[prop(f).source] ?? 0) + 1;
+  console.log(`  coordinates by source: ${Object.entries(bySource).map(([k, v]) => `${k} ${v}`).join(", ")}`);
 }
 if (!issues.length) {
   console.log("no issues found");

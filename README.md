@@ -153,13 +153,49 @@ consequences are baked into the schema rather than hidden:
   without a trailing `(Town)` disambiguator; a Wikidata label search accepted
   only if it lands within 40 km of the club's stated town — names like "City
   Stadium" match all over the world, and without that guard the search would
-  scatter clubs across the map; and finally the town itself.
-- **`precision` says how exact each point is.** 902 clubs sit on their ground
-  (`"venue"`); **137 sit on their town** (`"city"`) because their ground is not
+  scatter clubs across the map; `data/osm-venues.json` (see below); and finally
+  the town itself.
+- **`source` says where each coordinate came from** — `wikidata`, `wikipedia`,
+  `osm` or `override` — so the ODbL-licensed subset of this dataset can be
+  identified without guessing.
+- **`precision` says how exact each point is.** 951 clubs sit on their ground
+  (`"venue"`); **88 sit on their town** (`"city"`) because their ground is not
   mapped anywhere. Those are labelled as approximate in the popup, are excluded
   from the shared-stadium grouping — two clubs on one town centroid are a
   geocoding artefact, not tenants of one stadium — and never claim a ground they
   cannot support.
+
+### Grounds from OpenStreetMap
+
+High school pitches, university fields and municipal complexes are largely
+absent from Wikidata and Wikipedia but present in OpenStreetMap.
+`scripts/geocode-osm.mjs` resolves them against Nominatim and writes
+`data/osm-venues.json`, which `build-data.mjs` reads as one more coordinate
+source. **49 of the 1,039 clubs are placed from OSM.**
+
+It is a separate on-demand step rather than part of every build: Nominatim asks
+for at most one request a second and no bulk hammering, and keeping the results
+in one reviewable file makes the ODbL part of this dataset explicit rather than
+scattered through the output. Each entry records the matched name, the OSM
+type and id, the tag, and how far the match sits from the club's stated town.
+
+A match is only accepted when it is within 40 km of that town, carries a tag
+that means football is played there or that it is the school or college campus
+hosting it, and shares at least half its name tokens with the ground. One more
+rule earns its place: token overlap cannot tell "Amerant Bank Field" from
+"Amerant Bank Arena" — two of three words agree and they are different
+buildings, and OSM tags that arena `leisure=stadium`, so no structural check
+catches it either. Venue nouns are therefore grouped, and an indoor noun never
+matches an outdoor one. The check runs against the club's original venue name,
+because the search deliberately tries shortened variants and "Amerant Bank" has
+no noun left to disagree about.
+
+**Licence.** OpenStreetMap data is ODbL. `data/clubs.geojson` embeds
+OSM-derived coordinates and is therefore a derived database: it is distributed
+under [ODbL 1.0](https://www.openstreetmap.org/copyright) and any use must
+credit "© OpenStreetMap contributors". Everything else in it remains Wikidata
+(CC0) and Wikipedia; the `source` field on every club says which is which. The
+code in this repository stays MIT.
 
 WPSL and UPSL are absent: neither has a Wikipedia article listing current
 members in a form that can be read reliably, and a guessed roster is worse than
@@ -170,6 +206,8 @@ Regenerate with:
 ```sh
 node scripts/build-rosters.mjs         # diff the US rosters against Wikipedia
 node scripts/build-rosters.mjs --write # apply that diff to data/rosters.json
+node scripts/geocode-osm.mjs           # report which unplaced grounds OSM can resolve
+node scripts/geocode-osm.mjs --write   # apply that to data/osm-venues.json
 node scripts/build-data.mjs            # uses cached API responses in .cache/
 node scripts/build-data.mjs --refresh  # refetch everything
 node scripts/build-data.mjs --check    # verify only, don't rewrite clubs.geojson

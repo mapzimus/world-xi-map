@@ -447,15 +447,6 @@
    37.39333
   ]
  },
- "Q3930989@usl2": {
-  "note": "Real Colorado (men): the USL League Two table misspells its town as \"Meridan\"; placed on Meridian, Colorado, where the Real Colorado Soccer Complex is",
-  "venue": "Real Colorado Soccer Complex",
-  "coord": [
-   -104.85333,
-   39.54556
-  ],
-  "precision": "city"
- },
  "Q104879043@wleague": {
   "note": "Morris Elite SC women: play at Union High School, not the Livingston ground the men use, so this is keyed to the W League entry alone",
   "venue": "Union High School",
