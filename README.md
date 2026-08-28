@@ -160,14 +160,15 @@ consequences are baked into the schema rather than hidden:
   scatter clubs across the map; `data/osm-venues.json` (see below); and finally
   the town itself.
 - **`source` says where each coordinate came from** — `wikidata`, `wikipedia`,
-  `osm` or `override` — so the ODbL-licensed subset of this dataset can be
-  identified without guessing.
-- **`precision` says how exact each point is.** 956 clubs sit on their ground
-  (`"venue"`); **83 sit on their town** (`"city"`) because their ground is not
-  mapped anywhere. Those are labelled as approximate in the popup, are excluded
-  from the shared-stadium grouping — two clubs on one town centroid are a
-  geocoding artefact, not tenants of one stadium — and never claim a ground they
-  cannot support.
+  `osm`, `census` or `override` — so the ODbL-licensed subset of this dataset
+  can be identified without guessing.
+- **`precision` says how exact each point is.** All 1,039 clubs now sit on
+  their own ground (`"venue"`); none is left on a town centroid. The
+  approximate-placement path is still there and still tested, because a future
+  expansion will reintroduce clubs whose ground nobody has published yet: such
+  a club is labelled approximate in the popup and excluded from the
+  shared-stadium grouping — two clubs on one town centroid are a geocoding
+  artefact, not tenants of one stadium.
 
 ### Grounds from OpenStreetMap
 
@@ -175,7 +176,7 @@ High school pitches, university fields and municipal complexes are largely
 absent from Wikidata and Wikipedia but present in OpenStreetMap.
 `scripts/geocode-osm.mjs` resolves them against Nominatim and writes
 `data/osm-venues.json`, which `build-data.mjs` reads as one more coordinate
-source. **53 of the 1,039 clubs are placed from OSM.**
+source. **54 of the 1,039 clubs are placed from that file.**
 
 A ground is searched for by name, by the name with generic tail words dropped,
 and by any institution the name embeds — "Union College College Park Field"
@@ -201,12 +202,43 @@ matches an outdoor one. The check runs against the club's original venue name,
 because the search deliberately tries shortened variants and "Amerant Bank" has
 no noun left to disagree about.
 
+### The last eighty grounds
+
+The automated passes above got 959 of 1,039 clubs onto their own ground. The
+remaining 80 — almost all USL League Two, NPSL and USL W sides playing on a
+high school field or a club-owned complex — are not in Wikidata, not in
+Wikipedia and not searchable in OSM by the name the league table uses. Nothing
+short of reading each club's own published ground would place them, so that is
+what `data/ground-locations.json` records: one entry per club, naming the
+ground, the address or place query it resolves to, the geocoder used, and how
+far the result sits from the town the roster gives.
+
+Two of those eighty were league-table errors rather than gaps. Wikipedia has
+Staten Island ASC at the "Lions for Hope Sports Complex", which is a facility in
+Chicago's Near West Side; the club's own site says Hameline Field at Wagner
+College. East Atlanta FC's "Friends Field" is at the Rockdale Youth Soccer
+Complex in Conyers, thirty-eight kilometres out, per the club's ticketing.
+
+Three are honest approximations, and say so in their `note`: Tryzub, the Real
+Colorado complex and UTSA's Park West are not mapped as features anywhere, so
+each is placed on the street its published address names — within roughly a
+kilometre, which is the width of the site itself.
+
+Choosing the ground took judgement and cannot be re-run. Turning it into a
+coordinate is mechanical, and `scripts/verify-grounds.mjs` re-runs exactly that
+half: it feeds each entry's stored address or query back through the same
+geocoder and fails on drift beyond a kilometre, so a stale row shows up instead
+of sitting there looking authoritative. Entries placed on a street, and the one
+lifted from a Wikipedia article, have nothing to re-run and are reported as
+skipped.
+
 **Licence.** OpenStreetMap data is ODbL. `data/clubs.geojson` embeds
 OSM-derived coordinates and is therefore a derived database: it is distributed
 under [ODbL 1.0](https://www.openstreetmap.org/copyright) and any use must
-credit "© OpenStreetMap contributors". Everything else in it remains Wikidata
-(CC0) and Wikipedia; the `source` field on every club says which is which. The
-code in this repository stays MIT.
+credit "© OpenStreetMap contributors". Coordinates marked `census` come from
+the US Census Bureau geocoder, a work of the US government and public domain.
+Everything else remains Wikidata (CC0) and Wikipedia; the `source` field on
+every club says which is which. The code in this repository stays MIT.
 
 WPSL and UPSL are absent: neither has a Wikipedia article listing current
 members in a form that can be read reliably, and a guessed roster is worse than
@@ -219,6 +251,7 @@ node scripts/build-rosters.mjs         # diff the US rosters against Wikipedia
 node scripts/build-rosters.mjs --write # apply that diff to data/rosters.json
 node scripts/geocode-osm.mjs           # report which unplaced grounds OSM can resolve
 node scripts/geocode-osm.mjs --write   # apply that to data/osm-venues.json
+node scripts/verify-grounds.mjs        # re-geocode data/ground-locations.json, fail on drift
 node scripts/build-data.mjs            # uses cached API responses in .cache/
 node scripts/build-data.mjs --refresh  # refetch everything
 node scripts/build-data.mjs --check    # verify only, don't rewrite clubs.geojson

@@ -355,6 +355,14 @@ const overrides = fs.existsSync(overridesPath) ? JSON.parse(fs.readFileSync(over
 const osmPath = path.join(root, "data", "osm-venues.json");
 const osmVenues = fs.existsSync(osmPath) ? (JSON.parse(fs.readFileSync(osmPath, "utf8")).venues ?? {}) : {};
 
+// Grounds resolved by hand for the clubs the automated passes could not place:
+// each traced to the ground the club itself publishes, then geocoded. Every
+// entry carries its own `source`, because the geocoders differ in licence.
+const groundPath = path.join(root, "data", "ground-locations.json");
+const groundLocations = fs.existsSync(groundPath)
+  ? (JSON.parse(fs.readFileSync(groundPath, "utf8")).venues ?? {})
+  : {};
+
 // Rosters are data and can be hand-edited, so the pipeline does not trust them
 // to be free of the league tables' own placeholders. "TBD" is not a stadium.
 const PLACEHOLDER_VENUE = /^(tbd|tba|n\/?a|none|unknown|-|—|–)$/i;
@@ -402,7 +410,7 @@ for (const league of LEAGUES) {
     // where that came from, the licence travels with it rather than being
     // laundered into a generic "override".
     let source = coord ? (o.coord ? (o.source ?? "override") : "wikidata") : null;
-    const venueName = cleanVenue(o.venue) ?? club.venue?.name ?? cleanVenue(entry.venue);
+    let venueName = cleanVenue(o.venue) ?? club.venue?.name ?? cleanVenue(entry.venue);
     const capacity = o.capacity ?? club.venue?.capacity ?? entry.capacity ?? null;
     // Resolve the ground before the town, and say which one we ended up on.
     // A trailing "(Town)" is a Wikipedia disambiguator, not part of the name,
@@ -426,6 +434,16 @@ for (const league of LEAGUES) {
       coord = osmHit.coord;
       precision = "venue";
       source = "osm";
+    }
+    const groundHit = !coord ? groundLocations[id] ?? groundLocations[base] : null;
+    if (groundHit?.coord) {
+      coord = groundHit.coord;
+      precision = "venue";
+      source = groundHit.source ?? "osm";
+      // The hand-resolved file names the ground we actually placed, which is
+      // the one to show — it fills the blanks the roster left and corrects the
+      // handful the league table got wrong.
+      if (groundHit.venue && !o.venue) venueName = groundHit.venue;
     }
     if (!coord && townCoord) {
       coord = townCoord.coord;
@@ -499,11 +517,12 @@ if (!checkOnly) {
     metadata: {
       generated: new Date().toISOString().slice(0, 10),
       seasons: "2025-26 Europe & Saudi Arabia · 2026 Americas & Korea · 2026-27 Japan",
-      source: "Wikidata (CC0) and Wikipedia; rosters hand-curated; some grounds from OpenStreetMap",
+      source: "Wikidata (CC0) and Wikipedia; rosters hand-curated; some grounds geocoded from OpenStreetMap and the US Census Bureau",
       attribution: "Club and stadium data from Wikidata (CC0) and Wikipedia. " +
                    "Grounds marked source \"osm\" are © OpenStreetMap contributors, ODbL 1.0 " +
                    "(https://www.openstreetmap.org/copyright); as a derived database this file " +
-                   "is distributed under ODbL.",
+                   "is distributed under ODbL. Grounds marked source \"census\" were geocoded " +
+                   "with the US Census Bureau geocoder (public domain).",
       groups: GROUPS,
       leagues: LEAGUES.map(({ key, label, country, gender, color, group, tier }) => ({
         key, label, country, gender, color, group, ...(tier ? { tier } : {}),

@@ -22,7 +22,23 @@
     27.39833
    ]
   },
-  "Q131452630": null,
+  "Q131452630": {
+   "club": "Albany Rush",
+   "league": "usl2",
+   "venue": "Union College College Park Field",
+   "matched": "Union College",
+   "osm": "relation/12537098",
+   "tag": "amenity=university",
+   "coord": [
+    -73.92839,
+    42.81758
+   ],
+   "kmFromTown": 0.8,
+   "town": [
+    -73.93722,
+    42.81417
+   ]
+  },
   "Q28449792": {
    "club": "Boston City FC",
    "league": "usl2",
@@ -480,7 +496,23 @@
   "Q123474543": null,
   "Q104830604": null,
   "Q129485845@usl2": null,
-  "usl2:city-sc": null,
+  "usl2:city-sc": {
+   "club": "City SC",
+   "league": "usl2",
+   "venue": "The Stadium at Canyon Crest Academy",
+   "matched": "Canyon Crest Academy",
+   "osm": "way/122090820",
+   "tag": "amenity=school",
+   "coord": [
+    -117.18929,
+    32.95715
+   ],
+   "kmFromTown": 20.9,
+   "town": [
+    -117.29694,
+    33.12194
+   ]
+  },
   "usl2:stars-fc": null,
   "npsl:fc-pride-elite": null,
   "npsl:gio-s-lions-sc-chicago": null,
@@ -758,7 +790,23 @@
     38.64361
    ]
   },
-  "Q65122716": null,
+  "Q65122716": {
+   "club": "Cedar Stars Academy women",
+   "league": "wleague",
+   "venue": "Capelli Sport Complex",
+   "matched": "Capelli Sport Center",
+   "osm": "way/1187341900",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -74.06263,
+    40.81994
+   ],
+   "kmFromTown": 8.9,
+   "town": [
+    -74.01148,
+    40.89032
+   ]
+  },
   "wleague:paisley-athletic-fc": null,
   "wleague:eagle-fc-women": null,
   "wleague:patuxent-football-athletics-women": null,
