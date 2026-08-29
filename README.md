@@ -477,6 +477,29 @@ second club with a given ground name inherited the first one's coordinate. The
 cache now holds the search candidates and applies the guard per club on the way
 out.
 
+### Clubs that no longer exist
+
+`scripts/check-defunct.mjs` asks Wikidata for a dissolution date (P576 or
+P2669) on every club in the dataset that has an item, rather than trusting a
+roster to have aged out on its own.
+
+Run across all 4,182 clubs it flags 8, and **none of them is defunct**. Every
+one folded and came back — Galway United, Calcio Padova, AZ Alkmaar Vrouwen,
+FC Utrecht Women, Whitecaps FC 2, Hornchurch, Central Coast Mariners Women,
+Tianjin Jinmen Tiger — and Wikidata keeps both phases on a single item. Since
+every roster here comes from a *current* season article, a club that is in the
+data and carries an old dissolution date has by definition returned.
+
+So the check reports the two cases separately and only exits non-zero for a
+dissolution within the last two years, which is the window in which a stale
+roster could plausibly still be carrying a club that is genuinely gone. A
+permanently red check is one nobody reads.
+
+Its reach is limited and the output says so: 1,615 of the 4,182 clubs have a
+Wikidata item. For the other 2,567 — the amateur tiers and every college
+programme — the guard is the extractors refusing a former-members table
+instead.
+
 ### Two checks that exist because the failure was silent
 
 `check-crests.mjs` verifies every crest the dataset points at. A dead URL is
