@@ -50,14 +50,16 @@ const ok = (name, cond, detail = "") => {
 const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH ?? "/opt/pw-browsers/chromium",
                                         args: ["--use-angle=swiftshader"] });
 
-async function boot({ blockReadback }) {
+async function boot({ blockReadback, blockBasemap }) {
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } });
   // the basemap and the crest CDN are stubbed so this is a test of our code,
   // not of somebody else's uptime
-  await ctx.route(/tiles\.openfreemap\.org/i, (r) => /styles?\//.test(r.request().url())
-    ? r.fulfill({ status: 200, contentType: "application/json", headers: { "access-control-allow-origin": "*" },
-        body: JSON.stringify({ version: 8, sources: {}, layers: [{ id: "bg", type: "background", paint: { "background-color": "#101828" } }] }) })
-    : r.fulfill({ status: 204, headers: { "access-control-allow-origin": "*" }, body: "" }));
+  await ctx.route(/tiles\.openfreemap\.org/i, (r) => blockBasemap
+    ? r.abort("failed")
+    : /styles?\//.test(r.request().url())
+      ? r.fulfill({ status: 200, contentType: "application/json", headers: { "access-control-allow-origin": "*" },
+          body: JSON.stringify({ version: 8, sources: {}, layers: [{ id: "bg", type: "background", paint: { "background-color": "#101828" } }] }) })
+      : r.fulfill({ status: 204, headers: { "access-control-allow-origin": "*" }, body: "" }));
   await ctx.route(/upload\.wikimedia\.org/i, (r) =>
     r.fulfill({ status: 200, contentType: "image/png", headers: { "access-control-allow-origin": "*" }, body: PNG }));
   if (blockReadback) {
@@ -72,8 +74,10 @@ async function boot({ blockReadback }) {
   page.on("pageerror", (e) => pageErrors.push(String(e)));
   await page.goto(base, { waitUntil: "domcontentloaded", timeout: 60000 });
   await page.waitForFunction(() => !!window.__worldxi, null, { timeout: 30000 }).catch(() => {});
-  await page.waitForTimeout(6000);
+  // the basemap fallback deliberately waits 8s before giving up on the tile host
+  await page.waitForTimeout(blockBasemap ? 14000 : 6000);
   const state = await page.evaluate(() => ({
+    clubLayers: window.__worldxi?.mapLayers?.() ?? [],
     readout: document.querySelector("#readout")?.textContent?.trim() ?? "",
     shown: window.__worldxi?.shownClubCount?.() ?? null,
     legendRows: document.querySelectorAll("[data-league]").length,
@@ -102,6 +106,16 @@ console.log("\nBoots with canvas readback denied (fingerprinting defences)");
   // "The map layers failed to initialise." — while shownClubCount still said 96
   ok("the club layers exist", r.clubLayers.length > 0, `layers=[${r.clubLayers}]`);
   ok("the map layers did initialise", !/failed to initialise/i.test(r.readout), r.readout);
+}
+
+console.log("\nBoots with the tile host unreachable");
+{
+  // Every club layer lives inside the map's style, so before the fallback this
+  // left the page with no globe and no clubs at all — the whole map hostage to
+  // one free third-party service.
+  const r = await boot({ blockBasemap: true });
+  ok("the club layers exist anyway", r.clubLayers.length > 0, `layers=[${r.clubLayers}] readout="${r.readout}"`);
+  ok("clubs are on the map", (r.shown ?? 0) > 0, `shown=${r.shown}`);
 }
 
 // ---------------------------------------------------------------- mobile
