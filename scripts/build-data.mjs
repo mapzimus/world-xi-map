@@ -39,6 +39,7 @@ const GROUPS = [
   { key: "americas", label: "Americas — men",               genders: ["men"] },
   { key: "africa",   label: "Africa — men",                 genders: ["men"] },
   { key: "asia",     label: "Asia & Pacific — men",         genders: ["men"] },
+  { key: "ncaa",     label: "NCAA college soccer",          genders: ["men", "women"] },
   { key: "women",    label: "Women — rest of the world",    genders: ["women"] },
 ];
 
@@ -65,6 +66,15 @@ const LEAGUES = [
   { key: "nwsl",       label: "National Women's Soccer League", country: "United States", gender: "women", color: "#9be15d", bbox: [-125, 24, -66, 49.5], group: "usa", tier: "D1 · women" },
   { key: "uslsuper",   label: "USL Super League",               country: "United States", gender: "women", color: "#f06292", bbox: [-125, 24, -66, 50], group: "usa", tier: "D1 · women" },
   { key: "wleague",    label: "USL W League",                   country: "United States", gender: "women", color: "#ce93d8", bbox: [-125, 24, -66, 50], group: "usa", tier: "pre-professional · women" },
+  { key: "upsl",       label: "United Premier Soccer League",    country: "United States", gender: "men",   color: "#bcaaa4", bbox: [-180, 15, -64, 72], group: "usa", tier: "amateur · men & women" },
+  { key: "apsl",       label: "American Premier Soccer League",  country: "United States", gender: "men",   color: "#8d6e63", bbox: [-180, 15, -64, 72], group: "usa", tier: "amateur · men" },
+  { key: "wpsl",       label: "Women's Premier Soccer League",   country: "United States", gender: "women", color: "#f48fb1", bbox: [-180, 15, -64, 72], group: "usa", tier: "pre-professional · women" },
+  { key: "ncaad1m",    label: "NCAA Division I — men",           country: "United States", gender: "men",   color: "#4fc3f7", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · men" },
+  { key: "ncaad1w",    label: "NCAA Division I — women",         country: "United States", gender: "women", color: "#81d4fa", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · women" },
+  { key: "ncaad2m",    label: "NCAA Division II — men",          country: "United States", gender: "men",   color: "#4db6ac", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · men" },
+  { key: "ncaad2w",    label: "NCAA Division II — women",        country: "United States", gender: "women", color: "#80cbc4", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · women" },
+  { key: "ncaad3m",    label: "NCAA Division III — men",         country: "United States", gender: "men",   color: "#9575cd", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · men" },
+  { key: "ncaad3w",    label: "NCAA Division III — women",       country: "United States", gender: "women", color: "#b39ddb", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · women" },
   { key: "ligamx",     label: "Liga MX",                        country: "Mexico",        gender: "men",   color: "#43a047", bbox: [-118, 17.9, -86, 33.5], group: "americas" },
   { key: "brasileirao", label: "Brasileirão Série A",           country: "Brazil",        gender: "men",   color: "#fdd835", bbox: [-58, -31, -34, 0], group: "americas" },
   { key: "argprimera", label: "Primera División",               country: "Argentina",     gender: "men",   color: "#8ecae6", bbox: [-69.5, -38.5, -56, -24], group: "americas" },
@@ -301,7 +311,7 @@ const geoCache = fs.existsSync(geoCachePath) ? JSON.parse(fs.readFileSync(geoCac
 let geoDirty = false;
 let geoSinceFlush = 0;
 
-const GEO_CACHE_V = 3;
+const GEO_CACHE_V = 4;
 const round5 = (n) => Math.round(n * 1e5) / 1e5;
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -381,26 +391,31 @@ const NEAR_TOWN_KM = 40;
 async function geocodeByLabel(label, near) {
   if (!label || !near) return null;
   const key = `label:${label}`;
-  const hit = geoCache[key];
-  if (hit && hit.v === GEO_CACHE_V && !refresh) return hit.result;
-  let coord = null;
-  const found = await fetchJson(`https://www.wikidata.org/w/api.php?action=wbsearchentities` +
-    `&search=${encodeURIComponent(label)}&language=en&format=json&limit=5&type=item`);
-  const ids = (found.search ?? []).map((x) => x.id);
-  if (ids.length) {
-    const ents = await fetchJson(`https://www.wikidata.org/w/api.php?action=wbgetentities` +
-      `&ids=${ids.join("|")}&props=claims&format=json`);
-    for (const qid of ids) {
-      const p = ents.entities?.[qid]?.claims?.P625?.[0]?.mainsnak?.datavalue?.value;
-      if (!p) continue;
-      const candidate = [round5(p.longitude), round5(p.latitude)];
-      if (haversineKm(near, candidate) <= NEAR_TOWN_KM) { coord = candidate; break; }
+  // The cache holds the search *candidates*, not the accepted answer. Caching
+  // the answer keyed on the label alone silently handed the second club with a
+  // ground called "Alumni Stadium" the first club's coordinate — which is how
+  // Delaware State ended up 946 km away, in Boston. The proximity guard has to
+  // be applied per club, so it is applied on the way out of the cache.
+  let candidates = geoCache[key]?.v === GEO_CACHE_V && !refresh ? geoCache[key].candidates : null;
+  if (!candidates) {
+    candidates = [];
+    const found = await fetchJson(`https://www.wikidata.org/w/api.php?action=wbsearchentities` +
+      `&search=${encodeURIComponent(label)}&language=en&format=json&limit=5&type=item`);
+    const ids = (found.search ?? []).map((x) => x.id);
+    if (ids.length) {
+      const ents = await fetchJson(`https://www.wikidata.org/w/api.php?action=wbgetentities` +
+        `&ids=${ids.join("|")}&props=claims&format=json`);
+      for (const qid of ids) {
+        const p = ents.entities?.[qid]?.claims?.P625?.[0]?.mainsnak?.datavalue?.value;
+        if (p) candidates.push([round5(p.longitude), round5(p.latitude)]);
+      }
     }
+    geoCache[key] = { v: GEO_CACHE_V, candidates };
+    geoDirty = true;
+    if (++geoSinceFlush >= 25) saveGeoCache();
   }
-  geoCache[key] = { v: GEO_CACHE_V, result: coord ? { coord, source: "wikidata" } : null };
-  geoDirty = true;
-  if (++geoSinceFlush >= 25) saveGeoCache();
-  return geoCache[key].result;
+  const coord = candidates.find((c) => haversineKm(near, c) <= NEAR_TOWN_KM) ?? null;
+  return coord ? { coord, source: "wikidata" } : null;
 }
 
 function saveGeoCache() {
@@ -426,6 +441,15 @@ const osmVenues = fs.existsSync(osmPath) ? (JSON.parse(fs.readFileSync(osmPath, 
 const groundPath = path.join(root, "data", "ground-locations.json");
 const groundLocations = fs.existsSync(groundPath)
   ? (JSON.parse(fs.readFileSync(groundPath, "utf8")).venues ?? {})
+  : {};
+
+// NCAA programmes are placed on their campus, not a ground: a university is
+// not a football club, and Wikidata carries no home venue (P115) for any of
+// them. These are campus centroids and are emitted with precision "campus",
+// which the map labels approximate exactly as it does a club on its town.
+const campusPath = path.join(root, "data", "ncaa-campuses.json");
+const ncaaCampuses = fs.existsSync(campusPath)
+  ? (JSON.parse(fs.readFileSync(campusPath, "utf8")).campuses ?? {})
   : {};
 
 // Rosters are data and can be hand-edited, so the pipeline does not trust them
@@ -480,16 +504,46 @@ for (const league of LEAGUES) {
     // Resolve the ground before the town, and say which one we ended up on.
     // A trailing "(Town)" is a Wikipedia disambiguator, not part of the name,
     // so the bare name is tried too.
+    // An NCAA placement short-circuits the ground and town lookups. Where the
+    // programme's article names its ground as a wikilink the coordinate is that
+    // stadium's own, and the record says precision "venue"; otherwise it is the
+    // campus centroid, and says so.
+    const campus = !coord ? ncaaCampuses[base] : null;
+    if (campus?.coord) {
+      coord = campus.coord;
+      precision = campus.precision ?? "campus";
+      source = campus.source ?? "wikidata";
+      if (campus.venue && !o.venue) venueName = campus.venue;
+    }
+    // 686 programmes name a ground whose article does not exist. Those names
+    // are searchable, but "Ranger Field" or "Soccer Complex" will match
+    // somewhere in the world if asked without qualification — so the campus
+    // doubles as the guard: a hit is only accepted within 35 km of it.
+    // Otherwise the programme keeps its campus pin and says so.
+    if (precision === "campus" && cleanVenue(entry.venue)) {
+      const near = await geocodeByLabel(cleanVenue(entry.venue), coord);
+      if (near) { coord = near.coord; precision = "venue"; source = near.source; }
+    }
     const rosterVenue = cleanVenue(entry.venue);
+    // The town is resolved first so it can vet the ground. Looking a ground up
+    // by title alone accepts any article that happens to carry that name:
+    // "Blackburn High School" is in Melbourne and "Lions Stadium" is in
+    // Queensland, which is where two Nebraska and Minnesota clubs ended up.
+    // Distinctive stadium names are fine either way; generic American ones are
+    // a coin flip across the planet without this.
+    const townCoord = !coord && entry.city ? await geocode(entry.city) : null;
     if (!coord && rosterVenue) {
       const bare = rosterVenue.replace(/\s*\([^)]*\)\s*$/, "").trim();
       for (const candidate of bare && bare !== rosterVenue ? [rosterVenue, bare] : [rosterVenue]) {
         const hit = await geocode(candidate);
-        if (hit) { coord = hit.coord; precision = "venue"; source = hit.source; break; }
+        if (!hit) continue;
+        if (townCoord && haversineKm(townCoord.coord, hit.coord) > NEAR_TOWN_KM) {
+          warnings.push(`${league.label} / ${name} (${id}): "${candidate}" resolves ${Math.round(haversineKm(townCoord.coord, hit.coord))} km from ${entry.city}, rejected`);
+          continue;
+        }
+        coord = hit.coord; precision = "venue"; source = hit.source; break;
       }
     }
-    // only pay for the town lookup when the ground did not resolve
-    const townCoord = !coord && entry.city ? await geocode(entry.city) : null;
     if (!coord && rosterVenue) {
       const byLabel = await geocodeByLabel(rosterVenue, townCoord?.coord ?? null);
       if (byLabel) { coord = byLabel.coord; precision = "venue"; source = byLabel.source; }
@@ -522,13 +576,17 @@ for (const league of LEAGUES) {
     if (!inBbox(coord, league.bbox)) {
       warnings.push(`${league.label} / ${name} (${id}): coordinate ${coord} outside ${league.country} bbox`);
     }
-    if (!capacity) warnings.push(`${league.label} / ${name} (${id}): no capacity`);
+    if (!capacity && precision !== "campus") warnings.push(`${league.label} / ${name} (${id}): no capacity`);
     // A crest committed under data/crests wins: those are the clubs Wikipedia
     // and Wikidata have nothing for, fetched by scripts/fetch-crests.mjs. The
     // path stays relative to the data file so the hosted mirror resolves it too.
     let crest = o.crest ?? null;
     if (!crest && localCrests.has(base)) crest = `crests/${base}.png`;
     if (!crest && localCrests.has(id)) crest = `crests/${id}.png`;
+    // The programme's own crest is already a resolved thumbnail URL; the
+    // institution's is a Commons file that still needs one.
+    if (!crest && campus?.crest) crest = campus.crest;
+    if (!crest && campus?.logo) crest = commonsThumb(campus.logo);
     if (!crest && club.article) crest = await crestForArticle(club.article);
     if (!crest && club.logo) crest = commonsThumb(club.logo);
     features.push({

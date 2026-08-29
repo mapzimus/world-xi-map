@@ -19,6 +19,14 @@ const groundPath = path.join(root, "data", "ground-locations.json");
 const groundLocations = fs.existsSync(groundPath)
   ? (JSON.parse(fs.readFileSync(groundPath, "utf8")).venues ?? {})
   : {};
+const campusPath = path.join(root, "data", "ncaa-campuses.json");
+const ncaaCampuses = fs.existsSync(campusPath)
+  ? (JSON.parse(fs.readFileSync(campusPath, "utf8")).campuses ?? {})
+  : {};
+const boundsPath = path.join(root, "data", "us-state-bounds.json");
+const stateBounds = fs.existsSync(boundsPath)
+  ? (JSON.parse(fs.readFileSync(boundsPath, "utf8")).bounds ?? {})
+  : {};
 const overridesPath = path.join(root, "data", "overrides.json");
 const overrides = fs.existsSync(overridesPath) ? JSON.parse(fs.readFileSync(overridesPath, "utf8")) : {};
 
@@ -77,7 +85,13 @@ for (const f of features) {
 for (const [key, fs_] of byLeague) {
   if (fs_.length < 4) continue;
   const centre = [median(fs_.map((f) => f.geometry.coordinates[0])), median(fs_.map((f) => f.geometry.coordinates[1]))];
-  const distances = fs_.map((f) => ({ f, km: haversineKm(centre, f.geometry.coordinates) }));
+  // A campus point never went through a name geocode — it is the institution's
+  // own coordinate — so it cannot be the wrong-continent match this check is
+  // looking for, and NCAA divisions really do run from Honolulu to Maine.
+  // build-data.mjs still bbox-checks these.
+  const distances = fs_.filter((f) => prop(f).precision !== "campus")
+    .map((f) => ({ f, km: haversineKm(centre, f.geometry.coordinates) }));
+  if (distances.length < 4) continue;
   const typical = median(distances.map((d) => d.km)) || 1;
   for (const { f, km } of distances) {
     if (km > Math.max(2500, typical * 8)) {
@@ -118,22 +132,59 @@ for (const f of features) {
   }
 }
 
-const KNOWN_SOURCES = new Set(["wikidata", "wikipedia", "osm", "census", "override"]);
+// An NCAA ground came from the stadium article the programme's infobox linked
+// to. If that article turned out to be another school's ground, or the wrong
+// "Wildcat Stadium", the giveaway is distance from the programme's own campus.
 for (const f of features) {
-  if (!["venue", "city"].includes(prop(f).precision)) flag("precision", `${prop(f).name}: precision "${prop(f).precision}"`);
+  if (prop(f).precision !== "venue") continue;
+  const rec = ncaaCampuses[prop(f).id.split("@")[0]];
+  // rec.campus on a record the extractor already resolved to a ground;
+  // rec.coord where the record is still the campus and build-data found the
+  // ground by searching near it.
+  const campusAt = rec?.campus ?? (rec?.precision === "campus" ? rec.coord : null);
+  if (!campusAt) continue;
+  const km = haversineKm(campusAt, f.geometry.coordinates);
+  if (km > 40) {
+    flag("coords", `${prop(f).name}: ${prop(f).venue ?? "its ground"} is ${Math.round(km)} km from the campus`);
+  }
+}
+
+// A college programme resolved by name can land on a real university in the
+// wrong place — Manchester University is in Indiana, the University of
+// Manchester is in England. The NCAA records a state; check against it.
+for (const [id, rec] of Object.entries(ncaaCampuses)) {
+  const b = rec.state ? stateBounds[rec.state] : null;
+  if (!b || !rec.coord) continue;
+  const [x, y] = rec.coord;
+  if (x < b[0] || x > b[2] || y < b[1] || y > b[3]) {
+    flag("coords", `${rec.name} (${id}): placed outside ${rec.state}, at ${rec.coord} via ${rec.article}`);
+  }
+}
+
+const KNOWN_SOURCES = new Set(["wikidata", "wikipedia", "osm", "census", "override"]);
+// A club in two leagues carries an id qualified with the league ("Q16958734@usl2"),
+// but the hand-resolved files are keyed by the bare id. build-data.mjs falls back
+// to the base; so must this, or a correctly-sourced ground reads as untraceable.
+const base = (id) => String(id).split("@")[0];
+const traced = (table, id, src) => table[id]?.source === src || table[base(id)]?.source === src;
+for (const f of features) {
+  if (!["venue", "city", "campus"].includes(prop(f).precision)) flag("precision", `${prop(f).name}: precision "${prop(f).precision}"`);
   if (!KNOWN_SOURCES.has(prop(f).source)) flag("provenance", `${prop(f).name}: source "${prop(f).source}"`);
   // an OSM-derived point is the ODbL part of this dataset; it must be listed in
   // data/osm-venues.json so the attribution can be traced back to a feature
   if (prop(f).source === "osm"
-      && !osmVenues[prop(f).id]
-      && groundLocations[prop(f).id]?.source !== "osm"
-      && overrides[prop(f).id]?.source !== "osm") {
+      && !osmVenues[prop(f).id] && !osmVenues[base(prop(f).id)]
+      && !traced(groundLocations, prop(f).id, "osm")
+      && !traced(ncaaCampuses, prop(f).id, "osm")
+      && !traced(overrides, prop(f).id, "osm")) {
     flag("provenance", `${prop(f).name}: sourced from OSM but traceable to none of data/osm-venues.json, data/ground-locations.json or a declared override`);
   }
   // the census geocoder is public domain, but the claim still has to be
   // traceable to the list that made it
-  if (prop(f).source === "census" && groundLocations[prop(f).id]?.source !== "census") {
-    flag("provenance", `${prop(f).name}: sourced from the census geocoder but not listed in data/ground-locations.json`);
+  if (prop(f).source === "census"
+      && !traced(groundLocations, prop(f).id, "census")
+      && !traced(ncaaCampuses, prop(f).id, "census")) {
+    flag("provenance", `${prop(f).name}: sourced from the census geocoder but not listed in data/ground-locations.json or data/ncaa-campuses.json`);
   }
   const { crest, wikidata, qid } = prop(f);
   // A crest is either hotlinked from Wikimedia or committed under data/crests
@@ -155,10 +206,10 @@ for (const f of features) {
 
 // --- report ---------------------------------------------------------------
 const counts = (key) => features.reduce((n, f) => n + (prop(f)[key] ? 1 : 0), 0);
-const cityPlaced = features.filter((f) => prop(f).precision === "city").length;
+const byPrecision = (p) => features.filter((f) => prop(f).precision === p).length;
 if (!quiet) {
   console.log(`${features.length} clubs · ${leagues.length} leagues · generated ${data.metadata.generated}`);
-  console.log(`  ${features.length - cityPlaced} on their ground, ${cityPlaced} on their town`);
+  console.log(`  ${byPrecision("venue")} on their ground, ${byPrecision("campus")} on a campus, ${byPrecision("city")} on their town`);
   console.log(`  ${counts("capacity")} with a capacity, ${counts("crest")} with a crest, ` +
               `${features.filter((f) => !prop(f).qid).length} with no Wikidata item`);
   const bySource = {};

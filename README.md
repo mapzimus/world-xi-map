@@ -1,11 +1,12 @@
 # World XI
 
-Every club of 46 leagues, plotted at its home stadium on an interactive 3D
+Every club of 99 leagues, plotted at its home stadium on an interactive 3D
 globe — club crests on league-coloured markers, searchable, filterable, and
 backed by a reproducible data pipeline.
 
-**1,039 clubs across 46 leagues on five continents — including the United
-States pyramid from MLS down to the fourth tier, men's and women's.**
+**4,182 clubs across 99 leagues in 65 countries — including the whole United
+States pyramid from MLS down through the open amateur tiers, and 1,634 NCAA
+soccer programmes across Divisions I, II and III, men's and women's.**
 
 **Top men's leagues** — 96 clubs
 
@@ -17,7 +18,7 @@ States pyramid from MLS down to the fourth tier, men's and women's.**
 | Serie A | Italy | 20 |
 | Ligue 1 | France | 18 |
 
-**United States — the pyramid** — 435 clubs
+**United States — the pyramid** — 1,286 clubs
 
 | League | Tier | Country | Clubs |
 |---|---|---|---|
@@ -30,6 +31,9 @@ States pyramid from MLS down to the fourth tier, men's and women's.**
 | National Women's Soccer League | D1 · women | United States | 16 |
 | USL Super League | D1 · women | United States | 8 |
 | USL W League | pre-professional · women | United States | 96 |
+| United Premier Soccer League | amateur · men & women | United States | 607 |
+| American Premier Soccer League | amateur · men | United States | 73 |
+| Women's Premier Soccer League | pre-professional · women | United States | 171 |
 
 **More Europe — men** — 188 clubs
 
@@ -69,6 +73,17 @@ States pyramid from MLS down to the fourth tier, men's and women's.**
 | Indian Super League | India | 14 |
 | A-League Men | Australia & NZ | 13 |
 
+**NCAA college soccer** — 1,634 programmes
+
+| League | Country | Programmes |
+|---|---|---|
+| NCAA Division I — men | United States | 213 |
+| NCAA Division I — women | United States | 349 |
+| NCAA Division II — men | United States | 197 |
+| NCAA Division II — women | United States | 254 |
+| NCAA Division III — men | United States | 307 |
+| NCAA Division III — women | United States | 314 |
+
 **Women — rest of the world** — 122 clubs
 
 | League | Country | Clubs |
@@ -100,7 +115,7 @@ Japan's first autumn-spring 2026-27 season.
   league on and flies to it.
 - **Numbers** lists the biggest and smallest grounds, every shared stadium, and
   average capacity per league; each row flies to the club. The figures cover all
-  46 leagues regardless of what is filtered, so they stay put as you toggle —
+  99 leagues regardless of what is filtered, so they stay put as you toggle —
   and double as a way into leagues you have not turned on.
 - **Click any marker** for stadium, capacity, that club's capacity rank within
   its league, and the nearest other club in the dataset by great-circle
@@ -133,7 +148,7 @@ and released again when a league is switched off.
   Wikipedia infobox (falling back to Wikidata P154) and hotlinked from
   `upload.wikimedia.org`. The lower US pyramid is not on Wikipedia at all, so
   126 crests are committed under `data/crests/` and addressed relative to the
-  data file — see below. 1,661 of 1,697 clubs have one; the rest render as
+  data file — see below. 3,192 of 4,182 clubs have one; the rest render as
   league-coloured dots. Crests remain the trademarks of their clubs.
 - **Hand fixes** live in `data/overrides.json`, keyed by club id with a `note`
   explaining each one. They are merged last, so they survive regeneration. An
@@ -189,8 +204,9 @@ visibly — rather than being padded out with guesses.
 
 ### Clubs below the professional tiers
 
-Most of the lower US pyramid is missing from Wikidata: **142 of the 1,039 clubs
-have no Wikidata item at all**, and many that do have no home venue on it. Three
+Most of the lower US pyramid is missing from Wikidata, no NCAA programme has an
+item of its own, and neither does most of the amateur pyramid:
+**2,567 of the 4,182 clubs have no Wikidata item at all**, and many that do have no home venue on it. Three
 consequences are baked into the schema rather than hidden:
 
 - **`id` is the club's identity, not `qid`.** It is the Wikidata QID where one
@@ -210,11 +226,14 @@ consequences are baked into the schema rather than hidden:
 - **`source` says where each coordinate came from** — `wikidata`, `wikipedia`,
   `osm`, `census` or `override` — so the ODbL-licensed subset of this dataset
   can be identified without guessing.
-- **`precision` says how exact each point is.** 1,685 of 1,697 clubs sit on
-  their own ground (`"venue"`). The remaining 12 — Ghanaian, Moroccan, Serbian,
-  Iranian, Uzbek and Venezuelan grounds that OpenStreetMap does not map and that
-  English Wikipedia does not carry under a matching name — are placed on their
-  town and labelled approximate in the popup, and are excluded from the
+- **`precision` says how exact each point is.** 2,285 of the 4,182 sit on their
+  own ground (`"venue"`). 1,260 NCAA programmes sit on their campus (`"campus"`)
+  — see below. 637 are placed on their town (`"city"`): 623 of those are the
+  open amateur tiers, where Wikipedia leaves the stadium column blank, and the
+  other 14 are Ghanaian, Moroccan, Serbian,
+  Iranian and Uzbek grounds that OpenStreetMap does not map and that
+  English Wikipedia does not carry under a matching name. Both approximate
+  kinds are labelled as such in the popup and excluded from the
   shared-stadium grouping, because two clubs on one town centroid are a
   geocoding artefact rather than tenants of one stadium. Every club in the US
   pyramid is on its own pitch, and the harness asserts that specifically.
@@ -288,7 +307,7 @@ High school pitches, university fields and municipal complexes are largely
 absent from Wikidata and Wikipedia but present in OpenStreetMap.
 `scripts/geocode-osm.mjs` resolves them against Nominatim and writes
 `data/osm-venues.json`, which `build-data.mjs` reads as one more coordinate
-source. **54 of the 1,039 clubs are placed from that file.**
+source. **213 of the clubs are placed from that file.**
 
 A ground is searched for by name, by the name with generic tail words dropped,
 and by any institution the name embeds — "Union College College Park Field"
@@ -316,8 +335,8 @@ no noun left to disagree about.
 
 ### The last eighty grounds
 
-The automated passes above got 959 of 1,039 clubs onto their own ground. The
-remaining 80 — almost all USL League Two, NPSL and USL W sides playing on a
+The automated passes above got 959 of the 1,039 clubs the dataset held at the
+time onto their own ground. The remaining 80 — almost all USL League Two, NPSL and USL W sides playing on a
 high school field or a club-owned complex — are not in Wikidata, not in
 Wikipedia and not searchable in OSM by the name the league table uses. Nothing
 short of reading each club's own published ground would place them, so that is
@@ -343,6 +362,120 @@ geocoder and fails on drift beyond a kilometre, so a stale row shows up instead
 of sitting there looking authoritative. Entries placed on a street, and the one
 lifted from a Wikipedia article, have nothing to re-run and are reported as
 skipped.
+
+### The open amateur tiers, where the grounds are not recorded
+
+UPSL, the APSL (formerly the Eastern Premier Soccer League) and the WPSL have
+no season article. Their own league article carries a current-members table
+instead — and, sitting right next to it, a *former* members table.
+`scripts/build-rosters-amateur.mjs` picks the table by the heading above it and
+then checks it for the column a former-members table has and a current one does
+not ("Final season"), because adding folded clubs to the map is the kind of
+error nothing downstream would catch.
+
+Two bugs found while writing it, both of which produced plausible-looking data:
+
+- Reading the first wikilink in a table *row* rather than in the club's own
+  cell picks up the region, the conference or the city instead. 527 of 554 UPSL
+  clubs appeared to be on Wikidata that way. The real figure is 32 — these are
+  amateur sides, and almost none of them have an item.
+- A conference banner is one `colspan` cell across the full width, which the
+  rowspan expander spreads into every column — so the club column reads
+  "Atlantic Conference". 37 conferences and divisions were being mapped as
+  football clubs. A row whose filled cells all hold the same value is a banner.
+
+**These clubs are the one part of the map that is mostly not venue-precise, and
+that is a limit of the sources, not of the passes.** Of 851 placed, 228 sit on
+a real ground; 623 sit on their town. 492 of those name no ground *anywhere* —
+Wikipedia's stadium column is simply blank for most of UPSL and the WPSL — and
+the remaining 131 name one that neither Wikidata, Wikipedia nor OpenStreetMap
+can find. Every one is labelled approximate in the popup and excluded from
+shared-ground grouping. Placing the rest means reading each club's own site,
+and a good number of amateur sides do not publish a fixed ground at all.
+
+### College programmes, which are not clubs
+
+A university is not a football club, and the data is blunt about it: Wikidata
+has an item for the *institution*, not for its soccer programme, so P115
+("home venue") is empty for every one checked. Two programmes — the men's and
+the women's — share a single institution, so claiming the university's QID as
+the team's would be wrong on its face. `scripts/build-rosters-ncaa.mjs`
+therefore gives each programme its own id, `ncaad1m:duke-university`.
+
+Wikipedia's four programme lists carry a **Nickname** column, and that column
+links to the programme's own article — "Albany Great Danes men's soccer". That
+article is the real source: it carries the team's crest, its ground as a
+wikilink, and often a capacity. Following it gets 803 of the 1,013 programmes a
+crest that is actually the team's rather than a university wordmark, and names
+a ground for 785 of them.
+
+370 end up on that ground. 99 come from the stadium's own Wikipedia article,
+where the infobox wikilink points at one that has coordinates. The other 271
+come from searching Wikidata for the ground by name — safe only because the
+campus is right there to bound it: a hit counts only within 40 km of it.
+Georgia Southern's "Eagle Field" has no match near Statesboro, so it keeps its
+campus pin rather than being placed on somebody else's.
+
+The rest sit on the campus centroid from the institution's P625, with
+`precision: "campus"` — labelled approximate in the popup and excluded from
+shared-ground grouping, the same treatment the 12 town-placed clubs get. That
+is a deliberate answer rather than a gap: a campus pin that says it is a campus
+pin is honest, and better than a stadium name geocoded hopefully.
+
+Ten institutions have no coordinate on Wikidata at all; five were recovered
+from their Wikipedia article and five resolved by hand into
+`data/campus-overrides.json`, each with its source.
+
+**Division III has no list at all.** There is no Wikipedia list of D3 soccer
+programmes the way there is for Divisions I and II; the two categories cover 77
+programmes between them, not ~620; and the NCAA's own directory API has no
+sport dimension (`memberList` accepts a `sportCode` and ignores it). So
+`scripts/scan-d3-sponsorship.mjs` asks each school's own athletics site, from
+the `athleticWebUrl` the directory gives, and writes the answer to
+`data/ncaa-d3-sponsorship.json` so the scrape is reviewable rather than
+implicit.
+
+The trap there is worth recording: **the HTTP status of `/sports/mens-soccer`
+is worthless.** These sites soft-404, and `/sports/quidditch` returns 200 on
+every one tried. Checking status would have invented a men's and a women's
+programme for all 424 schools. The homepage navigation is the real signal,
+because it lists the sports the school actually fields; club slugs are excluded,
+since an intramural side is not a programme. 387 of 424 sites could be read; the
+37 behind bot protection are left out rather than guessed at, and the file
+records them as `null` — which is not the same as "no team".
+
+D3 gives an institution and nothing else — no nickname, so no programme article,
+so no team crest and no ground. Those are campus pins by construction.
+
+**A name match is not an identification.** The NCAA's official name is often
+not a Wikipedia title, so unresolved names are searched for — and a top search
+result will happily hand back a county, a list article, or a real university on
+another continent. Three guards, each added after it caught something:
+
+- the candidate must not be a list or topic article, and must share the
+  institution's leading word — "Centenary University (New Jersey)" scored 2 of 3
+  against "List of colleges and universities in New Jersey", because the state
+  in the disambiguator carried the match;
+- its Wikidata item must actually be an educational institution — "Catholic
+  University" had matched the article "Catholic higher education", and "Franklin
+  College" matched Franklin County, Indiana;
+- and its coordinate must fall inside the state the NCAA records, checked
+  against `data/us-state-bounds.json`. This is the one that caught **Heidelberg
+  University resolving to the one in Germany and Manchester University (Indiana)
+  to the University of Manchester in England.** `audit-data.mjs` re-checks it
+  against the committed data.
+
+**The other guard is distance from the campus.** A college ground
+is rarely uniquely named — "Alumni Stadium", "Eagle Field", "Ranger Field" —
+so a linked stadium article more than 40 km from its own campus is rejected and
+the programme keeps its campus pin, and `audit-data.mjs` re-checks that
+distance against the committed data. That check is what caught Delaware State
+sitting on Boston College's Alumni Stadium, 946 km away, and through it a
+latent bug in `geocodeByLabel`: it cached its accepted answer keyed on the
+label alone, ignoring the reference point its own proximity guard used, so the
+second club with a given ground name inherited the first one's coordinate. The
+cache now holds the search candidates and applies the guard per club on the way
+out.
 
 ### Two checks that exist because the failure was silent
 
