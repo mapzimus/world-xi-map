@@ -8,7 +8,8 @@
     "audit": "node scripts/audit-data.mjs",
     "verify-grounds": "node scripts/verify-grounds.mjs",
     "check-defunct": "node scripts/check-defunct.mjs",
-    "fetch-crests": "node scripts/fetch-crests.mjs"
+    "fetch-crests": "node scripts/fetch-crests.mjs",
+    "check-browser": "node scripts/check-browser.mjs"
   },
   "devDependencies": {
     "playwright-core": "^1.62.1"
