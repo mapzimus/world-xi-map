@@ -23,6 +23,10 @@ const campusPath = path.join(root, "data", "ncaa-campuses.json");
 const ncaaCampuses = fs.existsSync(campusPath)
   ? (JSON.parse(fs.readFileSync(campusPath, "utf8")).campuses ?? {})
   : {};
+const boundsPath = path.join(root, "data", "us-state-bounds.json");
+const stateBounds = fs.existsSync(boundsPath)
+  ? (JSON.parse(fs.readFileSync(boundsPath, "utf8")).bounds ?? {})
+  : {};
 const overridesPath = path.join(root, "data", "overrides.json");
 const overrides = fs.existsSync(overridesPath) ? JSON.parse(fs.readFileSync(overridesPath, "utf8")) : {};
 
@@ -142,6 +146,18 @@ for (const f of features) {
   const km = haversineKm(campusAt, f.geometry.coordinates);
   if (km > 40) {
     flag("coords", `${prop(f).name}: ${prop(f).venue ?? "its ground"} is ${Math.round(km)} km from the campus`);
+  }
+}
+
+// A college programme resolved by name can land on a real university in the
+// wrong place — Manchester University is in Indiana, the University of
+// Manchester is in England. The NCAA records a state; check against it.
+for (const [id, rec] of Object.entries(ncaaCampuses)) {
+  const b = rec.state ? stateBounds[rec.state] : null;
+  if (!b || !rec.coord) continue;
+  const [x, y] = rec.coord;
+  if (x < b[0] || x > b[2] || y < b[1] || y > b[3]) {
+    flag("coords", `${rec.name} (${id}): placed outside ${rec.state}, at ${rec.coord} via ${rec.article}`);
   }
 }
 

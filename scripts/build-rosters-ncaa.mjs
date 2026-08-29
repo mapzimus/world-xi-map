@@ -77,6 +77,28 @@ for (const [key, { page }] of Object.entries(LISTS)) {
   console.log(`${key.padEnd(9)} ${String(programs[key].length).padStart(3)} programmes`);
 }
 
+// ---- Division III, from the sponsorship scan ----
+// D1 and D2 have Wikipedia programme lists; D3 has none, so the programmes are
+// derived from which schools actually field a team (see
+// scripts/scan-d3-sponsorship.mjs) and the institution is all we get — no
+// nickname, so no programme article, so no team crest or ground. These are
+// campus pins by construction.
+const d3Path = path.join(root, "data", "ncaa-d3-sponsorship.json");
+if (fs.existsSync(d3Path)) {
+  const { institutions } = JSON.parse(fs.readFileSync(d3Path, "utf8"));
+  const known = institutions.filter((i) => i.men !== null);
+    // `city` stays null: the directory gives a state code, and geocoding "MI"
+  // would place a school in the middle of Michigan. The campus coordinate is
+  // the placement, and a school without one is dropped rather than guessed at.
+  const d3 = (i) => ({ article: i.name, program: null, nickname: null, name: i.name, city: null, state: i.state, conference: i.conference });
+  programs.ncaad3m = known.filter((i) => i.men).map(d3);
+  programs.ncaad3w = known.filter((i) => i.women).map(d3);
+  const unknown = institutions.length - known.length;
+  console.log(`ncaad3m   ${String(programs.ncaad3m.length).padStart(3)} programmes`);
+  console.log(`ncaad3w   ${String(programs.ncaad3w.length).padStart(3)} programmes`);
+  if (unknown) console.log(`          ${unknown} D3 institutions whose site could not be read are left out rather than guessed at`);
+}
+
 // ---- institutions -> campus coordinate and logo ----
 const titles = [...new Set(Object.values(programs).flat().map((p) => p.article))];
 const canon = new Map(titles.map((t) => [t, t]));
@@ -85,6 +107,59 @@ for (let i = 0; i < titles.length; i += 50) {
   for (const r of d.query?.redirects ?? []) canon.set(r.from, r.to);
   for (const n of d.query?.normalized ?? []) canon.set(n.from, canon.get(n.to) ?? n.to);
 }
+// The NCAA's official name is not always a Wikipedia title ("Rutgers-Newark",
+// "SUNY Poly"). Ask search for the misses, and accept a hit only if it looks
+// like the same institution — a top search result is otherwise happy to hand
+// back a town, a person, or a different college in another state.
+// A name match can be a perfectly good university in the wrong place:
+// "Manchester University" is in Indiana, and search happily returned the
+// University of Manchester in England. The NCAA records a state, so use it.
+const STATE_BOUNDS = JSON.parse(fs.readFileSync(path.join(root, "data", "us-state-bounds.json"), "utf8")).bounds;
+const inState = (coord, st) => {
+  const b = STATE_BOUNDS[st];
+  if (!b || !coord) return true;          // unknown state: nothing to check against
+  return coord[0] >= b[0] && coord[0] <= b[2] && coord[1] >= b[1] && coord[1] <= b[3];
+};
+
+const STATE = { AL:"Alabama",AK:"Alaska",AZ:"Arizona",AR:"Arkansas",CA:"California",CO:"Colorado",CT:"Connecticut",DE:"Delaware",DC:"Washington, D.C.",FL:"Florida",GA:"Georgia",HI:"Hawaii",ID:"Idaho",IL:"Illinois",IN:"Indiana",IA:"Iowa",KS:"Kansas",KY:"Kentucky",LA:"Louisiana",ME:"Maine",MD:"Maryland",MA:"Massachusetts",MI:"Michigan",MN:"Minnesota",MS:"Mississippi",MO:"Missouri",MT:"Montana",NE:"Nebraska",NV:"Nevada",NH:"New Hampshire",NJ:"New Jersey",NM:"New Mexico",NY:"New York",NC:"North Carolina",ND:"North Dakota",OH:"Ohio",OK:"Oklahoma",OR:"Oregon",PA:"Pennsylvania",PR:"Puerto Rico",RI:"Rhode Island",SC:"South Carolina",SD:"South Dakota",TN:"Tennessee",TX:"Texas",UT:"Utah",VT:"Vermont",VA:"Virginia",WA:"Washington",WV:"West Virginia",WI:"Wisconsin",WY:"Wyoming" };
+const stateOf = new Map(Object.values(programs).flat().filter((p) => p.state).map((p) => [p.article, p.state]));
+
+const fold = (x) => String(x).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
+const STOP = new Set(["university", "college", "the", "of", "at", "and", "state", "saint", "st"]);
+const keyTokens = (x) => new Set(fold(x).split(" ").filter((w) => w.length > 2 && !STOP.has(w)));
+// A list or a topic article is never an institution, however well its words
+// happen to line up.
+const NOT_AN_INSTITUTION = /^(list|lists|outline|index|category|timeline|history) of\b/i;
+// The NCAA disambiguates with a state — "Centenary University (New Jersey)" —
+// and that state is exactly what makes "List of colleges and universities in
+// New Jersey" score 2 of 3. So the comparison is made on the bare name, and
+// the institution's own leading word has to actually appear.
+const bareName = (x) => String(x).replace(/\s*\([^)]*\)\s*$/, "").trim();
+const looksSame = (a, b) => {
+  if (NOT_AN_INSTITUTION.test(b)) return false;
+  const A = keyTokens(bareName(a)), B = keyTokens(b);
+  if (!A.size) return false;
+  const head = [...A][0];
+  if (!B.has(head)) return false;
+  let n = 0; for (const w of A) if (B.has(w)) n++;
+  return n / A.size >= 0.6;
+};
+{
+  const missing = [];
+  for (let i = 0; i < titles.length; i += 50) {
+    const d = await api(`https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&titles=${encodeURIComponent(titles.slice(i, i + 50).map((t) => canon.get(t) ?? t).join("|"))}`);
+    for (const pg of d.query?.pages ?? []) if (pg.missing) missing.push(pg.title);
+  }
+  let found = 0;
+  for (const m of missing) {
+    const orig = [...canon.entries()].find(([, v]) => v === m)?.[0] ?? m;
+    const d = await api(`https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=3&srsearch=${encodeURIComponent(orig)}`);
+    const hit = (d.query?.search ?? []).find((r) => looksSame(orig, r.title));
+    if (hit) { canon.set(orig, hit.title); found++; }
+  }
+  if (missing.length) console.log(`${missing.length} institution names are not Wikipedia titles: ${found} matched by search, ${missing.length - found} left unresolved`);
+}
+
 const info = new Map();
 const targets = [...new Set(canon.values())];
 for (let i = 0; i < targets.length; i += 40) {
@@ -119,13 +194,23 @@ const fromWikipedia = noCoord.filter((t) => info.get(t)?.coord).length;
 
 // ...and five that neither source knows, resolved by hand. See the file's note.
 const CAMPUS_OVERRIDES = JSON.parse(fs.readFileSync(path.join(root, "data", "campus-overrides.json"), "utf8")).campuses;
-for (const [title, o] of Object.entries(CAMPUS_OVERRIDES)) {
-  const cur = info.get(title);
-  if (!cur) { console.log(`campus override for an institution not in any list: ${title}`); continue; }
-  if (cur.coord) { console.log(`campus override no longer needed, upstream now has a coordinate: ${title}`); continue; }
+let overridden = 0;
+for (const [name, o] of Object.entries(CAMPUS_OVERRIDES)) {
+  // Overrides are keyed by the name the source lists, which the search passes
+  // above may since have remapped onto a different article — so resolve
+  // through the same canonical map rather than assuming the key is a title.
+  const title = canon.get(name) ?? name;
+  // An override may be for a name that resolves to no article at all: a
+  // combined programme, or a campus that competes separately. There is then
+  // nothing in `info` to extend, so start an entry.
+  const known = new Set(targets);
+  const cur = info.get(title) ?? ((known.has(title) || known.has(name)) ? { qid: null, logo: null } : null);
+  if (!cur) { console.log(`campus override for an institution not in any list: ${name}`); continue; }
+  if (cur.coord) { console.log(`campus override no longer needed, upstream now has a coordinate: ${name}`); continue; }
   info.set(title, { ...cur, coord: o.coord, coordSource: o.source });
+  overridden++;
 }
-console.log(`${noCoord.length} institutions have no P625: ${fromWikipedia} recovered from their Wikipedia article, ${noCoord.length - fromWikipedia} from data/campus-overrides.json`);
+console.log(`${noCoord.length} institutions have no P625: ${fromWikipedia} recovered from their Wikipedia article, ${overridden} from data/campus-overrides.json`);
 
 // ---- programme articles -> team logo, ground and capacity ----
 // The infobox names the ground as a wikilink, so the coordinate comes from the
@@ -235,6 +320,61 @@ for (let i = 0; i < logoFiles.length; i += 40) {
 process.stderr.write("\n");
 console.log(`${progTitles.length} programme articles: ${[...prog.values()].filter((p) => p.logo).length} with a logo, ${venueCoord.size} grounds with coordinates, ${[...prog.values()].filter((p) => p.capacity).length} with a capacity`);
 
+// The same check applies to the coordinates the first pass took from Wikidata:
+// a sitelink can point at the wrong institution just as a search hit can.
+{
+  let wrong = 0;
+  for (const [name, st] of stateOf) {
+    const t = canon.get(name) ?? name;
+    const w = info.get(t);
+    if (!w?.coord || inState(w.coord, st)) continue;
+    console.log(`   dropped ${t} for ${name}: coordinate is not in ${st}`);
+    info.set(t, { ...w, coord: null });
+    wrong++;
+  }
+  if (wrong) console.log(`${wrong} institution coordinate(s) dropped for landing outside the state the NCAA records`);
+}
+
+// Second pass. A title can exist and still be useless — "Knox College" is a
+// disambiguation page, "Catholic University" a redirect to a category of
+// things. The state the NCAA records is the disambiguator, so ask search for
+// the institution *in that state* and take a hit only if it both looks like
+// the same school and actually carries a coordinate.
+{
+  const stillMissing = targets.filter((t) => !info.get(t)?.coord);
+  let recovered = 0;
+  for (const t of stillMissing) {
+    const orig = [...canon.entries()].find(([, v]) => v === t)?.[0] ?? t;
+    const st = STATE[stateOf.get(orig) ?? ""] ?? "";
+    const bare = orig.replace(/\s*\([^)]*\)\s*$/, "").trim();
+    const d = await api(`https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=5&srsearch=${encodeURIComponent(`${bare} ${st}`.trim())}`);
+    const hits = (d.query?.search ?? []).filter((r) => looksSame(bare, r.title));
+    if (!hits.length) continue;
+    const co = await api(`https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1&prop=coordinates|pageprops&titles=${encodeURIComponent(hits.map((h) => h.title).join("|"))}`);
+    for (const pg of co.query?.pages ?? []) {
+      const c = pg.coordinates?.[0];
+      const qid = pg.pageprops?.wikibase_item;
+      if (!c || !qid) continue;
+      // Names alone are not enough — "Catholic University" matched the article
+      // "Catholic higher education". Ask Wikidata what the thing actually is.
+      const ent = await api(`https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&ids=${qid}&props=claims`);
+      const types = (ent.entities?.[qid]?.claims?.P31 ?? []).map((x) => x.mainsnak?.datavalue?.value?.id).filter(Boolean);
+      if (!types.length) continue;
+      const labels = await api(`https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&ids=${types.join("|")}&props=labels&languages=en`);
+      const isSchool = Object.values(labels.entities ?? {}).some((e) =>
+        /universit|college|school|institute|academy|seminary|campus/i.test(e.labels?.en?.value ?? ""));
+      if (!isSchool) { console.log(`   rejected ${pg.title} for ${orig}: not an educational institution`); continue; }
+      const coord = [Math.round(c.lon * 1e5) / 1e5, Math.round(c.lat * 1e5) / 1e5];
+      const st = stateOf.get(orig);
+      if (st && !inState(coord, st)) { console.log(`   rejected ${pg.title} for ${orig}: not in ${st}`); continue; }
+      info.set(t, { qid, logo: null, coord, coordSource: "wikipedia" });
+      recovered++;
+      break;
+    }
+  }
+  if (stillMissing.length) console.log(`${stillMissing.length} institutions had no coordinate after the first pass: ${recovered} recovered by searching the name with its state`);
+}
+
 const rostersPath = path.join(root, "data", "rosters.json");
 const rosters = JSON.parse(fs.readFileSync(rostersPath, "utf8"));
 const R_KM = 6371;
@@ -251,7 +391,13 @@ const unplaced = [], misplaced = [];
 for (const [key, list] of Object.entries(programs)) {
   rosters[key] = list.map((p) => {
     const t = canon.get(p.article) ?? p.article;
-    const w = info.get(t);
+    // A hand-resolved campus wins, and is looked up by the name the source
+    // lists rather than the article title: two programmes can share one
+    // article — Johnson & Wales has a Providence campus and a Charlotte one —
+    // and a title-keyed map cannot hold both.
+    const ov = CAMPUS_OVERRIDES[p.article];
+    const w = ov ? { ...(info.get(t) ?? { qid: null, logo: null }), coord: ov.coord, coordSource: ov.source }
+                 : info.get(t);
     const pr = p.program ? prog.get(p.program) : null;
     // A stadium name is not unique — Delaware State's "Alumni Stadium" links to
     // Boston College's, 946 km away. The campus is the guard: a linked ground
@@ -279,7 +425,7 @@ for (const [key, list] of Object.entries(programs)) {
     } else if (w?.coord) {
       onCampus++;
       campuses[id] = { name: p.name, coord: w.coord, precision: "campus", source: w.coordSource ?? "wikidata",
-        article: t, institution: w.qid,
+        article: t, institution: w.qid, ...(p.state ? { state: p.state } : {}),
         ...(pr?.logo && logoUrl.has(pr.logo) ? { crest: logoUrl.get(pr.logo) } : w.logo ? { logo: w.logo } : {}),
         ...(p.conference ? { conference: p.conference } : {}) };
     } else unplaced.push(`${key}/${p.name}`);

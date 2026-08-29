@@ -1,10 +1,135 @@
 {
- "note": "Institutions with no coordinate on either Wikidata (P625) or their Wikipedia article. Each was resolved by hand and carries its source; all are still emitted with precision \"campus\", i.e. approximate.",
+ "note": "Institutions with no coordinate on either Wikidata (P625) or their Wikipedia article, plus the few whose NCAA name resolves to no article at all — combined programmes fielded by several colleges, and university campuses that compete separately. Each was resolved by hand and carries its source; all are still emitted with precision \"campus\", i.e. approximate.",
  "campuses": {
-  "Coker University": { "coord": [-80.06743, 34.37774], "source": "osm", "ref": "node/357117244" },
-  "Northwood University": { "coord": [-84.27893, 43.62858], "source": "osm", "ref": "relation/19447567" },
-  "Virginia State University": { "coord": [-77.41950, 37.23834], "source": "osm", "ref": "relation/8620935" },
-  "Wilmington University": { "coord": [-75.58700, 39.68213], "source": "osm", "ref": "way/964235911" },
-  "University of Puerto Rico at Bayamón": { "coord": [-66.14818, 18.34483], "source": "census", "ref": "170 Carr 174, Bayamon PR" }
+  "Coker University": {
+   "coord": [
+    -80.06743,
+    34.37774
+   ],
+   "source": "osm",
+   "ref": "node/357117244"
+  },
+  "Northwood University": {
+   "coord": [
+    -84.27893,
+    43.62858
+   ],
+   "source": "osm",
+   "ref": "relation/19447567"
+  },
+  "Virginia State University": {
+   "coord": [
+    -77.4195,
+    37.23834
+   ],
+   "source": "osm",
+   "ref": "relation/8620935"
+  },
+  "Wilmington University": {
+   "coord": [
+    -75.587,
+    39.68213
+   ],
+   "source": "osm",
+   "ref": "way/964235911"
+  },
+  "University of Puerto Rico at Bayamón": {
+   "coord": [
+    -66.14818,
+    18.34483
+   ],
+   "source": "census",
+   "ref": "170 Carr 174, Bayamon PR"
+  },
+  "Claremont McKenna-Harvey Mudd-Scripps Colleges": {
+   "coord": [
+    -117.707,
+    34.10171
+   ],
+   "source": "wikipedia",
+   "ref": "Claremont McKenna College",
+   "note": "One programme fielded by three colleges (CMS Athletics); placed on Claremont McKenna, which hosts it."
+  },
+  "Pomona-Pitzer Colleges": {
+   "coord": [
+    -117.71389,
+    34.09806
+   ],
+   "source": "wikipedia",
+   "ref": "Pomona College",
+   "note": "One programme fielded by two colleges; placed on Pomona, which hosts it."
+  },
+  "Rutgers, The State Univ. of New Jersey, Camden": {
+   "coord": [
+    -75.124,
+    39.949
+   ],
+   "source": "wikipedia",
+   "ref": "Rutgers University–Camden",
+   "note": "A Rutgers campus that competes as its own Division III programme."
+  },
+  "Rutgers, The State Univ. of New Jersey, Newark": {
+   "coord": [
+    -74.174,
+    40.741
+   ],
+   "source": "wikipedia",
+   "ref": "Rutgers University–Newark",
+   "note": "A Rutgers campus that competes as its own Division III programme."
+  },
+  "Buffalo State, State University of New York": {
+   "coord": [
+    -78.8839,
+    42.9347
+   ],
+   "source": "wikipedia",
+   "ref": "Buffalo State University",
+   "note": "The NCAA's name for it predates the 2023 rename; search matched nothing that was an institution."
+  },
+  "Vermont State University Castleton": {
+   "coord": [
+    -73.18,
+    43.607
+   ],
+   "source": "wikipedia",
+   "ref": "Castleton University",
+   "note": "The Castleton campus of Vermont State University, which competes as its own programme. Search kept matching the town of Castleton."
+  },
+  "St. Joseph's University, New York L.I.": {
+   "coord": [
+    -73.02389,
+    40.77469
+   ],
+   "source": "census",
+   "ref": "155 W Roe Blvd, Patchogue NY",
+   "note": "The Long Island campus in Patchogue, not the Brooklyn campus the Wikipedia article is placed at."
+  },
+  "Eastern University": {
+   "coord": [
+    -75.36788,
+    40.05425
+   ],
+   "source": "census",
+   "ref": "1300 Eagle Rd, Saint Davids PA",
+   "note": "St. Davids, Pennsylvania. Search kept offering Eastern Mennonite University in Virginia, which the state check refused."
+  },
+  "Johnson & Wales University (Providence)": {
+   "coord": [
+    -71.42491,
+    41.82515
+   ],
+   "source": "osm",
+   "ref": "relation/13794009",
+   "note": "The Downcity campus in Providence. Two NCAA programmes share one Wikipedia article, so each campus is pinned separately."
+  },
+  "Johnson & Wales University Charlotte": {
+   "coord": [
+    -80.85008,
+    35.233
+   ],
+   "source": "census",
+   "ref": "801 W Trade St, Charlotte NC",
+   "note": "The Charlotte campus, which the shared article does not cover."
+  }
  }
 }

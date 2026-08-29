@@ -20300,5 +20300,3114 @@
    "city": "Sacramento, California",
    "venue": null
   }
+ ],
+ "ncaad3m": [
+  {
+   "name": "Adrian College",
+   "id": "ncaad3m:adrian-college",
+   "city": null
+  },
+  {
+   "name": "Albion College",
+   "id": "ncaad3m:albion-college",
+   "city": null
+  },
+  {
+   "name": "Albright College",
+   "id": "ncaad3m:albright-college",
+   "city": null
+  },
+  {
+   "name": "Alfred University",
+   "id": "ncaad3m:alfred-university",
+   "city": null
+  },
+  {
+   "name": "Allegheny College",
+   "id": "ncaad3m:allegheny-college",
+   "city": null
+  },
+  {
+   "name": "Alma College",
+   "id": "ncaad3m:alma-college",
+   "city": null
+  },
+  {
+   "name": "Alvernia University",
+   "id": "ncaad3m:alvernia-university",
+   "city": null
+  },
+  {
+   "name": "Amherst College",
+   "id": "ncaad3m:amherst-college",
+   "city": null
+  },
+  {
+   "name": "Arcadia University",
+   "id": "ncaad3m:arcadia-university",
+   "city": null
+  },
+  {
+   "name": "Augsburg University",
+   "id": "ncaad3m:augsburg-university",
+   "city": null
+  },
+  {
+   "name": "Augustana College (Illinois)",
+   "id": "ncaad3m:augustana-college-illinois",
+   "city": null
+  },
+  {
+   "name": "Aurora University",
+   "id": "ncaad3m:aurora-university",
+   "city": null
+  },
+  {
+   "name": "Averett University",
+   "id": "ncaad3m:averett-university",
+   "city": null
+  },
+  {
+   "name": "Azusa Pacific University",
+   "id": "ncaad3m:azusa-pacific-university",
+   "city": null
+  },
+  {
+   "name": "Babson College",
+   "id": "ncaad3m:babson-college",
+   "city": null
+  },
+  {
+   "name": "Baldwin Wallace University",
+   "id": "ncaad3m:baldwin-wallace-university",
+   "city": null
+  },
+  {
+   "name": "Baruch College",
+   "id": "ncaad3m:baruch-college",
+   "city": null
+  },
+  {
+   "name": "Bates College",
+   "id": "ncaad3m:bates-college",
+   "city": null
+  },
+  {
+   "name": "Batten University",
+   "id": "ncaad3m:batten-university",
+   "city": null
+  },
+  {
+   "name": "Belhaven University",
+   "id": "ncaad3m:belhaven-university",
+   "city": null
+  },
+  {
+   "name": "Benedictine University (Illinois)",
+   "id": "ncaad3m:benedictine-university-illinois",
+   "city": null
+  },
+  {
+   "name": "Berea College",
+   "id": "ncaad3m:berea-college",
+   "city": null
+  },
+  {
+   "name": "Berry College",
+   "id": "ncaad3m:berry-college",
+   "city": null
+  },
+  {
+   "name": "Bethany Lutheran College",
+   "id": "ncaad3m:bethany-lutheran-college",
+   "city": null
+  },
+  {
+   "name": "Bethel University (Minnesota)",
+   "id": "ncaad3m:bethel-university-minnesota",
+   "city": null
+  },
+  {
+   "name": "Brandeis University",
+   "id": "ncaad3m:brandeis-university",
+   "city": null
+  },
+  {
+   "name": "Brevard College",
+   "id": "ncaad3m:brevard-college",
+   "city": null
+  },
+  {
+   "name": "Brooklyn College",
+   "id": "ncaad3m:brooklyn-college",
+   "city": null
+  },
+  {
+   "name": "Buena Vista University",
+   "id": "ncaad3m:buena-vista-university",
+   "city": null
+  },
+  {
+   "name": "Buffalo State, State University of New York",
+   "id": "ncaad3m:buffalo-state-state-university-of-new-york",
+   "city": null
+  },
+  {
+   "name": "Cairn University",
+   "id": "ncaad3m:cairn-university",
+   "city": null
+  },
+  {
+   "name": "California Institute of Technology",
+   "id": "ncaad3m:california-institute-of-technology",
+   "city": null
+  },
+  {
+   "name": "California Lutheran University",
+   "id": "ncaad3m:california-lutheran-university",
+   "city": null
+  },
+  {
+   "name": "Calvin University",
+   "id": "ncaad3m:calvin-university",
+   "city": null
+  },
+  {
+   "name": "Carroll University (Wisconsin)",
+   "id": "ncaad3m:carroll-university-wisconsin",
+   "city": null
+  },
+  {
+   "name": "Carthage College",
+   "id": "ncaad3m:carthage-college",
+   "city": null
+  },
+  {
+   "name": "Case Western Reserve University",
+   "id": "ncaad3m:case-western-reserve-university",
+   "city": null
+  },
+  {
+   "name": "Catholic University",
+   "id": "ncaad3m:catholic-university",
+   "city": null
+  },
+  {
+   "name": "Centenary University (New Jersey)",
+   "id": "ncaad3m:centenary-university-new-jersey",
+   "city": null
+  },
+  {
+   "name": "Centre College",
+   "id": "ncaad3m:centre-college",
+   "city": null
+  },
+  {
+   "name": "Chapman University",
+   "id": "ncaad3m:chapman-university",
+   "city": null
+  },
+  {
+   "name": "Chatham University",
+   "id": "ncaad3m:chatham-university",
+   "city": null
+  },
+  {
+   "name": "Christopher Newport University",
+   "id": "ncaad3m:christopher-newport-university",
+   "city": null
+  },
+  {
+   "name": "Claremont McKenna-Harvey Mudd-Scripps Colleges",
+   "id": "ncaad3m:claremont-mckenna-harvey-mudd-scripps-colleges",
+   "city": null
+  },
+  {
+   "name": "Clark University (Massachusetts)",
+   "id": "ncaad3m:clark-university-massachusetts",
+   "city": null
+  },
+  {
+   "name": "Clarkson University",
+   "id": "ncaad3m:clarkson-university",
+   "city": null
+  },
+  {
+   "name": "Coe College",
+   "id": "ncaad3m:coe-college",
+   "city": null
+  },
+  {
+   "name": "Colby College",
+   "id": "ncaad3m:colby-college",
+   "city": null
+  },
+  {
+   "name": "Colby-Sawyer College",
+   "id": "ncaad3m:colby-sawyer-college",
+   "city": null
+  },
+  {
+   "name": "Concordia University Chicago",
+   "id": "ncaad3m:concordia-university-chicago",
+   "city": null
+  },
+  {
+   "name": "Concordia University Texas",
+   "id": "ncaad3m:concordia-university-texas",
+   "city": null
+  },
+  {
+   "name": "Concordia University Wisconsin",
+   "id": "ncaad3m:concordia-university-wisconsin",
+   "city": null
+  },
+  {
+   "name": "Connecticut College",
+   "id": "ncaad3m:connecticut-college",
+   "city": null
+  },
+  {
+   "name": "Cornell College",
+   "id": "ncaad3m:cornell-college",
+   "city": null
+  },
+  {
+   "name": "Covenant College",
+   "id": "ncaad3m:covenant-college",
+   "city": null
+  },
+  {
+   "name": "Crown College (Minnesota)",
+   "id": "ncaad3m:crown-college-minnesota",
+   "city": null
+  },
+  {
+   "name": "Dean College",
+   "id": "ncaad3m:dean-college",
+   "city": null
+  },
+  {
+   "name": "Denison University",
+   "id": "ncaad3m:denison-university",
+   "city": null
+  },
+  {
+   "name": "DePauw University",
+   "id": "ncaad3m:depauw-university",
+   "city": null
+  },
+  {
+   "name": "DeSales University",
+   "id": "ncaad3m:desales-university",
+   "city": null
+  },
+  {
+   "name": "Dickinson College",
+   "id": "ncaad3m:dickinson-college",
+   "city": null
+  },
+  {
+   "name": "Dominican University (Illinois)",
+   "id": "ncaad3m:dominican-university-illinois",
+   "city": null
+  },
+  {
+   "name": "Drew University",
+   "id": "ncaad3m:drew-university",
+   "city": null
+  },
+  {
+   "name": "Earlham College",
+   "id": "ncaad3m:earlham-college",
+   "city": null
+  },
+  {
+   "name": "East Texas Baptist University",
+   "id": "ncaad3m:east-texas-baptist-university",
+   "city": null
+  },
+  {
+   "name": "Eastern Connecticut State University",
+   "id": "ncaad3m:eastern-connecticut-state-university",
+   "city": null
+  },
+  {
+   "name": "Eastern University",
+   "id": "ncaad3m:eastern-university",
+   "city": null
+  },
+  {
+   "name": "Edgewood University",
+   "id": "ncaad3m:edgewood-university",
+   "city": null
+  },
+  {
+   "name": "Elizabethtown College",
+   "id": "ncaad3m:elizabethtown-college",
+   "city": null
+  },
+  {
+   "name": "Elmhurst University",
+   "id": "ncaad3m:elmhurst-university",
+   "city": null
+  },
+  {
+   "name": "Emerson College",
+   "id": "ncaad3m:emerson-college",
+   "city": null
+  },
+  {
+   "name": "Emmanuel College (Massachusetts)",
+   "id": "ncaad3m:emmanuel-college-massachusetts",
+   "city": null
+  },
+  {
+   "name": "Emory University",
+   "id": "ncaad3m:emory-university",
+   "city": null
+  },
+  {
+   "name": "Fairleigh Dickinson University, Florham",
+   "id": "ncaad3m:fairleigh-dickinson-university-florham",
+   "city": null
+  },
+  {
+   "name": "Farmingdale State College",
+   "id": "ncaad3m:farmingdale-state-college",
+   "city": null
+  },
+  {
+   "name": "Ferrum College",
+   "id": "ncaad3m:ferrum-college",
+   "city": null
+  },
+  {
+   "name": "Franklin & Marshall College",
+   "id": "ncaad3m:franklin-marshall-college",
+   "city": null
+  },
+  {
+   "name": "Franklin College",
+   "id": "ncaad3m:franklin-college",
+   "city": null
+  },
+  {
+   "name": "Gallaudet University",
+   "id": "ncaad3m:gallaudet-university",
+   "city": null
+  },
+  {
+   "name": "Geneva College",
+   "id": "ncaad3m:geneva-college",
+   "city": null
+  },
+  {
+   "name": "George Fox University",
+   "id": "ncaad3m:george-fox-university",
+   "city": null
+  },
+  {
+   "name": "Gettysburg College",
+   "id": "ncaad3m:gettysburg-college",
+   "city": null
+  },
+  {
+   "name": "Gordon College",
+   "id": "ncaad3m:gordon-college",
+   "city": null
+  },
+  {
+   "name": "Greensboro College",
+   "id": "ncaad3m:greensboro-college",
+   "city": null
+  },
+  {
+   "name": "Grinnell College",
+   "id": "ncaad3m:grinnell-college",
+   "city": null
+  },
+  {
+   "name": "Grove City College",
+   "id": "ncaad3m:grove-city-college",
+   "city": null
+  },
+  {
+   "name": "Gwynedd Mercy University",
+   "id": "ncaad3m:gwynedd-mercy-university",
+   "city": null
+  },
+  {
+   "name": "Hamline University",
+   "id": "ncaad3m:hamline-university",
+   "city": null
+  },
+  {
+   "name": "Hampden-Sydney College",
+   "id": "ncaad3m:hampden-sydney-college",
+   "city": null
+  },
+  {
+   "name": "Hanover College",
+   "id": "ncaad3m:hanover-college",
+   "city": null
+  },
+  {
+   "name": "Hardin-Simmons University",
+   "id": "ncaad3m:hardin-simmons-university",
+   "city": null
+  },
+  {
+   "name": "Haverford College",
+   "id": "ncaad3m:haverford-college",
+   "city": null
+  },
+  {
+   "name": "Heidelberg University",
+   "id": "ncaad3m:heidelberg-university",
+   "city": null
+  },
+  {
+   "name": "Hendrix College",
+   "id": "ncaad3m:hendrix-college",
+   "city": null
+  },
+  {
+   "name": "Hilbert College",
+   "id": "ncaad3m:hilbert-college",
+   "city": null
+  },
+  {
+   "name": "Hiram College",
+   "id": "ncaad3m:hiram-college",
+   "city": null
+  },
+  {
+   "name": "Hobart and William Smith Colleges",
+   "id": "ncaad3m:hobart-and-william-smith-colleges",
+   "city": null
+  },
+  {
+   "name": "Hood College",
+   "id": "ncaad3m:hood-college",
+   "city": null
+  },
+  {
+   "name": "Hope College",
+   "id": "ncaad3m:hope-college",
+   "city": null
+  },
+  {
+   "name": "Houghton University",
+   "id": "ncaad3m:houghton-university",
+   "city": null
+  },
+  {
+   "name": "Howard Payne University",
+   "id": "ncaad3m:howard-payne-university",
+   "city": null
+  },
+  {
+   "name": "Hunter College",
+   "id": "ncaad3m:hunter-college",
+   "city": null
+  },
+  {
+   "name": "Husson University",
+   "id": "ncaad3m:husson-university",
+   "city": null
+  },
+  {
+   "name": "Illinois College",
+   "id": "ncaad3m:illinois-college",
+   "city": null
+  },
+  {
+   "name": "Illinois Wesleyan University",
+   "id": "ncaad3m:illinois-wesleyan-university",
+   "city": null
+  },
+  {
+   "name": "Immaculata University",
+   "id": "ncaad3m:immaculata-university",
+   "city": null
+  },
+  {
+   "name": "Ithaca College",
+   "id": "ncaad3m:ithaca-college",
+   "city": null
+  },
+  {
+   "name": "John Carroll University",
+   "id": "ncaad3m:john-carroll-university",
+   "city": null
+  },
+  {
+   "name": "John Jay College of Criminal Justice",
+   "id": "ncaad3m:john-jay-college-of-criminal-justice",
+   "city": null
+  },
+  {
+   "name": "Johns Hopkins University",
+   "id": "ncaad3m:johns-hopkins-university",
+   "city": null
+  },
+  {
+   "name": "Johnson & Wales University (Providence)",
+   "id": "ncaad3m:johnson-wales-university-providence",
+   "city": null
+  },
+  {
+   "name": "Johnson & Wales University Charlotte",
+   "id": "ncaad3m:johnson-wales-university-charlotte",
+   "city": null
+  },
+  {
+   "name": "Kalamazoo College",
+   "id": "ncaad3m:kalamazoo-college",
+   "city": null
+  },
+  {
+   "name": "Kean University",
+   "id": "ncaad3m:kean-university",
+   "city": null
+  },
+  {
+   "name": "Kenyon College",
+   "id": "ncaad3m:kenyon-college",
+   "city": null
+  },
+  {
+   "name": "Keuka College",
+   "id": "ncaad3m:keuka-college",
+   "city": null
+  },
+  {
+   "name": "Knox College",
+   "id": "ncaad3m:knox-college",
+   "city": null
+  },
+  {
+   "name": "LaGrange College",
+   "id": "ncaad3m:lagrange-college",
+   "city": null
+  },
+  {
+   "name": "Lake Forest College",
+   "id": "ncaad3m:lake-forest-college",
+   "city": null
+  },
+  {
+   "name": "Lakeland University",
+   "id": "ncaad3m:lakeland-university",
+   "city": null
+  },
+  {
+   "name": "Lancaster Bible College",
+   "id": "ncaad3m:lancaster-bible-college",
+   "city": null
+  },
+  {
+   "name": "Lawrence University",
+   "id": "ncaad3m:lawrence-university",
+   "city": null
+  },
+  {
+   "name": "Lebanon Valley College",
+   "id": "ncaad3m:lebanon-valley-college",
+   "city": null
+  },
+  {
+   "name": "Lehman College",
+   "id": "ncaad3m:lehman-college",
+   "city": null
+  },
+  {
+   "name": "LeTourneau University",
+   "id": "ncaad3m:letourneau-university",
+   "city": null
+  },
+  {
+   "name": "Lewis & Clark College",
+   "id": "ncaad3m:lewis-clark-college",
+   "city": null
+  },
+  {
+   "name": "Linfield University",
+   "id": "ncaad3m:linfield-university",
+   "city": null
+  },
+  {
+   "name": "Loras College",
+   "id": "ncaad3m:loras-college",
+   "city": null
+  },
+  {
+   "name": "Lycoming College",
+   "id": "ncaad3m:lycoming-college",
+   "city": null
+  },
+  {
+   "name": "Lyon College",
+   "id": "ncaad3m:lyon-college",
+   "city": null
+  },
+  {
+   "name": "Maine Maritime Academy",
+   "id": "ncaad3m:maine-maritime-academy",
+   "city": null
+  },
+  {
+   "name": "Manchester University",
+   "id": "ncaad3m:manchester-university",
+   "city": null
+  },
+  {
+   "name": "Manhattanville University",
+   "id": "ncaad3m:manhattanville-university",
+   "city": null
+  },
+  {
+   "name": "Maranatha Baptist University",
+   "id": "ncaad3m:maranatha-baptist-university",
+   "city": null
+  },
+  {
+   "name": "Marian University (Wisconsin)",
+   "id": "ncaad3m:marian-university-wisconsin",
+   "city": null
+  },
+  {
+   "name": "Marietta College",
+   "id": "ncaad3m:marietta-college",
+   "city": null
+  },
+  {
+   "name": "Martin Luther College",
+   "id": "ncaad3m:martin-luther-college",
+   "city": null
+  },
+  {
+   "name": "Mary Baldwin University",
+   "id": "ncaad3m:mary-baldwin-university",
+   "city": null
+  },
+  {
+   "name": "Marymount University (Virginia)",
+   "id": "ncaad3m:marymount-university-virginia",
+   "city": null
+  },
+  {
+   "name": "Maryville College (Tennessee)",
+   "id": "ncaad3m:maryville-college-tennessee",
+   "city": null
+  },
+  {
+   "name": "Massachusetts Institute of Technology",
+   "id": "ncaad3m:massachusetts-institute-of-technology",
+   "city": null
+  },
+  {
+   "name": "McMurry University",
+   "id": "ncaad3m:mcmurry-university",
+   "city": null
+  },
+  {
+   "name": "Messiah University",
+   "id": "ncaad3m:messiah-university",
+   "city": null
+  },
+  {
+   "name": "Methodist University",
+   "id": "ncaad3m:methodist-university",
+   "city": null
+  },
+  {
+   "name": "Millikin University",
+   "id": "ncaad3m:millikin-university",
+   "city": null
+  },
+  {
+   "name": "Millsaps College",
+   "id": "ncaad3m:millsaps-college",
+   "city": null
+  },
+  {
+   "name": "Milwaukee School of Engineering",
+   "id": "ncaad3m:milwaukee-school-of-engineering",
+   "city": null
+  },
+  {
+   "name": "Mississippi University for Women",
+   "id": "ncaad3m:mississippi-university-for-women",
+   "city": null
+  },
+  {
+   "name": "Monmouth College (Illinois)",
+   "id": "ncaad3m:monmouth-college-illinois",
+   "city": null
+  },
+  {
+   "name": "Montclair State University",
+   "id": "ncaad3m:montclair-state-university",
+   "city": null
+  },
+  {
+   "name": "Mount Aloysius College",
+   "id": "ncaad3m:mount-aloysius-college",
+   "city": null
+  },
+  {
+   "name": "Mount St. Joseph University",
+   "id": "ncaad3m:mount-st-joseph-university",
+   "city": null
+  },
+  {
+   "name": "Nazareth University",
+   "id": "ncaad3m:nazareth-university",
+   "city": null
+  },
+  {
+   "name": "Nebraska Wesleyan University",
+   "id": "ncaad3m:nebraska-wesleyan-university",
+   "city": null
+  },
+  {
+   "name": "New York University",
+   "id": "ncaad3m:new-york-university",
+   "city": null
+  },
+  {
+   "name": "Nichols College",
+   "id": "ncaad3m:nichols-college",
+   "city": null
+  },
+  {
+   "name": "North Carolina Wesleyan University",
+   "id": "ncaad3m:north-carolina-wesleyan-university",
+   "city": null
+  },
+  {
+   "name": "North Central College",
+   "id": "ncaad3m:north-central-college",
+   "city": null
+  },
+  {
+   "name": "North Central University",
+   "id": "ncaad3m:north-central-university",
+   "city": null
+  },
+  {
+   "name": "Norwich University",
+   "id": "ncaad3m:norwich-university",
+   "city": null
+  },
+  {
+   "name": "Notre Dame of Maryland University",
+   "id": "ncaad3m:notre-dame-of-maryland-university",
+   "city": null
+  },
+  {
+   "name": "Oberlin College",
+   "id": "ncaad3m:oberlin-college",
+   "city": null
+  },
+  {
+   "name": "Occidental College",
+   "id": "ncaad3m:occidental-college",
+   "city": null
+  },
+  {
+   "name": "Oglethorpe University",
+   "id": "ncaad3m:oglethorpe-university",
+   "city": null
+  },
+  {
+   "name": "Ohio Wesleyan University",
+   "id": "ncaad3m:ohio-wesleyan-university",
+   "city": null
+  },
+  {
+   "name": "Otterbein University",
+   "id": "ncaad3m:otterbein-university",
+   "city": null
+  },
+  {
+   "name": "Pacific Lutheran University",
+   "id": "ncaad3m:pacific-lutheran-university",
+   "city": null
+  },
+  {
+   "name": "Pacific University (Oregon)",
+   "id": "ncaad3m:pacific-university-oregon",
+   "city": null
+  },
+  {
+   "name": "Penn State Berks College",
+   "id": "ncaad3m:penn-state-berks-college",
+   "city": null
+  },
+  {
+   "name": "Penn State University, Abington",
+   "id": "ncaad3m:penn-state-university-abington",
+   "city": null
+  },
+  {
+   "name": "Pennsylvania College of Technology",
+   "id": "ncaad3m:pennsylvania-college-of-technology",
+   "city": null
+  },
+  {
+   "name": "Pfeiffer University",
+   "id": "ncaad3m:pfeiffer-university",
+   "city": null
+  },
+  {
+   "name": "Piedmont University",
+   "id": "ncaad3m:piedmont-university",
+   "city": null
+  },
+  {
+   "name": "Plattsburgh State University of New York",
+   "id": "ncaad3m:plattsburgh-state-university-of-new-york",
+   "city": null
+  },
+  {
+   "name": "Plymouth State University",
+   "id": "ncaad3m:plymouth-state-university",
+   "city": null
+  },
+  {
+   "name": "Pomona-Pitzer Colleges",
+   "id": "ncaad3m:pomona-pitzer-colleges",
+   "city": null
+  },
+  {
+   "name": "Pratt Institute",
+   "id": "ncaad3m:pratt-institute",
+   "city": null
+  },
+  {
+   "name": "Principia College",
+   "id": "ncaad3m:principia-college",
+   "city": null
+  },
+  {
+   "name": "Ramapo College",
+   "id": "ncaad3m:ramapo-college",
+   "city": null
+  },
+  {
+   "name": "Randolph College",
+   "id": "ncaad3m:randolph-college",
+   "city": null
+  },
+  {
+   "name": "Randolph-Macon College",
+   "id": "ncaad3m:randolph-macon-college",
+   "city": null
+  },
+  {
+   "name": "Regent University",
+   "id": "ncaad3m:regent-university",
+   "city": null
+  },
+  {
+   "name": "Rensselaer Polytechnic Institute",
+   "id": "ncaad3m:rensselaer-polytechnic-institute",
+   "city": null
+  },
+  {
+   "name": "Rhode Island College",
+   "id": "ncaad3m:rhode-island-college",
+   "city": null
+  },
+  {
+   "name": "Rhodes College",
+   "id": "ncaad3m:rhodes-college",
+   "city": null
+  },
+  {
+   "name": "Ripon College",
+   "id": "ncaad3m:ripon-college",
+   "city": null
+  },
+  {
+   "name": "Rivier University",
+   "id": "ncaad3m:rivier-university",
+   "city": null
+  },
+  {
+   "name": "Rochester Institute of Technology",
+   "id": "ncaad3m:rochester-institute-of-technology",
+   "city": null
+  },
+  {
+   "name": "Rockford University",
+   "id": "ncaad3m:rockford-university",
+   "city": null
+  },
+  {
+   "name": "Roger Williams University",
+   "id": "ncaad3m:roger-williams-university",
+   "city": null
+  },
+  {
+   "name": "Rowan University",
+   "id": "ncaad3m:rowan-university",
+   "city": null
+  },
+  {
+   "name": "Rutgers, The State Univ. of New Jersey, Camden",
+   "id": "ncaad3m:rutgers-the-state-univ-of-new-jersey-camden",
+   "city": null
+  },
+  {
+   "name": "Rutgers, The State Univ. of New Jersey, Newark",
+   "id": "ncaad3m:rutgers-the-state-univ-of-new-jersey-newark",
+   "city": null
+  },
+  {
+   "name": "Saint Elizabeth University",
+   "id": "ncaad3m:saint-elizabeth-university",
+   "city": null
+  },
+  {
+   "name": "Saint Francis University ",
+   "id": "ncaad3m:saint-francis-university",
+   "city": null
+  },
+  {
+   "name": "Saint John's University (Minnesota)",
+   "id": "ncaad3m:saint-john-s-university-minnesota",
+   "city": null
+  },
+  {
+   "name": "Saint Joseph's College (Maine)",
+   "id": "ncaad3m:saint-joseph-s-college-maine",
+   "city": null
+  },
+  {
+   "name": "Saint Mary's University of Minnesota",
+   "id": "ncaad3m:saint-mary-s-university-of-minnesota",
+   "city": null
+  },
+  {
+   "name": "Saint Vincent College",
+   "id": "ncaad3m:saint-vincent-college",
+   "city": null
+  },
+  {
+   "name": "Salisbury University",
+   "id": "ncaad3m:salisbury-university",
+   "city": null
+  },
+  {
+   "name": "Salve Regina University",
+   "id": "ncaad3m:salve-regina-university",
+   "city": null
+  },
+  {
+   "name": "Sarah Lawrence College",
+   "id": "ncaad3m:sarah-lawrence-college",
+   "city": null
+  },
+  {
+   "name": "Shenandoah University",
+   "id": "ncaad3m:shenandoah-university",
+   "city": null
+  },
+  {
+   "name": "Skidmore College",
+   "id": "ncaad3m:skidmore-college",
+   "city": null
+  },
+  {
+   "name": "Southern Virginia University",
+   "id": "ncaad3m:southern-virginia-university",
+   "city": null
+  },
+  {
+   "name": "Southwestern University (Texas)",
+   "id": "ncaad3m:southwestern-university-texas",
+   "city": null
+  },
+  {
+   "name": "Spalding University",
+   "id": "ncaad3m:spalding-university",
+   "city": null
+  },
+  {
+   "name": "St. John Fisher University",
+   "id": "ncaad3m:st-john-fisher-university",
+   "city": null
+  },
+  {
+   "name": "St. Joseph's University NY (Brooklyn)",
+   "id": "ncaad3m:st-joseph-s-university-ny-brooklyn",
+   "city": null
+  },
+  {
+   "name": "St. Joseph's University, New York L.I.",
+   "id": "ncaad3m:st-joseph-s-university-new-york-l-i",
+   "city": null
+  },
+  {
+   "name": "St. Lawrence University",
+   "id": "ncaad3m:st-lawrence-university",
+   "city": null
+  },
+  {
+   "name": "St. Mary's College of Maryland",
+   "id": "ncaad3m:st-mary-s-college-of-maryland",
+   "city": null
+  },
+  {
+   "name": "St. Norbert College",
+   "id": "ncaad3m:st-norbert-college",
+   "city": null
+  },
+  {
+   "name": "St. Olaf College",
+   "id": "ncaad3m:st-olaf-college",
+   "city": null
+  },
+  {
+   "name": "State University of New York at Brockport",
+   "id": "ncaad3m:state-university-of-new-york-at-brockport",
+   "city": null
+  },
+  {
+   "name": "State University of New York at Canton",
+   "id": "ncaad3m:state-university-of-new-york-at-canton",
+   "city": null
+  },
+  {
+   "name": "State University of New York at Cobleskill",
+   "id": "ncaad3m:state-university-of-new-york-at-cobleskill",
+   "city": null
+  },
+  {
+   "name": "State University of New York at Geneseo",
+   "id": "ncaad3m:state-university-of-new-york-at-geneseo",
+   "city": null
+  },
+  {
+   "name": "State University of New York at Morrisville",
+   "id": "ncaad3m:state-university-of-new-york-at-morrisville",
+   "city": null
+  },
+  {
+   "name": "State University of New York at New Paltz",
+   "id": "ncaad3m:state-university-of-new-york-at-new-paltz",
+   "city": null
+  },
+  {
+   "name": "State University of New York at Old Westbury",
+   "id": "ncaad3m:state-university-of-new-york-at-old-westbury",
+   "city": null
+  },
+  {
+   "name": "State University of New York at Oneonta",
+   "id": "ncaad3m:state-university-of-new-york-at-oneonta",
+   "city": null
+  },
+  {
+   "name": "State University of New York at Oswego",
+   "id": "ncaad3m:state-university-of-new-york-at-oswego",
+   "city": null
+  },
+  {
+   "name": "State University of New York at Potsdam",
+   "id": "ncaad3m:state-university-of-new-york-at-potsdam",
+   "city": null
+  },
+  {
+   "name": "State University of New York Maritime College",
+   "id": "ncaad3m:state-university-of-new-york-maritime-college",
+   "city": null
+  },
+  {
+   "name": "State University of New York Polytechnic Institute",
+   "id": "ncaad3m:state-university-of-new-york-polytechnic-institute",
+   "city": null
+  },
+  {
+   "name": "Stevens Institute of Technology",
+   "id": "ncaad3m:stevens-institute-of-technology",
+   "city": null
+  },
+  {
+   "name": "Stevenson University",
+   "id": "ncaad3m:stevenson-university",
+   "city": null
+  },
+  {
+   "name": "Stockton University",
+   "id": "ncaad3m:stockton-university",
+   "city": null
+  },
+  {
+   "name": "Susquehanna University",
+   "id": "ncaad3m:susquehanna-university",
+   "city": null
+  },
+  {
+   "name": "Swarthmore College",
+   "id": "ncaad3m:swarthmore-college",
+   "city": null
+  },
+  {
+   "name": "Texas Lutheran University",
+   "id": "ncaad3m:texas-lutheran-university",
+   "city": null
+  },
+  {
+   "name": "The College of New Jersey",
+   "id": "ncaad3m:the-college-of-new-jersey",
+   "city": null
+  },
+  {
+   "name": "The College of St. Scholastica",
+   "id": "ncaad3m:the-college-of-st-scholastica",
+   "city": null
+  },
+  {
+   "name": "The College of Wooster",
+   "id": "ncaad3m:the-college-of-wooster",
+   "city": null
+  },
+  {
+   "name": "The State University of New York at Fredonia",
+   "id": "ncaad3m:the-state-university-of-new-york-at-fredonia",
+   "city": null
+  },
+  {
+   "name": "Thomas College",
+   "id": "ncaad3m:thomas-college",
+   "city": null
+  },
+  {
+   "name": "Transylvania University",
+   "id": "ncaad3m:transylvania-university",
+   "city": null
+  },
+  {
+   "name": "Trine University",
+   "id": "ncaad3m:trine-university",
+   "city": null
+  },
+  {
+   "name": "Trinity College (Connecticut)",
+   "id": "ncaad3m:trinity-college-connecticut",
+   "city": null
+  },
+  {
+   "name": "Trinity University (Texas)",
+   "id": "ncaad3m:trinity-university-texas",
+   "city": null
+  },
+  {
+   "name": "Tufts University",
+   "id": "ncaad3m:tufts-university",
+   "city": null
+  },
+  {
+   "name": "U.S. Coast Guard Academy",
+   "id": "ncaad3m:u-s-coast-guard-academy",
+   "city": null
+  },
+  {
+   "name": "U.S. Merchant Marine Academy",
+   "id": "ncaad3m:u-s-merchant-marine-academy",
+   "city": null
+  },
+  {
+   "name": "Union College (New York)",
+   "id": "ncaad3m:union-college-new-york",
+   "city": null
+  },
+  {
+   "name": "University of California, Santa Cruz",
+   "id": "ncaad3m:university-of-california-santa-cruz",
+   "city": null
+  },
+  {
+   "name": "University of Chicago",
+   "id": "ncaad3m:university-of-chicago",
+   "city": null
+  },
+  {
+   "name": "University of Dallas",
+   "id": "ncaad3m:university-of-dallas",
+   "city": null
+  },
+  {
+   "name": "University of Hartford",
+   "id": "ncaad3m:university-of-hartford",
+   "city": null
+  },
+  {
+   "name": "University of La Verne",
+   "id": "ncaad3m:university-of-la-verne",
+   "city": null
+  },
+  {
+   "name": "University of Lynchburg",
+   "id": "ncaad3m:university-of-lynchburg",
+   "city": null
+  },
+  {
+   "name": "University of Maine at Presque Isle",
+   "id": "ncaad3m:university-of-maine-at-presque-isle",
+   "city": null
+  },
+  {
+   "name": "University of Maine, Farmington",
+   "id": "ncaad3m:university-of-maine-farmington",
+   "city": null
+  },
+  {
+   "name": "University of Mary Washington",
+   "id": "ncaad3m:university-of-mary-washington",
+   "city": null
+  },
+  {
+   "name": "University of Massachusetts Boston",
+   "id": "ncaad3m:university-of-massachusetts-boston",
+   "city": null
+  },
+  {
+   "name": "University of Massachusetts, Dartmouth",
+   "id": "ncaad3m:university-of-massachusetts-dartmouth",
+   "city": null
+  },
+  {
+   "name": "University of Minnesota, Morris",
+   "id": "ncaad3m:university-of-minnesota-morris",
+   "city": null
+  },
+  {
+   "name": "University of Mount Saint Vincent",
+   "id": "ncaad3m:university-of-mount-saint-vincent",
+   "city": null
+  },
+  {
+   "name": "University of Mount Union",
+   "id": "ncaad3m:university-of-mount-union",
+   "city": null
+  },
+  {
+   "name": "University of New England",
+   "id": "ncaad3m:university-of-new-england",
+   "city": null
+  },
+  {
+   "name": "University of Northwestern-St. Paul",
+   "id": "ncaad3m:university-of-northwestern-st-paul",
+   "city": null
+  },
+  {
+   "name": "University of Pittsburgh, Greensburg",
+   "id": "ncaad3m:university-of-pittsburgh-greensburg",
+   "city": null
+  },
+  {
+   "name": "University of Puget Sound",
+   "id": "ncaad3m:university-of-puget-sound",
+   "city": null
+  },
+  {
+   "name": "University of Scranton",
+   "id": "ncaad3m:university-of-scranton",
+   "city": null
+  },
+  {
+   "name": "University of Southern Maine",
+   "id": "ncaad3m:university-of-southern-maine",
+   "city": null
+  },
+  {
+   "name": "University of St. Thomas (Texas)",
+   "id": "ncaad3m:university-of-st-thomas-texas",
+   "city": null
+  },
+  {
+   "name": "University of the Ozarks (Arkansas)",
+   "id": "ncaad3m:university-of-the-ozarks-arkansas",
+   "city": null
+  },
+  {
+   "name": "University of the South",
+   "id": "ncaad3m:university-of-the-south",
+   "city": null
+  },
+  {
+   "name": "University of Wisconsin-Eau Claire",
+   "id": "ncaad3m:university-of-wisconsin-eau-claire",
+   "city": null
+  },
+  {
+   "name": "University of Wisconsin-Oshkosh",
+   "id": "ncaad3m:university-of-wisconsin-oshkosh",
+   "city": null
+  },
+  {
+   "name": "University of Wisconsin-Platteville",
+   "id": "ncaad3m:university-of-wisconsin-platteville",
+   "city": null
+  },
+  {
+   "name": "University of Wisconsin-River Falls",
+   "id": "ncaad3m:university-of-wisconsin-river-falls",
+   "city": null
+  },
+  {
+   "name": "University of Wisconsin-Stevens Point",
+   "id": "ncaad3m:university-of-wisconsin-stevens-point",
+   "city": null
+  },
+  {
+   "name": "University of Wisconsin-Stout Polytechnic",
+   "id": "ncaad3m:university-of-wisconsin-stout-polytechnic",
+   "city": null
+  },
+  {
+   "name": "University of Wisconsin-Superior",
+   "id": "ncaad3m:university-of-wisconsin-superior",
+   "city": null
+  },
+  {
+   "name": "University of Wisconsin-Whitewater",
+   "id": "ncaad3m:university-of-wisconsin-whitewater",
+   "city": null
+  },
+  {
+   "name": "Ursinus College",
+   "id": "ncaad3m:ursinus-college",
+   "city": null
+  },
+  {
+   "name": "Utica University",
+   "id": "ncaad3m:utica-university",
+   "city": null
+  },
+  {
+   "name": "Vassar College",
+   "id": "ncaad3m:vassar-college",
+   "city": null
+  },
+  {
+   "name": "Vermont State University Castleton",
+   "id": "ncaad3m:vermont-state-university-castleton",
+   "city": null
+  },
+  {
+   "name": "Vermont State University Lyndon",
+   "id": "ncaad3m:vermont-state-university-lyndon",
+   "city": null
+  },
+  {
+   "name": "Wabash College",
+   "id": "ncaad3m:wabash-college",
+   "city": null
+  },
+  {
+   "name": "Warren Wilson College",
+   "id": "ncaad3m:warren-wilson-college",
+   "city": null
+  },
+  {
+   "name": "Wartburg College",
+   "id": "ncaad3m:wartburg-college",
+   "city": null
+  },
+  {
+   "name": "Washington and Jefferson College",
+   "id": "ncaad3m:washington-and-jefferson-college",
+   "city": null
+  },
+  {
+   "name": "Washington and Lee University",
+   "id": "ncaad3m:washington-and-lee-university",
+   "city": null
+  },
+  {
+   "name": "Washington College (Maryland)",
+   "id": "ncaad3m:washington-college-maryland",
+   "city": null
+  },
+  {
+   "name": "Washington University in St. Louis",
+   "id": "ncaad3m:washington-university-in-st-louis",
+   "city": null
+  },
+  {
+   "name": "Waynesburg University",
+   "id": "ncaad3m:waynesburg-university",
+   "city": null
+  },
+  {
+   "name": "Webster University",
+   "id": "ncaad3m:webster-university",
+   "city": null
+  },
+  {
+   "name": "Western Connecticut State University",
+   "id": "ncaad3m:western-connecticut-state-university",
+   "city": null
+  },
+  {
+   "name": "Westminster College (Missouri)",
+   "id": "ncaad3m:westminster-college-missouri",
+   "city": null
+  },
+  {
+   "name": "Wheaton College (Illinois)",
+   "id": "ncaad3m:wheaton-college-illinois",
+   "city": null
+  },
+  {
+   "name": "Wheaton College (Massachusetts)",
+   "id": "ncaad3m:wheaton-college-massachusetts",
+   "city": null
+  },
+  {
+   "name": "Whittier College",
+   "id": "ncaad3m:whittier-college",
+   "city": null
+  },
+  {
+   "name": "Whitworth University",
+   "id": "ncaad3m:whitworth-university",
+   "city": null
+  },
+  {
+   "name": "Widener University",
+   "id": "ncaad3m:widener-university",
+   "city": null
+  },
+  {
+   "name": "Wilkes University",
+   "id": "ncaad3m:wilkes-university",
+   "city": null
+  },
+  {
+   "name": "William Paterson University of New Jersey",
+   "id": "ncaad3m:william-paterson-university-of-new-jersey",
+   "city": null
+  },
+  {
+   "name": "William Peace University",
+   "id": "ncaad3m:william-peace-university",
+   "city": null
+  },
+  {
+   "name": "Williams College",
+   "id": "ncaad3m:williams-college",
+   "city": null
+  },
+  {
+   "name": "Wilson College",
+   "id": "ncaad3m:wilson-college",
+   "city": null
+  },
+  {
+   "name": "Wisconsin Lutheran College",
+   "id": "ncaad3m:wisconsin-lutheran-college",
+   "city": null
+  },
+  {
+   "name": "Worcester Polytechnic Institute",
+   "id": "ncaad3m:worcester-polytechnic-institute",
+   "city": null
+  },
+  {
+   "name": "Yeshiva University",
+   "id": "ncaad3m:yeshiva-university",
+   "city": null
+  },
+  {
+   "name": "York College (New York)",
+   "id": "ncaad3m:york-college-new-york",
+   "city": null
+  },
+  {
+   "name": "York College (Pennsylvania)",
+   "id": "ncaad3m:york-college-pennsylvania",
+   "city": null
+  }
+ ],
+ "ncaad3w": [
+  {
+   "name": "Adrian College",
+   "id": "ncaad3w:adrian-college",
+   "city": null
+  },
+  {
+   "name": "Agnes Scott College",
+   "id": "ncaad3w:agnes-scott-college",
+   "city": null
+  },
+  {
+   "name": "Albion College",
+   "id": "ncaad3w:albion-college",
+   "city": null
+  },
+  {
+   "name": "Albright College",
+   "id": "ncaad3w:albright-college",
+   "city": null
+  },
+  {
+   "name": "Alfred University",
+   "id": "ncaad3w:alfred-university",
+   "city": null
+  },
+  {
+   "name": "Allegheny College",
+   "id": "ncaad3w:allegheny-college",
+   "city": null
+  },
+  {
+   "name": "Alma College",
+   "id": "ncaad3w:alma-college",
+   "city": null
+  },
+  {
+   "name": "Alvernia University",
+   "id": "ncaad3w:alvernia-university",
+   "city": null
+  },
+  {
+   "name": "Alverno College",
+   "id": "ncaad3w:alverno-college",
+   "city": null
+  },
+  {
+   "name": "Amherst College",
+   "id": "ncaad3w:amherst-college",
+   "city": null
+  },
+  {
+   "name": "Arcadia University",
+   "id": "ncaad3w:arcadia-university",
+   "city": null
+  },
+  {
+   "name": "Augsburg University",
+   "id": "ncaad3w:augsburg-university",
+   "city": null
+  },
+  {
+   "name": "Augustana College (Illinois)",
+   "id": "ncaad3w:augustana-college-illinois",
+   "city": null
+  },
+  {
+   "name": "Aurora University",
+   "id": "ncaad3w:aurora-university",
+   "city": null
+  },
+  {
+   "name": "Averett University",
+   "id": "ncaad3w:averett-university",
+   "city": null
+  },
+  {
+   "name": "Azusa Pacific University",
+   "id": "ncaad3w:azusa-pacific-university",
+   "city": null
+  },
+  {
+   "name": "Babson College",
+   "id": "ncaad3w:babson-college",
+   "city": null
+  },
+  {
+   "name": "Baldwin Wallace University",
+   "id": "ncaad3w:baldwin-wallace-university",
+   "city": null
+  },
+  {
+   "name": "Bates College",
+   "id": "ncaad3w:bates-college",
+   "city": null
+  },
+  {
+   "name": "Batten University",
+   "id": "ncaad3w:batten-university",
+   "city": null
+  },
+  {
+   "name": "Belhaven University",
+   "id": "ncaad3w:belhaven-university",
+   "city": null
+  },
+  {
+   "name": "Benedictine University (Illinois)",
+   "id": "ncaad3w:benedictine-university-illinois",
+   "city": null
+  },
+  {
+   "name": "Berea College",
+   "id": "ncaad3w:berea-college",
+   "city": null
+  },
+  {
+   "name": "Berry College",
+   "id": "ncaad3w:berry-college",
+   "city": null
+  },
+  {
+   "name": "Bethany Lutheran College",
+   "id": "ncaad3w:bethany-lutheran-college",
+   "city": null
+  },
+  {
+   "name": "Bethel University (Minnesota)",
+   "id": "ncaad3w:bethel-university-minnesota",
+   "city": null
+  },
+  {
+   "name": "Brandeis University",
+   "id": "ncaad3w:brandeis-university",
+   "city": null
+  },
+  {
+   "name": "Brevard College",
+   "id": "ncaad3w:brevard-college",
+   "city": null
+  },
+  {
+   "name": "Brooklyn College",
+   "id": "ncaad3w:brooklyn-college",
+   "city": null
+  },
+  {
+   "name": "Buena Vista University",
+   "id": "ncaad3w:buena-vista-university",
+   "city": null
+  },
+  {
+   "name": "Buffalo State, State University of New York",
+   "id": "ncaad3w:buffalo-state-state-university-of-new-york",
+   "city": null
+  },
+  {
+   "name": "Cairn University",
+   "id": "ncaad3w:cairn-university",
+   "city": null
+  },
+  {
+   "name": "California Institute of Technology",
+   "id": "ncaad3w:california-institute-of-technology",
+   "city": null
+  },
+  {
+   "name": "California Lutheran University",
+   "id": "ncaad3w:california-lutheran-university",
+   "city": null
+  },
+  {
+   "name": "Calvin University",
+   "id": "ncaad3w:calvin-university",
+   "city": null
+  },
+  {
+   "name": "Carroll University (Wisconsin)",
+   "id": "ncaad3w:carroll-university-wisconsin",
+   "city": null
+  },
+  {
+   "name": "Carthage College",
+   "id": "ncaad3w:carthage-college",
+   "city": null
+  },
+  {
+   "name": "Case Western Reserve University",
+   "id": "ncaad3w:case-western-reserve-university",
+   "city": null
+  },
+  {
+   "name": "Catholic University",
+   "id": "ncaad3w:catholic-university",
+   "city": null
+  },
+  {
+   "name": "Cedar Crest College",
+   "id": "ncaad3w:cedar-crest-college",
+   "city": null
+  },
+  {
+   "name": "Centenary University (New Jersey)",
+   "id": "ncaad3w:centenary-university-new-jersey",
+   "city": null
+  },
+  {
+   "name": "Centre College",
+   "id": "ncaad3w:centre-college",
+   "city": null
+  },
+  {
+   "name": "Chapman University",
+   "id": "ncaad3w:chapman-university",
+   "city": null
+  },
+  {
+   "name": "Chatham University",
+   "id": "ncaad3w:chatham-university",
+   "city": null
+  },
+  {
+   "name": "Christopher Newport University",
+   "id": "ncaad3w:christopher-newport-university",
+   "city": null
+  },
+  {
+   "name": "Claremont McKenna-Harvey Mudd-Scripps Colleges",
+   "id": "ncaad3w:claremont-mckenna-harvey-mudd-scripps-colleges",
+   "city": null
+  },
+  {
+   "name": "Clark University (Massachusetts)",
+   "id": "ncaad3w:clark-university-massachusetts",
+   "city": null
+  },
+  {
+   "name": "Clarkson University",
+   "id": "ncaad3w:clarkson-university",
+   "city": null
+  },
+  {
+   "name": "Coe College",
+   "id": "ncaad3w:coe-college",
+   "city": null
+  },
+  {
+   "name": "Colby College",
+   "id": "ncaad3w:colby-college",
+   "city": null
+  },
+  {
+   "name": "Colby-Sawyer College",
+   "id": "ncaad3w:colby-sawyer-college",
+   "city": null
+  },
+  {
+   "name": "College of Saint Benedict",
+   "id": "ncaad3w:college-of-saint-benedict",
+   "city": null
+  },
+  {
+   "name": "Concordia University Chicago",
+   "id": "ncaad3w:concordia-university-chicago",
+   "city": null
+  },
+  {
+   "name": "Concordia University Texas",
+   "id": "ncaad3w:concordia-university-texas",
+   "city": null
+  },
+  {
+   "name": "Concordia University Wisconsin",
+   "id": "ncaad3w:concordia-university-wisconsin",
+   "city": null
+  },
+  {
+   "name": "Connecticut College",
+   "id": "ncaad3w:connecticut-college",
+   "city": null
+  },
+  {
+   "name": "Cornell College",
+   "id": "ncaad3w:cornell-college",
+   "city": null
+  },
+  {
+   "name": "Covenant College",
+   "id": "ncaad3w:covenant-college",
+   "city": null
+  },
+  {
+   "name": "Crown College (Minnesota)",
+   "id": "ncaad3w:crown-college-minnesota",
+   "city": null
+  },
+  {
+   "name": "Dean College",
+   "id": "ncaad3w:dean-college",
+   "city": null
+  },
+  {
+   "name": "Denison University",
+   "id": "ncaad3w:denison-university",
+   "city": null
+  },
+  {
+   "name": "DePauw University",
+   "id": "ncaad3w:depauw-university",
+   "city": null
+  },
+  {
+   "name": "DeSales University",
+   "id": "ncaad3w:desales-university",
+   "city": null
+  },
+  {
+   "name": "Dickinson College",
+   "id": "ncaad3w:dickinson-college",
+   "city": null
+  },
+  {
+   "name": "Dominican University (Illinois)",
+   "id": "ncaad3w:dominican-university-illinois",
+   "city": null
+  },
+  {
+   "name": "Drew University",
+   "id": "ncaad3w:drew-university",
+   "city": null
+  },
+  {
+   "name": "Earlham College",
+   "id": "ncaad3w:earlham-college",
+   "city": null
+  },
+  {
+   "name": "East Texas Baptist University",
+   "id": "ncaad3w:east-texas-baptist-university",
+   "city": null
+  },
+  {
+   "name": "Eastern Connecticut State University",
+   "id": "ncaad3w:eastern-connecticut-state-university",
+   "city": null
+  },
+  {
+   "name": "Eastern University",
+   "id": "ncaad3w:eastern-university",
+   "city": null
+  },
+  {
+   "name": "Edgewood University",
+   "id": "ncaad3w:edgewood-university",
+   "city": null
+  },
+  {
+   "name": "Elizabethtown College",
+   "id": "ncaad3w:elizabethtown-college",
+   "city": null
+  },
+  {
+   "name": "Elmhurst University",
+   "id": "ncaad3w:elmhurst-university",
+   "city": null
+  },
+  {
+   "name": "Emerson College",
+   "id": "ncaad3w:emerson-college",
+   "city": null
+  },
+  {
+   "name": "Emmanuel College (Massachusetts)",
+   "id": "ncaad3w:emmanuel-college-massachusetts",
+   "city": null
+  },
+  {
+   "name": "Emory University",
+   "id": "ncaad3w:emory-university",
+   "city": null
+  },
+  {
+   "name": "Fairleigh Dickinson University, Florham",
+   "id": "ncaad3w:fairleigh-dickinson-university-florham",
+   "city": null
+  },
+  {
+   "name": "Farmingdale State College",
+   "id": "ncaad3w:farmingdale-state-college",
+   "city": null
+  },
+  {
+   "name": "Ferrum College",
+   "id": "ncaad3w:ferrum-college",
+   "city": null
+  },
+  {
+   "name": "Franklin & Marshall College",
+   "id": "ncaad3w:franklin-marshall-college",
+   "city": null
+  },
+  {
+   "name": "Franklin College",
+   "id": "ncaad3w:franklin-college",
+   "city": null
+  },
+  {
+   "name": "Geneva College",
+   "id": "ncaad3w:geneva-college",
+   "city": null
+  },
+  {
+   "name": "George Fox University",
+   "id": "ncaad3w:george-fox-university",
+   "city": null
+  },
+  {
+   "name": "Gettysburg College",
+   "id": "ncaad3w:gettysburg-college",
+   "city": null
+  },
+  {
+   "name": "Gordon College",
+   "id": "ncaad3w:gordon-college",
+   "city": null
+  },
+  {
+   "name": "Greensboro College",
+   "id": "ncaad3w:greensboro-college",
+   "city": null
+  },
+  {
+   "name": "Grinnell College",
+   "id": "ncaad3w:grinnell-college",
+   "city": null
+  },
+  {
+   "name": "Grove City College",
+   "id": "ncaad3w:grove-city-college",
+   "city": null
+  },
+  {
+   "name": "Gwynedd Mercy University",
+   "id": "ncaad3w:gwynedd-mercy-university",
+   "city": null
+  },
+  {
+   "name": "Hamline University",
+   "id": "ncaad3w:hamline-university",
+   "city": null
+  },
+  {
+   "name": "Hanover College",
+   "id": "ncaad3w:hanover-college",
+   "city": null
+  },
+  {
+   "name": "Hardin-Simmons University",
+   "id": "ncaad3w:hardin-simmons-university",
+   "city": null
+  },
+  {
+   "name": "Haverford College",
+   "id": "ncaad3w:haverford-college",
+   "city": null
+  },
+  {
+   "name": "Heidelberg University",
+   "id": "ncaad3w:heidelberg-university",
+   "city": null
+  },
+  {
+   "name": "Hendrix College",
+   "id": "ncaad3w:hendrix-college",
+   "city": null
+  },
+  {
+   "name": "Hilbert College",
+   "id": "ncaad3w:hilbert-college",
+   "city": null
+  },
+  {
+   "name": "Hiram College",
+   "id": "ncaad3w:hiram-college",
+   "city": null
+  },
+  {
+   "name": "Hobart and William Smith Colleges",
+   "id": "ncaad3w:hobart-and-william-smith-colleges",
+   "city": null
+  },
+  {
+   "name": "Hollins University",
+   "id": "ncaad3w:hollins-university",
+   "city": null
+  },
+  {
+   "name": "Hood College",
+   "id": "ncaad3w:hood-college",
+   "city": null
+  },
+  {
+   "name": "Hope College",
+   "id": "ncaad3w:hope-college",
+   "city": null
+  },
+  {
+   "name": "Houghton University",
+   "id": "ncaad3w:houghton-university",
+   "city": null
+  },
+  {
+   "name": "Howard Payne University",
+   "id": "ncaad3w:howard-payne-university",
+   "city": null
+  },
+  {
+   "name": "Husson University",
+   "id": "ncaad3w:husson-university",
+   "city": null
+  },
+  {
+   "name": "Illinois College",
+   "id": "ncaad3w:illinois-college",
+   "city": null
+  },
+  {
+   "name": "Illinois Wesleyan University",
+   "id": "ncaad3w:illinois-wesleyan-university",
+   "city": null
+  },
+  {
+   "name": "Immaculata University",
+   "id": "ncaad3w:immaculata-university",
+   "city": null
+  },
+  {
+   "name": "Ithaca College",
+   "id": "ncaad3w:ithaca-college",
+   "city": null
+  },
+  {
+   "name": "John Carroll University",
+   "id": "ncaad3w:john-carroll-university",
+   "city": null
+  },
+  {
+   "name": "John Jay College of Criminal Justice",
+   "id": "ncaad3w:john-jay-college-of-criminal-justice",
+   "city": null
+  },
+  {
+   "name": "Johns Hopkins University",
+   "id": "ncaad3w:johns-hopkins-university",
+   "city": null
+  },
+  {
+   "name": "Johnson & Wales University (Providence)",
+   "id": "ncaad3w:johnson-wales-university-providence",
+   "city": null
+  },
+  {
+   "name": "Johnson & Wales University Charlotte",
+   "id": "ncaad3w:johnson-wales-university-charlotte",
+   "city": null
+  },
+  {
+   "name": "Kalamazoo College",
+   "id": "ncaad3w:kalamazoo-college",
+   "city": null
+  },
+  {
+   "name": "Kean University",
+   "id": "ncaad3w:kean-university",
+   "city": null
+  },
+  {
+   "name": "Kenyon College",
+   "id": "ncaad3w:kenyon-college",
+   "city": null
+  },
+  {
+   "name": "Keuka College",
+   "id": "ncaad3w:keuka-college",
+   "city": null
+  },
+  {
+   "name": "Knox College",
+   "id": "ncaad3w:knox-college",
+   "city": null
+  },
+  {
+   "name": "LaGrange College",
+   "id": "ncaad3w:lagrange-college",
+   "city": null
+  },
+  {
+   "name": "Lake Forest College",
+   "id": "ncaad3w:lake-forest-college",
+   "city": null
+  },
+  {
+   "name": "Lakeland University",
+   "id": "ncaad3w:lakeland-university",
+   "city": null
+  },
+  {
+   "name": "Lancaster Bible College",
+   "id": "ncaad3w:lancaster-bible-college",
+   "city": null
+  },
+  {
+   "name": "Lawrence University",
+   "id": "ncaad3w:lawrence-university",
+   "city": null
+  },
+  {
+   "name": "Lebanon Valley College",
+   "id": "ncaad3w:lebanon-valley-college",
+   "city": null
+  },
+  {
+   "name": "Lehman College",
+   "id": "ncaad3w:lehman-college",
+   "city": null
+  },
+  {
+   "name": "LeTourneau University",
+   "id": "ncaad3w:letourneau-university",
+   "city": null
+  },
+  {
+   "name": "Lewis & Clark College",
+   "id": "ncaad3w:lewis-clark-college",
+   "city": null
+  },
+  {
+   "name": "Linfield University",
+   "id": "ncaad3w:linfield-university",
+   "city": null
+  },
+  {
+   "name": "Loras College",
+   "id": "ncaad3w:loras-college",
+   "city": null
+  },
+  {
+   "name": "Lycoming College",
+   "id": "ncaad3w:lycoming-college",
+   "city": null
+  },
+  {
+   "name": "Lyon College",
+   "id": "ncaad3w:lyon-college",
+   "city": null
+  },
+  {
+   "name": "Maine Maritime Academy",
+   "id": "ncaad3w:maine-maritime-academy",
+   "city": null
+  },
+  {
+   "name": "Manchester University",
+   "id": "ncaad3w:manchester-university",
+   "city": null
+  },
+  {
+   "name": "Manhattanville University",
+   "id": "ncaad3w:manhattanville-university",
+   "city": null
+  },
+  {
+   "name": "Maranatha Baptist University",
+   "id": "ncaad3w:maranatha-baptist-university",
+   "city": null
+  },
+  {
+   "name": "Marian University (Wisconsin)",
+   "id": "ncaad3w:marian-university-wisconsin",
+   "city": null
+  },
+  {
+   "name": "Marietta College",
+   "id": "ncaad3w:marietta-college",
+   "city": null
+  },
+  {
+   "name": "Martin Luther College",
+   "id": "ncaad3w:martin-luther-college",
+   "city": null
+  },
+  {
+   "name": "Mary Baldwin University",
+   "id": "ncaad3w:mary-baldwin-university",
+   "city": null
+  },
+  {
+   "name": "Marymount University (Virginia)",
+   "id": "ncaad3w:marymount-university-virginia",
+   "city": null
+  },
+  {
+   "name": "Maryville College (Tennessee)",
+   "id": "ncaad3w:maryville-college-tennessee",
+   "city": null
+  },
+  {
+   "name": "Massachusetts Institute of Technology",
+   "id": "ncaad3w:massachusetts-institute-of-technology",
+   "city": null
+  },
+  {
+   "name": "McMurry University",
+   "id": "ncaad3w:mcmurry-university",
+   "city": null
+  },
+  {
+   "name": "Meredith College",
+   "id": "ncaad3w:meredith-college",
+   "city": null
+  },
+  {
+   "name": "Messiah University",
+   "id": "ncaad3w:messiah-university",
+   "city": null
+  },
+  {
+   "name": "Methodist University",
+   "id": "ncaad3w:methodist-university",
+   "city": null
+  },
+  {
+   "name": "Millikin University",
+   "id": "ncaad3w:millikin-university",
+   "city": null
+  },
+  {
+   "name": "Millsaps College",
+   "id": "ncaad3w:millsaps-college",
+   "city": null
+  },
+  {
+   "name": "Milwaukee School of Engineering",
+   "id": "ncaad3w:milwaukee-school-of-engineering",
+   "city": null
+  },
+  {
+   "name": "Mississippi University for Women",
+   "id": "ncaad3w:mississippi-university-for-women",
+   "city": null
+  },
+  {
+   "name": "Monmouth College (Illinois)",
+   "id": "ncaad3w:monmouth-college-illinois",
+   "city": null
+  },
+  {
+   "name": "Montclair State University",
+   "id": "ncaad3w:montclair-state-university",
+   "city": null
+  },
+  {
+   "name": "Mount Aloysius College",
+   "id": "ncaad3w:mount-aloysius-college",
+   "city": null
+  },
+  {
+   "name": "Mount St. Joseph University",
+   "id": "ncaad3w:mount-st-joseph-university",
+   "city": null
+  },
+  {
+   "name": "Nazareth University",
+   "id": "ncaad3w:nazareth-university",
+   "city": null
+  },
+  {
+   "name": "Nebraska Wesleyan University",
+   "id": "ncaad3w:nebraska-wesleyan-university",
+   "city": null
+  },
+  {
+   "name": "New York University",
+   "id": "ncaad3w:new-york-university",
+   "city": null
+  },
+  {
+   "name": "Nichols College",
+   "id": "ncaad3w:nichols-college",
+   "city": null
+  },
+  {
+   "name": "North Carolina Wesleyan University",
+   "id": "ncaad3w:north-carolina-wesleyan-university",
+   "city": null
+  },
+  {
+   "name": "North Central College",
+   "id": "ncaad3w:north-central-college",
+   "city": null
+  },
+  {
+   "name": "North Central University",
+   "id": "ncaad3w:north-central-university",
+   "city": null
+  },
+  {
+   "name": "Norwich University",
+   "id": "ncaad3w:norwich-university",
+   "city": null
+  },
+  {
+   "name": "Notre Dame of Maryland University",
+   "id": "ncaad3w:notre-dame-of-maryland-university",
+   "city": null
+  },
+  {
+   "name": "Oberlin College",
+   "id": "ncaad3w:oberlin-college",
+   "city": null
+  },
+  {
+   "name": "Occidental College",
+   "id": "ncaad3w:occidental-college",
+   "city": null
+  },
+  {
+   "name": "Oglethorpe University",
+   "id": "ncaad3w:oglethorpe-university",
+   "city": null
+  },
+  {
+   "name": "Ohio Wesleyan University",
+   "id": "ncaad3w:ohio-wesleyan-university",
+   "city": null
+  },
+  {
+   "name": "Otterbein University",
+   "id": "ncaad3w:otterbein-university",
+   "city": null
+  },
+  {
+   "name": "Pacific Lutheran University",
+   "id": "ncaad3w:pacific-lutheran-university",
+   "city": null
+  },
+  {
+   "name": "Pacific University (Oregon)",
+   "id": "ncaad3w:pacific-university-oregon",
+   "city": null
+  },
+  {
+   "name": "Penn State Berks College",
+   "id": "ncaad3w:penn-state-berks-college",
+   "city": null
+  },
+  {
+   "name": "Penn State University, Abington",
+   "id": "ncaad3w:penn-state-university-abington",
+   "city": null
+  },
+  {
+   "name": "Pennsylvania College of Technology",
+   "id": "ncaad3w:pennsylvania-college-of-technology",
+   "city": null
+  },
+  {
+   "name": "Pfeiffer University",
+   "id": "ncaad3w:pfeiffer-university",
+   "city": null
+  },
+  {
+   "name": "Piedmont University",
+   "id": "ncaad3w:piedmont-university",
+   "city": null
+  },
+  {
+   "name": "Plattsburgh State University of New York",
+   "id": "ncaad3w:plattsburgh-state-university-of-new-york",
+   "city": null
+  },
+  {
+   "name": "Plymouth State University",
+   "id": "ncaad3w:plymouth-state-university",
+   "city": null
+  },
+  {
+   "name": "Pomona-Pitzer Colleges",
+   "id": "ncaad3w:pomona-pitzer-colleges",
+   "city": null
+  },
+  {
+   "name": "Pratt Institute",
+   "id": "ncaad3w:pratt-institute",
+   "city": null
+  },
+  {
+   "name": "Principia College",
+   "id": "ncaad3w:principia-college",
+   "city": null
+  },
+  {
+   "name": "Ramapo College",
+   "id": "ncaad3w:ramapo-college",
+   "city": null
+  },
+  {
+   "name": "Randolph College",
+   "id": "ncaad3w:randolph-college",
+   "city": null
+  },
+  {
+   "name": "Randolph-Macon College",
+   "id": "ncaad3w:randolph-macon-college",
+   "city": null
+  },
+  {
+   "name": "Regent University",
+   "id": "ncaad3w:regent-university",
+   "city": null
+  },
+  {
+   "name": "Rensselaer Polytechnic Institute",
+   "id": "ncaad3w:rensselaer-polytechnic-institute",
+   "city": null
+  },
+  {
+   "name": "Rhode Island College",
+   "id": "ncaad3w:rhode-island-college",
+   "city": null
+  },
+  {
+   "name": "Rhodes College",
+   "id": "ncaad3w:rhodes-college",
+   "city": null
+  },
+  {
+   "name": "Ripon College",
+   "id": "ncaad3w:ripon-college",
+   "city": null
+  },
+  {
+   "name": "Rivier University",
+   "id": "ncaad3w:rivier-university",
+   "city": null
+  },
+  {
+   "name": "Rochester Institute of Technology",
+   "id": "ncaad3w:rochester-institute-of-technology",
+   "city": null
+  },
+  {
+   "name": "Rockford University",
+   "id": "ncaad3w:rockford-university",
+   "city": null
+  },
+  {
+   "name": "Roger Williams University",
+   "id": "ncaad3w:roger-williams-university",
+   "city": null
+  },
+  {
+   "name": "Rowan University",
+   "id": "ncaad3w:rowan-university",
+   "city": null
+  },
+  {
+   "name": "Rutgers, The State Univ. of New Jersey, Camden",
+   "id": "ncaad3w:rutgers-the-state-univ-of-new-jersey-camden",
+   "city": null
+  },
+  {
+   "name": "Rutgers, The State Univ. of New Jersey, Newark",
+   "id": "ncaad3w:rutgers-the-state-univ-of-new-jersey-newark",
+   "city": null
+  },
+  {
+   "name": "Saint Elizabeth University",
+   "id": "ncaad3w:saint-elizabeth-university",
+   "city": null
+  },
+  {
+   "name": "Saint Francis University ",
+   "id": "ncaad3w:saint-francis-university",
+   "city": null
+  },
+  {
+   "name": "Saint Joseph's College (Maine)",
+   "id": "ncaad3w:saint-joseph-s-college-maine",
+   "city": null
+  },
+  {
+   "name": "Saint Mary's College (Indiana)",
+   "id": "ncaad3w:saint-mary-s-college-indiana",
+   "city": null
+  },
+  {
+   "name": "Saint Mary's University of Minnesota",
+   "id": "ncaad3w:saint-mary-s-university-of-minnesota",
+   "city": null
+  },
+  {
+   "name": "Saint Vincent College",
+   "id": "ncaad3w:saint-vincent-college",
+   "city": null
+  },
+  {
+   "name": "Salisbury University",
+   "id": "ncaad3w:salisbury-university",
+   "city": null
+  },
+  {
+   "name": "Salve Regina University",
+   "id": "ncaad3w:salve-regina-university",
+   "city": null
+  },
+  {
+   "name": "Sarah Lawrence College",
+   "id": "ncaad3w:sarah-lawrence-college",
+   "city": null
+  },
+  {
+   "name": "Shenandoah University",
+   "id": "ncaad3w:shenandoah-university",
+   "city": null
+  },
+  {
+   "name": "Simmons University",
+   "id": "ncaad3w:simmons-university",
+   "city": null
+  },
+  {
+   "name": "Skidmore College",
+   "id": "ncaad3w:skidmore-college",
+   "city": null
+  },
+  {
+   "name": "Smith College",
+   "id": "ncaad3w:smith-college",
+   "city": null
+  },
+  {
+   "name": "Southern Virginia University",
+   "id": "ncaad3w:southern-virginia-university",
+   "city": null
+  },
+  {
+   "name": "Southwestern University (Texas)",
+   "id": "ncaad3w:southwestern-university-texas",
+   "city": null
+  },
+  {
+   "name": "Spalding University",
+   "id": "ncaad3w:spalding-university",
+   "city": null
+  },
+  {
+   "name": "St. Catherine University",
+   "id": "ncaad3w:st-catherine-university",
+   "city": null
+  },
+  {
+   "name": "St. John Fisher University",
+   "id": "ncaad3w:st-john-fisher-university",
+   "city": null
+  },
+  {
+   "name": "St. Joseph's University NY (Brooklyn)",
+   "id": "ncaad3w:st-joseph-s-university-ny-brooklyn",
+   "city": null
+  },
+  {
+   "name": "St. Joseph's University, New York L.I.",
+   "id": "ncaad3w:st-joseph-s-university-new-york-l-i",
+   "city": null
+  },
+  {
+   "name": "St. Lawrence University",
+   "id": "ncaad3w:st-lawrence-university",
+   "city": null
+  },
+  {
+   "name": "St. Mary's College of Maryland",
+   "id": "ncaad3w:st-mary-s-college-of-maryland",
+   "city": null
+  },
+  {
+   "name": "St. Norbert College",
+   "id": "ncaad3w:st-norbert-college",
+   "city": null
+  },
+  {
+   "name": "St. Olaf College",
+   "id": "ncaad3w:st-olaf-college",
+   "city": null
+  },
+  {
+   "name": "State University of New York at Brockport",
+   "id": "ncaad3w:state-university-of-new-york-at-brockport",
+   "city": null
+  },
+  {
+   "name": "State University of New York at Canton",
+   "id": "ncaad3w:state-university-of-new-york-at-canton",
+   "city": null
+  },
+  {
+   "name": "State University of New York at Cobleskill",
+   "id": "ncaad3w:state-university-of-new-york-at-cobleskill",
+   "city": null
+  },
+  {
+   "name": "State University of New York at Geneseo",
+   "id": "ncaad3w:state-university-of-new-york-at-geneseo",
+   "city": null
+  },
+  {
+   "name": "State University of New York at Morrisville",
+   "id": "ncaad3w:state-university-of-new-york-at-morrisville",
+   "city": null
+  },
+  {
+   "name": "State University of New York at New Paltz",
+   "id": "ncaad3w:state-university-of-new-york-at-new-paltz",
+   "city": null
+  },
+  {
+   "name": "State University of New York at Old Westbury",
+   "id": "ncaad3w:state-university-of-new-york-at-old-westbury",
+   "city": null
+  },
+  {
+   "name": "State University of New York at Oneonta",
+   "id": "ncaad3w:state-university-of-new-york-at-oneonta",
+   "city": null
+  },
+  {
+   "name": "State University of New York at Oswego",
+   "id": "ncaad3w:state-university-of-new-york-at-oswego",
+   "city": null
+  },
+  {
+   "name": "State University of New York at Potsdam",
+   "id": "ncaad3w:state-university-of-new-york-at-potsdam",
+   "city": null
+  },
+  {
+   "name": "State University of New York Maritime College",
+   "id": "ncaad3w:state-university-of-new-york-maritime-college",
+   "city": null
+  },
+  {
+   "name": "State University of New York Polytechnic Institute",
+   "id": "ncaad3w:state-university-of-new-york-polytechnic-institute",
+   "city": null
+  },
+  {
+   "name": "Stevens Institute of Technology",
+   "id": "ncaad3w:stevens-institute-of-technology",
+   "city": null
+  },
+  {
+   "name": "Stevenson University",
+   "id": "ncaad3w:stevenson-university",
+   "city": null
+  },
+  {
+   "name": "Stockton University",
+   "id": "ncaad3w:stockton-university",
+   "city": null
+  },
+  {
+   "name": "Susquehanna University",
+   "id": "ncaad3w:susquehanna-university",
+   "city": null
+  },
+  {
+   "name": "Swarthmore College",
+   "id": "ncaad3w:swarthmore-college",
+   "city": null
+  },
+  {
+   "name": "Sweet Briar College",
+   "id": "ncaad3w:sweet-briar-college",
+   "city": null
+  },
+  {
+   "name": "Texas Lutheran University",
+   "id": "ncaad3w:texas-lutheran-university",
+   "city": null
+  },
+  {
+   "name": "The College of New Jersey",
+   "id": "ncaad3w:the-college-of-new-jersey",
+   "city": null
+  },
+  {
+   "name": "The College of St. Scholastica",
+   "id": "ncaad3w:the-college-of-st-scholastica",
+   "city": null
+  },
+  {
+   "name": "The College of Wooster",
+   "id": "ncaad3w:the-college-of-wooster",
+   "city": null
+  },
+  {
+   "name": "The State University of New York at Fredonia",
+   "id": "ncaad3w:the-state-university-of-new-york-at-fredonia",
+   "city": null
+  },
+  {
+   "name": "Thomas College",
+   "id": "ncaad3w:thomas-college",
+   "city": null
+  },
+  {
+   "name": "Transylvania University",
+   "id": "ncaad3w:transylvania-university",
+   "city": null
+  },
+  {
+   "name": "Trine University",
+   "id": "ncaad3w:trine-university",
+   "city": null
+  },
+  {
+   "name": "Trinity College (Connecticut)",
+   "id": "ncaad3w:trinity-college-connecticut",
+   "city": null
+  },
+  {
+   "name": "Trinity University (Texas)",
+   "id": "ncaad3w:trinity-university-texas",
+   "city": null
+  },
+  {
+   "name": "Tufts University",
+   "id": "ncaad3w:tufts-university",
+   "city": null
+  },
+  {
+   "name": "U.S. Coast Guard Academy",
+   "id": "ncaad3w:u-s-coast-guard-academy",
+   "city": null
+  },
+  {
+   "name": "U.S. Merchant Marine Academy",
+   "id": "ncaad3w:u-s-merchant-marine-academy",
+   "city": null
+  },
+  {
+   "name": "Union College (New York)",
+   "id": "ncaad3w:union-college-new-york",
+   "city": null
+  },
+  {
+   "name": "University of California, Santa Cruz",
+   "id": "ncaad3w:university-of-california-santa-cruz",
+   "city": null
+  },
+  {
+   "name": "University of Chicago",
+   "id": "ncaad3w:university-of-chicago",
+   "city": null
+  },
+  {
+   "name": "University of Dallas",
+   "id": "ncaad3w:university-of-dallas",
+   "city": null
+  },
+  {
+   "name": "University of Hartford",
+   "id": "ncaad3w:university-of-hartford",
+   "city": null
+  },
+  {
+   "name": "University of La Verne",
+   "id": "ncaad3w:university-of-la-verne",
+   "city": null
+  },
+  {
+   "name": "University of Lynchburg",
+   "id": "ncaad3w:university-of-lynchburg",
+   "city": null
+  },
+  {
+   "name": "University of Maine at Presque Isle",
+   "id": "ncaad3w:university-of-maine-at-presque-isle",
+   "city": null
+  },
+  {
+   "name": "University of Maine, Farmington",
+   "id": "ncaad3w:university-of-maine-farmington",
+   "city": null
+  },
+  {
+   "name": "University of Mary Washington",
+   "id": "ncaad3w:university-of-mary-washington",
+   "city": null
+  },
+  {
+   "name": "University of Massachusetts Boston",
+   "id": "ncaad3w:university-of-massachusetts-boston",
+   "city": null
+  },
+  {
+   "name": "University of Massachusetts, Dartmouth",
+   "id": "ncaad3w:university-of-massachusetts-dartmouth",
+   "city": null
+  },
+  {
+   "name": "University of Minnesota, Morris",
+   "id": "ncaad3w:university-of-minnesota-morris",
+   "city": null
+  },
+  {
+   "name": "University of Mount Saint Vincent",
+   "id": "ncaad3w:university-of-mount-saint-vincent",
+   "city": null
+  },
+  {
+   "name": "University of Mount Union",
+   "id": "ncaad3w:university-of-mount-union",
+   "city": null
+  },
+  {
+   "name": "University of New England",
+   "id": "ncaad3w:university-of-new-england",
+   "city": null
+  },
+  {
+   "name": "University of Northwestern-St. Paul",
+   "id": "ncaad3w:university-of-northwestern-st-paul",
+   "city": null
+  },
+  {
+   "name": "University of Pittsburgh, Greensburg",
+   "id": "ncaad3w:university-of-pittsburgh-greensburg",
+   "city": null
+  },
+  {
+   "name": "University of Puget Sound",
+   "id": "ncaad3w:university-of-puget-sound",
+   "city": null
+  },
+  {
+   "name": "University of Scranton",
+   "id": "ncaad3w:university-of-scranton",
+   "city": null
+  },
+  {
+   "name": "University of Southern Maine",
+   "id": "ncaad3w:university-of-southern-maine",
+   "city": null
+  },
+  {
+   "name": "University of St. Thomas (Texas)",
+   "id": "ncaad3w:university-of-st-thomas-texas",
+   "city": null
+  },
+  {
+   "name": "University of the Ozarks (Arkansas)",
+   "id": "ncaad3w:university-of-the-ozarks-arkansas",
+   "city": null
+  },
+  {
+   "name": "University of the South",
+   "id": "ncaad3w:university-of-the-south",
+   "city": null
+  },
+  {
+   "name": "University of Wisconsin-Eau Claire",
+   "id": "ncaad3w:university-of-wisconsin-eau-claire",
+   "city": null
+  },
+  {
+   "name": "University of Wisconsin-La Crosse",
+   "id": "ncaad3w:university-of-wisconsin-la-crosse",
+   "city": null
+  },
+  {
+   "name": "University of Wisconsin-Oshkosh",
+   "id": "ncaad3w:university-of-wisconsin-oshkosh",
+   "city": null
+  },
+  {
+   "name": "University of Wisconsin-Platteville",
+   "id": "ncaad3w:university-of-wisconsin-platteville",
+   "city": null
+  },
+  {
+   "name": "University of Wisconsin-River Falls",
+   "id": "ncaad3w:university-of-wisconsin-river-falls",
+   "city": null
+  },
+  {
+   "name": "University of Wisconsin-Stevens Point",
+   "id": "ncaad3w:university-of-wisconsin-stevens-point",
+   "city": null
+  },
+  {
+   "name": "University of Wisconsin-Stout Polytechnic",
+   "id": "ncaad3w:university-of-wisconsin-stout-polytechnic",
+   "city": null
+  },
+  {
+   "name": "University of Wisconsin-Superior",
+   "id": "ncaad3w:university-of-wisconsin-superior",
+   "city": null
+  },
+  {
+   "name": "University of Wisconsin-Whitewater",
+   "id": "ncaad3w:university-of-wisconsin-whitewater",
+   "city": null
+  },
+  {
+   "name": "Ursinus College",
+   "id": "ncaad3w:ursinus-college",
+   "city": null
+  },
+  {
+   "name": "Utica University",
+   "id": "ncaad3w:utica-university",
+   "city": null
+  },
+  {
+   "name": "Vassar College",
+   "id": "ncaad3w:vassar-college",
+   "city": null
+  },
+  {
+   "name": "Vermont State University Castleton",
+   "id": "ncaad3w:vermont-state-university-castleton",
+   "city": null
+  },
+  {
+   "name": "Vermont State University Lyndon",
+   "id": "ncaad3w:vermont-state-university-lyndon",
+   "city": null
+  },
+  {
+   "name": "Warren Wilson College",
+   "id": "ncaad3w:warren-wilson-college",
+   "city": null
+  },
+  {
+   "name": "Wartburg College",
+   "id": "ncaad3w:wartburg-college",
+   "city": null
+  },
+  {
+   "name": "Washington and Jefferson College",
+   "id": "ncaad3w:washington-and-jefferson-college",
+   "city": null
+  },
+  {
+   "name": "Washington and Lee University",
+   "id": "ncaad3w:washington-and-lee-university",
+   "city": null
+  },
+  {
+   "name": "Washington College (Maryland)",
+   "id": "ncaad3w:washington-college-maryland",
+   "city": null
+  },
+  {
+   "name": "Washington University in St. Louis",
+   "id": "ncaad3w:washington-university-in-st-louis",
+   "city": null
+  },
+  {
+   "name": "Waynesburg University",
+   "id": "ncaad3w:waynesburg-university",
+   "city": null
+  },
+  {
+   "name": "Webster University",
+   "id": "ncaad3w:webster-university",
+   "city": null
+  },
+  {
+   "name": "Wellesley College",
+   "id": "ncaad3w:wellesley-college",
+   "city": null
+  },
+  {
+   "name": "Western Connecticut State University",
+   "id": "ncaad3w:western-connecticut-state-university",
+   "city": null
+  },
+  {
+   "name": "Westminster College (Missouri)",
+   "id": "ncaad3w:westminster-college-missouri",
+   "city": null
+  },
+  {
+   "name": "Wheaton College (Illinois)",
+   "id": "ncaad3w:wheaton-college-illinois",
+   "city": null
+  },
+  {
+   "name": "Wheaton College (Massachusetts)",
+   "id": "ncaad3w:wheaton-college-massachusetts",
+   "city": null
+  },
+  {
+   "name": "Whittier College",
+   "id": "ncaad3w:whittier-college",
+   "city": null
+  },
+  {
+   "name": "Whitworth University",
+   "id": "ncaad3w:whitworth-university",
+   "city": null
+  },
+  {
+   "name": "Widener University",
+   "id": "ncaad3w:widener-university",
+   "city": null
+  },
+  {
+   "name": "Wilkes University",
+   "id": "ncaad3w:wilkes-university",
+   "city": null
+  },
+  {
+   "name": "William Paterson University of New Jersey",
+   "id": "ncaad3w:william-paterson-university-of-new-jersey",
+   "city": null
+  },
+  {
+   "name": "William Peace University",
+   "id": "ncaad3w:william-peace-university",
+   "city": null
+  },
+  {
+   "name": "Williams College",
+   "id": "ncaad3w:williams-college",
+   "city": null
+  },
+  {
+   "name": "Wilson College",
+   "id": "ncaad3w:wilson-college",
+   "city": null
+  },
+  {
+   "name": "Wisconsin Lutheran College",
+   "id": "ncaad3w:wisconsin-lutheran-college",
+   "city": null
+  },
+  {
+   "name": "Worcester Polytechnic Institute",
+   "id": "ncaad3w:worcester-polytechnic-institute",
+   "city": null
+  },
+  {
+   "name": "Yeshiva University",
+   "id": "ncaad3w:yeshiva-university",
+   "city": null
+  },
+  {
+   "name": "York College (New York)",
+   "id": "ncaad3w:york-college-new-york",
+   "city": null
+  },
+  {
+   "name": "York College (Pennsylvania)",
+   "id": "ncaad3w:york-college-pennsylvania",
+   "city": null
+  }
  ]
 }

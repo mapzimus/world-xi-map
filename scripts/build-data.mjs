@@ -73,6 +73,8 @@ const LEAGUES = [
   { key: "ncaad1w",    label: "NCAA Division I — women",         country: "United States", gender: "women", color: "#81d4fa", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · women" },
   { key: "ncaad2m",    label: "NCAA Division II — men",          country: "United States", gender: "men",   color: "#4db6ac", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · men" },
   { key: "ncaad2w",    label: "NCAA Division II — women",        country: "United States", gender: "women", color: "#80cbc4", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · women" },
+  { key: "ncaad3m",    label: "NCAA Division III — men",         country: "United States", gender: "men",   color: "#9575cd", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · men" },
+  { key: "ncaad3w",    label: "NCAA Division III — women",       country: "United States", gender: "women", color: "#b39ddb", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · women" },
   { key: "ligamx",     label: "Liga MX",                        country: "Mexico",        gender: "men",   color: "#43a047", bbox: [-118, 17.9, -86, 33.5], group: "americas" },
   { key: "brasileirao", label: "Brasileirão Série A",           country: "Brazil",        gender: "men",   color: "#fdd835", bbox: [-58, -31, -34, 0], group: "americas" },
   { key: "argprimera", label: "Primera División",               country: "Argentina",     gender: "men",   color: "#8ecae6", bbox: [-69.5, -38.5, -56, -24], group: "americas" },

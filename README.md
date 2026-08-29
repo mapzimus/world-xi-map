@@ -1,12 +1,12 @@
 # World XI
 
-Every club of 97 leagues, plotted at its home stadium on an interactive 3D
+Every club of 99 leagues, plotted at its home stadium on an interactive 3D
 globe — club crests on league-coloured markers, searchable, filterable, and
 backed by a reproducible data pipeline.
 
-**3,561 clubs across 97 leagues in 65 countries — including the whole United
-States pyramid from MLS down through the open amateur tiers, and all 1,013 NCAA
-Division I and II soccer programmes, men's and women's.**
+**4,182 clubs across 99 leagues in 65 countries — including the whole United
+States pyramid from MLS down through the open amateur tiers, and 1,634 NCAA
+soccer programmes across Divisions I, II and III, men's and women's.**
 
 **Top men's leagues** — 96 clubs
 
@@ -73,7 +73,7 @@ Division I and II soccer programmes, men's and women's.**
 | Indian Super League | India | 14 |
 | A-League Men | Australia & NZ | 13 |
 
-**NCAA college soccer** — 1,013 programmes
+**NCAA college soccer** — 1,634 programmes
 
 | League | Country | Programmes |
 |---|---|---|
@@ -81,6 +81,8 @@ Division I and II soccer programmes, men's and women's.**
 | NCAA Division I — women | United States | 349 |
 | NCAA Division II — men | United States | 197 |
 | NCAA Division II — women | United States | 254 |
+| NCAA Division III — men | United States | 307 |
+| NCAA Division III — women | United States | 314 |
 
 **Women — rest of the world** — 122 clubs
 
@@ -113,7 +115,7 @@ Japan's first autumn-spring 2026-27 season.
   league on and flies to it.
 - **Numbers** lists the biggest and smallest grounds, every shared stadium, and
   average capacity per league; each row flies to the club. The figures cover all
-  97 leagues regardless of what is filtered, so they stay put as you toggle —
+  99 leagues regardless of what is filtered, so they stay put as you toggle —
   and double as a way into leagues you have not turned on.
 - **Click any marker** for stadium, capacity, that club's capacity rank within
   its league, and the nearest other club in the dataset by great-circle
@@ -146,7 +148,7 @@ and released again when a league is switched off.
   Wikipedia infobox (falling back to Wikidata P154) and hotlinked from
   `upload.wikimedia.org`. The lower US pyramid is not on Wikipedia at all, so
   126 crests are committed under `data/crests/` and addressed relative to the
-  data file — see below. 2,678 of 3,561 clubs have one; the rest render as
+  data file — see below. 3,192 of 4,182 clubs have one; the rest render as
   league-coloured dots. Crests remain the trademarks of their clubs.
 - **Hand fixes** live in `data/overrides.json`, keyed by club id with a `note`
   explaining each one. They are merged last, so they survive regeneration. An
@@ -202,9 +204,9 @@ visibly — rather than being padded out with guesses.
 
 ### Clubs below the professional tiers
 
-Most of the lower US pyramid is missing from Wikidata, and no NCAA programme
-has an item of its own, and neither does most of the amateur pyramid:
-**1,946 of the 3,561 clubs have no Wikidata item at all**, and many that do have no home venue on it. Three
+Most of the lower US pyramid is missing from Wikidata, no NCAA programme has an
+item of its own, and neither does most of the amateur pyramid:
+**2,567 of the 4,182 clubs have no Wikidata item at all**, and many that do have no home venue on it. Three
 consequences are baked into the schema rather than hidden:
 
 - **`id` is the club's identity, not `qid`.** It is the Wikidata QID where one
@@ -224,8 +226,8 @@ consequences are baked into the schema rather than hidden:
 - **`source` says where each coordinate came from** — `wikidata`, `wikipedia`,
   `osm`, `census` or `override` — so the ODbL-licensed subset of this dataset
   can be identified without guessing.
-- **`precision` says how exact each point is.** 2,285 of the 3,561 sit on their
-  own ground (`"venue"`). 639 NCAA programmes sit on their campus (`"campus"`)
+- **`precision` says how exact each point is.** 2,285 of the 4,182 sit on their
+  own ground (`"venue"`). 1,260 NCAA programmes sit on their campus (`"campus"`)
   — see below. 637 are placed on their town (`"city"`): 623 of those are the
   open amateur tiers, where Wikipedia leaves the stadium column blank, and the
   other 14 are Ghanaian, Moroccan, Serbian,
@@ -424,7 +426,46 @@ Ten institutions have no coordinate on Wikidata at all; five were recovered
 from their Wikipedia article and five resolved by hand into
 `data/campus-overrides.json`, each with its source.
 
-**The guard that matters here is distance from the campus.** A college ground
+**Division III has no list at all.** There is no Wikipedia list of D3 soccer
+programmes the way there is for Divisions I and II; the two categories cover 77
+programmes between them, not ~620; and the NCAA's own directory API has no
+sport dimension (`memberList` accepts a `sportCode` and ignores it). So
+`scripts/scan-d3-sponsorship.mjs` asks each school's own athletics site, from
+the `athleticWebUrl` the directory gives, and writes the answer to
+`data/ncaa-d3-sponsorship.json` so the scrape is reviewable rather than
+implicit.
+
+The trap there is worth recording: **the HTTP status of `/sports/mens-soccer`
+is worthless.** These sites soft-404, and `/sports/quidditch` returns 200 on
+every one tried. Checking status would have invented a men's and a women's
+programme for all 424 schools. The homepage navigation is the real signal,
+because it lists the sports the school actually fields; club slugs are excluded,
+since an intramural side is not a programme. 387 of 424 sites could be read; the
+37 behind bot protection are left out rather than guessed at, and the file
+records them as `null` — which is not the same as "no team".
+
+D3 gives an institution and nothing else — no nickname, so no programme article,
+so no team crest and no ground. Those are campus pins by construction.
+
+**A name match is not an identification.** The NCAA's official name is often
+not a Wikipedia title, so unresolved names are searched for — and a top search
+result will happily hand back a county, a list article, or a real university on
+another continent. Three guards, each added after it caught something:
+
+- the candidate must not be a list or topic article, and must share the
+  institution's leading word — "Centenary University (New Jersey)" scored 2 of 3
+  against "List of colleges and universities in New Jersey", because the state
+  in the disambiguator carried the match;
+- its Wikidata item must actually be an educational institution — "Catholic
+  University" had matched the article "Catholic higher education", and "Franklin
+  College" matched Franklin County, Indiana;
+- and its coordinate must fall inside the state the NCAA records, checked
+  against `data/us-state-bounds.json`. This is the one that caught **Heidelberg
+  University resolving to the one in Germany and Manchester University (Indiana)
+  to the University of Manchester in England.** `audit-data.mjs` re-checks it
+  against the committed data.
+
+**The other guard is distance from the campus.** A college ground
 is rarely uniquely named — "Alumni Stadium", "Eagle Field", "Ranger Field" —
 so a linked stadium article more than 40 km from its own campus is rejected and
 the programme keeps its campus pin, and `audit-data.mjs` re-checks that
