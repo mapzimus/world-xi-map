@@ -13733,6 +13733,20 @@
    "logo": "Adrian college logo black.png",
    "conference": "Michigan Intercollegiate Athletic Association"
   },
+  "ncaad3m:albertus-magnus-college": {
+   "name": "Albertus Magnus College",
+   "coord": [
+    -72.9239,
+    41.3324
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Albertus Magnus College",
+   "institution": "Q1815354",
+   "state": "CT",
+   "logo": "Albertus magnus college textlogo.png",
+   "conference": "Great Northeast Athletic Conference"
+  },
   "ncaad3m:albion-college": {
    "name": "Albion College",
    "coord": [
@@ -13829,6 +13843,20 @@
    "state": "MA",
    "logo": "Amherst College logo.png",
    "conference": "New England Small College Athletic Conference"
+  },
+  "ncaad3m:anderson-university-indiana": {
+   "name": "Anderson University (Indiana)",
+   "coord": [
+    -85.66611,
+    40.11194
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Anderson University (Indiana)",
+   "institution": "Q4754216",
+   "state": "IN",
+   "logo": "Anderson univ indiana logo.png",
+   "conference": "Heartland Collegiate Athletic Conference"
   },
   "ncaad3m:arcadia-university": {
    "name": "Arcadia University",
@@ -14093,6 +14121,20 @@
    "logo": "Bethel univ minn logo.png",
    "conference": "Minnesota Intercollegiate Athletic Conference"
   },
+  "ncaad3m:bluffton-university": {
+   "name": "Bluffton University",
+   "coord": [
+    -83.898,
+    40.896
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Bluffton University",
+   "institution": "Q886141",
+   "state": "OH",
+   "logo": "Bluffton univ textlogo.svg",
+   "conference": "Heartland Collegiate Athletic Conference"
+  },
   "ncaad3m:bowdoin-college": {
    "name": "Bowdoin College",
    "coord": [
@@ -14148,6 +14190,20 @@
    "state": "VA",
    "logo": "Bridgewater college logo.png",
    "conference": "Old Dominion Athletic Conf."
+  },
+  "ncaad3m:bridgewater-state-university": {
+   "name": "Bridgewater State University",
+   "coord": [
+    -70.96601,
+    41.98862
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Bridgewater State University",
+   "institution": "Q3446076",
+   "state": "MA",
+   "logo": "Bridgewater st univ textlogo.svg",
+   "conference": "Massachusetts State Collegiate Athletic Conference"
   },
   "ncaad3m:brooklyn-college": {
    "name": "Brooklyn College",
@@ -14258,6 +14314,48 @@
    "state": "OH",
    "logo": "Capital univ logo motto.png",
    "conference": "Ohio Athletic Conference"
+  },
+  "ncaad3m:carleton-college": {
+   "name": "Carleton College",
+   "coord": [
+    -93.15378,
+    44.46194
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Carleton College",
+   "institution": "Q1041671",
+   "state": "MN",
+   "logo": "Carleton College logo.svg",
+   "conference": "Minnesota Intercollegiate Athletic Conference"
+  },
+  "ncaad3m:carlow-university": {
+   "name": "Carlow University",
+   "coord": [
+    -79.9642,
+    40.4397
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Carlow University",
+   "institution": "Q5042860",
+   "state": "PA",
+   "logo": "Carlow univ logo.png",
+   "conference": "Allegheny Mountain Collegiate Conference"
+  },
+  "ncaad3m:carnegie-mellon-university": {
+   "name": "Carnegie Mellon University",
+   "coord": [
+    -79.94333,
+    40.4425
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Carnegie Mellon University",
+   "institution": "Q190080",
+   "state": "PA",
+   "logo": "Carnegie Mellon University wordmark.svg",
+   "conference": "University Athletic Association"
   },
   "ncaad3m:carroll-university-wisconsin": {
    "name": "Carroll University",
@@ -14590,6 +14688,20 @@
    "logo": "Crown college logo.png",
    "conference": "Upper Midwest Athletic Conference"
   },
+  "ncaad3m:curry-college": {
+   "name": "Curry College",
+   "coord": [
+    -71.11357,
+    42.23518
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Curry College",
+   "institution": "Q5195204",
+   "state": "MA",
+   "logo": "Curry college logo.png",
+   "conference": "Conference of New England"
+  },
   "ncaad3m:dean-college": {
    "name": "Dean College",
    "coord": [
@@ -14811,6 +14923,20 @@
    "logo": "Elmira College logo.svg",
    "conference": "Empire 8"
   },
+  "ncaad3m:elms-college": {
+   "name": "Elms College",
+   "coord": [
+    -72.6014,
+    42.1423
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Elms College",
+   "institution": "Q5366900",
+   "state": "MA",
+   "logo": "ElmsCollege TextLogo.svg",
+   "conference": "Great Northeast Athletic Conference"
+  },
   "ncaad3m:emerson-college": {
    "name": "Emerson College",
    "coord": [
@@ -14851,6 +14977,20 @@
    "institution": "Q621043",
    "state": "GA",
    "conference": "University Athletic Association"
+  },
+  "ncaad3m:endicott-college": {
+   "name": "Endicott College",
+   "coord": [
+    -70.84264,
+    42.55197
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Endicott College",
+   "institution": "Q5376124",
+   "state": "MA",
+   "logo": "Endicott college textlogo.png",
+   "conference": "Conference of New England"
   },
   "ncaad3m:fairleigh-dickinson-university-florham": {
    "name": "Fairleigh Dickinson University, Florham",
@@ -14893,6 +15033,34 @@
    "state": "VA",
    "logo": "Ferrum college logo.png",
    "conference": "Conference Carolinas"
+  },
+  "ncaad3m:fitchburg-state-university": {
+   "name": "Fitchburg State University",
+   "coord": [
+    -71.7892,
+    42.5889
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Fitchburg State University",
+   "institution": "Q4982087",
+   "state": "MA",
+   "logo": "Fichburg st univ logo.png",
+   "conference": "Massachusetts State Collegiate Athletic Conference"
+  },
+  "ncaad3m:framingham-state-university": {
+   "name": "Framingham State University",
+   "coord": [
+    -71.4366,
+    42.2977
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Framingham State University",
+   "institution": "Q4982077",
+   "state": "MA",
+   "logo": "Framingham st univ logo.png",
+   "conference": "Massachusetts State Collegiate Athletic Conference"
   },
   "ncaad3m:franciscan-university-of-steubenville": {
    "name": "Franciscan University of Steubenville",
@@ -15002,6 +15170,20 @@
    "institution": "Q5585004",
    "state": "MA",
    "conference": "Conference of New England"
+  },
+  "ncaad3m:goucher-college": {
+   "name": "Goucher College",
+   "coord": [
+    -76.59222,
+    39.40778
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Goucher College",
+   "institution": "Q4134258",
+   "state": "MD",
+   "logo": "GoucherCollege-Logo-2c-Stacked.png",
+   "conference": "Landmark Conference"
   },
   "ncaad3m:greensboro-college": {
    "name": "Greensboro College",
@@ -15321,6 +15503,20 @@
    "logo": "HUNTER-LOGO.jpg",
    "conference": "City University of New York Athletic Conference"
   },
+  "ncaad3m:huntingdon-college": {
+   "name": "Huntingdon College",
+   "coord": [
+    -86.285,
+    32.35
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Huntingdon College",
+   "institution": "Q5945112",
+   "state": "AL",
+   "logo": "Huntingdon college logo.png",
+   "conference": "Collegiate Conference of the South"
+  },
   "ncaad3m:husson-university": {
    "name": "Husson University",
    "coord": [
@@ -15474,6 +15670,20 @@
    "logo": "Johnsonwales univ textlogo.png",
    "conference": "Coast-To-Coast Athletic Conference"
   },
+  "ncaad3m:juniata-college": {
+   "name": "Juniata College",
+   "coord": [
+    -78.01639,
+    40.49944
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Juniata College",
+   "institution": "Q6313025",
+   "state": "PA",
+   "logo": "Juniata college textlogo.svg",
+   "conference": "Landmark Conference"
+  },
   "ncaad3m:kalamazoo-college": {
    "name": "Kalamazoo College",
    "coord": [
@@ -15584,6 +15794,20 @@
    "state": "IL",
    "conference": "Midwest Conference"
   },
+  "ncaad3m:la-roche-university": {
+   "name": "La Roche University",
+   "coord": [
+    -80.013,
+    40.57
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "La Roche University",
+   "institution": "Q6464919",
+   "state": "PA",
+   "logo": "La roche univ logo.png",
+   "conference": "Allegheny Mountain Collegiate Conference"
+  },
   "ncaad3m:lagrange-college": {
    "name": "LaGrange College",
    "coord": [
@@ -15639,6 +15863,19 @@
    "logo": "Lancaster bible college logo25.png",
    "conference": "United East Conference"
   },
+  "ncaad3m:lasell-university": {
+   "name": "Lasell University",
+   "coord": [
+    -71.2434,
+    42.3413
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Lasell University",
+   "institution": "Q6492933",
+   "state": "MA",
+   "conference": "Great Northeast Athletic Conference"
+  },
   "ncaad3m:lawrence-university": {
    "name": "Lawrence University",
    "coord": [
@@ -15679,6 +15916,20 @@
    "institution": "Q1128593",
    "state": "NY",
    "conference": "City University of New York Athletic Conference"
+  },
+  "ncaad3m:lesley-university": {
+   "name": "Lesley University",
+   "coord": [
+    -71.1171,
+    42.38
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Lesley University",
+   "institution": "Q6530549",
+   "state": "MA",
+   "logo": "Lesley University logo.svg",
+   "conference": "North Atlantic Conference"
   },
   "ncaad3m:letourneau-university": {
    "name": "LeTourneau University",
@@ -15733,6 +15984,19 @@
    "state": "IA",
    "logo": "Loras College wordmark.svg",
    "conference": "American Rivers Conference"
+  },
+  "ncaad3m:luther-college": {
+   "name": "Luther College",
+   "coord": [
+    -91.803,
+    43.316
+   ],
+   "precision": "campus",
+   "source": "wikipedia",
+   "article": "Luther College (Iowa)",
+   "institution": "Q6705538",
+   "state": "IA",
+   "conference": "Midwest Conference"
   },
   "ncaad3m:lycoming-college": {
    "name": "Lycoming College",
@@ -15928,6 +16192,19 @@
    "logo": "Marywood University logo.png",
    "conference": "Middle Atlantic Conference Freedom"
   },
+  "ncaad3m:massachusetts-college-of-liberal-arts": {
+   "name": "Massachusetts College of Liberal Arts",
+   "coord": [
+    -73.1039,
+    42.6917
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Massachusetts College of Liberal Arts",
+   "institution": "Q6784220",
+   "state": "MA",
+   "conference": "Massachusetts State Collegiate Athletic Conference"
+  },
   "ncaad3m:massachusetts-institute-of-technology": {
    "name": "Massachusetts Institute of Technology",
    "coord": [
@@ -15941,6 +16218,20 @@
    "state": "MA",
    "logo": "MIT 2023 red logo.svg",
    "conference": "New England Women's and Men's Athletic Conference"
+  },
+  "ncaad3m:massachusetts-maritime-academy": {
+   "name": "Massachusetts Maritime Academy",
+   "coord": [
+    -70.6242,
+    41.7397
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Massachusetts Maritime Academy",
+   "institution": "Q6784318",
+   "state": "MA",
+   "logo": "Massachusetts Maritime Academy logo.svg",
+   "conference": "Massachusetts State Collegiate Athletic Conference"
   },
   "ncaad3m:mcdaniel-college": {
    "name": "McDaniel College",
@@ -16081,6 +16372,20 @@
    "logo": "Mississippi univ for women w logo.png",
    "conference": "St. Louis Intercollegiate Athletic Conference"
   },
+  "ncaad3m:mitchell-college": {
+   "name": "Mitchell College",
+   "coord": [
+    -72.0929,
+    41.3296
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Mitchell College",
+   "institution": "Q4296923",
+   "state": "CT",
+   "logo": "Mitchell college textlogo.svg",
+   "conference": "Great Northeast Athletic Conference"
+  },
   "ncaad3m:monmouth-college-illinois": {
    "name": "Monmouth College",
    "coord": [
@@ -16107,6 +16412,20 @@
    "institution": "Q5018694",
    "state": "NJ",
    "conference": "New Jersey Athletic Conference"
+  },
+  "ncaad3m:moravian-university": {
+   "name": "Moravian University",
+   "coord": [
+    -75.3817,
+    40.6302
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Moravian University",
+   "institution": "Q4571902",
+   "state": "PA",
+   "logo": "Moravian-TwoLineWordmark-MoravianBlue.svg",
+   "conference": "Landmark Conference"
   },
   "ncaad3m:mount-aloysius-college": {
    "name": "Mount Aloysius College",
@@ -16440,6 +16759,34 @@
    "logo": "Penn state berks textlogo.svg",
    "conference": "United East Conference"
   },
+  "ncaad3m:penn-state-brandywine": {
+   "name": "Penn State Brandywine",
+   "coord": [
+    -75.4481,
+    39.9274
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Penn State Brandywine",
+   "institution": "Q7163236",
+   "state": "PA",
+   "logo": "Penn state brandywine textlogo.svg",
+   "conference": "United East Conference"
+  },
+  "ncaad3m:penn-state-harrisburg": {
+   "name": "Penn State Harrisburg",
+   "coord": [
+    -76.7464,
+    40.2055
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Penn State Harrisburg",
+   "institution": "Q7163254",
+   "state": "PA",
+   "logo": "Penn harrisburg textlogo.svg",
+   "conference": "United East Conference"
+  },
   "ncaad3m:penn-state-university-abington": {
    "name": "Penn State University, Abington",
    "coord": [
@@ -16633,6 +16980,19 @@
    "logo": "Regent univ textlogo.png",
    "conference": "Coast-To-Coast Athletic Conference"
   },
+  "ncaad3m:regis-college-massachusetts": {
+   "name": "Regis College",
+   "coord": [
+    -71.3092,
+    42.3506
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Regis College (Massachusetts)",
+   "institution": "Q7309324",
+   "state": "MA",
+   "conference": "Great Northeast Athletic Conference"
+  },
   "ncaad3m:rensselaer-polytechnic-institute": {
    "name": "Rensselaer Polytechnic Institute",
    "coord": [
@@ -16771,6 +17131,20 @@
    "logo": "Rowan univ textlogo.png",
    "conference": "New Jersey Athletic Conference"
   },
+  "ncaad3m:russell-sage-college": {
+   "name": "Russell Sage College",
+   "coord": [
+    -73.6928,
+    42.7285
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Russell Sage College",
+   "institution": "Q1726892",
+   "state": "NY",
+   "logo": "Russell sage college logo.png",
+   "conference": "Empire 8"
+  },
   "ncaad3m:rutgers-the-state-univ-of-new-jersey-camden": {
    "name": "Rutgers, The State Univ. of New Jersey, Camden",
    "coord": [
@@ -16880,6 +17254,20 @@
    "logo": "St vincent college textlogo.png",
    "conference": "Presidents' Athletic Conference"
   },
+  "ncaad3m:salem-state-university": {
+   "name": "Salem State University",
+   "coord": [
+    -70.8926,
+    42.5031
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Salem State University",
+   "institution": "Q3695750",
+   "state": "MA",
+   "logo": "Salem st univ logo.svg",
+   "conference": "Massachusetts State Collegiate Athletic Conference"
+  },
   "ncaad3m:salisbury-university": {
    "name": "Salisbury University",
    "coord": [
@@ -16922,6 +17310,20 @@
    "logo": "Sarahlawrence college logo.png",
    "conference": "Skyline Conference"
   },
+  "ncaad3m:schreiner-university": {
+   "name": "Schreiner University",
+   "coord": [
+    -99.13,
+    30.032
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Schreiner University",
+   "institution": "Q7432878",
+   "state": "TX",
+   "logo": "Schreiner univ textlogo.png",
+   "conference": "American Southwest Conference"
+  },
   "ncaad3m:shenandoah-university": {
    "name": "Shenandoah University",
    "coord": [
@@ -16935,6 +17337,20 @@
    "state": "VA",
    "logo": "Shenandoah univ virginia logo.svg",
    "conference": "Old Dominion Athletic Conf."
+  },
+  "ncaad3m:simpson-college": {
+   "name": "Simpson College",
+   "coord": [
+    -93.565,
+    41.3645
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Simpson College",
+   "institution": "Q7521073",
+   "state": "IA",
+   "logo": "Simpson college logo.png",
+   "conference": "American Rivers Conference"
   },
   "ncaad3m:skidmore-college": {
    "name": "Skidmore College",
@@ -16991,6 +17407,20 @@
    "state": "KY",
    "logo": "Spalding univ logo.png",
    "conference": "St. Louis Intercollegiate Athletic Conference"
+  },
+  "ncaad3m:springfield-college": {
+   "name": "Springfield College",
+   "coord": [
+    -72.5551,
+    42.1043
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Springfield College",
+   "institution": "Q2809940",
+   "state": "MA",
+   "logo": "Springfield College (MA) logo.png",
+   "conference": "New England Women's and Men's Athletic Conference"
   },
   "ncaad3m:st-john-fisher-university": {
    "name": "St. John Fisher University",
@@ -17162,13 +17592,13 @@
   "ncaad3m:state-university-of-new-york-at-morrisville": {
    "name": "State University of New York at Morrisville",
    "coord": [
-    -77.81955,
-    42.79567
+    -74.08389,
+    41.74361
    ],
    "precision": "campus",
    "source": "wikipedia",
-   "article": "State University of New York at Geneseo",
-   "institution": "Q6149540",
+   "article": "State University of New York at New Paltz",
+   "institution": "Q7603625",
    "state": "NY",
    "conference": "State University of New York Athletic Conference"
   },
@@ -17311,6 +17741,20 @@
    "state": "NJ",
    "conference": "New Jersey Athletic Conference"
   },
+  "ncaad3m:suffolk-university": {
+   "name": "Suffolk University",
+   "coord": [
+    -71.06228,
+    42.35854
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Suffolk University",
+   "institution": "Q1056123",
+   "state": "MA",
+   "logo": "Suffolk University wordmark.svg",
+   "conference": "Conference of New England"
+  },
   "ncaad3m:susquehanna-university": {
    "name": "Susquehanna University",
    "coord": [
@@ -17422,6 +17866,20 @@
    "state": "NY",
    "logo": "Fredonia univ black textlogo.png",
    "conference": "State University of New York Athletic Conference"
+  },
+  "ncaad3m:the-university-of-olivet": {
+   "name": "The University of Olivet",
+   "coord": [
+    -84.9228,
+    42.441
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "University of Olivet",
+   "institution": "Q7087996",
+   "state": "MI",
+   "logo": "Olivet univ textlogo.png",
+   "conference": "Michigan Intercollegiate Athletic Association"
   },
   "ncaad3m:thiel-college": {
    "name": "Thiel College",
@@ -17604,6 +18062,19 @@
    "state": "TX",
    "logo": "Dallas univ logo.png",
    "conference": "Southern Collegiate Athletic Conference"
+  },
+  "ncaad3m:university-of-dubuque": {
+   "name": "University of Dubuque",
+   "coord": [
+    -90.6922,
+    42.4985
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "University of Dubuque",
+   "institution": "Q910669",
+   "state": "IA",
+   "conference": "American Rivers Conference"
   },
   "ncaad3m:university-of-hartford": {
    "name": "University of Hartford",
@@ -17799,6 +18270,20 @@
    "logo": "Northwestern univ stpaul logo.svg",
    "conference": "Upper Midwest Athletic Conference"
   },
+  "ncaad3m:university-of-pittsburgh-bradford": {
+   "name": "University of Pittsburgh, Bradford",
+   "coord": [
+    -78.67294,
+    41.9442
+   ],
+   "precision": "campus",
+   "source": "wikipedia",
+   "article": "University of Pittsburgh at Bradford",
+   "institution": "Q7896145",
+   "state": "PA",
+   "logo": "Pittsburgh bradford univ simplelogo.svg",
+   "conference": "Allegheny Mountain Collegiate Conference"
+  },
   "ncaad3m:university-of-pittsburgh-greensburg": {
    "name": "University of Pittsburgh, Greensburg",
    "coord": [
@@ -17840,6 +18325,20 @@
    "state": "CA",
    "logo": "University of Redlands logo.svg",
    "conference": "Southern California Intercollegiate Athletic Conf."
+  },
+  "ncaad3m:university-of-saint-joseph-connecticut": {
+   "name": "University of Saint Joseph",
+   "coord": [
+    -72.73056,
+    41.78111
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "University of Saint Joseph, Connecticut",
+   "institution": "Q24399",
+   "state": "CT",
+   "logo": "USJ Connecticut Logo.svg",
+   "conference": "Great Northeast Athletic Conference"
   },
   "ncaad3m:university-of-scranton": {
    "name": "University of Scranton",
@@ -18258,6 +18757,20 @@
    "state": "MA",
    "conference": "Conference of New England"
   },
+  "ncaad3m:westfield-state-university": {
+   "name": "Westfield State University",
+   "coord": [
+    -72.796,
+    42.1314
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Westfield State University",
+   "institution": "Q14438080",
+   "state": "MA",
+   "logo": "Logo of Westfield State University.svg",
+   "conference": "Massachusetts State Collegiate Athletic Conference"
+  },
   "ncaad3m:westminster-college-missouri": {
    "name": "Westminster College (Missouri)",
    "coord": [
@@ -18436,6 +18949,19 @@
    "logo": "Wisconsin lutheran college textlogo.png",
    "conference": "Northern Athletics Collegiate Conference"
   },
+  "ncaad3m:wittenberg-university": {
+   "name": "Wittenberg University",
+   "coord": [
+    -83.8125,
+    39.935
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Wittenberg University",
+   "institution": "Q8028571",
+   "state": "OH",
+   "conference": "North Coast Athletic Conference"
+  },
   "ncaad3m:worcester-polytechnic-institute": {
    "name": "Worcester Polytechnic Institute",
    "coord": [
@@ -18449,6 +18975,20 @@
    "state": "MA",
    "logo": "WPI wordmark.svg",
    "conference": "New England Women's and Men's Athletic Conference"
+  },
+  "ncaad3m:worcester-state-university": {
+   "name": "Worcester State University",
+   "coord": [
+    -71.8438,
+    42.2676
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Worcester State University",
+   "institution": "Q3446068",
+   "state": "MA",
+   "logo": "Worcester state univ wordmark.png",
+   "conference": "Massachusetts State Collegiate Athletic Conference"
   },
   "ncaad3m:yeshiva-university": {
    "name": "Yeshiva University",
@@ -18518,6 +19058,20 @@
    "state": "GA",
    "logo": "Agnes Scott Wordmark.gif",
    "conference": "Collegiate Conference of the South"
+  },
+  "ncaad3w:albertus-magnus-college": {
+   "name": "Albertus Magnus College",
+   "coord": [
+    -72.9239,
+    41.3324
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Albertus Magnus College",
+   "institution": "Q1815354",
+   "state": "CT",
+   "logo": "Albertus magnus college textlogo.png",
+   "conference": "Great Northeast Athletic Conference"
   },
   "ncaad3w:albion-college": {
    "name": "Albion College",
@@ -18629,6 +19183,20 @@
    "state": "MA",
    "logo": "Amherst College logo.png",
    "conference": "New England Small College Athletic Conference"
+  },
+  "ncaad3w:anderson-university-indiana": {
+   "name": "Anderson University (Indiana)",
+   "coord": [
+    -85.66611,
+    40.11194
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Anderson University (Indiana)",
+   "institution": "Q4754216",
+   "state": "IN",
+   "logo": "Anderson univ indiana logo.png",
+   "conference": "Heartland Collegiate Athletic Conference"
   },
   "ncaad3w:arcadia-university": {
    "name": "Arcadia University",
@@ -18879,6 +19447,20 @@
    "logo": "Bethel univ minn logo.png",
    "conference": "Minnesota Intercollegiate Athletic Conference"
   },
+  "ncaad3w:bluffton-university": {
+   "name": "Bluffton University",
+   "coord": [
+    -83.898,
+    40.896
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Bluffton University",
+   "institution": "Q886141",
+   "state": "OH",
+   "logo": "Bluffton univ textlogo.svg",
+   "conference": "Heartland Collegiate Athletic Conference"
+  },
   "ncaad3w:bowdoin-college": {
    "name": "Bowdoin College",
    "coord": [
@@ -18934,6 +19516,20 @@
    "state": "VA",
    "logo": "Bridgewater college logo.png",
    "conference": "Old Dominion Athletic Conf."
+  },
+  "ncaad3w:bridgewater-state-university": {
+   "name": "Bridgewater State University",
+   "coord": [
+    -70.96601,
+    41.98862
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Bridgewater State University",
+   "institution": "Q3446076",
+   "state": "MA",
+   "logo": "Bridgewater st univ textlogo.svg",
+   "conference": "Massachusetts State Collegiate Athletic Conference"
   },
   "ncaad3w:brooklyn-college": {
    "name": "Brooklyn College",
@@ -19044,6 +19640,48 @@
    "state": "OH",
    "logo": "Capital univ logo motto.png",
    "conference": "Ohio Athletic Conference"
+  },
+  "ncaad3w:carleton-college": {
+   "name": "Carleton College",
+   "coord": [
+    -93.15378,
+    44.46194
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Carleton College",
+   "institution": "Q1041671",
+   "state": "MN",
+   "logo": "Carleton College logo.svg",
+   "conference": "Minnesota Intercollegiate Athletic Conference"
+  },
+  "ncaad3w:carlow-university": {
+   "name": "Carlow University",
+   "coord": [
+    -79.9642,
+    40.4397
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Carlow University",
+   "institution": "Q5042860",
+   "state": "PA",
+   "logo": "Carlow univ logo.png",
+   "conference": "Allegheny Mountain Collegiate Conference"
+  },
+  "ncaad3w:carnegie-mellon-university": {
+   "name": "Carnegie Mellon University",
+   "coord": [
+    -79.94333,
+    40.4425
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Carnegie Mellon University",
+   "institution": "Q190080",
+   "state": "PA",
+   "logo": "Carnegie Mellon University wordmark.svg",
+   "conference": "University Athletic Association"
   },
   "ncaad3w:carroll-university-wisconsin": {
    "name": "Carroll University",
@@ -19404,6 +20042,20 @@
    "logo": "Crown college logo.png",
    "conference": "Upper Midwest Athletic Conference"
   },
+  "ncaad3w:curry-college": {
+   "name": "Curry College",
+   "coord": [
+    -71.11357,
+    42.23518
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Curry College",
+   "institution": "Q5195204",
+   "state": "MA",
+   "logo": "Curry college logo.png",
+   "conference": "Conference of New England"
+  },
   "ncaad3w:dean-college": {
    "name": "Dean College",
    "coord": [
@@ -19625,6 +20277,20 @@
    "logo": "Elmira College logo.svg",
    "conference": "Empire 8"
   },
+  "ncaad3w:elms-college": {
+   "name": "Elms College",
+   "coord": [
+    -72.6014,
+    42.1423
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Elms College",
+   "institution": "Q5366900",
+   "state": "MA",
+   "logo": "ElmsCollege TextLogo.svg",
+   "conference": "Great Northeast Athletic Conference"
+  },
   "ncaad3w:emerson-college": {
    "name": "Emerson College",
    "coord": [
@@ -19665,6 +20331,20 @@
    "institution": "Q621043",
    "state": "GA",
    "conference": "University Athletic Association"
+  },
+  "ncaad3w:endicott-college": {
+   "name": "Endicott College",
+   "coord": [
+    -70.84264,
+    42.55197
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Endicott College",
+   "institution": "Q5376124",
+   "state": "MA",
+   "logo": "Endicott college textlogo.png",
+   "conference": "Conference of New England"
   },
   "ncaad3w:fairleigh-dickinson-university-florham": {
    "name": "Fairleigh Dickinson University, Florham",
@@ -19707,6 +20387,34 @@
    "state": "VA",
    "logo": "Ferrum college logo.png",
    "conference": "Conference Carolinas"
+  },
+  "ncaad3w:fitchburg-state-university": {
+   "name": "Fitchburg State University",
+   "coord": [
+    -71.7892,
+    42.5889
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Fitchburg State University",
+   "institution": "Q4982087",
+   "state": "MA",
+   "logo": "Fichburg st univ logo.png",
+   "conference": "Massachusetts State Collegiate Athletic Conference"
+  },
+  "ncaad3w:framingham-state-university": {
+   "name": "Framingham State University",
+   "coord": [
+    -71.4366,
+    42.2977
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Framingham State University",
+   "institution": "Q4982077",
+   "state": "MA",
+   "logo": "Framingham st univ logo.png",
+   "conference": "Massachusetts State Collegiate Athletic Conference"
   },
   "ncaad3w:franciscan-university-of-steubenville": {
    "name": "Franciscan University of Steubenville",
@@ -19802,6 +20510,20 @@
    "institution": "Q5585004",
    "state": "MA",
    "conference": "Conference of New England"
+  },
+  "ncaad3w:goucher-college": {
+   "name": "Goucher College",
+   "coord": [
+    -76.59222,
+    39.40778
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Goucher College",
+   "institution": "Q4134258",
+   "state": "MD",
+   "logo": "GoucherCollege-Logo-2c-Stacked.png",
+   "conference": "Landmark Conference"
   },
   "ncaad3w:greensboro-college": {
    "name": "Greensboro College",
@@ -20106,6 +20828,20 @@
    "state": "TX",
    "conference": "American Southwest Conference"
   },
+  "ncaad3w:huntingdon-college": {
+   "name": "Huntingdon College",
+   "coord": [
+    -86.285,
+    32.35
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Huntingdon College",
+   "institution": "Q5945112",
+   "state": "AL",
+   "logo": "Huntingdon college logo.png",
+   "conference": "Collegiate Conference of the South"
+  },
   "ncaad3w:husson-university": {
    "name": "Husson University",
    "coord": [
@@ -20259,6 +20995,20 @@
    "logo": "Johnsonwales univ textlogo.png",
    "conference": "Coast-To-Coast Athletic Conference"
   },
+  "ncaad3w:juniata-college": {
+   "name": "Juniata College",
+   "coord": [
+    -78.01639,
+    40.49944
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Juniata College",
+   "institution": "Q6313025",
+   "state": "PA",
+   "logo": "Juniata college textlogo.svg",
+   "conference": "Landmark Conference"
+  },
   "ncaad3w:kalamazoo-college": {
    "name": "Kalamazoo College",
    "coord": [
@@ -20369,6 +21119,20 @@
    "state": "IL",
    "conference": "Midwest Conference"
   },
+  "ncaad3w:la-roche-university": {
+   "name": "La Roche University",
+   "coord": [
+    -80.013,
+    40.57
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "La Roche University",
+   "institution": "Q6464919",
+   "state": "PA",
+   "logo": "La roche univ logo.png",
+   "conference": "Allegheny Mountain Collegiate Conference"
+  },
   "ncaad3w:lagrange-college": {
    "name": "LaGrange College",
    "coord": [
@@ -20424,6 +21188,19 @@
    "logo": "Lancaster bible college logo25.png",
    "conference": "United East Conference"
   },
+  "ncaad3w:lasell-university": {
+   "name": "Lasell University",
+   "coord": [
+    -71.2434,
+    42.3413
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Lasell University",
+   "institution": "Q6492933",
+   "state": "MA",
+   "conference": "Great Northeast Athletic Conference"
+  },
   "ncaad3w:lawrence-university": {
    "name": "Lawrence University",
    "coord": [
@@ -20464,6 +21241,20 @@
    "institution": "Q1128593",
    "state": "NY",
    "conference": "City University of New York Athletic Conference"
+  },
+  "ncaad3w:lesley-university": {
+   "name": "Lesley University",
+   "coord": [
+    -71.1171,
+    42.38
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Lesley University",
+   "institution": "Q6530549",
+   "state": "MA",
+   "logo": "Lesley University logo.svg",
+   "conference": "North Atlantic Conference"
   },
   "ncaad3w:letourneau-university": {
    "name": "LeTourneau University",
@@ -20518,6 +21309,19 @@
    "state": "IA",
    "logo": "Loras College wordmark.svg",
    "conference": "American Rivers Conference"
+  },
+  "ncaad3w:luther-college": {
+   "name": "Luther College",
+   "coord": [
+    -91.803,
+    43.316
+   ],
+   "precision": "campus",
+   "source": "wikipedia",
+   "article": "Luther College (Iowa)",
+   "institution": "Q6705538",
+   "state": "IA",
+   "conference": "Midwest Conference"
   },
   "ncaad3w:lycoming-college": {
    "name": "Lycoming College",
@@ -20713,6 +21517,19 @@
    "logo": "Marywood University logo.png",
    "conference": "Middle Atlantic Conference Freedom"
   },
+  "ncaad3w:massachusetts-college-of-liberal-arts": {
+   "name": "Massachusetts College of Liberal Arts",
+   "coord": [
+    -73.1039,
+    42.6917
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Massachusetts College of Liberal Arts",
+   "institution": "Q6784220",
+   "state": "MA",
+   "conference": "Massachusetts State Collegiate Athletic Conference"
+  },
   "ncaad3w:massachusetts-institute-of-technology": {
    "name": "Massachusetts Institute of Technology",
    "coord": [
@@ -20726,6 +21543,20 @@
    "state": "MA",
    "logo": "MIT 2023 red logo.svg",
    "conference": "New England Women's and Men's Athletic Conference"
+  },
+  "ncaad3w:massachusetts-maritime-academy": {
+   "name": "Massachusetts Maritime Academy",
+   "coord": [
+    -70.6242,
+    41.7397
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Massachusetts Maritime Academy",
+   "institution": "Q6784318",
+   "state": "MA",
+   "logo": "Massachusetts Maritime Academy logo.svg",
+   "conference": "Massachusetts State Collegiate Athletic Conference"
   },
   "ncaad3w:mcdaniel-college": {
    "name": "McDaniel College",
@@ -20880,6 +21711,20 @@
    "logo": "Mississippi univ for women w logo.png",
    "conference": "St. Louis Intercollegiate Athletic Conference"
   },
+  "ncaad3w:mitchell-college": {
+   "name": "Mitchell College",
+   "coord": [
+    -72.0929,
+    41.3296
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Mitchell College",
+   "institution": "Q4296923",
+   "state": "CT",
+   "logo": "Mitchell college textlogo.svg",
+   "conference": "Great Northeast Athletic Conference"
+  },
   "ncaad3w:monmouth-college-illinois": {
    "name": "Monmouth College",
    "coord": [
@@ -20906,6 +21751,20 @@
    "institution": "Q5018694",
    "state": "NJ",
    "conference": "New Jersey Athletic Conference"
+  },
+  "ncaad3w:moravian-university": {
+   "name": "Moravian University",
+   "coord": [
+    -75.3817,
+    40.6302
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Moravian University",
+   "institution": "Q4571902",
+   "state": "PA",
+   "logo": "Moravian-TwoLineWordmark-MoravianBlue.svg",
+   "conference": "Landmark Conference"
   },
   "ncaad3w:mount-aloysius-college": {
    "name": "Mount Aloysius College",
@@ -21239,6 +22098,34 @@
    "logo": "Penn state berks textlogo.svg",
    "conference": "United East Conference"
   },
+  "ncaad3w:penn-state-brandywine": {
+   "name": "Penn State Brandywine",
+   "coord": [
+    -75.4481,
+    39.9274
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Penn State Brandywine",
+   "institution": "Q7163236",
+   "state": "PA",
+   "logo": "Penn state brandywine textlogo.svg",
+   "conference": "United East Conference"
+  },
+  "ncaad3w:penn-state-harrisburg": {
+   "name": "Penn State Harrisburg",
+   "coord": [
+    -76.7464,
+    40.2055
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Penn State Harrisburg",
+   "institution": "Q7163254",
+   "state": "PA",
+   "logo": "Penn harrisburg textlogo.svg",
+   "conference": "United East Conference"
+  },
   "ncaad3w:penn-state-university-abington": {
    "name": "Penn State University, Abington",
    "coord": [
@@ -21432,6 +22319,19 @@
    "logo": "Regent univ textlogo.png",
    "conference": "Coast-To-Coast Athletic Conference"
   },
+  "ncaad3w:regis-college-massachusetts": {
+   "name": "Regis College",
+   "coord": [
+    -71.3092,
+    42.3506
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Regis College (Massachusetts)",
+   "institution": "Q7309324",
+   "state": "MA",
+   "conference": "Great Northeast Athletic Conference"
+  },
   "ncaad3w:rensselaer-polytechnic-institute": {
    "name": "Rensselaer Polytechnic Institute",
    "coord": [
@@ -21570,6 +22470,20 @@
    "logo": "Rowan univ textlogo.png",
    "conference": "New Jersey Athletic Conference"
   },
+  "ncaad3w:russell-sage-college": {
+   "name": "Russell Sage College",
+   "coord": [
+    -73.6928,
+    42.7285
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Russell Sage College",
+   "institution": "Q1726892",
+   "state": "NY",
+   "logo": "Russell sage college logo.png",
+   "conference": "Empire 8"
+  },
   "ncaad3w:rutgers-the-state-univ-of-new-jersey-camden": {
    "name": "Rutgers, The State Univ. of New Jersey, Camden",
    "coord": [
@@ -21693,6 +22607,20 @@
    "logo": "Salem college textlogo.png",
    "conference": "USA South Athletic Conference"
   },
+  "ncaad3w:salem-state-university": {
+   "name": "Salem State University",
+   "coord": [
+    -70.8926,
+    42.5031
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Salem State University",
+   "institution": "Q3695750",
+   "state": "MA",
+   "logo": "Salem st univ logo.svg",
+   "conference": "Massachusetts State Collegiate Athletic Conference"
+  },
   "ncaad3w:salisbury-university": {
    "name": "Salisbury University",
    "coord": [
@@ -21735,6 +22663,20 @@
    "logo": "Sarahlawrence college logo.png",
    "conference": "Skyline Conference"
   },
+  "ncaad3w:schreiner-university": {
+   "name": "Schreiner University",
+   "coord": [
+    -99.13,
+    30.032
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Schreiner University",
+   "institution": "Q7432878",
+   "state": "TX",
+   "logo": "Schreiner univ textlogo.png",
+   "conference": "American Southwest Conference"
+  },
   "ncaad3w:shenandoah-university": {
    "name": "Shenandoah University",
    "coord": [
@@ -21762,6 +22704,20 @@
    "state": "MA",
    "logo": "Simmons University Boston Word mark.png",
    "conference": "Great Northeast Athletic Conference"
+  },
+  "ncaad3w:simpson-college": {
+   "name": "Simpson College",
+   "coord": [
+    -93.565,
+    41.3645
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Simpson College",
+   "institution": "Q7521073",
+   "state": "IA",
+   "logo": "Simpson college logo.png",
+   "conference": "American Rivers Conference"
   },
   "ncaad3w:skidmore-college": {
    "name": "Skidmore College",
@@ -21832,6 +22788,20 @@
    "state": "KY",
    "logo": "Spalding univ logo.png",
    "conference": "St. Louis Intercollegiate Athletic Conference"
+  },
+  "ncaad3w:springfield-college": {
+   "name": "Springfield College",
+   "coord": [
+    -72.5551,
+    42.1043
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Springfield College",
+   "institution": "Q2809940",
+   "state": "MA",
+   "logo": "Springfield College (MA) logo.png",
+   "conference": "New England Women's and Men's Athletic Conference"
   },
   "ncaad3w:st-catherine-university": {
    "name": "St. Catherine University",
@@ -22017,13 +22987,13 @@
   "ncaad3w:state-university-of-new-york-at-morrisville": {
    "name": "State University of New York at Morrisville",
    "coord": [
-    -77.81955,
-    42.79567
+    -74.08389,
+    41.74361
    ],
    "precision": "campus",
    "source": "wikipedia",
-   "article": "State University of New York at Geneseo",
-   "institution": "Q6149540",
+   "article": "State University of New York at New Paltz",
+   "institution": "Q7603625",
    "state": "NY",
    "conference": "State University of New York Athletic Conference"
   },
@@ -22166,6 +23136,20 @@
    "state": "NJ",
    "conference": "New Jersey Athletic Conference"
   },
+  "ncaad3w:suffolk-university": {
+   "name": "Suffolk University",
+   "coord": [
+    -71.06228,
+    42.35854
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Suffolk University",
+   "institution": "Q1056123",
+   "state": "MA",
+   "logo": "Suffolk University wordmark.svg",
+   "conference": "Conference of New England"
+  },
   "ncaad3w:susquehanna-university": {
    "name": "Susquehanna University",
    "coord": [
@@ -22291,6 +23275,20 @@
    "state": "NY",
    "logo": "Fredonia univ black textlogo.png",
    "conference": "State University of New York Athletic Conference"
+  },
+  "ncaad3w:the-university-of-olivet": {
+   "name": "The University of Olivet",
+   "coord": [
+    -84.9228,
+    42.441
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "University of Olivet",
+   "institution": "Q7087996",
+   "state": "MI",
+   "logo": "Olivet univ textlogo.png",
+   "conference": "Michigan Intercollegiate Athletic Association"
   },
   "ncaad3w:thiel-college": {
    "name": "Thiel College",
@@ -22473,6 +23471,19 @@
    "state": "TX",
    "logo": "Dallas univ logo.png",
    "conference": "Southern Collegiate Athletic Conference"
+  },
+  "ncaad3w:university-of-dubuque": {
+   "name": "University of Dubuque",
+   "coord": [
+    -90.6922,
+    42.4985
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "University of Dubuque",
+   "institution": "Q910669",
+   "state": "IA",
+   "conference": "American Rivers Conference"
   },
   "ncaad3w:university-of-hartford": {
    "name": "University of Hartford",
@@ -22668,6 +23679,20 @@
    "logo": "Northwestern univ stpaul logo.svg",
    "conference": "Upper Midwest Athletic Conference"
   },
+  "ncaad3w:university-of-pittsburgh-bradford": {
+   "name": "University of Pittsburgh, Bradford",
+   "coord": [
+    -78.67294,
+    41.9442
+   ],
+   "precision": "campus",
+   "source": "wikipedia",
+   "article": "University of Pittsburgh at Bradford",
+   "institution": "Q7896145",
+   "state": "PA",
+   "logo": "Pittsburgh bradford univ simplelogo.svg",
+   "conference": "Allegheny Mountain Collegiate Conference"
+  },
   "ncaad3w:university-of-pittsburgh-greensburg": {
    "name": "University of Pittsburgh, Greensburg",
    "coord": [
@@ -22709,6 +23734,20 @@
    "state": "CA",
    "logo": "University of Redlands logo.svg",
    "conference": "Southern California Intercollegiate Athletic Conf."
+  },
+  "ncaad3w:university-of-saint-joseph-connecticut": {
+   "name": "University of Saint Joseph",
+   "coord": [
+    -72.73056,
+    41.78111
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "University of Saint Joseph, Connecticut",
+   "institution": "Q24399",
+   "state": "CT",
+   "logo": "USJ Connecticut Logo.svg",
+   "conference": "Great Northeast Athletic Conference"
   },
   "ncaad3w:university-of-scranton": {
    "name": "University of Scranton",
@@ -23141,6 +24180,20 @@
    "state": "MA",
    "conference": "Conference of New England"
   },
+  "ncaad3w:westfield-state-university": {
+   "name": "Westfield State University",
+   "coord": [
+    -72.796,
+    42.1314
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Westfield State University",
+   "institution": "Q14438080",
+   "state": "MA",
+   "logo": "Logo of Westfield State University.svg",
+   "conference": "Massachusetts State Collegiate Athletic Conference"
+  },
   "ncaad3w:westminster-college-missouri": {
    "name": "Westminster College (Missouri)",
    "coord": [
@@ -23319,6 +24372,19 @@
    "logo": "Wisconsin lutheran college textlogo.png",
    "conference": "Northern Athletics Collegiate Conference"
   },
+  "ncaad3w:wittenberg-university": {
+   "name": "Wittenberg University",
+   "coord": [
+    -83.8125,
+    39.935
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Wittenberg University",
+   "institution": "Q8028571",
+   "state": "OH",
+   "conference": "North Coast Athletic Conference"
+  },
   "ncaad3w:worcester-polytechnic-institute": {
    "name": "Worcester Polytechnic Institute",
    "coord": [
@@ -23332,6 +24398,20 @@
    "state": "MA",
    "logo": "WPI wordmark.svg",
    "conference": "New England Women's and Men's Athletic Conference"
+  },
+  "ncaad3w:worcester-state-university": {
+   "name": "Worcester State University",
+   "coord": [
+    -71.8438,
+    42.2676
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Worcester State University",
+   "institution": "Q3446068",
+   "state": "MA",
+   "logo": "Worcester state univ wordmark.png",
+   "conference": "Massachusetts State Collegiate Athletic Conference"
   },
   "ncaad3w:yeshiva-university": {
    "name": "Yeshiva University",

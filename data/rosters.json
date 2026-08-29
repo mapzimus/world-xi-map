@@ -21301,6 +21301,11 @@
    "city": null
   },
   {
+   "name": "Albertus Magnus College",
+   "id": "ncaad3m:albertus-magnus-college",
+   "city": null
+  },
+  {
    "name": "Albion College",
    "id": "ncaad3m:albion-college",
    "city": null
@@ -21334,6 +21339,14 @@
    "name": "Amherst College",
    "id": "ncaad3m:amherst-college",
    "city": null
+  },
+  {
+   "name": "Anderson University (Indiana)",
+   "id": "ncaad3m:anderson-university-indiana",
+   "city": null,
+   "aka": [
+    "Indiana"
+   ]
   },
   {
    "name": "Arcadia University",
@@ -21443,6 +21456,11 @@
    ]
   },
   {
+   "name": "Bluffton University",
+   "id": "ncaad3m:bluffton-university",
+   "city": null
+  },
+  {
    "name": "Bowdoin College",
    "id": "ncaad3m:bowdoin-college",
    "city": null
@@ -21465,6 +21483,11 @@
     "Virginia",
     "Bridgewater College (Virginia)"
    ]
+  },
+  {
+   "name": "Bridgewater State University",
+   "id": "ncaad3m:bridgewater-state-university",
+   "city": null
   },
   {
    "name": "Brooklyn College",
@@ -21504,6 +21527,21 @@
   {
    "name": "Capital University",
    "id": "ncaad3m:capital-university",
+   "city": null
+  },
+  {
+   "name": "Carleton College",
+   "id": "ncaad3m:carleton-college",
+   "city": null
+  },
+  {
+   "name": "Carlow University",
+   "id": "ncaad3m:carlow-university",
+   "city": null
+  },
+  {
+   "name": "Carnegie Mellon University",
+   "id": "ncaad3m:carnegie-mellon-university",
    "city": null
   },
   {
@@ -21647,6 +21685,11 @@
    ]
   },
   {
+   "name": "Curry College",
+   "id": "ncaad3m:curry-college",
+   "city": null
+  },
+  {
    "name": "Dean College",
    "id": "ncaad3m:dean-college",
    "city": null
@@ -21731,6 +21774,11 @@
    "city": null
   },
   {
+   "name": "Elms College",
+   "id": "ncaad3m:elms-college",
+   "city": null
+  },
+  {
    "name": "Emerson College",
    "id": "ncaad3m:emerson-college",
    "city": null
@@ -21750,6 +21798,11 @@
    "city": null
   },
   {
+   "name": "Endicott College",
+   "id": "ncaad3m:endicott-college",
+   "city": null
+  },
+  {
    "name": "Fairleigh Dickinson University, Florham",
    "id": "ncaad3m:fairleigh-dickinson-university-florham",
    "city": null
@@ -21762,6 +21815,16 @@
   {
    "name": "Ferrum College",
    "id": "ncaad3m:ferrum-college",
+   "city": null
+  },
+  {
+   "name": "Fitchburg State University",
+   "id": "ncaad3m:fitchburg-state-university",
+   "city": null
+  },
+  {
+   "name": "Framingham State University",
+   "id": "ncaad3m:framingham-state-university",
    "city": null
   },
   {
@@ -21802,6 +21865,11 @@
   {
    "name": "Gordon College",
    "id": "ncaad3m:gordon-college",
+   "city": null
+  },
+  {
+   "name": "Goucher College",
+   "id": "ncaad3m:goucher-college",
    "city": null
   },
   {
@@ -21920,6 +21988,11 @@
    "city": null
   },
   {
+   "name": "Huntingdon College",
+   "id": "ncaad3m:huntingdon-college",
+   "city": null
+  },
+  {
    "name": "Husson University",
    "id": "ncaad3m:husson-university",
    "city": null
@@ -21979,6 +22052,11 @@
    "city": null
   },
   {
+   "name": "Juniata College",
+   "id": "ncaad3m:juniata-college",
+   "city": null
+  },
+  {
    "name": "Kalamazoo College",
    "id": "ncaad3m:kalamazoo-college",
    "city": null
@@ -22023,6 +22101,11 @@
    "city": null
   },
   {
+   "name": "La Roche University",
+   "id": "ncaad3m:la-roche-university",
+   "city": null
+  },
+  {
    "name": "LaGrange College",
    "id": "ncaad3m:lagrange-college",
    "city": null
@@ -22043,6 +22126,11 @@
    "city": null
   },
   {
+   "name": "Lasell University",
+   "id": "ncaad3m:lasell-university",
+   "city": null
+  },
+  {
    "name": "Lawrence University",
    "id": "ncaad3m:lawrence-university",
    "city": null
@@ -22055,6 +22143,11 @@
   {
    "name": "Lehman College",
    "id": "ncaad3m:lehman-college",
+   "city": null
+  },
+  {
+   "name": "Lesley University",
+   "id": "ncaad3m:lesley-university",
    "city": null
   },
   {
@@ -22075,6 +22168,11 @@
   {
    "name": "Loras College",
    "id": "ncaad3m:loras-college",
+   "city": null
+  },
+  {
+   "name": "Luther College",
+   "id": "ncaad3m:luther-college",
    "city": null
   },
   {
@@ -22160,8 +22258,18 @@
    "city": null
   },
   {
+   "name": "Massachusetts College of Liberal Arts",
+   "id": "ncaad3m:massachusetts-college-of-liberal-arts",
+   "city": null
+  },
+  {
    "name": "Massachusetts Institute of Technology",
    "id": "ncaad3m:massachusetts-institute-of-technology",
+   "city": null
+  },
+  {
+   "name": "Massachusetts Maritime Academy",
+   "id": "ncaad3m:massachusetts-maritime-academy",
    "city": null
   },
   {
@@ -22215,6 +22323,11 @@
    "city": null
   },
   {
+   "name": "Mitchell College",
+   "id": "ncaad3m:mitchell-college",
+   "city": null
+  },
+  {
    "name": "Monmouth College",
    "id": "ncaad3m:monmouth-college-illinois",
    "city": null,
@@ -22226,6 +22339,11 @@
   {
    "name": "Montclair State University",
    "id": "ncaad3m:montclair-state-university",
+   "city": null
+  },
+  {
+   "name": "Moravian University",
+   "id": "ncaad3m:moravian-university",
    "city": null
   },
   {
@@ -22357,6 +22475,16 @@
    "city": null
   },
   {
+   "name": "Penn State Brandywine",
+   "id": "ncaad3m:penn-state-brandywine",
+   "city": null
+  },
+  {
+   "name": "Penn State Harrisburg",
+   "id": "ncaad3m:penn-state-harrisburg",
+   "city": null
+  },
+  {
    "name": "Penn State University, Abington",
    "id": "ncaad3m:penn-state-university-abington",
    "city": null
@@ -22427,6 +22555,15 @@
    "city": null
   },
   {
+   "name": "Regis College",
+   "id": "ncaad3m:regis-college-massachusetts",
+   "city": null,
+   "aka": [
+    "Massachusetts",
+    "Regis College (Massachusetts)"
+   ]
+  },
+  {
    "name": "Rensselaer Polytechnic Institute",
    "id": "ncaad3m:rensselaer-polytechnic-institute",
    "city": null
@@ -22474,6 +22611,11 @@
   {
    "name": "Rowan University",
    "id": "ncaad3m:rowan-university",
+   "city": null
+  },
+  {
+   "name": "Russell Sage College",
+   "id": "ncaad3m:russell-sage-college",
    "city": null
   },
   {
@@ -22525,6 +22667,11 @@
    "city": null
   },
   {
+   "name": "Salem State University",
+   "id": "ncaad3m:salem-state-university",
+   "city": null
+  },
+  {
    "name": "Salisbury University",
    "id": "ncaad3m:salisbury-university",
    "city": null
@@ -22540,8 +22687,18 @@
    "city": null
   },
   {
+   "name": "Schreiner University",
+   "id": "ncaad3m:schreiner-university",
+   "city": null
+  },
+  {
    "name": "Shenandoah University",
    "id": "ncaad3m:shenandoah-university",
+   "city": null
+  },
+  {
+   "name": "Simpson College",
+   "id": "ncaad3m:simpson-college",
    "city": null
   },
   {
@@ -22566,6 +22723,11 @@
   {
    "name": "Spalding University",
    "id": "ncaad3m:spalding-university",
+   "city": null
+  },
+  {
+   "name": "Springfield College",
+   "id": "ncaad3m:springfield-college",
    "city": null
   },
   {
@@ -22688,6 +22850,11 @@
    "city": null
   },
   {
+   "name": "Suffolk University",
+   "id": "ncaad3m:suffolk-university",
+   "city": null
+  },
+  {
    "name": "Susquehanna University",
    "id": "ncaad3m:susquehanna-university",
    "city": null
@@ -22725,6 +22892,11 @@
   {
    "name": "The State University of New York at Fredonia",
    "id": "ncaad3m:the-state-university-of-new-york-at-fredonia",
+   "city": null
+  },
+  {
+   "name": "The University of Olivet",
+   "id": "ncaad3m:the-university-of-olivet",
    "city": null
   },
   {
@@ -22805,6 +22977,11 @@
    "city": null
   },
   {
+   "name": "University of Dubuque",
+   "id": "ncaad3m:university-of-dubuque",
+   "city": null
+  },
+  {
    "name": "University of Hartford",
    "id": "ncaad3m:university-of-hartford",
    "city": null
@@ -22875,6 +23052,11 @@
    "city": null
   },
   {
+   "name": "University of Pittsburgh, Bradford",
+   "id": "ncaad3m:university-of-pittsburgh-bradford",
+   "city": null
+  },
+  {
    "name": "University of Pittsburgh, Greensburg",
    "id": "ncaad3m:university-of-pittsburgh-greensburg",
    "city": null
@@ -22888,6 +23070,15 @@
    "name": "University of Redlands",
    "id": "ncaad3m:university-of-redlands",
    "city": null
+  },
+  {
+   "name": "University of Saint Joseph",
+   "id": "ncaad3m:university-of-saint-joseph-connecticut",
+   "city": null,
+   "aka": [
+    "Connecticut",
+    "University of Saint Joseph (Connecticut)"
+   ]
   },
   {
    "name": "University of Scranton",
@@ -23055,6 +23246,11 @@
    "city": null
   },
   {
+   "name": "Westfield State University",
+   "id": "ncaad3m:westfield-state-university",
+   "city": null
+  },
+  {
    "name": "Westminster College (Missouri)",
    "id": "ncaad3m:westminster-college-missouri",
    "city": null,
@@ -23132,8 +23328,18 @@
    "city": null
   },
   {
+   "name": "Wittenberg University",
+   "id": "ncaad3m:wittenberg-university",
+   "city": null
+  },
+  {
    "name": "Worcester Polytechnic Institute",
    "id": "ncaad3m:worcester-polytechnic-institute",
+   "city": null
+  },
+  {
+   "name": "Worcester State University",
+   "id": "ncaad3m:worcester-state-university",
    "city": null
   },
   {
@@ -23167,6 +23373,11 @@
   {
    "name": "Agnes Scott College",
    "id": "ncaad3w:agnes-scott-college",
+   "city": null
+  },
+  {
+   "name": "Albertus Magnus College",
+   "id": "ncaad3w:albertus-magnus-college",
    "city": null
   },
   {
@@ -23208,6 +23419,14 @@
    "name": "Amherst College",
    "id": "ncaad3w:amherst-college",
    "city": null
+  },
+  {
+   "name": "Anderson University (Indiana)",
+   "id": "ncaad3w:anderson-university-indiana",
+   "city": null,
+   "aka": [
+    "Indiana"
+   ]
   },
   {
    "name": "Arcadia University",
@@ -23312,6 +23531,11 @@
    ]
   },
   {
+   "name": "Bluffton University",
+   "id": "ncaad3w:bluffton-university",
+   "city": null
+  },
+  {
    "name": "Bowdoin College",
    "id": "ncaad3w:bowdoin-college",
    "city": null
@@ -23334,6 +23558,11 @@
     "Virginia",
     "Bridgewater College (Virginia)"
    ]
+  },
+  {
+   "name": "Bridgewater State University",
+   "id": "ncaad3w:bridgewater-state-university",
+   "city": null
   },
   {
    "name": "Brooklyn College",
@@ -23373,6 +23602,21 @@
   {
    "name": "Capital University",
    "id": "ncaad3w:capital-university",
+   "city": null
+  },
+  {
+   "name": "Carleton College",
+   "id": "ncaad3w:carleton-college",
+   "city": null
+  },
+  {
+   "name": "Carlow University",
+   "id": "ncaad3w:carlow-university",
+   "city": null
+  },
+  {
+   "name": "Carnegie Mellon University",
+   "id": "ncaad3w:carnegie-mellon-university",
    "city": null
   },
   {
@@ -23526,6 +23770,11 @@
    ]
   },
   {
+   "name": "Curry College",
+   "id": "ncaad3w:curry-college",
+   "city": null
+  },
+  {
    "name": "Dean College",
    "id": "ncaad3w:dean-college",
    "city": null
@@ -23610,6 +23859,11 @@
    "city": null
   },
   {
+   "name": "Elms College",
+   "id": "ncaad3w:elms-college",
+   "city": null
+  },
+  {
    "name": "Emerson College",
    "id": "ncaad3w:emerson-college",
    "city": null
@@ -23629,6 +23883,11 @@
    "city": null
   },
   {
+   "name": "Endicott College",
+   "id": "ncaad3w:endicott-college",
+   "city": null
+  },
+  {
    "name": "Fairleigh Dickinson University, Florham",
    "id": "ncaad3w:fairleigh-dickinson-university-florham",
    "city": null
@@ -23641,6 +23900,16 @@
   {
    "name": "Ferrum College",
    "id": "ncaad3w:ferrum-college",
+   "city": null
+  },
+  {
+   "name": "Fitchburg State University",
+   "id": "ncaad3w:fitchburg-state-university",
+   "city": null
+  },
+  {
+   "name": "Framingham State University",
+   "id": "ncaad3w:framingham-state-university",
    "city": null
   },
   {
@@ -23676,6 +23945,11 @@
   {
    "name": "Gordon College",
    "id": "ncaad3w:gordon-college",
+   "city": null
+  },
+  {
+   "name": "Goucher College",
+   "id": "ncaad3w:goucher-college",
    "city": null
   },
   {
@@ -23789,6 +24063,11 @@
    "city": null
   },
   {
+   "name": "Huntingdon College",
+   "id": "ncaad3w:huntingdon-college",
+   "city": null
+  },
+  {
    "name": "Husson University",
    "id": "ncaad3w:husson-university",
    "city": null
@@ -23848,6 +24127,11 @@
    "city": null
   },
   {
+   "name": "Juniata College",
+   "id": "ncaad3w:juniata-college",
+   "city": null
+  },
+  {
    "name": "Kalamazoo College",
    "id": "ncaad3w:kalamazoo-college",
    "city": null
@@ -23892,6 +24176,11 @@
    "city": null
   },
   {
+   "name": "La Roche University",
+   "id": "ncaad3w:la-roche-university",
+   "city": null
+  },
+  {
    "name": "LaGrange College",
    "id": "ncaad3w:lagrange-college",
    "city": null
@@ -23912,6 +24201,11 @@
    "city": null
   },
   {
+   "name": "Lasell University",
+   "id": "ncaad3w:lasell-university",
+   "city": null
+  },
+  {
    "name": "Lawrence University",
    "id": "ncaad3w:lawrence-university",
    "city": null
@@ -23924,6 +24218,11 @@
   {
    "name": "Lehman College",
    "id": "ncaad3w:lehman-college",
+   "city": null
+  },
+  {
+   "name": "Lesley University",
+   "id": "ncaad3w:lesley-university",
    "city": null
   },
   {
@@ -23944,6 +24243,11 @@
   {
    "name": "Loras College",
    "id": "ncaad3w:loras-college",
+   "city": null
+  },
+  {
+   "name": "Luther College",
+   "id": "ncaad3w:luther-college",
    "city": null
   },
   {
@@ -24029,8 +24333,18 @@
    "city": null
   },
   {
+   "name": "Massachusetts College of Liberal Arts",
+   "id": "ncaad3w:massachusetts-college-of-liberal-arts",
+   "city": null
+  },
+  {
    "name": "Massachusetts Institute of Technology",
    "id": "ncaad3w:massachusetts-institute-of-technology",
+   "city": null
+  },
+  {
+   "name": "Massachusetts Maritime Academy",
+   "id": "ncaad3w:massachusetts-maritime-academy",
    "city": null
   },
   {
@@ -24089,6 +24403,11 @@
    "city": null
   },
   {
+   "name": "Mitchell College",
+   "id": "ncaad3w:mitchell-college",
+   "city": null
+  },
+  {
    "name": "Monmouth College",
    "id": "ncaad3w:monmouth-college-illinois",
    "city": null,
@@ -24100,6 +24419,11 @@
   {
    "name": "Montclair State University",
    "id": "ncaad3w:montclair-state-university",
+   "city": null
+  },
+  {
+   "name": "Moravian University",
+   "id": "ncaad3w:moravian-university",
    "city": null
   },
   {
@@ -24231,6 +24555,16 @@
    "city": null
   },
   {
+   "name": "Penn State Brandywine",
+   "id": "ncaad3w:penn-state-brandywine",
+   "city": null
+  },
+  {
+   "name": "Penn State Harrisburg",
+   "id": "ncaad3w:penn-state-harrisburg",
+   "city": null
+  },
+  {
    "name": "Penn State University, Abington",
    "id": "ncaad3w:penn-state-university-abington",
    "city": null
@@ -24301,6 +24635,15 @@
    "city": null
   },
   {
+   "name": "Regis College",
+   "id": "ncaad3w:regis-college-massachusetts",
+   "city": null,
+   "aka": [
+    "Massachusetts",
+    "Regis College (Massachusetts)"
+   ]
+  },
+  {
    "name": "Rensselaer Polytechnic Institute",
    "id": "ncaad3w:rensselaer-polytechnic-institute",
    "city": null
@@ -24348,6 +24691,11 @@
   {
    "name": "Rowan University",
    "id": "ncaad3w:rowan-university",
+   "city": null
+  },
+  {
+   "name": "Russell Sage College",
+   "id": "ncaad3w:russell-sage-college",
    "city": null
   },
   {
@@ -24408,6 +24756,11 @@
    ]
   },
   {
+   "name": "Salem State University",
+   "id": "ncaad3w:salem-state-university",
+   "city": null
+  },
+  {
    "name": "Salisbury University",
    "id": "ncaad3w:salisbury-university",
    "city": null
@@ -24423,6 +24776,11 @@
    "city": null
   },
   {
+   "name": "Schreiner University",
+   "id": "ncaad3w:schreiner-university",
+   "city": null
+  },
+  {
    "name": "Shenandoah University",
    "id": "ncaad3w:shenandoah-university",
    "city": null
@@ -24430,6 +24788,11 @@
   {
    "name": "Simmons University",
    "id": "ncaad3w:simmons-university",
+   "city": null
+  },
+  {
+   "name": "Simpson College",
+   "id": "ncaad3w:simpson-college",
    "city": null
   },
   {
@@ -24459,6 +24822,11 @@
   {
    "name": "Spalding University",
    "id": "ncaad3w:spalding-university",
+   "city": null
+  },
+  {
+   "name": "Springfield College",
+   "id": "ncaad3w:springfield-college",
    "city": null
   },
   {
@@ -24586,6 +24954,11 @@
    "city": null
   },
   {
+   "name": "Suffolk University",
+   "id": "ncaad3w:suffolk-university",
+   "city": null
+  },
+  {
    "name": "Susquehanna University",
    "id": "ncaad3w:susquehanna-university",
    "city": null
@@ -24628,6 +25001,11 @@
   {
    "name": "The State University of New York at Fredonia",
    "id": "ncaad3w:the-state-university-of-new-york-at-fredonia",
+   "city": null
+  },
+  {
+   "name": "The University of Olivet",
+   "id": "ncaad3w:the-university-of-olivet",
    "city": null
   },
   {
@@ -24708,6 +25086,11 @@
    "city": null
   },
   {
+   "name": "University of Dubuque",
+   "id": "ncaad3w:university-of-dubuque",
+   "city": null
+  },
+  {
    "name": "University of Hartford",
    "id": "ncaad3w:university-of-hartford",
    "city": null
@@ -24778,6 +25161,11 @@
    "city": null
   },
   {
+   "name": "University of Pittsburgh, Bradford",
+   "id": "ncaad3w:university-of-pittsburgh-bradford",
+   "city": null
+  },
+  {
    "name": "University of Pittsburgh, Greensburg",
    "id": "ncaad3w:university-of-pittsburgh-greensburg",
    "city": null
@@ -24791,6 +25179,15 @@
    "name": "University of Redlands",
    "id": "ncaad3w:university-of-redlands",
    "city": null
+  },
+  {
+   "name": "University of Saint Joseph",
+   "id": "ncaad3w:university-of-saint-joseph-connecticut",
+   "city": null,
+   "aka": [
+    "Connecticut",
+    "University of Saint Joseph (Connecticut)"
+   ]
   },
   {
    "name": "University of Scranton",
@@ -24963,6 +25360,11 @@
    "city": null
   },
   {
+   "name": "Westfield State University",
+   "id": "ncaad3w:westfield-state-university",
+   "city": null
+  },
+  {
    "name": "Westminster College (Missouri)",
    "id": "ncaad3w:westminster-college-missouri",
    "city": null,
@@ -25040,8 +25442,18 @@
    "city": null
   },
   {
+   "name": "Wittenberg University",
+   "id": "ncaad3w:wittenberg-university",
+   "city": null
+  },
+  {
    "name": "Worcester Polytechnic Institute",
    "id": "ncaad3w:worcester-polytechnic-institute",
+   "city": null
+  },
+  {
+   "name": "Worcester State University",
+   "id": "ncaad3w:worcester-state-university",
    "city": null
   },
   {

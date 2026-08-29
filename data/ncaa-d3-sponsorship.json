@@ -1,6 +1,6 @@
 {
  "generated": "2026-08-29",
- "note": "Which Division III institutions field a soccer team, read from each school's own athletics-site navigation. `men`/`women` null means the navigation could not be read, which is not the same as 'no team' — those schools are left out rather than guessed at. A false is only recorded for a page that listed other sports and not soccer; `sports` is how many it listed.",
+ "note": "Which Division III institutions field a soccer team, read from each school's own athletics-site navigation. `men`/`women` null means the navigation could not be read, which is not the same as 'no team' — those schools are left out rather than guessed at. A false is only recorded for a page that listed other sports and not soccer; `sports` is how many it listed. Institutions whose own site refused a read are filled in from their conference's sport-sponsorship table on Wikipedia, where a \"Y\" confirms the school fields the sport; an \"N\" there records only that the conference does not sponsor it for them, so it leaves the school unknown.",
  "institutions": [
   {
    "orgId": 4,
@@ -30,8 +30,9 @@
    "state": "CT",
    "conference": "Great Northeast Athletic Conference",
    "site": "www.albertusfalcons.com",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Great Northeast Athletic Conference (Wikipedia, Men's Sports table) + Great Northeast Athletic Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 15,
@@ -138,8 +139,9 @@
    "state": "IN",
    "conference": "Heartland Collegiate Athletic Conference",
    "site": "athletics.anderson.edu",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Heartland Collegiate Athletic Conference (Wikipedia, Men's Sports table) + Heartland Collegiate Athletic Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 966,
@@ -394,8 +396,9 @@
    "state": "OH",
    "conference": "Heartland Collegiate Athletic Conference",
    "site": "www.blufftonbeavers.com",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Heartland Collegiate Athletic Conference (Wikipedia, Men's Sports table) + Heartland Collegiate Athletic Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 69,
@@ -447,8 +450,9 @@
    "state": "MA",
    "conference": "Massachusetts State Collegiate Athletic Conference",
    "site": "www.bsubears.com",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Massachusetts State Collegiate Athletic Conference (Wikipedia, Men's Sports table) + Massachusetts State Collegiate Athletic Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 79,
@@ -555,8 +559,9 @@
    "state": "MN",
    "conference": "Minnesota Intercollegiate Athletic Conference",
    "site": "apps.carleton.edu/athletics",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Minnesota Intercollegiate Athletic Conference (Wikipedia, Men's Sports table) + Minnesota Intercollegiate Athletic Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 30253,
@@ -564,8 +569,9 @@
    "state": "PA",
    "conference": "Allegheny Mountain Collegiate Conference",
    "site": "athletics.carlow.edu/landing/index",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Allegheny Mountain Collegiate Conference (Wikipedia, Men's Sports table) + Allegheny Mountain Collegiate Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 119,
@@ -573,8 +579,9 @@
    "state": "PA",
    "conference": "University Athletic Association",
    "site": "athletics.cmu.edu",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "University Athletic Association (Wikipedia, Men's Sports table) + University Athletic Association (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 120,
@@ -886,8 +893,9 @@
    "state": "MA",
    "conference": "Conference of New England",
    "site": "www.curryathletics.com",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Conference of New England (Wikipedia, Men's Sports table) + Conference of New England (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 30219,
@@ -1080,8 +1088,9 @@
    "state": "MA",
    "conference": "Great Northeast Athletic Conference",
    "site": "ecblazers.com",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Great Northeast Athletic Conference (Wikipedia, Men's Sports table) + Great Northeast Athletic Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 214,
@@ -1122,8 +1131,9 @@
    "state": "MA",
    "conference": "Conference of New England",
    "site": "www.ecgulls.com",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Conference of New England (Wikipedia, Men's Sports table) + Conference of New England (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 218,
@@ -1173,8 +1183,9 @@
    "state": "MA",
    "conference": "Massachusetts State Collegiate Athletic Conference",
    "site": "www.fitchburgfalcons.com",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Massachusetts State Collegiate Athletic Conference (Wikipedia, Men's Sports table) + Massachusetts State Collegiate Athletic Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 238,
@@ -1182,8 +1193,9 @@
    "state": "MA",
    "conference": "Massachusetts State Collegiate Athletic Conference",
    "site": "www.fsurams.com",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Massachusetts State Collegiate Athletic Conference (Wikipedia, Men's Sports table) + Massachusetts State Collegiate Athletic Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 30069,
@@ -1279,8 +1291,9 @@
    "state": "MD",
    "conference": "Landmark Conference",
    "site": "athletics.goucher.edu/landing/index",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Landmark Conference (Wikipedia, Men's Sports table) + Landmark Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 263,
@@ -1563,8 +1576,9 @@
    "state": "AL",
    "conference": "Collegiate Conference of the South",
    "site": "www.huntingdonhawks.com",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Collegiate Conference of the South (Wikipedia, Men's Sports table) + Collegiate Conference of the South (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 1133,
@@ -1693,8 +1707,9 @@
    "state": "PA",
    "conference": "Landmark Conference",
    "site": "www.juniatasports.net",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Landmark Conference (Wikipedia, Men's Sports table) + Landmark Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 326,
@@ -1790,8 +1805,9 @@
    "state": "PA",
    "conference": "Allegheny Mountain Collegiate Conference",
    "site": "larochesports.com",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Allegheny Mountain Collegiate Conference (Wikipedia, Men's Sports table) + Allegheny Mountain Collegiate Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 1162,
@@ -1843,8 +1859,9 @@
    "state": "MA",
    "conference": "Great Northeast Athletic Conference",
    "site": "laserpride.lasell.edu",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Great Northeast Athletic Conference (Wikipedia, Men's Sports table) + Great Northeast Athletic Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 348,
@@ -1885,8 +1902,9 @@
    "state": "MA",
    "conference": "North Atlantic Conference",
    "site": "lesleyathletics.com",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "North Atlantic Conference (Wikipedia, Men's Sports table) + North Atlantic Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 8490,
@@ -1938,8 +1956,9 @@
    "state": "IA",
    "conference": "Midwest Conference",
    "site": "sports.luther.edu",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Midwest Conference (Wikipedia, Men's Sports table) + Midwest Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 373,
@@ -2101,8 +2120,9 @@
    "state": "MA",
    "conference": "Massachusetts State Collegiate Athletic Conference",
    "site": "athletics.mcla.edu",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Massachusetts State Collegiate Athletic Conference (Wikipedia, Men's Sports table) + Massachusetts State Collegiate Athletic Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 398,
@@ -2121,8 +2141,9 @@
    "state": "MA",
    "conference": "Massachusetts State Collegiate Athletic Conference",
    "site": "www.mmabucs.com",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Massachusetts State Collegiate Athletic Conference (Wikipedia, Men's Sports table) + Massachusetts State Collegiate Athletic Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 773,
@@ -2260,8 +2281,9 @@
    "state": "CT",
    "conference": "Great Northeast Athletic Conference",
    "site": "www.mitchellathletics.com",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Great Northeast Athletic Conference (Wikipedia, Men's Sports table) + Great Northeast Athletic Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 438,
@@ -2291,8 +2313,9 @@
    "state": "PA",
    "conference": "Landmark Conference",
    "site": "moraviansports.com/landing/index",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Landmark Conference (Wikipedia, Men's Sports table) + Landmark Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 30036,
@@ -2312,7 +2335,8 @@
    "conference": "New England Women's and Men's Athletic Conference",
    "site": "www.mtholyoke.edu/athletics",
    "men": null,
-   "women": null
+   "women": true,
+   "readFrom": "New England Women's and Men's Athletic Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 1468,
@@ -2591,8 +2615,9 @@
    "state": "PA",
    "conference": "United East Conference",
    "site": "www.psubrandywineathletics.com/landing/index",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "United East Conference (Wikipedia, Men's Sports table) + United East Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 30081,
@@ -2600,8 +2625,9 @@
    "state": "PA",
    "conference": "United East Conference",
    "site": "athletics.hbg.psu.edu/landing/index",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "United East Conference (Wikipedia, Men's Sports table) + United East Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 30114,
@@ -2781,8 +2807,9 @@
    "state": "MA",
    "conference": "Great Northeast Athletic Conference",
    "site": "www.goregispride.com",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Great Northeast Athletic Conference (Wikipedia, Men's Sports table) + Great Northeast Athletic Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 570,
@@ -2911,8 +2938,9 @@
    "state": "NY",
    "conference": "Empire 8",
    "site": "www.sagegators.com",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Empire 8 (Wikipedia, Men's Sports table) + Empire 8 (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 588,
@@ -3030,8 +3058,9 @@
    "state": "MA",
    "conference": "Massachusetts State Collegiate Athletic Conference",
    "site": "www.salemstatevikings.com",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Massachusetts State Collegiate Athletic Conference (Wikipedia, Men's Sports table) + Massachusetts State Collegiate Athletic Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 622,
@@ -3072,8 +3101,9 @@
    "state": "TX",
    "conference": "American Southwest Conference",
    "site": "www.schreinermountaineers.com",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "American Southwest Conference (Wikipedia, Men's Sports table) + American Southwest Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 637,
@@ -3103,8 +3133,9 @@
    "state": "IA",
    "conference": "American Rivers Conference",
    "site": "simpsonathletics.com",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "American Rivers Conference (Wikipedia, Men's Sports table) + American Rivers Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 642,
@@ -3167,8 +3198,9 @@
    "state": "MA",
    "conference": "New England Women's and Men's Athletic Conference",
    "site": "springfield.edu/directory/athletics",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "New England Women's and Men's Athletic Conference (Wikipedia, Men's Sports table) + New England Women's and Men's Athletic Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 597,
@@ -3449,8 +3481,9 @@
    "state": "MA",
    "conference": "Conference of New England",
    "site": "www.gosuffolkrams.com",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Conference of New England (Wikipedia, Men's Sports table) + Conference of New England (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 685,
@@ -3557,8 +3590,9 @@
    "state": "MI",
    "conference": "Michigan Intercollegiate Athletic Association",
    "site": "www.olivetcomets.com",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Michigan Intercollegiate Athletic Association (Wikipedia, Men's Sports table) + Michigan Intercollegiate Athletic Association (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 707,
@@ -3709,8 +3743,9 @@
    "state": "IA",
    "conference": "American Rivers Conference",
    "site": "www.dbq.edu/Athletics",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "American Rivers Conference (Wikipedia, Men's Sports table) + American Rivers Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 272,
@@ -3872,8 +3907,9 @@
    "state": "PA",
    "conference": "Allegheny Mountain Collegiate Conference",
    "site": "athletics.pittbradford.org/landing/index",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Allegheny Mountain Collegiate Conference (Wikipedia, Men's Sports table) + Allegheny Mountain Collegiate Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 11839,
@@ -3925,8 +3961,9 @@
    "state": "CT",
    "conference": "Great Northeast Athletic Conference",
    "site": "www.usjbluejays.com",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Great Northeast Athletic Conference (Wikipedia, Men's Sports table) + Great Northeast Athletic Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 633,
@@ -4313,8 +4350,9 @@
    "state": "MA",
    "conference": "Massachusetts State Collegiate Athletic Conference",
    "site": "www.WestfieldStateOwls.com",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Massachusetts State Collegiate Athletic Conference (Wikipedia, Men's Sports table) + Massachusetts State Collegiate Athletic Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 1450,
@@ -4494,8 +4532,9 @@
    "state": "OH",
    "conference": "North Coast Athletic Conference",
    "site": "www.wittenbergtigers.com",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "North Coast Athletic Conference (Wikipedia, Men's Sports table) + North Coast Athletic Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 808,
@@ -4514,8 +4553,9 @@
    "state": "MA",
    "conference": "Massachusetts State Collegiate Athletic Conference",
    "site": "www.wsulancers.com",
-   "men": null,
-   "women": null
+   "men": true,
+   "women": true,
+   "readFrom": "Massachusetts State Collegiate Athletic Conference (Wikipedia, Men's Sports table) + Massachusetts State Collegiate Athletic Conference (Wikipedia, Women's Sports table)"
   },
   {
    "orgId": 814,
