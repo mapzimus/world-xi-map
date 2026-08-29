@@ -128,6 +128,23 @@ for (const f of features) {
   }
 }
 
+// An NCAA ground came from the stadium article the programme's infobox linked
+// to. If that article turned out to be another school's ground, or the wrong
+// "Wildcat Stadium", the giveaway is distance from the programme's own campus.
+for (const f of features) {
+  if (prop(f).precision !== "venue") continue;
+  const rec = ncaaCampuses[prop(f).id.split("@")[0]];
+  // rec.campus on a record the extractor already resolved to a ground;
+  // rec.coord where the record is still the campus and build-data found the
+  // ground by searching near it.
+  const campusAt = rec?.campus ?? (rec?.precision === "campus" ? rec.coord : null);
+  if (!campusAt) continue;
+  const km = haversineKm(campusAt, f.geometry.coordinates);
+  if (km > 40) {
+    flag("coords", `${prop(f).name}: ${prop(f).venue ?? "its ground"} is ${Math.round(km)} km from the campus`);
+  }
+}
+
 const KNOWN_SOURCES = new Set(["wikidata", "wikipedia", "osm", "census", "override"]);
 for (const f of features) {
   if (!["venue", "city", "campus"].includes(prop(f).precision)) flag("precision", `${prop(f).name}: precision "${prop(f).precision}"`);

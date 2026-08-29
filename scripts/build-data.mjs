@@ -306,7 +306,7 @@ const geoCache = fs.existsSync(geoCachePath) ? JSON.parse(fs.readFileSync(geoCac
 let geoDirty = false;
 let geoSinceFlush = 0;
 
-const GEO_CACHE_V = 3;
+const GEO_CACHE_V = 4;
 const round5 = (n) => Math.round(n * 1e5) / 1e5;
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -386,26 +386,31 @@ const NEAR_TOWN_KM = 40;
 async function geocodeByLabel(label, near) {
   if (!label || !near) return null;
   const key = `label:${label}`;
-  const hit = geoCache[key];
-  if (hit && hit.v === GEO_CACHE_V && !refresh) return hit.result;
-  let coord = null;
-  const found = await fetchJson(`https://www.wikidata.org/w/api.php?action=wbsearchentities` +
-    `&search=${encodeURIComponent(label)}&language=en&format=json&limit=5&type=item`);
-  const ids = (found.search ?? []).map((x) => x.id);
-  if (ids.length) {
-    const ents = await fetchJson(`https://www.wikidata.org/w/api.php?action=wbgetentities` +
-      `&ids=${ids.join("|")}&props=claims&format=json`);
-    for (const qid of ids) {
-      const p = ents.entities?.[qid]?.claims?.P625?.[0]?.mainsnak?.datavalue?.value;
-      if (!p) continue;
-      const candidate = [round5(p.longitude), round5(p.latitude)];
-      if (haversineKm(near, candidate) <= NEAR_TOWN_KM) { coord = candidate; break; }
+  // The cache holds the search *candidates*, not the accepted answer. Caching
+  // the answer keyed on the label alone silently handed the second club with a
+  // ground called "Alumni Stadium" the first club's coordinate — which is how
+  // Delaware State ended up 946 km away, in Boston. The proximity guard has to
+  // be applied per club, so it is applied on the way out of the cache.
+  let candidates = geoCache[key]?.v === GEO_CACHE_V && !refresh ? geoCache[key].candidates : null;
+  if (!candidates) {
+    candidates = [];
+    const found = await fetchJson(`https://www.wikidata.org/w/api.php?action=wbsearchentities` +
+      `&search=${encodeURIComponent(label)}&language=en&format=json&limit=5&type=item`);
+    const ids = (found.search ?? []).map((x) => x.id);
+    if (ids.length) {
+      const ents = await fetchJson(`https://www.wikidata.org/w/api.php?action=wbgetentities` +
+        `&ids=${ids.join("|")}&props=claims&format=json`);
+      for (const qid of ids) {
+        const p = ents.entities?.[qid]?.claims?.P625?.[0]?.mainsnak?.datavalue?.value;
+        if (p) candidates.push([round5(p.longitude), round5(p.latitude)]);
+      }
     }
+    geoCache[key] = { v: GEO_CACHE_V, candidates };
+    geoDirty = true;
+    if (++geoSinceFlush >= 25) saveGeoCache();
   }
-  geoCache[key] = { v: GEO_CACHE_V, result: coord ? { coord, source: "wikidata" } : null };
-  geoDirty = true;
-  if (++geoSinceFlush >= 25) saveGeoCache();
-  return geoCache[key].result;
+  const coord = candidates.find((c) => haversineKm(near, c) <= NEAR_TOWN_KM) ?? null;
+  return coord ? { coord, source: "wikidata" } : null;
 }
 
 function saveGeoCache() {
@@ -494,13 +499,25 @@ for (const league of LEAGUES) {
     // Resolve the ground before the town, and say which one we ended up on.
     // A trailing "(Town)" is a Wikipedia disambiguator, not part of the name,
     // so the bare name is tried too.
-    // A campus placement short-circuits the ground and town lookups: there is
-    // no ground to find, and the campus is a better answer than the town.
+    // An NCAA placement short-circuits the ground and town lookups. Where the
+    // programme's article names its ground as a wikilink the coordinate is that
+    // stadium's own, and the record says precision "venue"; otherwise it is the
+    // campus centroid, and says so.
     const campus = !coord ? ncaaCampuses[base] : null;
     if (campus?.coord) {
       coord = campus.coord;
-      precision = "campus";
+      precision = campus.precision ?? "campus";
       source = campus.source ?? "wikidata";
+      if (campus.venue && !o.venue) venueName = campus.venue;
+    }
+    // 686 programmes name a ground whose article does not exist. Those names
+    // are searchable, but "Ranger Field" or "Soccer Complex" will match
+    // somewhere in the world if asked without qualification — so the campus
+    // doubles as the guard: a hit is only accepted within 35 km of it.
+    // Otherwise the programme keeps its campus pin and says so.
+    if (precision === "campus" && cleanVenue(entry.venue)) {
+      const near = await geocodeByLabel(cleanVenue(entry.venue), coord);
+      if (near) { coord = near.coord; precision = "venue"; source = near.source; }
     }
     const rosterVenue = cleanVenue(entry.venue);
     if (!coord && rosterVenue) {
@@ -551,6 +568,9 @@ for (const league of LEAGUES) {
     let crest = o.crest ?? null;
     if (!crest && localCrests.has(base)) crest = `crests/${base}.png`;
     if (!crest && localCrests.has(id)) crest = `crests/${id}.png`;
+    // The programme's own crest is already a resolved thumbnail URL; the
+    // institution's is a Commons file that still needs one.
+    if (!crest && campus?.crest) crest = campus.crest;
     if (!crest && campus?.logo) crest = commonsThumb(campus.logo);
     if (!crest && club.article) crest = await crestForArticle(club.article);
     if (!crest && club.logo) crest = commonsThumb(club.logo);
