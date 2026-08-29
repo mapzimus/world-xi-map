@@ -69,6 +69,13 @@ const LEAGUES = [
   { key: "upsl",       label: "United Premier Soccer League",    country: "United States", gender: "men",   color: "#bcaaa4", bbox: [-180, 15, -64, 72], group: "usa", tier: "amateur · men & women" },
   { key: "apsl",       label: "American Premier Soccer League",  country: "United States", gender: "men",   color: "#8d6e63", bbox: [-180, 15, -64, 72], group: "usa", tier: "amateur · men" },
   { key: "wpsl",       label: "Women's Premier Soccer League",   country: "United States", gender: "women", color: "#f48fb1", bbox: [-180, 15, -64, 72], group: "usa", tier: "pre-professional · women" },
+  { key: "uws",        label: "United Women's Soccer",           country: "United States", gender: "women", color: "#ef9a9a", bbox: [-180, 15, -64, 72], group: "usa", tier: "pre-professional · women" },
+  { key: "uws2",       label: "UWS League Two",                  country: "United States", gender: "women", color: "#c5e1a5", bbox: [-180, 15, -64, 72], group: "usa", tier: "amateur · women" },
+  { key: "mwpl",       label: "Midwest Premier League",          country: "United States", gender: "men",   color: "#4dd0e1", bbox: [-180, 15, -64, 72], group: "usa", tier: "amateur · men" },
+  // The GCPL runs men's, women's and League Two divisions, and several of its
+  // twelve clubs enter more than one. A league carries a single gender here, so
+  // this follows the UPSL's precedent and says so in the tier.
+  { key: "gcpl",       label: "Gulf Coast Premier League",       country: "United States", gender: "men",   color: "#ffd54f", bbox: [-180, 15, -64, 72], group: "usa", tier: "amateur · men & women" },
   { key: "ncaad1m",    label: "NCAA Division I — men",           country: "United States", gender: "men",   color: "#4fc3f7", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · men" },
   { key: "ncaad1w",    label: "NCAA Division I — women",         country: "United States", gender: "women", color: "#81d4fa", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · women" },
   { key: "ncaad2m",    label: "NCAA Division II — men",          country: "United States", gender: "men",   color: "#4db6ac", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · men" },

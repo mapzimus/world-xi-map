@@ -25065,5 +25065,665 @@
     "Pennsylvania"
    ]
   }
+ ],
+ "uws": [
+  {
+   "name": "AC Grand Rapids Academy",
+   "id": "uws:ac-grand-rapids-academy",
+   "city": "Grand Rapids, Michigan",
+   "venue": "MSA Fieldhouse"
+  },
+  {
+   "name": "Baltimore Blast",
+   "id": "uws:baltimore-blast",
+   "city": "Baltimore, Maryland",
+   "venue": null
+  },
+  {
+   "name": "Baltimore Lady Warriors",
+   "id": "uws:baltimore-lady-warriors",
+   "city": "Baltimore Maryland",
+   "venue": "TBD"
+  },
+  {
+   "name": "Berber City FC",
+   "id": "uws:berber-city-fc",
+   "city": "Chicago, Illinois",
+   "venue": "ComEd Recreation Center"
+  },
+  {
+   "name": "Chicago Inter Soccer Club",
+   "id": "uws:chicago-inter-soccer-club",
+   "city": "Chicago, Illinois",
+   "venue": "Chicago Inter Sports Complex"
+  },
+  {
+   "name": "Club Atletico Internacional",
+   "id": "uws:club-atletico-internacional",
+   "city": "Irvine, California",
+   "venue": "Great Park Sports Complex"
+  },
+  {
+   "name": "Connecticut Legends",
+   "id": "uws:connecticut-legends",
+   "city": "Bethany, Connecticut",
+   "venue": "CFC Park"
+  },
+  {
+   "name": "DeKalb County United",
+   "id": "uws:dekalb-county-united",
+   "city": "Dekalb, Illinois",
+   "venue": "Northern Illinois University",
+   "qid": "Q65091192"
+  },
+  {
+   "name": "FC Pontiac",
+   "id": "uws:fc-pontiac",
+   "city": "Pontiac, Michigan",
+   "venue": "Wisner Stadium"
+  },
+  {
+   "name": "Flint City AFC",
+   "id": "uws:flint-city-afc",
+   "city": "Flint, Michigan",
+   "venue": null
+  },
+  {
+   "name": "Force FC",
+   "id": "uws:force-fc",
+   "city": "Crystal Lake, Illinois",
+   "venue": "MAC Athletic Complex"
+  },
+  {
+   "name": "Lancaster FC",
+   "id": "uws:lancaster-fc",
+   "city": "Lancaster, Pennsylvania",
+   "venue": "Weaver Sports Complex"
+  },
+  {
+   "name": "Los Angeles SC",
+   "id": "uws:los-angeles-sc",
+   "city": "Los Angeles, California",
+   "venue": "TBD",
+   "qid": "Q3196357"
+  },
+  {
+   "name": "Maine Footy",
+   "id": "uws:maine-footy",
+   "city": "Portland, Maine",
+   "venue": "Memorial Stadium",
+   "qid": "Q135185371"
+  },
+  {
+   "name": "Maine Mystics",
+   "id": "uws:maine-mystics",
+   "city": "Auburn, Maine",
+   "venue": "Edward Little High School"
+  },
+  {
+   "name": "Michigan Jaguars FC",
+   "id": "uws:michigan-jaguars-fc",
+   "city": "Novi, Michigan",
+   "venue": null
+  },
+  {
+   "name": "Michigan Jaguars FC II",
+   "id": "uws:michigan-jaguars-fc-ii",
+   "city": "Novi, Michigan",
+   "venue": null
+  },
+  {
+   "name": "Michigan Legends FC",
+   "id": "uws:michigan-legends-fc",
+   "city": "Brighton, Michigan",
+   "venue": "Legacy Center"
+  },
+  {
+   "name": "Michigan Stars FC",
+   "id": "uws:michigan-stars-fc",
+   "city": "Washington Township, Michigan",
+   "venue": "Michigan Stars Sports Center",
+   "qid": "Q5425160"
+  },
+  {
+   "name": "Midland Fusion",
+   "id": "uws:midland-fusion",
+   "city": "Midland, Michigan",
+   "venue": "901 Soccer Dr"
+  },
+  {
+   "name": "Midwest United FC U23",
+   "id": "uws:midwest-united-fc-u23",
+   "city": "Grand Rapids, Michigan",
+   "venue": "Midwest United FC Soccer Complex"
+  },
+  {
+   "name": "MSI Pro",
+   "id": "uws:msi-pro",
+   "city": "Rockville, Maryland",
+   "venue": "Walt Whitman High School"
+  },
+  {
+   "name": "New England Mutiny",
+   "id": "uws:new-england-mutiny",
+   "city": "Ludlow, Massachusetts",
+   "venue": "Lusitano Stadium",
+   "qid": "Q3338937"
+  },
+  {
+   "name": "Pinnacle FC",
+   "id": "uws:pinnacle-fc",
+   "city": "Auburn Hills, Michigan",
+   "venue": null
+  },
+  {
+   "name": "Racing Power FC",
+   "id": "uws:racing-power-fc",
+   "city": "Baltimore, Maryland",
+   "venue": null
+  },
+  {
+   "name": "Rockford Raptors Soccer Club",
+   "id": "uws:rockford-raptors-soccer-club",
+   "city": "Loves Park, Illinois",
+   "venue": "Mercyhealth Sportscore"
+  },
+  {
+   "name": "San Fernando Valley FC",
+   "id": "uws:san-fernando-valley-fc",
+   "city": "Santa Monica, California",
+   "venue": "Santa Monica High School"
+  },
+  {
+   "name": "SoCal FC",
+   "id": "uws:socal-fc",
+   "city": "Torrance, California",
+   "venue": "TBD"
+  },
+  {
+   "name": "Troy City WFC",
+   "id": "uws:troy-city-wfc",
+   "city": "Troy, Michigan",
+   "venue": null
+  },
+  {
+   "name": "Tulip City United",
+   "id": "uws:tulip-city-united",
+   "city": "Holland, Michigan",
+   "venue": "Holland High School"
+  },
+  {
+   "name": "United City FC II",
+   "id": "uws:united-city-fc-ii",
+   "city": "La Cañada Flintridge, California",
+   "venue": "La Cañada High School"
+  },
+  {
+   "name": "Worcester Wanderers FC",
+   "id": "uws:worcester-wanderers-fc",
+   "city": "Worcester, Massachusetts",
+   "venue": "Worcester State University"
+  }
+ ],
+ "uws2": [
+  {
+   "name": "Chicago Rush",
+   "id": "uws2:chicago-rush",
+   "city": "Chicago, Illinois",
+   "venue": "TBD"
+  },
+  {
+   "name": "Crystal Lake Force II",
+   "id": "uws2:crystal-lake-force-ii",
+   "city": "Crystal Lake, Illinois",
+   "venue": "MAC Athletic Complex"
+  },
+  {
+   "name": "Firebirds SC",
+   "id": "uws2:firebirds-sc",
+   "city": "Lombard, Illinois",
+   "venue": "TBD"
+  },
+  {
+   "name": "River Light FC",
+   "id": "uws2:river-light-fc",
+   "city": "Aurora, Illinois",
+   "venue": "TBD"
+  },
+  {
+   "name": "Rockford Raptors Soccer Club II",
+   "id": "uws2:rockford-raptors-soccer-club-ii",
+   "city": "Loves Park, Illinois",
+   "venue": "Mercyhealth Sportscore"
+  },
+  {
+   "name": "Steel City FC",
+   "id": "uws2:steel-city-fc",
+   "city": "Pittsburgh, Pennsylvania",
+   "venue": "Founders Field (Chestwick)",
+   "qid": "Q121536522"
+  },
+  {
+   "name": "Steel United Hudson Valley II",
+   "id": "uws2:steel-united-hudson-valley-ii",
+   "city": "Bryn Mawr, Pennsylvania",
+   "venue": null
+  },
+  {
+   "name": "Team Chicago",
+   "id": "uws2:team-chicago",
+   "city": "Chicago, Illinois",
+   "venue": null
+  },
+  {
+   "name": "Western United FC II",
+   "id": "uws2:western-united-fc-ii",
+   "city": null,
+   "venue": null
+  },
+  {
+   "name": "Worcester Fuel FC II",
+   "id": "uws2:worcester-fuel-fc-ii",
+   "city": "Worcester, Massachusetts",
+   "venue": "Commerce Bank Field at Foley Stadium"
+  }
+ ],
+ "mwpl": [
+  {
+   "name": "1927 SC",
+   "id": "mwpl:1927-sc",
+   "city": "Fort Wayne, IN",
+   "venue": "Fort Wayne Sport Club Fields"
+  },
+  {
+   "name": "314 SC",
+   "id": "mwpl:314-sc",
+   "city": "Saint Louis, MO",
+   "venue": "Creve Coeur Park Soccer Complex"
+  },
+  {
+   "name": "AAC Eagles",
+   "id": "mwpl:aac-eagles",
+   "city": "Chicago, IL",
+   "venue": "Triton College",
+   "qid": "Q4647017"
+  },
+  {
+   "name": "AFC Columbia",
+   "id": "mwpl:afc-columbia",
+   "city": "Columbia, MO",
+   "venue": "R. Marvin Owens Field"
+  },
+  {
+   "name": "AFC Roscoe",
+   "id": "mwpl:afc-roscoe",
+   "city": "Chicago, IL",
+   "venue": "Lions for Hope Sports Complex"
+  },
+  {
+   "name": "Bavarian United SC",
+   "id": "mwpl:bavarian-united-sc",
+   "city": "Glendale, WI",
+   "venue": "Heartland Value Fund Stadium",
+   "qid": "Q6861677"
+  },
+  {
+   "name": "Berber City FC",
+   "id": "mwpl:berber-city-fc",
+   "city": "Chicago, IL",
+   "venue": "Illinois Institute of Technology"
+  },
+  {
+   "name": "BOHFS St. Louis",
+   "id": "mwpl:bohfs-st-louis",
+   "city": "Saint Louis, MO",
+   "venue": "St. Mary's High School"
+  },
+  {
+   "name": "Cedar Rapids Inferno",
+   "id": "mwpl:cedar-rapids-inferno",
+   "city": "Cedar Rapids, IA",
+   "venue": "Kingston Stadium"
+  },
+  {
+   "name": "Cedars FC",
+   "id": "mwpl:cedars-fc",
+   "city": "Dearborn, MI",
+   "venue": "Fordson High School"
+  },
+  {
+   "name": "Chicago City SC",
+   "id": "mwpl:chicago-city-sc",
+   "city": "Chicago, IL",
+   "venue": "Lions for Hope Sports Complex"
+  },
+  {
+   "name": "Chicago Ghost FC",
+   "id": "mwpl:chicago-ghost-fc",
+   "city": "Chicago, IL",
+   "venue": "Loyola Academy Munz"
+  },
+  {
+   "name": "Chicago House AC",
+   "id": "mwpl:chicago-house-ac",
+   "city": "Chicago, IL",
+   "venue": "Elmhurst University",
+   "qid": "Q105438686"
+  },
+  {
+   "name": "Chicago Soccer Academy",
+   "id": "mwpl:chicago-soccer-academy",
+   "city": "Chicago, IL",
+   "venue": "East Side Sports Complex"
+  },
+  {
+   "name": "Czarni Jaslo",
+   "id": "mwpl:czarni-jaslo",
+   "city": "Chicago, IL",
+   "venue": "Olympic Park, Schaumburg"
+  },
+  {
+   "name": "DeKalb County United",
+   "id": "mwpl:dekalb-county-united",
+   "city": "DeKalb, IL",
+   "venue": "NIU Soccer and Track & Field Complex",
+   "qid": "Q65091192"
+  },
+  {
+   "name": "Edgewater Castle FC",
+   "id": "mwpl:edgewater-castle-fc",
+   "city": "Chicago, IL",
+   "venue": "CIBC Fire Pitch",
+   "qid": "Q137427247"
+  },
+  {
+   "name": "Ehtar Belleville",
+   "id": "mwpl:ehtar-belleville",
+   "city": "Belleville, IL",
+   "venue": "Althoff Catholic High School"
+  },
+  {
+   "name": "FC Kirkwood",
+   "id": "mwpl:fc-kirkwood",
+   "city": "Kirkwood, MO",
+   "venue": "Sandhurst Soccer Complex"
+  },
+  {
+   "name": "FC Pontiac",
+   "id": "mwpl:fc-pontiac",
+   "city": "Pontiac, MI",
+   "venue": "Wisner Stadium"
+  },
+  {
+   "name": "FC Select",
+   "id": "mwpl:fc-select",
+   "city": "Chicago, IL",
+   "venue": "Lazier Field"
+  },
+  {
+   "name": "First City FC",
+   "id": "mwpl:first-city-fc",
+   "city": "Leavenworth, KS",
+   "venue": "Pioneer Stadium"
+  },
+  {
+   "name": "Futsal Factory Academy",
+   "id": "mwpl:futsal-factory-academy",
+   "city": "Dexter, MI",
+   "venue": "Dexter High School"
+  },
+  {
+   "name": "Goshen City FC",
+   "id": "mwpl:goshen-city-fc",
+   "city": "Goshen, IN",
+   "venue": "Goshen College Soccer Complex"
+  },
+  {
+   "name": "Grand Rapids SC",
+   "id": "mwpl:grand-rapids-sc",
+   "city": "Grand Rapids, MI",
+   "venue": "Mehney Field"
+  },
+  {
+   "name": "Great Plains FC",
+   "id": "mwpl:great-plains-fc",
+   "city": "Shawnee, KS",
+   "venue": "Maranatha Christian Academy"
+  },
+  {
+   "name": "Green Bay Glory",
+   "id": "mwpl:green-bay-glory",
+   "city": "Appleton, WI",
+   "venue": "Banta Bowl",
+   "qid": "Q74111025"
+  },
+  {
+   "name": "Holland Struikrovers",
+   "id": "mwpl:holland-struikrovers",
+   "city": "Holland, MI",
+   "venue": "Mac Bay Soccer Stadium"
+  },
+  {
+   "name": "JaHbat FC",
+   "id": "mwpl:jahbat-fc",
+   "city": "Evanston, IL",
+   "venue": "Evanston Township High School"
+  },
+  {
+   "name": "Lansing Common FC",
+   "id": "mwpl:lansing-common-fc",
+   "city": "Lansing, MI",
+   "venue": "Eastern High School Stadium"
+  },
+  {
+   "name": "Legends FC",
+   "id": "mwpl:legends-fc",
+   "city": "Brighton, MI",
+   "venue": "Legacy Center Sports Complex"
+  },
+  {
+   "name": "Madison Fire",
+   "id": "mwpl:madison-fire",
+   "city": "Madison, WI",
+   "venue": "Bank of Sun Prairie Stadium"
+  },
+  {
+   "name": "Michigan Development Academy",
+   "id": "mwpl:michigan-development-academy",
+   "city": "Pontiac, MI",
+   "venue": "UWM Sports Complex"
+  },
+  {
+   "name": "Michigan Jaguars FC",
+   "id": "mwpl:michigan-jaguars-fc",
+   "city": "Novi, MI",
+   "venue": "Walled Lake Central High School"
+  },
+  {
+   "name": "Midwest United FC U23",
+   "id": "mwpl:midwest-united-fc-u23",
+   "city": "Grand Rapids, MI",
+   "venue": "Midwest United FC Soccer Complex"
+  },
+  {
+   "name": "Oakland County FC",
+   "id": "mwpl:oakland-county-fc",
+   "city": "Royal Oak, MI",
+   "venue": "Royal Oak High School",
+   "qid": "Q22023810"
+  },
+  {
+   "name": "Pearl City SC",
+   "id": "mwpl:pearl-city-sc",
+   "city": "Muscatine, IA",
+   "venue": "Muscatine Soccer Complex"
+  },
+  {
+   "name": "River Light FC",
+   "id": "mwpl:river-light-fc",
+   "city": "Aurora, IL",
+   "venue": "Spartan Athletic Park"
+  },
+  {
+   "name": "RKC Third Coast II",
+   "id": "mwpl:rkc-third-coast-ii",
+   "city": "Mount Pleasant, WI",
+   "venue": "Pritchard Park Stadium"
+  },
+  {
+   "name": "Southeast Soccer Academy",
+   "id": "mwpl:southeast-soccer-academy",
+   "city": "Burlington, IA",
+   "venue": "Bracewell Stadium"
+  },
+  {
+   "name": "Southside FC",
+   "id": "mwpl:southside-fc",
+   "city": "Grandview, MO",
+   "venue": "Grandview High School"
+  },
+  {
+   "name": "St. Louis Fusion FC",
+   "id": "mwpl:st-louis-fusion-fc",
+   "city": "Saint Louis, MO",
+   "venue": "Lou Fusz Athletic Complex"
+  },
+  {
+   "name": "St. Louis Scott Gallagher U23",
+   "id": "mwpl:st-louis-scott-gallagher-u23",
+   "city": "Saint Louis, MO",
+   "venue": "World Wide Technology Soccer Park",
+   "qid": "Q19878051"
+  },
+  {
+   "name": "St. Louis Stars SC",
+   "id": "mwpl:st-louis-stars-sc",
+   "city": "Saint Louis, MO",
+   "venue": "Cottleville City Fields"
+  },
+  {
+   "name": "Steel City FC",
+   "id": "mwpl:steel-city-fc",
+   "city": "Joliet, IL",
+   "venue": "Duly Health and Care Field"
+  },
+  {
+   "name": "STL Development Academy",
+   "id": "mwpl:stl-development-academy",
+   "city": "Maryland Heights, MO",
+   "venue": "Sportport International"
+  },
+  {
+   "name": "Sueño FC",
+   "id": "mwpl:sueno-fc",
+   "city": "Bolingbrook, IL",
+   "venue": "Bolingbrook High School"
+  },
+  {
+   "name": "Toledo Villa FC",
+   "id": "mwpl:toledo-villa-fc",
+   "city": "Toledo, OH",
+   "venue": "Paul Hotmer Field",
+   "qid": "Q105063525"
+  },
+  {
+   "name": "Tulip City United SC",
+   "id": "mwpl:tulip-city-united-sc",
+   "city": "Holland, MI",
+   "venue": "Holland High School"
+  },
+  {
+   "name": "Union FC",
+   "id": "mwpl:union-fc",
+   "city": "Kansas City, MO",
+   "venue": "Paragon Star Sports Complex"
+  },
+  {
+   "name": "United Capital City Athletic",
+   "id": "mwpl:united-capital-city-athletic",
+   "city": "Jefferson City, MO",
+   "venue": "Mid America Bank Sports Complex"
+  },
+  {
+   "name": "Woodland FC",
+   "id": "mwpl:woodland-fc",
+   "city": "Overland Park, KS",
+   "venue": "Shawnee Mission District Stadium"
+  }
+ ],
+ "gcpl": [
+  {
+   "name": "BRSC Capitals",
+   "id": "gcpl:brsc-capitals",
+   "city": "Baton Rouge, Louisiana",
+   "venue": "Olympia Stadium"
+  },
+  {
+   "name": "Cajun Rush",
+   "id": "gcpl:cajun-rush",
+   "city": "Lafayette, Louisiana",
+   "venue": "LUS Fiber Stadium"
+  },
+  {
+   "name": "Central Louisiana FC",
+   "id": "gcpl:central-louisiana-fc",
+   "city": "Alexandria, Louisiana",
+   "venue": "Wildcat Field at Louisiana Christian University"
+  },
+  {
+   "name": "Gulf Coast United",
+   "id": "gcpl:gulf-coast-united",
+   "city": "Gulfport, Mississippi",
+   "venue": "Herbert Wilson Stadium"
+  },
+  {
+   "name": "Hattiesburg FC",
+   "id": "gcpl:hattiesburg-fc",
+   "city": "Hattiesburg, Mississippi",
+   "venue": null
+  },
+  {
+   "name": "Louisiana Krewe II",
+   "id": "gcpl:louisiana-krewe-ii",
+   "city": "Lafayette, Louisiana",
+   "venue": "LUS Fiber Field"
+  },
+  {
+   "name": "Mississippi Blues SC",
+   "id": "gcpl:mississippi-blues-sc",
+   "city": "Clinton, Mississippi",
+   "venue": "Freedom Ridge Park Stadium"
+  },
+  {
+   "name": "Pensacola FC",
+   "id": "gcpl:pensacola-fc",
+   "city": "Pensacola, Florida",
+   "venue": "Ashton Brosnaham Stadium",
+   "qid": "Q16847464"
+  },
+  {
+   "name": "Shreveport United",
+   "id": "gcpl:shreveport-united",
+   "city": "Shreveport, Louisiana",
+   "venue": "Cargill Park"
+  },
+  {
+   "name": "Tallahassee SC",
+   "id": "gcpl:tallahassee-sc",
+   "city": "Tallahassee, FL",
+   "venue": "Gene Cox Stadium"
+  },
+  {
+   "name": "Union 10 FC",
+   "id": "gcpl:union-10-fc",
+   "city": "Daphne, Alabama",
+   "venue": "Al Trione Complex"
+  },
+  {
+   "name": "Valdosta FC",
+   "id": "gcpl:valdosta-fc",
+   "city": "Valdosta, Georgia",
+   "venue": "North Lowndes Park"
+  }
  ]
 }
