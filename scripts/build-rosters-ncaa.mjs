@@ -196,6 +196,14 @@ for (let i = 0; i < noCoord.length; i += 50) {
 const fromWikipedia = noCoord.filter((t) => info.get(t)?.coord).length;
 
 // ...and five that neither source knows, resolved by hand. See the file's note.
+const R_KM = 6371;
+const toRad = (v) => (v * Math.PI) / 180;
+const haversineKm = (a, b) => {
+  const dLat = toRad(b[1] - a[1]), dLon = toRad(b[0] - a[0]);
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(toRad(a[1])) * Math.cos(toRad(b[1])) * Math.sin(dLon / 2) ** 2;
+  return 2 * R_KM * Math.asin(Math.min(1, Math.sqrt(h)));
+};
+
 const CAMPUS_OVERRIDES = JSON.parse(fs.readFileSync(path.join(root, "data", "campus-overrides.json"), "utf8")).campuses;
 let overridden = 0;
 for (const [name, o] of Object.entries(CAMPUS_OVERRIDES)) {
@@ -209,7 +217,24 @@ for (const [name, o] of Object.entries(CAMPUS_OVERRIDES)) {
   const known = new Set(targets);
   const cur = info.get(title) ?? ((known.has(title) || known.has(name)) ? { qid: null, logo: null } : null);
   if (!cur) { console.log(`campus override for an institution not in any list: ${name}`); continue; }
-  if (cur.coord) { console.log(`campus override no longer needed, upstream now has a coordinate: ${name}`); continue; }
+  // An article that now carries a coordinate does not make the override
+  // redundant when the override exists precisely because that coordinate is
+  // the wrong campus — Fairleigh Dickinson's Florham and Metropolitan campuses
+  // share an article 30 km apart. Only a coordinate that agrees with the
+  // override has made it unnecessary; the emit loop applies the rest per
+  // programme, keyed on the name the source lists.
+  // `info` is keyed on the article, and several programmes can share one:
+  // Fairleigh Dickinson's Florham and Metropolitan campuses compete separately
+  // 36 km apart. Writing a campus override into the shared entry would move
+  // *both* onto one campus, so an article that already carries a coordinate is
+  // left exactly as it is. The emit loop applies these per programme, keyed on
+  // the name the source lists, which is the only key that tells them apart.
+  if (cur.coord) {
+    const km = Math.round(haversineKm(cur.coord, o.coord));
+    if (km <= 1) console.log(`campus override no longer needed, upstream agrees: ${name}`);
+    else console.log(`campus override applied per programme: upstream places ${name} ${km} km away (a different campus sharing its article)`);
+    continue;
+  }
   info.set(title, { ...cur, coord: o.coord, coordSource: o.source });
   overridden++;
 }
@@ -383,13 +408,154 @@ console.log(`${progTitles.length} programme articles: ${[...prog.values()].filte
 
 const rostersPath = path.join(root, "data", "rosters.json");
 const rosters = JSON.parse(fs.readFileSync(rostersPath, "utf8"));
-const R_KM = 6371;
-const toRad = (v) => (v * Math.PI) / 180;
-const haversineKm = (a, b) => {
-  const dLat = toRad(b[1] - a[1]), dLon = toRad(b[0] - a[0]);
-  const h = Math.sin(dLat / 2) ** 2 + Math.cos(toRad(a[1])) * Math.cos(toRad(b[1])) * Math.sin(dLon / 2) ** 2;
-  return 2 * R_KM * Math.asin(Math.min(1, Math.sqrt(h)));
+
+// ---- one name per institution ----
+// Each division's men's and women's list is written by different hands, so the
+// same school arrives as "American University" in one and "American" in the
+// other: 184 pairs that read on the map as two institutions at one point, and
+// a search for the full name that finds only half of them. 109 names also
+// carry the directory's raw alias parenthetical — "California State
+// University, Bakersfield (Bakersfield/Cal State Bakersfield)".
+//
+// The alias is worth keeping, so it moves to `aka` rather than being deleted:
+// "Cal Poly", "UCSD" and "Army" are what people type.
+const ALIAS = /\s*[([](.+)[)\]]\s*$/;
+function splitAlias(name) {
+  const m = ALIAS.exec(name);
+  if (!m) return { base: name, aka: [] };
+  const base = name.slice(0, m.index).trim();
+  if (!base) return { base: name, aka: [] };
+  return { base, aka: m[1].split("/").map((a) => a.trim()).filter(Boolean) };
+}
+
+// Merging every name that resolves to one article would be wrong: Fairleigh
+// Dickinson's Metropolitan and Florham campuses compete separately and share
+// an article, and calling the D3 programme "Fairleigh Dickinson University"
+// would erase the campus that distinguishes it. So a name is only folded into
+// another when it is a *reduction* of it — its words are a subset, or it is one
+// of the longer name's declared aliases. A name that adds a word is left alone
+// and reported, which is exactly how a second Florham would surface.
+// "state" stays in: dropping it once collapsed Arkansas onto Arkansas State and
+// gave the Razorbacks the Red Wolves' crest. It cannot do that here — this only
+// ever compares names that already resolve to the same article — but the rule
+// is cheap to keep and the failure was not.
+const NAME_STOP = new Set(["university", "college", "the", "of", "at", "and"]);
+const nameWords = (s) => new Set(s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+  .split(/[^a-z0-9]+/).filter((w) => w && !NAME_STOP.has(w)));
+// A word the longer name lacks usually means a different campus — "Florham" —
+// but a word of three letters or less is an abbreviation of the institution,
+// not a place: "UT Rio Grande Valley" is the University of Texas Rio Grande
+// Valley, and no campus is called "UT".
+const subsetOf = (a, b) => {
+  const big = nameWords(b);
+  return [...nameWords(a)].every((w) => big.has(w) || w.length <= 3);
 };
+
+const byInstitution = new Map();
+for (const p of Object.values(programs).flat()) {
+  // The canonical title, not the raw one: "Tusculum College" redirects to
+  // "Tusculum University", and grouping on the raw name left the same school
+  // under both.
+  const t = canon.get(p.article) ?? p.article;
+  if (!byInstitution.has(t)) byInstitution.set(t, new Set());
+  byInstitution.get(t).add(p.name);
+}
+
+const canonName = new Map();   // raw name -> { name, aka }
+const notFolded = [];
+for (const [title, nameSet] of byInstitution) {
+  const names = [...nameSet];
+  const parts = new Map(names.map((n) => [n, splitAlias(n)]));
+  // The base is the name that absorbs the most others; length breaks ties, so
+  // the official long form wins over an abbreviation that absorbs as many.
+  const absorbs = (c) => names.filter((n) => n !== c &&
+    (subsetOf(parts.get(n).base, parts.get(c).base) ||
+     parts.get(c).aka.some((a) => a.toLowerCase() === parts.get(n).base.toLowerCase()))).length;
+  // The article title is the anchor. Without it "Fairleigh Dickinson
+  // University, Florham" wins on the tie-break above — it absorbs both shorter
+  // FDU names — and the Metropolitan campus gets renamed after the one 36 km
+  // away. A name equal to the shared article is the institution itself, and
+  // any name that adds a word to it is a campus, not a spelling.
+  const exact = names.find((n) => parts.get(n).base === title);
+  const best = exact ?? names.slice().sort((a, b) => absorbs(b) - absorbs(a) || b.length - a.length)[0];
+  const bestParts = parts.get(best);
+  for (const n of names) {
+    const np = parts.get(n);
+    // The alias relation reads both ways. Where the article is titled "Virginia
+    // Tech", that short form is the base, and the long official name folds into
+    // it because it declares "Virginia Tech" as its own alias — not because its
+    // words are a subset, which they are not.
+    const folds = n === best ||
+      subsetOf(np.base, bestParts.base) ||
+      bestParts.aka.some((a) => a.toLowerCase() === np.base.toLowerCase()) ||
+      np.aka.some((a) => a.toLowerCase() === bestParts.base.toLowerCase());
+    if (folds) {
+      const aka = [...new Set([...bestParts.aka, ...np.aka, np.base, n]
+        .filter((a) => a && a.toLowerCase() !== bestParts.base.toLowerCase()))];
+      canonName.set(n, { name: bestParts.base, aka });
+    } else {
+      canonName.set(n, { name: np.base, aka: np.aka });
+      if (names.length > 1) notFolded.push(`${title}: "${n}" kept apart from "${bestParts.base}"`);
+    }
+  }
+}
+
+// A trailing parenthetical is usually an alias — "(Cal Poly)", "(UConn)" — but
+// on Wikipedia it is just as often a disambiguator: "Wheaton College
+// (Illinois)" and "Wheaton College (Massachusetts)" are two different schools
+// that both play Division III soccer. Stripping it turned five such pairs into
+// one name each, which the roster audit caught.
+//
+// Rather than guess from the content of the bracket — "(Indiana)" is a
+// disambiguator for Wheaton and an alias for Indiana University Bloomington —
+// test the thing that actually matters: if two institutions would end up
+// sharing a name, neither gets the short one.
+{
+  const claimed = new Map();     // proposed name -> Set of institution titles
+  for (const [title, nameSet] of byInstitution) {
+    for (const n of nameSet) {
+      const c = canonName.get(n);
+      if (!c) continue;
+      if (!claimed.has(c.name)) claimed.set(c.name, new Set());
+      claimed.get(c.name).add(title);
+    }
+  }
+  const contested = [...claimed].filter(([, titles]) => titles.size > 1).map(([name]) => name);
+  for (const [title, nameSet] of byInstitution) {
+    for (const n of nameSet) {
+      const c = canonName.get(n);
+      if (!c || !contested.includes(c.name)) continue;
+      // Fall back to the longest name this institution was listed under, which
+      // is the one that still carries the disambiguator.
+      const full = [...nameSet].sort((a, b) => b.length - a.length)[0];
+      canonName.set(n, { name: full, aka: c.aka.filter((a) => a !== full) });
+    }
+  }
+  if (contested.length) {
+    console.log(`${contested.length} name(s) claimed by more than one institution, kept long: ${contested.join(", ")}`);
+  }
+}
+
+let renamed = 0, aliased = 0;
+for (const p of Object.values(programs).flat()) {
+  const c = canonName.get(p.name);
+  if (!c) continue;
+  if (c.name !== p.name) renamed++;
+  if (c.aka.length) aliased++;
+  // The id is keyed on the name as the source wrote it, not the tidied one.
+  // Ids are opaque keys that committed crests and overrides are filed under;
+  // renaming 351 of them to improve a label would orphan every one of those.
+  p.idName = p.name;
+  p.name = c.name;
+  p.aka = c.aka;
+}
+console.log(`\n${renamed} programme names canonicalised, ${aliased} carry an \`aka\``);
+for (const line of [...new Set(Object.values(programs).flat()
+  .filter((p) => p.aka?.length).map((p) => `   ${p.name}  —  ${p.aka.join(", ")}`))].slice(0, 20)) console.log(line);
+if (notFolded.length) {
+  console.log(`${notFolded.length} name(s) share an article but are not the same institution:`);
+  for (const l of [...new Set(notFolded)]) console.log(`   - ${l}`);
+}
 
 const campuses = {};
 let onGround = 0, onCampus = 0;
@@ -411,11 +577,12 @@ for (const [key, list] of Object.entries(programs)) {
     const linked = pr?.venueArticle ? venueCoord.get(pr.venueArticle) : null;
     const ground = linked && (!w?.coord || haversineKm(w.coord, linked) <= 40) ? linked : null;
     if (linked && !ground) misplaced.push(`${key}/${p.name}: ${pr.venue} is ${Math.round(haversineKm(w.coord, linked))} km from campus`);
-    const id = `${key}:${slug(p.name)}`;
+    const id = `${key}:${slug(p.idName ?? p.name)}`;
     // The programme's own ground wins; the campus is the fallback, and is
     // still recorded either way so a later ground fix has something to sit
     // beside.
     const entry = { name: p.name, id, city: p.city };
+    if (p.aka?.length) entry.aka = p.aka;
     if (pr?.venue) entry.venue = pr.venue;
     if (pr?.capacity) entry.capacity = pr.capacity;
     if (ground) {

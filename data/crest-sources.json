@@ -155,9 +155,17 @@
   "url": "https://apslsoccer.com/mediacontent//2023/10/20/16/Oaklyn_light_239177.jpg",
   "how": "apslsoccer.com team page 165441 (Oaklyn United FC)"
  },
+ "apsl:patuxent-fa-apsl": {
+  "url": "https://apslsoccer.com/mediacontent//2026/04/23/12/u_2026_PFA_LOGO_1776971665158_1_94197013_250804.jpg",
+  "how": "apslsoccer.com team page \"PFA APSL\", accepted by hand: the crest reads \"Patuxent FA\""
+ },
  "apsl:philadelphia-heritage-sc": {
   "url": "https://apslsoccer.com/mediacontent//2022/08/20/15/krWybzcR_400x400_230174.jpeg",
   "how": "apslsoccer.com team page 165445 (Philadelphia Heritage SC)"
+ },
+ "apsl:philadelphia-sc": {
+  "url": "https://apslsoccer.com/mediacontent//2023/08/14/20/output-onlinepngtools(29)_238764.png",
+  "how": "apslsoccer.com team page 165447 (Philadelphia Soccer Club)"
  },
  "apsl:praia-kapital": {
   "url": "https://apslsoccer.com/mediacontent//2024/08/13/10/Praia_Kapital_80_243106.jpg",
@@ -178,6 +186,10 @@
  "apsl:south-coast-union": {
   "url": "https://apslsoccer.com/mediacontent//2025/02/24/10/u_south_coast_union_logo__1__1740421275204_1_244950.png",
   "how": "apslsoccer.com team page 165460 (South Coast Union)"
+ },
+ "apsl:vidas-united-fc": {
+  "url": "https://apslsoccer.com/mediacontent//2023/10/24/20/vidas_239197.jpg",
+  "how": "apslsoccer.com team page 165466 (Vidas United FC)"
  },
  "apsl:world-class-fc": {
   "url": "https://apslsoccer.com/mediacontent//2026/02/03/07/doc_6903B2DC-FB3E-67CB-5375B171549BE2C7.jpg",
@@ -1652,6 +1664,14 @@
  "wpsl:rebels-soccer-club": {
   "url": "https://cdn.prod.website-files.com/6949a5c5f736c91813c555a6/696828877b94628be8bc949e_Rebels%20Soccer%20Club%20Crest.png",
   "how": "wpslsoccer.com region page, matched on the crest's file name"
+ },
+ "wpsl:rhode-island-rogues": {
+  "url": "https://cdn.prod.website-files.com/6949a5c5f736c91813c555a6/69751357afdb577adfbe61ac_RI%20Rogues%20FC%20Crest.png",
+  "how": "wpslsoccer.com region page, accepted by hand: the file is \"RI Rogues FC Crest\" and the crest reads \"Rhode Island Rogues Futbol Club\""
+ },
+ "wpsl:rochester-ny-fc": {
+  "url": "https://cdn.prod.website-files.com/6949a5c5f736c91813c555a6/697d65137fcac15ae07477e7_rochester%20new%20york%20crest.png",
+  "how": "wpslsoccer.com region page, accepted by hand: the file is \"rochester new york crest\" and the crest reads \"Rochester NY\""
  },
  "wpsl:royals-az": {
   "url": "https://cdn.prod.website-files.com/6949a5c5f736c91813c555a6/6967f7b3f1d28c10d81022c0_Royals%20AZ%20Crest.png",

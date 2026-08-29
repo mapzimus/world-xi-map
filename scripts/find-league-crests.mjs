@@ -66,6 +66,17 @@ function sameClub(a, b) {
 
 const additions = {};
 const report = [];
+// The guard is deliberately absolute — every distinctive word has to line up
+// both ways — because a partial overlap is exactly how one Rush got the other
+// Rush's crest. The rejects are not noise, though: most are a club the league
+// spells differently from the roster. `--near` prints them with their best
+// candidate and its score so they can be accepted by hand, against a contact
+// sheet, rather than by loosening the threshold and hoping.
+const near = process.argv.includes("--near");
+const nearMisses = [];
+const noteNear = (league, club, name, url, score) => {
+  if (score > 0) nearMisses.push({ league, id: club.id, club: club.name, candidate: name, url, score });
+};
 
 /* -------------------------------------------------------------------- WPSL */
 {
@@ -96,6 +107,7 @@ const report = [];
     // every distinctive word of the shorter name has to line up; a partial
     // overlap is how "Rush" ends up on the wrong Rush
     if (best && score >= 1) { additions[club.id] = { url: best, how: "wpslsoccer.com region page, matched on the crest's file name" }; hit++; }
+    else noteNear("wpsl", club, decodeURIComponent(String(best ?? "")).split("/").pop() ?? "", best, score);
   }
   report.push(`wpsl: ${hit} of ${want("wpsl").length} clubs matched`);
 }
@@ -135,11 +147,18 @@ const report = [];
       if (s > score) { score = s; best = t; }
     }
     if (best && score >= 1) { additions[club.id] = { url: best.url, how: `apslsoccer.com team page ${best.id} (${best.name})` }; hit++; }
+    else noteNear("apsl", club, best?.name ?? "", best?.url, score);
   }
   report.push(`apsl: ${hit} of ${want("apsl").length} clubs matched`);
 }
 
 report.forEach((r) => console.log(r));
+if (near) {
+  console.log(`\n${nearMisses.length} club(s) with a candidate below the threshold:`);
+  for (const n of nearMisses.sort((a, b) => b.score - a.score)) {
+    console.log(`  ${n.score.toFixed(2)}  ${n.league}  ${n.id}\n        club: ${n.club}\n        cand: ${n.candidate}\n        url:  ${n.url}`);
+  }
+}
 console.log(`\n${Object.keys(additions).length} crest source(s) found`);
 
 if (!write) { console.log("\nnothing written — re-run with --write"); process.exit(0); }

@@ -162,8 +162,11 @@ console.log("\nThe gender and country facets narrow the list and the map togethe
      `${women.rows.length} of ${all.rows.length} rows`);
   ok("and every row left is a women's league",
      await page.evaluate((keys) => keys.every((k) => window.__worldxi.leagues.find((l) => l.key === k).gender === "women"), women.rows));
+  // As a set: the legend lists by section, the filter by the pipeline's own
+  // order, and only the membership has to agree.
+  const sameSet = (a, b) => a.length === b.length && new Set(a).size === new Set([...a, ...b]).size;
   ok("the map filter matches the list exactly",
-     JSON.stringify(women.filter[2][1]) === JSON.stringify(women.rows),
+     sameSet(women.filter[2][1], women.rows),
      `filter=${women.filter[2][1].length} rows=${women.rows.length}`);
   ok("the readout says why the map shrank", /women/i.test(women.readout), women.readout);
 
@@ -197,7 +200,11 @@ console.log("\nThe gender and country facets narrow the list and the map togethe
 
   // Facets survive a reload; a country that no longer exists does not.
   await page.evaluate(() => window.__worldxi.setFacet({ gender: "women", country: "Sweden" }));
-  await page.waitForTimeout(400);
+  // Writes are debounced, and with every league switched on this page is busy
+  // decoding 4,182 stubbed crests — a fixed wait races the timer. Wait for the
+  // write itself.
+  await page.waitForFunction(() => (localStorage.getItem("worldxi.v3") ?? "").includes("Sweden"),
+    null, { timeout: 10000 });
   await page.reload({ waitUntil: "domcontentloaded" });
   await page.waitForFunction(() => !!window.__worldxi?.leagues?.length, null, { timeout: 30000 });
   const back = await page.evaluate(() => window.__worldxi.state);
@@ -220,6 +227,36 @@ console.log("\nThe gender and country facets narrow the list and the map togethe
   const v3 = await page.evaluate(() => window.__worldxi.state);
   ok("a v3 save is migrated, not discarded",
      v3.on.length === 2 && v3.gender === "all" && v3.country === "", JSON.stringify(v3.on));
+
+  // The sections answer "where" only; a global "Women" bucket used to be the
+  // ninth, which is what the gender facet replaced.
+  await page.reload({ waitUntil: "domcontentloaded" });
+  await page.waitForFunction(() => !!window.__worldxi?.leagues?.length, null, { timeout: 30000 });
+  const grouping = await page.evaluate(() => {
+    const keys = [...document.querySelectorAll("#legend-list [data-group]")].map((el) => el.dataset.group);
+    return { keys, leagues: window.__worldxi.leagues.map((l) => l.group) };
+  });
+  ok("the sections are geographic, and there are eight",
+     grouping.keys.length === 8 && !grouping.keys.includes("women") && !grouping.keys.includes("other"),
+     grouping.keys.join(", "));
+  ok("every league lands in one of them",
+     grouping.leagues.every((g) => grouping.keys.includes(g)),
+     [...new Set(grouping.leagues.filter((g) => !grouping.keys.includes(g)))].join(", "));
+
+  // A save from before the regrouping names a group that no longer exists.
+  await page.evaluate(() => localStorage.setItem("worldxi.v3",
+    JSON.stringify({ v: 4, on: ["epl"], collapsed: ["women", "top"], gender: "all", country: "" })));
+  await page.reload({ waitUntil: "domcontentloaded" });
+  await page.waitForFunction(() => !!window.__worldxi?.leagues?.length, null, { timeout: 30000 });
+  const stale = await page.evaluate(() => window.__worldxi.state);
+  ok("a collapsed group that no longer exists is dropped, not obeyed",
+     !stale.collapsed.includes("women") && stale.collapsed.includes("top"), stale.collapsed.join(", "));
+
+  // The NCAA lists spell the same school two ways; the pipeline picks one and
+  // keeps the other as an alias so the short name people type still finds it.
+  const aliasHits = await page.evaluate(() => ["Cal Poly", "UCSD", "UConn"]
+    .map((q) => ({ q, hits: window.__worldxi.searchClubs(q).map((h) => h.name) })));
+  for (const { q, hits } of aliasHits) ok(`"${q}" finds its programme`, hits.length > 0, hits.join(", "));
 
   ok("no page errors", pageErrors.length === 0, pageErrors[0] ?? "");
   await ctx.close();
