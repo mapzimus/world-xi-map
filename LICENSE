@@ -24,8 +24,17 @@ SOFTWARE.
 
 This licence covers the code in this repository.
 
-`data/clubs.geojson` and `data/osm-venues.json` contain coordinates derived
-from OpenStreetMap and are distributed under the Open Database License (ODbL)
-1.0 — https://www.openstreetmap.org/copyright — with attribution to
-"© OpenStreetMap contributors". Clubs carry a `source` field identifying which
-coordinates those are; the remainder derive from Wikidata (CC0) and Wikipedia.
+`data/clubs.geojson`, `data/osm-venues.json` and `data/ground-locations.json`
+contain coordinates derived from OpenStreetMap and are distributed under the
+Open Database License (ODbL) 1.0 — https://www.openstreetmap.org/copyright —
+with attribution to "© OpenStreetMap contributors".
+
+Every club carries a `source` field saying where its coordinate came from:
+
+  wikidata   Wikidata (CC0)
+  wikipedia  coordinates from a Wikipedia article
+  osm        OpenStreetMap, via Nominatim (ODbL — see above)
+  census     the US Census Bureau geocoder (a work of the US government,
+             public domain)
+  override   hand-set in data/overrides.json; such an entry may declare its
+             own `source`, and then that licence travels with it

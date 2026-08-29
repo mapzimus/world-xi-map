@@ -188,25 +188,31 @@ console.log(`${targets.length} club(s) to look up (${Object.keys(resolved).lengt
 let hits = 0, misses = 0;
 
 for (const t of targets.slice(0, limit)) {
-  let results = [], usedQuery = "";
-  for (const v of variants(t.venue)) {
-    try {
-      const r = await nominatim(v);
-      if (r.length) { results = r; usedQuery = v; break; }
-    } catch (e) { console.error(`  ! ${e.message}`); }
-  }
-  const best = results
+  // Try every variant until one yields a match that actually passes the
+  // filters. Stopping at the first variant that merely returns *rows* was
+  // wrong: a broad name often returns a page of far-away places, all of which
+  // are rejected, and the narrower variant that would have matched — "Union
+  // College" out of "Union College College Park Field" — was never tried.
+  const pick = (rows, query) => rows
     .map((x) => ({
       name: x.name || x.display_name,
       category: x.category, type: x.type,
       osm: `${x.osm_type}/${x.osm_id}`,
       coord: [round5(+x.lon), round5(+x.lat)],
       km: haversineKm(t.town, [+x.lon, +x.lat]),
-      overlap: nameOverlap(usedQuery, x.name || x.display_name),
+      overlap: nameOverlap(query, x.name || x.display_name),
     }))
     .filter((x) => x.km <= MAX_KM && OK_CATEGORY.test(x.category) && OK_TYPE.test(x.type) &&
                    x.overlap >= MIN_NAME_OVERLAP && !venueKindConflicts(t.venue, x.name))
     .sort((a, b) => b.overlap - a.overlap || a.km - b.km)[0];
+
+  let best = null, usedQuery = "";
+  for (const v of variants(t.venue)) {
+    try {
+      const hit = pick(await nominatim(v), v);
+      if (hit) { best = hit; usedQuery = v; break; }
+    } catch (e) { console.error(`  ! ${e.message}`); }
+  }
 
   if (best) {
     hits++;

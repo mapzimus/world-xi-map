@@ -1,0 +1,1064 @@
+{
+ "generated": "2026-08-28",
+ "note": "Home grounds for clubs whose venue Wikidata and Wikipedia do not carry. Each was traced to the ground the club itself publishes, then geocoded. \"source\" names the geocoder: \"osm\" = Nominatim / OpenStreetMap (ODbL 1.0), \"census\" = US Census Bureau geocoder (public domain), \"wikipedia\" = coordinates from the venue's Wikipedia article. kmFromTown is the distance from the town the roster gives, kept as the sanity check each point passed.",
+ "venues": {
+  "Q30115997": {
+   "club": "Port City FC",
+   "venue": "UNCW Soccer Stadium & Legion Stadium",
+   "coord": [
+    -77.86908,
+    34.22498
+   ],
+   "source": "osm",
+   "osm": "relation/7126636",
+   "tag": "amenity=university",
+   "matched": "University of North Carolina at Wilmington",
+   "query": "University of North Carolina at Wilmington",
+   "kmFromTown": 2.3
+  },
+  "Q125017989@usl2": {
+   "club": "Fort Lauderdale United FC",
+   "venue": "Beyond Bancard Field at NSU Florida",
+   "coord": [
+    -80.24351,
+    26.0788
+   ],
+   "source": "osm",
+   "osm": "way/414420869",
+   "tag": "amenity=university",
+   "matched": "Nova Southeastern University",
+   "query": "Nova Southeastern University",
+   "kmFromTown": 12.1
+  },
+  "Q125017989@wleague": {
+   "club": "Fort Lauderdale United FC",
+   "venue": "Beyond Bancard Field at NSU Florida",
+   "coord": [
+    -80.24351,
+    26.0788
+   ],
+   "source": "osm",
+   "osm": "way/414420869",
+   "tag": "amenity=university",
+   "matched": "Nova Southeastern University",
+   "query": "Nova Southeastern University",
+   "kmFromTown": 12.1
+  },
+  "Q85782396": {
+   "club": "Louisiana Krewe FC",
+   "venue": "Ragin' Cajuns Soccer/Track Facility",
+   "coord": [
+    -92.01958,
+    30.21173
+   ],
+   "source": "osm",
+   "osm": "relation/6832047",
+   "tag": "amenity=university",
+   "matched": "University of Louisiana at Lafayette",
+   "query": "University of Louisiana at Lafayette",
+   "kmFromTown": 1.3
+  },
+  "usl2:colorado-storm": {
+   "club": "Colorado Storm",
+   "venue": "Regis Match Pitch",
+   "coord": [
+    -105.03137,
+    39.78971
+   ],
+   "source": "osm",
+   "osm": "way/468779304",
+   "tag": "amenity=university",
+   "matched": "Regis University",
+   "query": "Regis University Denver",
+   "kmFromTown": 6.6
+  },
+  "usl2:stars-fc": {
+   "club": "Stars FC",
+   "venue": "ACU Football Field",
+   "coord": [
+    -112.18261,
+    33.62261
+   ],
+   "source": "osm",
+   "osm": "way/1289747013",
+   "tag": "amenity=college",
+   "matched": "Arizona Christian University",
+   "query": "Arizona Christian University",
+   "kmFromTown": 9.3
+  },
+  "wleague:charlottesville-blues-fc": {
+   "club": "Charlottesville Blues FC",
+   "venue": "Theodose Stadium (Charlottesville High School)",
+   "coord": [
+    -78.47594,
+    38.05286
+   ],
+   "source": "osm",
+   "osm": "way/82489726",
+   "tag": "amenity=school",
+   "matched": "Charlottesville High School",
+   "query": "Charlottesville High School",
+   "kmFromTown": 2.6
+  },
+  "npsl:siouxland-united-fc": {
+   "club": "Siouxland United FC",
+   "venue": "Bishop Heelan Memorial Field",
+   "coord": [
+    -96.41642,
+    42.50743
+   ],
+   "source": "osm",
+   "osm": "relation/3126760",
+   "tag": "leisure=track",
+   "matched": "Bishop Heelan Catholic High School Track",
+   "query": "Bishop Heelan Catholic High School",
+   "kmFromTown": 2.6
+  },
+  "usl2:louisville-city-fc-u-23": {
+   "club": "Louisville City FC U-23",
+   "venue": "Lynn Family Sports Vision & Training Center",
+   "coord": [
+    -85.73255,
+    38.25933
+   ],
+   "source": "osm",
+   "osm": "relation/11207578",
+   "tag": "leisure=stadium",
+   "matched": "Lynn Family Stadium",
+   "query": "Lynn Family Stadium Louisville",
+   "kmFromTown": 1.7
+  },
+  "Q123474543": {
+   "club": "Davis Legacy SC",
+   "venue": "Davis Legacy Stadium",
+   "coord": [
+    -121.66322,
+    38.55614
+   ],
+   "source": "osm",
+   "osm": "node/13787422706",
+   "tag": "leisure=sports_centre",
+   "matched": "Davis Legacy Soccer Club",
+   "query": "Davis Legacy Soccer Club",
+   "kmFromTown": 6.5
+  },
+  "npsl:joy-athletic-club": {
+   "club": "Joy Athletic Club",
+   "venue": "Oriole Stadium",
+   "coord": [
+    -93.36125,
+    44.94051
+   ],
+   "source": "osm",
+   "osm": "way/540105186",
+   "tag": "leisure=stadium",
+   "matched": "Oriole Stadium at St. Louis Park High School",
+   "query": "St. Louis Park High School",
+   "kmFromTown": 1.4
+  },
+  "npsl:mint-hill-fc": {
+   "club": "Mint Hill FC",
+   "venue": "Mint Hill Veteran's Memorial Park",
+   "coord": [
+    -80.63298,
+    35.17684
+   ],
+   "source": "osm",
+   "osm": "way/469113966",
+   "tag": "leisure=park",
+   "matched": "Mint Hill Veterans Memorial Park",
+   "query": "Veterans Memorial Park Mint Hill",
+   "kmFromTown": 1.8
+  },
+  "Q17985549@usl2": {
+   "club": "AFC Ann Arbor",
+   "venue": "Saline Hornet Stadium",
+   "coord": [
+    -83.74941,
+    42.18864
+   ],
+   "source": "osm",
+   "osm": "relation/10073021",
+   "tag": "building=school",
+   "matched": "Saline High School",
+   "query": "Saline High School Michigan",
+   "kmFromTown": 10.3
+  },
+  "usl2:river-light-fc": {
+   "club": "River Light FC",
+   "venue": "Vago Field",
+   "coord": [
+    -88.3495,
+    41.75483
+   ],
+   "source": "osm",
+   "matched": "Aurora University, 347, South Gladstone Avenue, Aurora, Aurora Township, Kane Co",
+   "address": "347 S Gladstone Ave, Aurora, IL 60506",
+   "note": "Vago Field, Aurora University campus",
+   "kmFromTown": 5
+  },
+  "Q65091186": {
+   "club": "Houston FC",
+   "venue": "Sorrels Field",
+   "coord": [
+    -95.51476,
+    29.69443
+   ],
+   "source": "osm",
+   "matched": "Houston Christian University, 7502, Fondren Road, Sharpstown, Houston, Harris Co",
+   "address": "7502 Fondren Rd, Houston, TX 77074",
+   "note": "Sorrels Field, Houston Christian University campus",
+   "kmFromTown": 16
+  },
+  "usl2:rkc-third-coast": {
+   "club": "RKC Third Coast",
+   "venue": "Pritchard Park Multi-Purpose Field",
+   "coord": [
+    -87.83885,
+    42.70057
+   ],
+   "source": "osm",
+   "osm": "way/190512008",
+   "tag": "leisure=park",
+   "matched": "Pritchard Park",
+   "query": "Pritchard Park, Racine, Wisconsin",
+   "kmFromTown": 3.9
+  },
+  "wleague:rkc-third-coast-women": {
+   "club": "RKC Third Coast women",
+   "venue": "Pritchard Park Multi-Purpose Field",
+   "coord": [
+    -87.83885,
+    42.70057
+   ],
+   "source": "osm",
+   "osm": "way/190512008",
+   "tag": "leisure=park",
+   "matched": "Pritchard Park",
+   "query": "Pritchard Park, Racine, Wisconsin",
+   "kmFromTown": 3.9
+  },
+  "usl2:hattiesburg-fc": {
+   "club": "Hattiesburg FC",
+   "venue": "Tatum Park Soccer Fields",
+   "coord": [
+    -89.31718,
+    31.28165
+   ],
+   "source": "osm",
+   "osm": "way/280528320",
+   "tag": "leisure=park",
+   "matched": "Tatum Park",
+   "query": "Tatum Park, Hattiesburg, Mississippi",
+   "kmFromTown": 3.9
+  },
+  "wleague:virginia-atlantic-fc": {
+   "club": "Virginia Atlantic FC",
+   "venue": "Powhatan Stadium",
+   "coord": [
+    -76.31343,
+    36.88212
+   ],
+   "source": "osm",
+   "osm": "way/146256219",
+   "tag": "leisure=pitch",
+   "matched": "Powhatan Field",
+   "query": "Powhatan Field, Norfolk, Virginia",
+   "kmFromTown": 4.6
+  },
+  "Q3196357": {
+   "club": "Los Angeles SC",
+   "venue": "Spartan Stadium",
+   "coord": [
+    -118.17976,
+    34.19234
+   ],
+   "source": "osm",
+   "osm": "way/538593701",
+   "tag": "amenity=school",
+   "matched": "La Cañada High School",
+   "query": "La Canada High School, La Canada Flintridge, California",
+   "kmFromTown": 3
+  },
+  "Q653323": {
+   "club": "Seacoast United Phantoms",
+   "venue": "Seacoast United Outdoor Complex",
+   "coord": [
+    -71.09957,
+    43.02417
+   ],
+   "source": "osm",
+   "matched": "88, Shirkin Road, Epping, Rockingham County, New Hampshire, 03042, United States",
+   "address": "88 Shirkin Road, Epping, NH 03042",
+   "note": "Seacoast United Sports Complex, Epping NH",
+   "kmFromTown": 2.3
+  },
+  "usl2:virginia-marauders-fc": {
+   "club": "Virginia Marauders FC",
+   "venue": "Winchester Sportsplex",
+   "coord": [
+    -78.18905,
+    39.12554
+   ],
+   "source": "osm",
+   "matched": "Winchester Boxing & Fitness, 221, Commonwealth Court, Winchester, Frederick Coun",
+   "address": "221 Commonwealth Court, Winchester, VA 22602",
+   "note": "Winchester Sportsplex",
+   "kmFromTown": 6.7
+  },
+  "usl2:nona-fc": {
+   "club": "NONA FC",
+   "venue": "Austin Tindall Soccer Complex",
+   "coord": [
+    -81.27597,
+    28.33001
+   ],
+   "source": "osm",
+   "matched": "Austin-Tindall Sports Complex Stadium, 4100, Boggy Creek Road, Kissimmee, Osceol",
+   "address": "4100 Boggy Creek Road, Kissimmee, FL 34744",
+   "note": "Austin-Tindall Regional Park",
+   "kmFromTown": 25.5
+  },
+  "Q115907719": {
+   "club": "Austin FC II",
+   "venue": "Parmer Field",
+   "coord": [
+    -97.6531,
+    30.40697
+   ],
+   "source": "osm",
+   "matched": "The Pitch, 13000, Harris Ridge Boulevard, Harris Ridge, Austin, Travis County, T",
+   "address": "13000 Harris Ridge Blvd, Austin, TX 78753",
+   "note": "Parmer Field at St. David's Performance Center",
+   "kmFromTown": 17.8
+  },
+  "Q60750067": {
+   "club": "Corpus Christi FC",
+   "venue": "Corpus Christi Stadium",
+   "coord": [
+    -97.4444,
+    27.76817
+   ],
+   "source": "osm",
+   "matched": "Old Brownsville Road, Central City, Corpus Christi, Nueces County, Texas, 78405,",
+   "address": "5102 Old Brownsville Road, Corpus Christi, TX 78405",
+   "note": "Eamon Zayed Corpus Christi Stadium & Sports Complex",
+   "kmFromTown": 5
+  },
+  "usl2:eagle-fc": {
+   "club": "Eagle FC",
+   "venue": "Mountain View School Field",
+   "coord": [
+    -77.00994,
+    40.26778
+   ],
+   "source": "osm",
+   "osm": "way/740751056",
+   "tag": "amenity=school",
+   "matched": "Mountain View Middle School",
+   "query": "Mountain View Middle School, Cumberland County, Pennsylvania",
+   "kmFromTown": 6.2
+  },
+  "wleague:eagle-fc-women": {
+   "club": "Eagle FC women",
+   "venue": "Mountain View School Field",
+   "coord": [
+    -77.00994,
+    40.26778
+   ],
+   "source": "osm",
+   "osm": "way/740751056",
+   "tag": "amenity=school",
+   "matched": "Mountain View Middle School",
+   "query": "Mountain View Middle School, Cumberland County, Pennsylvania",
+   "kmFromTown": 6.2
+  },
+  "usl2:lansing-city-football": {
+   "club": "Lansing City Football",
+   "venue": "Cougar Stadium",
+   "coord": [
+    -84.52857,
+    42.73887
+   ],
+   "source": "osm",
+   "osm": "node/353932993",
+   "tag": "amenity=school",
+   "matched": "Lansing Catholic High School",
+   "query": "Lansing Catholic High School, Lansing, Michigan",
+   "kmFromTown": 3.8
+  },
+  "Q6313338": {
+   "club": "Philadelphia Lone Star FC",
+   "venue": "South Philadelphia Athletic Super Site",
+   "coord": [
+    -75.16775,
+    39.91363
+   ],
+   "source": "osm",
+   "matched": "1166, Bigler Street, South Philadelphia, Philadelphia, Philadelphia County, Penn",
+   "address": "1166 Bigler Street, Philadelphia, PA 19148",
+   "note": "South Philadelphia Super Site, 10th & Bigler",
+   "kmFromTown": 4.4
+  },
+  "usl2:ironbound-sc": {
+   "club": "Ironbound SC",
+   "venue": "Eddie Moraes Stadium",
+   "coord": [
+    -74.14287,
+    40.72692
+   ],
+   "source": "osm",
+   "osm": "way/438526303",
+   "tag": "landuse=recreation_ground",
+   "matched": "Ironbound Recreation Center",
+   "query": "Ironbound Recreation Center, Newark, New Jersey",
+   "kmFromTown": 2.7
+  },
+  "usl2:bethesda-sc": {
+   "club": "Bethesda SC",
+   "venue": "Maureen Hendrick's Field",
+   "coord": [
+    -77.31174,
+    39.15082
+   ],
+   "source": "census",
+   "matched": "18031 CENTRAL PARK CIR, BOYDS, MD, 20841",
+   "address": "18031 Central Park Circle, Boyds, MD 20841",
+   "note": "Maureen Hendricks Field, Maryland SoccerPlex",
+   "kmFromTown": 25.2
+  },
+  "Q30115985": {
+   "club": "Christos FC",
+   "venue": "Under Armour Stadium",
+   "coord": [
+    -76.59033,
+    39.2752
+   ],
+   "source": "census",
+   "matched": "1020 HULL ST, BALTIMORE, MD, 21230",
+   "address": "1020 Hull Street, Baltimore, MD 21230",
+   "note": "Under Armour Stadium, Under Armour global HQ, Baltimore Peninsula",
+   "kmFromTown": 2.7
+  },
+  "Q121536522@usl2": {
+   "club": "Steel City FC",
+   "venue": "Founder’s Field",
+   "coord": [
+    -79.86193,
+    40.58277
+   ],
+   "source": "census",
+   "matched": "101 EISELE RD, CHESWICK, PA, 15024",
+   "address": "101 Eisele Road, Cheswick, PA 15024",
+   "note": "Founders Field, Steel City FC",
+   "kmFromTown": 6.9
+  },
+  "Q23016601": {
+   "club": "Brave SC",
+   "venue": "Brave Sporting Complex",
+   "coord": [
+    -82.04135,
+    28.96401
+   ],
+   "source": "census",
+   "matched": "17690 US HWY 301, SUMMERFIELD, FL, 34491",
+   "address": "17690 S US Highway 301, Summerfield, FL 34491",
+   "note": "Brave Sporting Complex",
+   "kmFromTown": 5
+  },
+  "usl2:global-football-innovation-academy": {
+   "club": "Global Football Innovation Academy",
+   "venue": "GFI Performance Center",
+   "coord": [
+    -95.53152,
+    30.11213
+   ],
+   "source": "census",
+   "matched": "27001 LENZE RD, SPRING, TX, 77389",
+   "address": "27001 Lenze Road, Spring, TX 77389",
+   "note": "GFI Academy Spring facility",
+   "kmFromTown": 15.3
+  },
+  "usl2:flatirons-fc": {
+   "club": "Flatirons FC",
+   "venue": "North Stadium",
+   "coord": [
+    -105.21958,
+    39.818
+   ],
+   "source": "census",
+   "matched": "19500 W 64TH PKWY, ARVADA, CO, 80403",
+   "address": "19500 W 64th Pkwy, Arvada, CO 80403",
+   "note": "North Stadium at Jeffco North Area Athletic Complex, Arvada",
+   "kmFromTown": 4.3
+  },
+  "usl2:fc-olympia": {
+   "club": "FC Olympia",
+   "venue": "Well 80 Pitch",
+   "coord": [
+    -122.76394,
+    47.04685
+   ],
+   "source": "census",
+   "matched": "8345 STEILACOOM RD SE, OLYMPIA, WA, 98513",
+   "address": "8345 Steilacoom Road SE, Olympia, WA 98513",
+   "note": "Well 80 Pitch at South Sound Regional Athletic Complex",
+   "kmFromTown": 10.4
+  },
+  "wleague:fc-olympia-women": {
+   "club": "FC Olympia women",
+   "venue": "Well 80 Pitch",
+   "coord": [
+    -122.76394,
+    47.04685
+   ],
+   "source": "census",
+   "matched": "8345 STEILACOOM RD SE, OLYMPIA, WA, 98513",
+   "address": "8345 Steilacoom Road SE, Olympia, WA 98513",
+   "note": "Well 80 Pitch at South Sound Regional Athletic Complex",
+   "kmFromTown": 10.4
+  },
+  "Q124309284": {
+   "club": "West Seattle Junction FC",
+   "venue": "Nino Cantu Southwest Athletic Complex",
+   "coord": [
+    -122.3661,
+    47.52834
+   ],
+   "source": "census",
+   "matched": "2600 SW THISTLE ST, SEATTLE, WA, 98126",
+   "address": "2600 SW Thistle St, Seattle, WA 98126",
+   "note": "Nino Cantu Southwest Athletic Complex",
+   "kmFromTown": 8.8
+  },
+  "wleague:west-seattle-rhodies-fc": {
+   "club": "West Seattle Rhodies FC",
+   "venue": "Nino Cantu Southwest Athletic Complex",
+   "coord": [
+    -122.3661,
+    47.52834
+   ],
+   "source": "census",
+   "matched": "2600 SW THISTLE ST, SEATTLE, WA, 98126",
+   "address": "2600 SW Thistle St, Seattle, WA 98126",
+   "note": "Nino Cantu Southwest Athletic Complex",
+   "kmFromTown": 8.8
+  },
+  "Q65042082": {
+   "club": "Academica SC",
+   "venue": "Academica Field",
+   "coord": [
+    -120.864,
+    37.46745
+   ],
+   "source": "census",
+   "matched": "1343 W GREENWAY AVE, TURLOCK, CA, 95380",
+   "address": "1343 W Greenway Ave, Turlock, CA 95380",
+   "note": "Academica Fields",
+   "kmFromTown": 4.5
+  },
+  "Q104830604": {
+   "club": "Project 51O",
+   "venue": "UCSF Health Training Facility",
+   "coord": [
+    -122.2322,
+    37.7261
+   ],
+   "source": "census",
+   "matched": "1220 HARBOR BAY PKWY, ALAMEDA, CA, 94502",
+   "address": "1220 Harbor Bay Parkway, Alameda, CA 94502",
+   "note": "UCSF Health Oakland Roots & Soul Performance Center",
+   "kmFromTown": 9.3
+  },
+  "Q129485845@usl2": {
+   "club": "AMSG FC",
+   "venue": "Boswell Stadium",
+   "coord": [
+    -118.00719,
+    33.75499
+   ],
+   "source": "census",
+   "matched": "14325 GOLDENWEST ST, WESTMINSTER, CA, 92683",
+   "address": "14325 Goldenwest St, Westminster, CA 92683",
+   "note": "Boswell Field at Westminster High School",
+   "kmFromTown": 1.3
+  },
+  "Q129485845@wleague": {
+   "club": "AMSG FC",
+   "venue": "Boswell Stadium",
+   "coord": [
+    -118.00719,
+    33.75499
+   ],
+   "source": "census",
+   "matched": "14325 GOLDENWEST ST, WESTMINSTER, CA, 92683",
+   "address": "14325 Goldenwest St, Westminster, CA 92683",
+   "note": "Boswell Field at Westminster High School",
+   "kmFromTown": 6.9
+  },
+  "npsl:fc-pride-elite": {
+   "club": "FC Pride Elite",
+   "venue": "Lawrence Soccer Complex",
+   "coord": [
+    -86.02715,
+    39.84853
+   ],
+   "source": "census",
+   "matched": "5301 N FRANKLIN RD, INDIANAPOLIS, IN, 46226",
+   "address": "5301 N Franklin Rd, Indianapolis, IN 46216",
+   "note": "Lawrence Soccer Complex",
+   "kmFromTown": 14.3
+  },
+  "npsl:gio-s-lions-sc-chicago": {
+   "club": "Gio's Lions SC Chicago",
+   "venue": "Barda-Dowling Stadium",
+   "coord": [
+    -87.58892,
+    41.77787
+   ],
+   "source": "osm",
+   "osm": "way/187913599",
+   "tag": "amenity=school",
+   "matched": "Mount Carmel High School",
+   "query": "Mount Carmel High School, Chicago, Illinois",
+   "kmFromTown": 12
+  },
+  "npsl:wisconsin-conquerors-fc": {
+   "club": "Wisconsin Conquerors FC",
+   "venue": "Kenneth & Ardyce Heiting Community Stadium",
+   "coord": [
+    -90.15638,
+    44.66988
+   ],
+   "source": "census",
+   "matched": "1401 E BECKER RD, MARSHFIELD, WI, 54449",
+   "address": "1401 E Becker Rd, Marshfield, WI 54449",
+   "note": "Kenneth & Ardyce Heiting Community Stadium, Marshfield HS",
+   "kmFromTown": 1.4
+  },
+  "npsl:vacaville-elite": {
+   "club": "Vacaville Elite",
+   "venue": "SPSV Stadium",
+   "coord": [
+    -122.20395,
+    38.08666
+   ],
+   "source": "census",
+   "matched": "1500 BENICIA RD, VALLEJO, CA, 94591",
+   "address": "1500 Benicia Rd, Vallejo, CA 94591",
+   "note": "SPSV Stadium, St. Patrick-St. Vincent High School",
+   "kmFromTown": 4
+  },
+  "npsl:ambassadors-fc-ohio": {
+   "club": "Ambassadors FC Ohio",
+   "venue": "Dr. David & Winnie King Field",
+   "coord": [
+    -81.3798,
+    40.8266
+   ],
+   "source": "osm",
+   "osm": "way/90595032",
+   "tag": "amenity=college",
+   "matched": "Malone University",
+   "query": "Malone University, Canton, Ohio",
+   "kmFromTown": 3.1
+  },
+  "npsl:rochester-ny-fc-academy": {
+   "club": "Rochester NY FC Academy",
+   "venue": "RNYFC Athletic Complex",
+   "coord": [
+    -77.67109,
+    43.06624
+   ],
+   "source": "census",
+   "matched": "1520 JOHN ST, WEST HENRIETTA, NY, 14586",
+   "address": "1520 John St, West Henrietta, NY 14586",
+   "note": "RNYFC Athletic Complex",
+   "kmFromTown": 4.6
+  },
+  "npsl:players-development-academy": {
+   "club": "Players Development Academy",
+   "venue": "Walter E. Nolan Stadium",
+   "coord": [
+    -74.74212,
+    40.25382
+   ],
+   "source": "census",
+   "matched": "601 LAWRENCE RD, LAWRENCEVILLE, NJ, 08648",
+   "address": "601 Lawrence Rd, Lawrenceville, NJ 08648",
+   "note": "Msgr. Walter E. Nolan Stadium, Notre Dame High School",
+   "kmFromTown": 5.5
+  },
+  "npsl:philadelphia-ukrainian-nationals": {
+   "club": "Philadelphia Ukrainian Nationals",
+   "venue": "Ukrainian American Sport Center",
+   "coord": [
+    -75.187,
+    40.2405
+   ],
+   "source": "osm",
+   "note": "Ukrainian American Sport Center Tryzub, Lower State Rd & County Line Rd, Horsham PA — placed at that road intersection (site not in OSM)",
+   "kmFromTown": 32.1
+  },
+  "Q30115965@usl2": {
+   "club": "West Chester United SC",
+   "venue": "Kildare's Field",
+   "coord": [
+    -75.58625,
+    39.95958
+   ],
+   "source": "census",
+   "matched": "601 WESTTOWN RD, WEST CHESTER, PA, 19382",
+   "address": "601 Westtown Rd, West Chester, PA 19382",
+   "note": "Kildare's Field, Thornbury Soccer Park (Addy Dr off Westtown Rd)",
+   "kmFromTown": 1.6
+  },
+  "npsl:west-chester-predators": {
+   "club": "West Chester Predators",
+   "venue": "West Chester United Turf Field",
+   "coord": [
+    -75.58625,
+    39.95958
+   ],
+   "source": "census",
+   "matched": "601 WESTTOWN RD, WEST CHESTER, PA, 19382",
+   "address": "601 Westtown Rd, West Chester, PA 19382",
+   "note": "West Chester United turf field, Thornbury Soccer Park",
+   "kmFromTown": 1.6
+  },
+  "Q30115965@npsl": {
+   "club": "West Chester United SC",
+   "venue": "Ciccarone Field",
+   "coord": [
+    -75.58625,
+    39.95958
+   ],
+   "source": "census",
+   "matched": "601 WESTTOWN RD, WEST CHESTER, PA, 19382",
+   "address": "601 Westtown Rd, West Chester, PA 19382",
+   "note": "Ciccarone Field, West Chester United complex",
+   "kmFromTown": 1.6
+  },
+  "npsl:ac-newport": {
+   "club": "AC Newport",
+   "venue": "Toppa Field",
+   "coord": [
+    -71.30411,
+    41.48192
+   ],
+   "source": "census",
+   "matched": "21 MIDDLETON AVE, NEWPORT, RI, 02840",
+   "address": "21 Middletown Ave, Newport, RI 02840",
+   "note": "Toppa Field, Salve Regina University / Rogers HS",
+   "kmFromTown": 1.3
+  },
+  "npsl:america-soccer-club-new-york": {
+   "club": "America Soccer Club New York",
+   "venue": "Captains Field",
+   "coord": [
+    -73.60002,
+    40.71691
+   ],
+   "source": "osm",
+   "osm": "way/228612034",
+   "tag": "amenity=university",
+   "matched": "Hofstra University",
+   "query": "Hofstra University, Hempstead, New York",
+   "kmFromTown": 26.9
+  },
+  "npsl:santa-cruz-fc": {
+   "club": "Santa Cruz FC",
+   "venue": "Doucette Stadium",
+   "coord": [
+    -71.24329,
+    42.60481
+   ],
+   "source": "census",
+   "matched": "320 PLEASANT ST, TEWKSBURY, MA, 01876",
+   "address": "320 Pleasant St, Tewksbury, MA 01876",
+   "note": "Doucette Field/Stadium, Tewksbury Memorial High School (greater Lowell)",
+   "kmFromTown": 7
+  },
+  "npsl:bristol-rhythm-afc": {
+   "club": "Bristol Rhythm AFC",
+   "venue": "Gene Malcolm Stadium",
+   "coord": [
+    -82.19691,
+    36.60102
+   ],
+   "source": "census",
+   "matched": "1501 EUCLID AVE, BRISTOL, VA, 24201",
+   "address": "1501 Euclid Ave, Bristol, VA 24201",
+   "note": "Gene Malcolm Stadium, Virginia High School",
+   "kmFromTown": 1.2
+  },
+  "npsl:greenville-united-fc": {
+   "club": "Greenville United FC",
+   "venue": "John Paul II Catholic High School Athletic Campus",
+   "coord": [
+    -77.34321,
+    35.5798
+   ],
+   "source": "census",
+   "matched": "2725 E 14TH ST, GREENVILLE, NC, 27858",
+   "address": "2725 E 14th St, Greenville, NC 27858",
+   "note": "John Paul II Catholic High School athletic campus",
+   "kmFromTown": 3.4
+  },
+  "Q125017989@uslsuper": {
+   "club": "Fort Lauderdale United FC",
+   "venue": "Amerant Bank Field",
+   "coord": [
+    -80.24691,
+    26.08394
+   ],
+   "source": "census",
+   "matched": "7510 SW 30TH ST, DAVIE, FL, 33314",
+   "address": "7510 SW 30th St, Davie, FL 33314",
+   "note": "Amerant Bank Field at Nova Southeastern University",
+   "kmFromTown": 12
+  },
+  "wleague:paisley-athletic-fc": {
+   "club": "Paisley Athletic FC",
+   "venue": "Harvey Field Complex",
+   "coord": [
+    -74.14284,
+    40.75855
+   ],
+   "source": "census",
+   "matched": "52 1ST AVE, KEARNY, NJ, 07032",
+   "address": "52 First Ave, Kearny, NJ 07032",
+   "note": "Harvey Field Complex, Kearny",
+   "kmFromTown": 1.8
+  },
+  "wleague:patuxent-football-athletics-women": {
+   "club": "Patuxent Football Athletics women",
+   "venue": "Calverton School",
+   "coord": [
+    -76.61052,
+    38.58888
+   ],
+   "source": "census",
+   "matched": "300 CALVERTON SCHOOL RD, HUNTINGTOWN, MD, 20639",
+   "address": "300 Calverton School Rd, Huntingtown, MD 20639",
+   "note": "The Calverton School",
+   "kmFromTown": 13.2
+  },
+  "wleague:hudson-valley-crusaders": {
+   "club": "Hudson Valley Crusaders",
+   "venue": "Kaplan Field",
+   "coord": [
+    -74.01464,
+    41.5143
+   ],
+   "source": "census",
+   "matched": "330 POWELL AVE, NEWBURGH, NY, 12550",
+   "address": "330 Powell Ave, Newburgh, NY 12550",
+   "note": "Kaplan Field, Mount Saint Mary College",
+   "kmFromTown": 1.6
+  },
+  "wleague:river-light-fc-women": {
+   "club": "River Light FC women",
+   "venue": "Spartan Athletic Park",
+   "coord": [
+    -88.35918,
+    41.75794
+   ],
+   "source": "osm",
+   "address": "1000 S Edgelawn Dr, Aurora, IL 60506",
+   "note": "Spartan Athletic Park, Aurora University",
+   "kmFromTown": 5.8
+  },
+  "Q125481425": {
+   "club": "Sioux Falls City FC",
+   "venue": "Bob Young Field",
+   "coord": [
+    -96.70763,
+    43.49228
+   ],
+   "source": "census",
+   "matched": "6200 S CLIFF AVE, SIOUX FALLS, SD, 57108",
+   "address": "6200 S Cliff Ave, Sioux Falls, SD 57108",
+   "note": "Bob Young Field, University of Sioux Falls Sports Complex (69th & Cliff)",
+   "kmFromTown": 5.3
+  },
+  "wleague:birmingham-legion-wfc": {
+   "club": "Birmingham Legion WFC",
+   "venue": "Dunnavant Valley Fields – Field Four",
+   "coord": [
+    -86.66201,
+    33.36891
+   ],
+   "source": "census",
+   "matched": "19220 US HWY 280, BIRMINGHAM, AL, 35242",
+   "address": "19220 US Highway 280, Birmingham, AL 35242",
+   "note": "Dunnavant Valley Fields (Sportsblast Complex), Shelby County",
+   "kmFromTown": 21.5
+  },
+  "Q104879286": {
+   "club": "Swarm FC",
+   "venue": "Marathon Soccer Park",
+   "coord": [
+    -84.62713,
+    33.86421
+   ],
+   "source": "census",
+   "matched": "3598 MARATHON CIR, AUSTELL, GA, 30106",
+   "address": "3598 Marathon Cir, Austell, GA 30106",
+   "note": "Marathon Soccer Park, Southern Soccer Academy",
+   "kmFromTown": 12.7
+  },
+  "wleague:pleasanton-rage": {
+   "club": "Pleasanton RAGE",
+   "venue": "Stanford Medicine Sports Complex",
+   "coord": [
+    -121.88793,
+    37.65428
+   ],
+   "source": "osm",
+   "address": "7001 Pleasanton Ave, Pleasanton, CA 94566",
+   "note": "Stanford Medicine Sports Complex",
+   "kmFromTown": 1.5
+  },
+  "Q123846321@wleague": {
+   "club": "Sporting JAX",
+   "venue": "Hodges Stadium",
+   "coord": [
+    -81.5117,
+    30.27527
+   ],
+   "source": "wikipedia",
+   "note": "Hodges Stadium, University of North Florida — Sporting JAX home ground (Wikipedia coordinates)",
+   "kmFromTown": 8
+  },
+  "Q3930989@wleague": {
+   "club": "Real Colorado",
+   "venue": "Real Colorado Soccer Complex",
+   "coord": [
+    -104.84343,
+    39.54272
+   ],
+   "source": "osm",
+   "note": "Real Colorado Soccer Complex, 12500 Real Pkwy, Meridian CO — placed on Real Parkway (complex not in OSM)",
+   "kmFromTown": 10
+  },
+  "wleague:colorado-storm": {
+   "club": "Colorado Storm",
+   "venue": "Regis Match Pitch",
+   "coord": [
+    -105.03137,
+    39.78971
+   ],
+   "source": "osm",
+   "note": "Regis University — same ground as Colorado Storm's USL League Two side (club's stated home facility)",
+   "kmFromTown": 6.6
+  },
+  "wleague:albion-sc-colorado": {
+   "club": "Albion SC Colorado",
+   "venue": "Peak to Peak Stadium",
+   "coord": [
+    -105.07899,
+    39.99245
+   ],
+   "source": "osm",
+   "osm": "way/34303459",
+   "tag": "amenity=school",
+   "matched": "Peak To Peak Charter School",
+   "query": "Peak to Peak Charter School, Lafayette, Colorado",
+   "note": "Peak to Peak Charter School, Lafayette CO — club-stated home ground",
+   "kmFromTown": 2.7
+  },
+  "wleague:colorado-international-soccer-academy": {
+   "club": "Colorado International Soccer Academy",
+   "venue": "EchoPark Stadium",
+   "coord": [
+    -104.81141,
+    39.50155
+   ],
+   "source": "osm",
+   "osm": "relation/19358251",
+   "tag": "leisure=stadium",
+   "matched": "EchoPark Stadium",
+   "query": "EchoPark Stadium, Parker, Colorado",
+   "kmFromTown": 3.9
+  },
+  "wleague:challenge-sc-women": {
+   "club": "Challenge SC women",
+   "venue": "Challenge Soccer Club Complex",
+   "coord": [
+    -95.60808,
+    30.01195
+   ],
+   "source": "census",
+   "matched": "16949 N ELDRIDGE PKWY, TOMBALL, TX, 77377",
+   "address": "16949 N Eldridge Pkwy, Tomball, TX 77377",
+   "note": "Challenge Soccer Club home complex, Tomball TX",
+   "kmFromTown": 9.7
+  },
+  "wleague:lonestar-san-antonio": {
+   "club": "Lonestar San Antonio",
+   "venue": "Park West Athletics Complex",
+   "coord": [
+    -98.65009,
+    29.58763
+   ],
+   "source": "osm",
+   "note": "UTSA Park West Athletics Complex, 8000 Loop 1604 W at Kyle Seale Pkwy — placed on Kyle Seale Parkway (complex not mapped in OSM)",
+   "kmFromTown": 23.6
+  },
+  "wleague:fc-miami-city": {
+   "club": "FC Miami City",
+   "venue": "Tropical Park Stadium",
+   "coord": [
+    -80.32318,
+    25.72516
+   ],
+   "source": "osm",
+   "osm": "relation/19325594",
+   "tag": "leisure=park",
+   "matched": "Tropical Park",
+   "query": "Tropical Park, Miami, Florida",
+   "kmFromTown": 14.1
+  },
+  "Q74113436": {
+   "club": "SoCal Reds FC",
+   "venue": "Championship Soccer Stadium",
+   "coord": [
+    -117.73934,
+    33.67456
+   ],
+   "source": "osm",
+   "osm": "way/1207836234",
+   "tag": "leisure=stadium",
+   "matched": "Championship Soccer Stadium",
+   "query": "Championship Soccer Stadium, Irvine, California",
+   "kmFromTown": 7.8
+  },
+  "usl2:staten-island-asc": {
+   "club": "Staten Island ASC",
+   "venue": "Hameline Field at Wagner College",
+   "coord": [
+    -74.09434,
+    40.61684
+   ],
+   "source": "census",
+   "matched": "614 HOWARD AVE, STATEN ISLAND, NY, 10301",
+   "address": "614 Howard Ave, Staten Island, NY 10301",
+   "note": "Hameline Field at Wagner College — club's own stated home ground (Wikipedia's 'Lions for Hope Sports Complex' is a Chicago facility and appears to be an error)",
+   "kmFromTown": 6.7
+  },
+  "Q104879078": {
+   "club": "East Atlanta FC",
+   "venue": "Friends Field",
+   "coord": [
+    -83.99994,
+    33.64177
+   ],
+   "source": "census",
+   "matched": "1780 OLD SALEM RD SE, CONYERS, GA, 30013",
+   "address": "1780 Old Salem Rd SE, Conyers, GA 30013",
+   "note": "Friends Field at Rockdale Youth Soccer Complex, Conyers GA (per club ticketing listings)",
+   "kmFromTown": 38
+  }
+ }
+}
