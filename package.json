@@ -1,0 +1,16 @@
+{
+  "name": "world-xi-map",
+  "private": true,
+  "type": "module",
+  "description": "Pipeline and site for the World XI globe. The site itself is static and dependency-free; these are for the data scripts.",
+  "scripts": {
+    "build": "node scripts/build-data.mjs",
+    "audit": "node scripts/audit-data.mjs",
+    "verify-grounds": "node scripts/verify-grounds.mjs",
+    "check-defunct": "node scripts/check-defunct.mjs",
+    "fetch-crests": "node scripts/fetch-crests.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.62.1"
+  }
+}

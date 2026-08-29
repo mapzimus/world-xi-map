@@ -1,0 +1,4209 @@
+{
+ "generated": "2026-08-29",
+ "note": "Which Division III institutions field a soccer team, read from each school's own athletics-site navigation. `men`/`women` null means the site could not be read, which is not the same as 'no team' — those schools are left out rather than guessed at.",
+ "institutions": [
+  {
+   "orgId": 4,
+   "name": "Adrian College",
+   "state": "MI",
+   "conference": "Michigan Intercollegiate Athletic Association",
+   "site": "www.adrianbulldogs.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.adrianbulldogs.com/"
+  },
+  {
+   "orgId": 11324,
+   "name": "Agnes Scott College",
+   "state": "GA",
+   "conference": "Collegiate Conference of the South",
+   "site": "www.ascscotties.com",
+   "men": false,
+   "women": true,
+   "readFrom": "https://www.ascscotties.com/"
+  },
+  {
+   "orgId": 2798,
+   "name": "Albertus Magnus College",
+   "state": "CT",
+   "conference": "Great Northeast Athletic Conference",
+   "site": "www.albertusfalcons.com",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.albertusfalcons.com/"
+  },
+  {
+   "orgId": 15,
+   "name": "Albion College",
+   "state": "MI",
+   "conference": "Michigan Intercollegiate Athletic Association",
+   "site": "www.gobrits.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.gobrits.com/"
+  },
+  {
+   "orgId": 16,
+   "name": "Albright College",
+   "state": "PA",
+   "conference": "Middle Atlantic Conference Commonwealth",
+   "site": "www.albrightathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.albrightathletics.com/"
+  },
+  {
+   "orgId": 30170,
+   "name": "Alfred State College",
+   "state": "NY",
+   "conference": "State University of New York Athletic Conference",
+   "site": "www.alfredstateathletics.com",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.alfredstateathletics.com/"
+  },
+  {
+   "orgId": 18,
+   "name": "Alfred University",
+   "state": "NY",
+   "conference": "Empire 8",
+   "site": "www.gosaxons.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.gosaxons.com/"
+  },
+  {
+   "orgId": 19,
+   "name": "Allegheny College",
+   "state": "PA",
+   "conference": "Presidents' Athletic Conference",
+   "site": "www.alleghenygators.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.alleghenygators.com/"
+  },
+  {
+   "orgId": 21,
+   "name": "Alma College",
+   "state": "MI",
+   "conference": "Michigan Intercollegiate Athletic Association",
+   "site": "www.almascots.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.almascots.com/"
+  },
+  {
+   "orgId": 938,
+   "name": "Alvernia University",
+   "state": "PA",
+   "conference": "Middle Atlantic Conference Commonwealth",
+   "site": "athletics.alvernia.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.alvernia.edu/"
+  },
+  {
+   "orgId": 28746,
+   "name": "Alverno College",
+   "state": "WI",
+   "conference": "Coast-To-Coast Athletic Conference",
+   "site": "athletics.alverno.edu",
+   "men": false,
+   "women": true,
+   "readFrom": "https://athletics.alverno.edu/"
+  },
+  {
+   "orgId": 24,
+   "name": "Amherst College",
+   "state": "MA",
+   "conference": "New England Small College Athletic Conference",
+   "site": "athletics.amherst.edu/landing/index",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.amherst.edu/"
+  },
+  {
+   "orgId": 939,
+   "name": "Anderson University (Indiana)",
+   "state": "IN",
+   "conference": "Heartland Collegiate Athletic Conference",
+   "site": "athletics.anderson.edu",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 966,
+   "name": "Arcadia University",
+   "state": "PA",
+   "conference": "Middle Atlantic Conference Freedom",
+   "site": "www.arcadiaknights.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.arcadiaknights.com/"
+  },
+  {
+   "orgId": 30243,
+   "name": "Asbury University",
+   "state": "KY",
+   "conference": "Collegiate Conference of the South",
+   "site": "www.asburyeagles.com",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.asburyeagles.com/"
+  },
+  {
+   "orgId": 38,
+   "name": "Augsburg University",
+   "state": "MN",
+   "conference": "Minnesota Intercollegiate Athletic Conference",
+   "site": "athletics.augsburg.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.augsburg.edu/"
+  },
+  {
+   "orgId": 40,
+   "name": "Augustana College (Illinois)",
+   "state": "IL",
+   "conference": "College Conference of Illinois & Wisconsin",
+   "site": "www.athletics.augustana.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.athletics.augustana.edu/"
+  },
+  {
+   "orgId": 42,
+   "name": "Aurora University",
+   "state": "IL",
+   "conference": "Northern Athletics Collegiate Conference",
+   "site": "athletics.aurora.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.aurora.edu/"
+  },
+  {
+   "orgId": 953,
+   "name": "Austin College",
+   "state": "TX",
+   "conference": "Southern Collegiate Athletic Conference",
+   "site": "www.acroos.com",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 44,
+   "name": "Averett University",
+   "state": "VA",
+   "conference": "Old Dominion Athletic Conf.",
+   "site": "www.averettcougars.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.averettcougars.com/"
+  },
+  {
+   "orgId": 30146,
+   "name": "Azusa Pacific University",
+   "state": "CA",
+   "conference": "Southern California Intercollegiate Athletic Conf.",
+   "site": "athletics.apu.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.apu.edu/"
+  },
+  {
+   "orgId": 45,
+   "name": "Babson College",
+   "state": "MA",
+   "conference": "New England Women's and Men's Athletic Conference",
+   "site": "www.babsonathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.babsonathletics.com/"
+  },
+  {
+   "orgId": 46,
+   "name": "Baldwin Wallace University",
+   "state": "OH",
+   "conference": "Ohio Athletic Conference",
+   "site": "www.bwyellowjackets.com/landing/index",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.bwyellowjackets.com/"
+  },
+  {
+   "orgId": 962,
+   "name": "Bard College",
+   "state": "NY",
+   "conference": "Liberty League",
+   "site": "www.bardathletics.com",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.bardathletics.com/"
+  },
+  {
+   "orgId": 58,
+   "name": "Baruch College",
+   "state": "NY",
+   "conference": "City University of New York Athletic Conference",
+   "site": "www.baruchathletics.com",
+   "men": true,
+   "women": false,
+   "readFrom": "http://www.baruchathletics.com/"
+  },
+  {
+   "orgId": 50,
+   "name": "Bates College",
+   "state": "ME",
+   "conference": "New England Small College Athletic Conference",
+   "site": "www.gobatesbobcats.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.gobatesbobcats.com/"
+  },
+  {
+   "orgId": 745,
+   "name": "Batten University",
+   "state": "VA",
+   "conference": "Old Dominion Athletic Conf.",
+   "site": "vwuathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://vwuathletics.com/"
+  },
+  {
+   "orgId": 30197,
+   "name": "Belhaven University",
+   "state": "MS",
+   "conference": "Collegiate Conference of the South",
+   "site": "blazers.belhaven.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://blazers.belhaven.edu/"
+  },
+  {
+   "orgId": 53,
+   "name": "Beloit College",
+   "state": "WI",
+   "conference": "Midwest Conference",
+   "site": "www.beloit.edu/bucs",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.beloit.edu/"
+  },
+  {
+   "orgId": 296,
+   "name": "Benedictine University (Illinois)",
+   "state": "IL",
+   "conference": "Northern Athletics Collegiate Conference",
+   "site": "www.benueagles.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.benueagles.com/"
+  },
+  {
+   "orgId": 30171,
+   "name": "Berea College",
+   "state": "KY",
+   "conference": "Heartland Collegiate Athletic Conference",
+   "site": "www.bereaathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.bereaathletics.com/"
+  },
+  {
+   "orgId": 973,
+   "name": "Berry College",
+   "state": "GA",
+   "conference": "Southern Athletic Association",
+   "site": "www.berryvikings.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.berryvikings.com/"
+  },
+  {
+   "orgId": 59,
+   "name": "Bethany College (West Virginia)",
+   "state": "WV",
+   "conference": "Presidents' Athletic Conference",
+   "site": "bethanybison.com",
+   "men": false,
+   "women": false,
+   "readFrom": "https://bethanybison.com/"
+  },
+  {
+   "orgId": 30038,
+   "name": "Bethany Lutheran College",
+   "state": "MN",
+   "conference": "Upper Midwest Athletic Conference",
+   "site": "www.blcvikings.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.blcvikings.com/"
+  },
+  {
+   "orgId": 60,
+   "name": "Bethel University (Minnesota)",
+   "state": "MN",
+   "conference": "Minnesota Intercollegiate Athletic Conference",
+   "site": "athletics.bethel.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.bethel.edu/"
+  },
+  {
+   "orgId": 64,
+   "name": "Blackburn College",
+   "state": "IL",
+   "conference": "St. Louis Intercollegiate Athletic Conference",
+   "site": "blackburnbeavers.com",
+   "men": false,
+   "women": false,
+   "readFrom": "http://blackburnbeavers.com/"
+  },
+  {
+   "orgId": 987,
+   "name": "Bluffton University",
+   "state": "OH",
+   "conference": "Heartland Collegiate Athletic Conference",
+   "site": "www.blufftonbeavers.com",
+   "men": false,
+   "women": false,
+   "readFrom": "http://www.blufftonbeavers.com/"
+  },
+  {
+   "orgId": 69,
+   "name": "Bowdoin College",
+   "state": "ME",
+   "conference": "New England Small College Athletic Conference",
+   "site": "www.bowdoin.edu/athletics",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.bowdoin.edu/"
+  },
+  {
+   "orgId": 73,
+   "name": "Brandeis University",
+   "state": "MA",
+   "conference": "University Athletic Association",
+   "site": "www.brandeisjudges.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.brandeisjudges.com/"
+  },
+  {
+   "orgId": 30094,
+   "name": "Brevard College",
+   "state": "NC",
+   "conference": "USA South Athletic Conference",
+   "site": "www.bctornados.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.bctornados.com/"
+  },
+  {
+   "orgId": 75,
+   "name": "Bridgewater College (Virginia)",
+   "state": "VA",
+   "conference": "Old Dominion Athletic Conf.",
+   "site": "www.bridgewatereagles.com",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.bridgewatereagles.com/"
+  },
+  {
+   "orgId": 76,
+   "name": "Bridgewater State University",
+   "state": "MA",
+   "conference": "Massachusetts State Collegiate Athletic Conference",
+   "site": "www.bsubears.com",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.bsubears.com/"
+  },
+  {
+   "orgId": 79,
+   "name": "Brooklyn College",
+   "state": "NY",
+   "conference": "City University of New York Athletic Conference",
+   "site": "brooklyncollegeathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://brooklyncollegeathletics.com/"
+  },
+  {
+   "orgId": 82,
+   "name": "Bryn Mawr College",
+   "state": "PA",
+   "conference": "Centennial Conference",
+   "site": "www.brynmawr.edu/athletics",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.brynmawr.edu/"
+  },
+  {
+   "orgId": 84,
+   "name": "Buena Vista University",
+   "state": "IA",
+   "conference": "American Rivers Conference",
+   "site": "www.bvuathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.bvuathletics.com/"
+  },
+  {
+   "orgId": 85,
+   "name": "Buffalo State, State University of New York",
+   "state": "NY",
+   "conference": "State University of New York Athletic Conference",
+   "site": "www.buffalostateathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.buffalostateathletics.com/"
+  },
+  {
+   "orgId": 1305,
+   "name": "Cairn University",
+   "state": "PA",
+   "conference": "United East Conference",
+   "site": "www.cairnhighlanders.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.cairnhighlanders.com/"
+  },
+  {
+   "orgId": 89,
+   "name": "California Institute of Technology",
+   "state": "CA",
+   "conference": "Southern California Intercollegiate Athletic Conf.",
+   "site": "www.gocaltech.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.gocaltech.com/"
+  },
+  {
+   "orgId": 105,
+   "name": "California Lutheran University",
+   "state": "CA",
+   "conference": "Southern California Intercollegiate Athletic Conf.",
+   "site": "www.clusports.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.clusports.com/"
+  },
+  {
+   "orgId": 114,
+   "name": "Calvin University",
+   "state": "MI",
+   "conference": "Michigan Intercollegiate Athletic Association",
+   "site": "calvinknights.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://calvinknights.com/"
+  },
+  {
+   "orgId": 117,
+   "name": "Capital University",
+   "state": "OH",
+   "conference": "Ohio Athletic Conference",
+   "site": "www.capital.edu/athletics",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.capital.edu/"
+  },
+  {
+   "orgId": 118,
+   "name": "Carleton College",
+   "state": "MN",
+   "conference": "Minnesota Intercollegiate Athletic Conference",
+   "site": "apps.carleton.edu/athletics",
+   "men": false,
+   "women": false,
+   "readFrom": "https://apps.carleton.edu/"
+  },
+  {
+   "orgId": 30253,
+   "name": "Carlow University",
+   "state": "PA",
+   "conference": "Allegheny Mountain Collegiate Conference",
+   "site": "athletics.carlow.edu/landing/index",
+   "men": false,
+   "women": false,
+   "readFrom": "http://athletics.carlow.edu/"
+  },
+  {
+   "orgId": 119,
+   "name": "Carnegie Mellon University",
+   "state": "PA",
+   "conference": "University Athletic Association",
+   "site": "athletics.cmu.edu",
+   "men": false,
+   "women": false,
+   "readFrom": "https://athletics.cmu.edu/"
+  },
+  {
+   "orgId": 120,
+   "name": "Carroll University (Wisconsin)",
+   "state": "WI",
+   "conference": "College Conference of Illinois & Wisconsin",
+   "site": "www.gopios.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.gopios.com/"
+  },
+  {
+   "orgId": 121,
+   "name": "Carthage College",
+   "state": "WI",
+   "conference": "College Conference of Illinois & Wisconsin",
+   "site": "athletics.carthage.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.carthage.edu/"
+  },
+  {
+   "orgId": 122,
+   "name": "Case Western Reserve University",
+   "state": "OH",
+   "conference": "University Athletic Association",
+   "site": "athletics.case.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.case.edu/"
+  },
+  {
+   "orgId": 124,
+   "name": "Catholic University",
+   "state": "DC",
+   "conference": "Landmark Conference",
+   "site": "www.catholicathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.catholicathletics.com/"
+  },
+  {
+   "orgId": 14795,
+   "name": "Cedar Crest College",
+   "state": "PA",
+   "conference": "United East Conference",
+   "site": "www.cedarcrestathletics.com",
+   "men": false,
+   "women": true,
+   "readFrom": "https://www.cedarcrestathletics.com/"
+  },
+  {
+   "orgId": 125,
+   "name": "Centenary College (Louisiana)",
+   "state": "LA",
+   "conference": "Southern Collegiate Athletic Conference",
+   "site": "www.GoCentenary.com",
+   "men": false,
+   "women": false,
+   "readFrom": "https://gocentenary.com/"
+  },
+  {
+   "orgId": 12884,
+   "name": "Centenary University (New Jersey)",
+   "state": "NJ",
+   "conference": "Atlantic East Conference",
+   "site": "www.centenarycyclones.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.centenarycyclones.com/"
+  },
+  {
+   "orgId": 126,
+   "name": "Central College (Iowa)",
+   "state": "IA",
+   "conference": "American Rivers Conference",
+   "site": "www.central.edu/athletics",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.central.edu/"
+  },
+  {
+   "orgId": 132,
+   "name": "Centre College",
+   "state": "KY",
+   "conference": "Southern Athletic Association",
+   "site": "www.centrecolonels.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.centrecolonels.com/"
+  },
+  {
+   "orgId": 134,
+   "name": "Chapman University",
+   "state": "CA",
+   "conference": "Southern California Intercollegiate Athletic Conf.",
+   "site": "www.chapmanathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.chapmanathletics.com/"
+  },
+  {
+   "orgId": 10972,
+   "name": "Chatham University",
+   "state": "PA",
+   "conference": "Presidents' Athletic Conference",
+   "site": "www.gochathamcougars.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.gochathamcougars.com/"
+  },
+  {
+   "orgId": 139,
+   "name": "Christopher Newport University",
+   "state": "VA",
+   "conference": "Coast-To-Coast Athletic Conference",
+   "site": "CNUsports.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://cnusports.com/"
+  },
+  {
+   "orgId": 142,
+   "name": "Claremont McKenna-Harvey Mudd-Scripps Colleges",
+   "state": "CA",
+   "conference": "Southern California Intercollegiate Athletic Conf.",
+   "site": "www.cmsathletics.org",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.cmsathletics.org/"
+  },
+  {
+   "orgId": 145,
+   "name": "Clark University (Massachusetts)",
+   "state": "MA",
+   "conference": "New England Women's and Men's Athletic Conference",
+   "site": "clarkathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://clarkathletics.com/"
+  },
+  {
+   "orgId": 146,
+   "name": "Clarkson University",
+   "state": "NY",
+   "conference": "Liberty League",
+   "site": "www.clarksonathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.clarksonathletics.com/"
+  },
+  {
+   "orgId": 150,
+   "name": "Coe College",
+   "state": "IA",
+   "conference": "American Rivers Conference",
+   "site": "www.kohawkathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.kohawkathletics.com/"
+  },
+  {
+   "orgId": 151,
+   "name": "Colby College",
+   "state": "ME",
+   "conference": "New England Small College Athletic Conference",
+   "site": "www.colby.edu/athletics",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.colby.edu/athletics"
+  },
+  {
+   "orgId": 152,
+   "name": "Colby-Sawyer College",
+   "state": "NH",
+   "conference": "Great Northeast Athletic Conference",
+   "site": "www.colby-sawyerathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.colby-sawyerathletics.com/"
+  },
+  {
+   "orgId": 595,
+   "name": "College of Saint Benedict",
+   "state": "MN",
+   "conference": "Minnesota Intercollegiate Athletic Conference",
+   "site": "www.gobennies.com",
+   "men": false,
+   "women": true,
+   "readFrom": "https://www.gobennies.com/"
+  },
+  {
+   "orgId": 154,
+   "name": "Colorado College",
+   "state": "CO",
+   "conference": "Southern Collegiate Athletic Conference",
+   "site": "www.cctigers.com",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.cctigers.com/"
+  },
+  {
+   "orgId": 161,
+   "name": "Concordia College, Moorhead",
+   "state": "MN",
+   "conference": "Minnesota Intercollegiate Athletic Conference",
+   "site": "www.gocobbers.com",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 160,
+   "name": "Concordia University Chicago",
+   "state": "IL",
+   "conference": "Northern Athletics Collegiate Conference",
+   "site": "www.CUCougars.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.cucougars.com/"
+  },
+  {
+   "orgId": 24400,
+   "name": "Concordia University Texas",
+   "state": "TX",
+   "conference": "Southern Collegiate Athletic Conference",
+   "site": "athletics.concordia.edu/index.aspx",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.concordia.edu/"
+  },
+  {
+   "orgId": 1036,
+   "name": "Concordia University Wisconsin",
+   "state": "WI",
+   "conference": "Northern Athletics Collegiate Conference",
+   "site": "www.cuwfalcons.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.cuwfalcons.com/"
+  },
+  {
+   "orgId": 163,
+   "name": "Connecticut College",
+   "state": "CT",
+   "conference": "New England Small College Athletic Conference",
+   "site": "camelathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://camelathletics.com/"
+  },
+  {
+   "orgId": 166,
+   "name": "Cornell College",
+   "state": "IA",
+   "conference": "Midwest Conference",
+   "site": "www.cornellrams.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.cornellrams.com/"
+  },
+  {
+   "orgId": 30111,
+   "name": "Covenant College",
+   "state": "GA",
+   "conference": "Collegiate Conference of the South",
+   "site": "athletics.covenant.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.covenant.edu/"
+  },
+  {
+   "orgId": 30035,
+   "name": "Crown College (Minnesota)",
+   "state": "MN",
+   "conference": "Upper Midwest Athletic Conference",
+   "site": "www.athletics.crown.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.crown.edu/"
+  },
+  {
+   "orgId": 170,
+   "name": "Curry College",
+   "state": "MA",
+   "conference": "Conference of New England",
+   "site": "www.curryathletics.com",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 30219,
+   "name": "Dean College",
+   "state": "MA",
+   "conference": "Great Northeast Athletic Conference",
+   "site": "www.deanbulldogs.com/landing/index",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.deanbulldogs.com/"
+  },
+  {
+   "orgId": 179,
+   "name": "Delaware Valley University",
+   "state": "PA",
+   "conference": "Middle Atlantic Conference Freedom",
+   "site": "www.delval.edu/athletics",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 182,
+   "name": "Denison University",
+   "state": "OH",
+   "conference": "North Coast Athletic Conference",
+   "site": "www.denisonbigred.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.denisonbigred.com/"
+  },
+  {
+   "orgId": 177,
+   "name": "DePauw University",
+   "state": "IN",
+   "conference": "North Coast Athletic Conference",
+   "site": "depauwtigers.com/landing/index",
+   "men": true,
+   "women": true,
+   "readFrom": "https://depauwtigers.com/"
+  },
+  {
+   "orgId": 20,
+   "name": "DeSales University",
+   "state": "PA",
+   "conference": "Middle Atlantic Conference Freedom",
+   "site": "athletics.desales.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.desales.edu/"
+  },
+  {
+   "orgId": 185,
+   "name": "Dickinson College",
+   "state": "PA",
+   "conference": "Centennial Conference",
+   "site": "www.dickinsonathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.dickinsonathletics.com/"
+  },
+  {
+   "orgId": 1332,
+   "name": "Dominican University (Illinois)",
+   "state": "IL",
+   "conference": "Northern Athletics Collegiate Conference",
+   "site": "www.dustars.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.dustars.com/"
+  },
+  {
+   "orgId": 190,
+   "name": "Drew University",
+   "state": "NJ",
+   "conference": "Landmark Conference",
+   "site": "www.drewrangers.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.drewrangers.com/"
+  },
+  {
+   "orgId": 195,
+   "name": "Earlham College",
+   "state": "IN",
+   "conference": "Heartland Collegiate Athletic Conference",
+   "site": "www.goearlham.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.goearlham.com/"
+  },
+  {
+   "orgId": 1062,
+   "name": "East Texas Baptist University",
+   "state": "TX",
+   "conference": "American Southwest Conference",
+   "site": "www.goetbutigers.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.goetbutigers.com/"
+  },
+  {
+   "orgId": 200,
+   "name": "Eastern Connecticut State University",
+   "state": "CT",
+   "conference": "Little East Conference",
+   "site": "gowarriorathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://gowarriorathletics.com/"
+  },
+  {
+   "orgId": 203,
+   "name": "Eastern Mennonite University",
+   "state": "VA",
+   "conference": "Old Dominion Athletic Conf.",
+   "site": "www.emuroyals.com",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.emuroyals.com/"
+  },
+  {
+   "orgId": 8968,
+   "name": "Eastern University",
+   "state": "PA",
+   "conference": "Middle Atlantic Conference Commonwealth",
+   "site": "www.goeasterneagles.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.goeasterneagles.com/"
+  },
+  {
+   "orgId": 1066,
+   "name": "Edgewood University",
+   "state": "WI",
+   "conference": "Northern Athletics Collegiate Conference",
+   "site": "www.EdgewoodEagles.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.edgewoodeagles.com/"
+  },
+  {
+   "orgId": 211,
+   "name": "Elizabethtown College",
+   "state": "PA",
+   "conference": "Landmark Conference",
+   "site": "www.etownbluejays.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.etownbluejays.com/"
+  },
+  {
+   "orgId": 212,
+   "name": "Elmhurst University",
+   "state": "IL",
+   "conference": "College Conference of Illinois & Wisconsin",
+   "site": "elmhurstbluejays.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://elmhurstbluejays.com/"
+  },
+  {
+   "orgId": 213,
+   "name": "Elmira College",
+   "state": "NY",
+   "conference": "Empire 8",
+   "site": "athletics.elmira.edu",
+   "men": false,
+   "women": false,
+   "readFrom": "https://athletics.elmira.edu/"
+  },
+  {
+   "orgId": 532,
+   "name": "Elms College",
+   "state": "MA",
+   "conference": "Great Northeast Athletic Conference",
+   "site": "ecblazers.com",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 214,
+   "name": "Emerson College",
+   "state": "MA",
+   "conference": "New England Women's and Men's Athletic Conference",
+   "site": "www.emersonlions.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.emersonlions.com/"
+  },
+  {
+   "orgId": 215,
+   "name": "Emmanuel College (Massachusetts)",
+   "state": "MA",
+   "conference": "Great Northeast Athletic Conference",
+   "site": "www.goecsaints.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.goecsaints.com/"
+  },
+  {
+   "orgId": 217,
+   "name": "Emory University",
+   "state": "GA",
+   "conference": "University Athletic Association",
+   "site": "www.emoryathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.emoryathletics.com/"
+  },
+  {
+   "orgId": 8981,
+   "name": "Endicott College",
+   "state": "MA",
+   "conference": "Conference of New England",
+   "site": "www.ecgulls.com",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 218,
+   "name": "Eureka College",
+   "state": "IL",
+   "conference": "St. Louis Intercollegiate Athletic Conference",
+   "site": "www.eurekareddevils.com",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 221,
+   "name": "Fairleigh Dickinson University, Florham",
+   "state": "NJ",
+   "conference": "Middle Atlantic Conference Freedom",
+   "site": "www.fdudevils.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.fdudevils.com/"
+  },
+  {
+   "orgId": 27892,
+   "name": "Farmingdale State College",
+   "state": "NY",
+   "conference": "Skyline Conference",
+   "site": "www.farmingdalesports.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.farmingdalesports.com/"
+  },
+  {
+   "orgId": 225,
+   "name": "Ferrum College",
+   "state": "VA",
+   "conference": "Conference Carolinas",
+   "site": "www.ferrumpanthers.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.ferrumpanthers.com/"
+  },
+  {
+   "orgId": 227,
+   "name": "Fitchburg State University",
+   "state": "MA",
+   "conference": "Massachusetts State Collegiate Athletic Conference",
+   "site": "www.fitchburgfalcons.com",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 238,
+   "name": "Framingham State University",
+   "state": "MA",
+   "conference": "Massachusetts State Collegiate Athletic Conference",
+   "site": "www.fsurams.com",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 30069,
+   "name": "Franciscan University of Steubenville",
+   "state": "OH",
+   "conference": "Presidents' Athletic Conference",
+   "site": "www.franciscanathletics.com",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.franciscanathletics.com/"
+  },
+  {
+   "orgId": 239,
+   "name": "Franklin & Marshall College",
+   "state": "PA",
+   "conference": "Centennial Conference",
+   "site": "www.godiplomats.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.godiplomats.com/"
+  },
+  {
+   "orgId": 2694,
+   "name": "Franklin College",
+   "state": "IN",
+   "conference": "Heartland Collegiate Athletic Conference",
+   "site": "franklingrizzlies.com/landing/index",
+   "men": true,
+   "women": true,
+   "readFrom": "https://franklingrizzlies.com/"
+  },
+  {
+   "orgId": 245,
+   "name": "Gallaudet University",
+   "state": "DC",
+   "conference": "United East Conference",
+   "site": "www.gallaudetbison.com",
+   "men": true,
+   "women": false,
+   "readFrom": "https://www.gallaudetbison.com/"
+  },
+  {
+   "orgId": 30084,
+   "name": "Geneva College",
+   "state": "PA",
+   "conference": "Presidents' Athletic Conference",
+   "site": "athletics.geneva.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.geneva.edu/"
+  },
+  {
+   "orgId": 1094,
+   "name": "George Fox University",
+   "state": "OR",
+   "conference": "Northwest Conference",
+   "site": "www.gfubruins.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.gfubruins.com/"
+  },
+  {
+   "orgId": 258,
+   "name": "Gettysburg College",
+   "state": "PA",
+   "conference": "Centennial Conference",
+   "site": "www.gettysburgsports.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.gettysburgsports.com/"
+  },
+  {
+   "orgId": 1099,
+   "name": "Gordon College",
+   "state": "MA",
+   "conference": "Conference of New England",
+   "site": "athletics.gordon.edu/index.aspx",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.gordon.edu/"
+  },
+  {
+   "orgId": 1467,
+   "name": "Goucher College",
+   "state": "MD",
+   "conference": "Landmark Conference",
+   "site": "athletics.goucher.edu/landing/index",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 263,
+   "name": "Greensboro College",
+   "state": "NC",
+   "conference": "USA South Athletic Conference",
+   "site": "www.greensborocollegesports.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.greensborocollegesports.com/"
+  },
+  {
+   "orgId": 1111,
+   "name": "Greenville University",
+   "state": "IL",
+   "conference": "St. Louis Intercollegiate Athletic Conference",
+   "site": "www.greenville.edu/athletics",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.greenville.edu/"
+  },
+  {
+   "orgId": 264,
+   "name": "Grinnell College",
+   "state": "IA",
+   "conference": "Midwest Conference",
+   "site": "pioneers.grinnell.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://pioneers.grinnell.edu/"
+  },
+  {
+   "orgId": 265,
+   "name": "Grove City College",
+   "state": "PA",
+   "conference": "Presidents' Athletic Conference",
+   "site": "athletics.gcc.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.gcc.edu/"
+  },
+  {
+   "orgId": 1112,
+   "name": "Guilford College",
+   "state": "NC",
+   "conference": "Old Dominion Athletic Conf.",
+   "site": "www.guilford.edu/athletics",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.guilford.edu/"
+  },
+  {
+   "orgId": 266,
+   "name": "Gustavus Adolphus College",
+   "state": "MN",
+   "conference": "Minnesota Intercollegiate Athletic Conference",
+   "site": "www.gustavus.edu/athletics",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.gustavus.edu/"
+  },
+  {
+   "orgId": 12399,
+   "name": "Gwynedd Mercy University",
+   "state": "PA",
+   "conference": "Atlantic East Conference",
+   "site": "gwyneddathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://gwyneddathletics.com/"
+  },
+  {
+   "orgId": 267,
+   "name": "Hamilton College",
+   "state": "NY",
+   "conference": "New England Small College Athletic Conference",
+   "site": "www.hamilton.edu/athletics",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.hamilton.edu/"
+  },
+  {
+   "orgId": 268,
+   "name": "Hamline University",
+   "state": "MN",
+   "conference": "Minnesota Intercollegiate Athletic Conference",
+   "site": "www.hamlineathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.hamlineathletics.com/"
+  },
+  {
+   "orgId": 269,
+   "name": "Hampden-Sydney College",
+   "state": "VA",
+   "conference": "Old Dominion Athletic Conf.",
+   "site": "www.hscathletics.com",
+   "men": true,
+   "women": false,
+   "readFrom": "https://www.hscathletics.com/"
+  },
+  {
+   "orgId": 1115,
+   "name": "Hanover College",
+   "state": "IN",
+   "conference": "Heartland Collegiate Athletic Conference",
+   "site": "athletics.hanover.edu/landing/index",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.hanover.edu/"
+  },
+  {
+   "orgId": 271,
+   "name": "Hardin-Simmons University",
+   "state": "TX",
+   "conference": "American Southwest Conference",
+   "site": "hsuathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://hsuathletics.com/"
+  },
+  {
+   "orgId": 273,
+   "name": "Hartwick College",
+   "state": "NY",
+   "conference": "Empire 8",
+   "site": "www.hartwickhawks.com",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.hartwickhawks.com/"
+  },
+  {
+   "orgId": 276,
+   "name": "Haverford College",
+   "state": "PA",
+   "conference": "Centennial Conference",
+   "site": "www.haverfordathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.haverfordathletics.com/"
+  },
+  {
+   "orgId": 278,
+   "name": "Heidelberg University",
+   "state": "OH",
+   "conference": "Ohio Athletic Conference",
+   "site": "bergathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://bergathletics.com/"
+  },
+  {
+   "orgId": 1124,
+   "name": "Hendrix College",
+   "state": "AR",
+   "conference": "Southern Collegiate Athletic Conference",
+   "site": "www.hendrixwarriors.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.hendrixwarriors.com/"
+  },
+  {
+   "orgId": 8398,
+   "name": "Hilbert College",
+   "state": "NY",
+   "conference": "Allegheny Mountain Collegiate Conference",
+   "site": "www.hilberthawks.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.hilberthawks.com/"
+  },
+  {
+   "orgId": 281,
+   "name": "Hiram College",
+   "state": "OH",
+   "conference": "Presidents' Athletic Conference",
+   "site": "www.hiramterriers.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.hiramterriers.com/"
+  },
+  {
+   "orgId": 282,
+   "name": "Hobart and William Smith Colleges",
+   "state": "NY",
+   "conference": "Liberty League",
+   "site": "www.hwsathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.hwsathletics.com/"
+  },
+  {
+   "orgId": 284,
+   "name": "Hollins University",
+   "state": "VA",
+   "conference": "Old Dominion Athletic Conf.",
+   "site": "www.hollinssports.com",
+   "men": false,
+   "women": true,
+   "readFrom": "https://www.hollinssports.com/"
+  },
+  {
+   "orgId": 8404,
+   "name": "Hood College",
+   "state": "MD",
+   "conference": "Middle Atlantic Conference Commonwealth",
+   "site": "www.hoodathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.hoodathletics.com/"
+  },
+  {
+   "orgId": 286,
+   "name": "Hope College",
+   "state": "MI",
+   "conference": "Michigan Intercollegiate Athletic Association",
+   "site": "athletics.hope.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.hope.edu/"
+  },
+  {
+   "orgId": 30160,
+   "name": "Houghton University",
+   "state": "NY",
+   "conference": "Empire 8",
+   "site": "athletics.houghton.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.houghton.edu/"
+  },
+  {
+   "orgId": 2741,
+   "name": "Howard Payne University",
+   "state": "TX",
+   "conference": "American Southwest Conference",
+   "site": "www.hpusports.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.hpusports.com/"
+  },
+  {
+   "orgId": 292,
+   "name": "Hunter College",
+   "state": "NY",
+   "conference": "City University of New York Athletic Conference",
+   "site": "www.huntercollegeathletics.com",
+   "men": true,
+   "women": false,
+   "readFrom": "https://www.huntercollegeathletics.com/"
+  },
+  {
+   "orgId": 1130,
+   "name": "Huntingdon College",
+   "state": "AL",
+   "conference": "Collegiate Conference of the South",
+   "site": "www.huntingdonhawks.com",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 1133,
+   "name": "Husson University",
+   "state": "ME",
+   "conference": "North Atlantic Conference",
+   "site": "www.hussoneagles.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.hussoneagles.com/"
+  },
+  {
+   "orgId": 297,
+   "name": "Illinois College",
+   "state": "IL",
+   "conference": "Midwest Conference",
+   "site": "www.illinoiscollegeathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.illinoiscollegeathletics.com/"
+  },
+  {
+   "orgId": 30172,
+   "name": "Illinois Institute of Technology",
+   "state": "IL",
+   "conference": "Northern Athletics Collegiate Conference",
+   "site": "www.illinoistechathletics.com",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.illinoistechathletics.com/"
+  },
+  {
+   "orgId": 300,
+   "name": "Illinois Wesleyan University",
+   "state": "IL",
+   "conference": "College Conference of Illinois & Wisconsin",
+   "site": "www.iwusports.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.iwusports.com/"
+  },
+  {
+   "orgId": 303,
+   "name": "Immaculata University",
+   "state": "PA",
+   "conference": "Atlantic East Conference",
+   "site": "www.gomightymacs.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.gomightymacs.com/"
+  },
+  {
+   "orgId": 313,
+   "name": "Ithaca College",
+   "state": "NY",
+   "conference": "Liberty League",
+   "site": "athletics.ithaca.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.ithaca.edu/"
+  },
+  {
+   "orgId": 320,
+   "name": "John Carroll University",
+   "state": "OH",
+   "conference": "North Coast Athletic Conference",
+   "site": "www.jcusports.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.jcusports.com/"
+  },
+  {
+   "orgId": 321,
+   "name": "John Jay College of Criminal Justice",
+   "state": "NY",
+   "conference": "City University of New York Athletic Conference",
+   "site": "www.johnjayathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.johnjayathletics.com/"
+  },
+  {
+   "orgId": 322,
+   "name": "Johns Hopkins University",
+   "state": "MD",
+   "conference": "Centennial Conference",
+   "site": "www.hopkinssports.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.hopkinssports.com/"
+  },
+  {
+   "orgId": 22626,
+   "name": "Johnson & Wales University (Providence)",
+   "state": "RI",
+   "conference": "Conference of New England",
+   "site": "providence.jwuathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://providence.jwuathletics.com/"
+  },
+  {
+   "orgId": 30245,
+   "name": "Johnson & Wales University Charlotte",
+   "state": "NC",
+   "conference": "Coast-To-Coast Athletic Conference",
+   "site": "charlotte.jwuathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://charlotte.jwuathletics.com/"
+  },
+  {
+   "orgId": 325,
+   "name": "Juniata College",
+   "state": "PA",
+   "conference": "Landmark Conference",
+   "site": "www.juniatasports.net",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 326,
+   "name": "Kalamazoo College",
+   "state": "MI",
+   "conference": "Michigan Intercollegiate Athletic Association",
+   "site": "hornets.kzoo.edu/landing/index",
+   "men": true,
+   "women": true,
+   "readFrom": "https://hornets.kzoo.edu/"
+  },
+  {
+   "orgId": 329,
+   "name": "Kean University",
+   "state": "NJ",
+   "conference": "New Jersey Athletic Conference",
+   "site": "www.keanathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.keanathletics.com/"
+  },
+  {
+   "orgId": 330,
+   "name": "Keene State College",
+   "state": "NH",
+   "conference": "Little East Conference",
+   "site": "www.keeneowls.com",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.keeneowls.com/"
+  },
+  {
+   "orgId": 335,
+   "name": "Kenyon College",
+   "state": "OH",
+   "conference": "North Coast Athletic Conference",
+   "site": "athletics.kenyon.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.kenyon.edu/"
+  },
+  {
+   "orgId": 1159,
+   "name": "Keuka College",
+   "state": "NY",
+   "conference": "Empire 8",
+   "site": "www.keukaathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.keukaathletics.com/"
+  },
+  {
+   "orgId": 30047,
+   "name": "Keystone College",
+   "state": "PA",
+   "conference": "United East Conference",
+   "site": "www.gokcgiants.com",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.gokcgiants.com/"
+  },
+  {
+   "orgId": 336,
+   "name": "King's College (Pennsylvania)",
+   "state": "PA",
+   "conference": "Middle Atlantic Conference Freedom",
+   "site": "www.kings.edu/athletics",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.kings.edu/"
+  },
+  {
+   "orgId": 337,
+   "name": "Knox College",
+   "state": "IL",
+   "conference": "Midwest Conference",
+   "site": "prairiefire.knox.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://prairiefire.knox.edu/"
+  },
+  {
+   "orgId": 1163,
+   "name": "La Roche University",
+   "state": "PA",
+   "conference": "Allegheny Mountain Collegiate Conference",
+   "site": "larochesports.com",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.larochesports.com/"
+  },
+  {
+   "orgId": 1162,
+   "name": "LaGrange College",
+   "state": "GA",
+   "conference": "Collegiate Conference of the South",
+   "site": "www.lagrangepanthers.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.lagrangepanthers.com/"
+  },
+  {
+   "orgId": 344,
+   "name": "Lake Forest College",
+   "state": "IL",
+   "conference": "Midwest Conference",
+   "site": "www.goforesters.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.goforesters.com/"
+  },
+  {
+   "orgId": 1164,
+   "name": "Lakeland University",
+   "state": "WI",
+   "conference": "Northern Athletics Collegiate Conference",
+   "site": "lakelandmuskies.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://lakelandmuskies.com/"
+  },
+  {
+   "orgId": 30085,
+   "name": "Lancaster Bible College",
+   "state": "PA",
+   "conference": "United East Conference",
+   "site": "www.lbcchargers.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.lbcchargers.com/"
+  },
+  {
+   "orgId": 8486,
+   "name": "Lasell University",
+   "state": "MA",
+   "conference": "Great Northeast Athletic Conference",
+   "site": "laserpride.lasell.edu",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 348,
+   "name": "Lawrence University",
+   "state": "WI",
+   "conference": "Midwest Conference",
+   "site": "vikings.lawrence.edu/index.aspx",
+   "men": true,
+   "women": true,
+   "readFrom": "https://vikings.lawrence.edu/"
+  },
+  {
+   "orgId": 351,
+   "name": "Lebanon Valley College",
+   "state": "PA",
+   "conference": "Middle Atlantic Conference Freedom",
+   "site": "www.godutchmen.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.godutchmen.com/"
+  },
+  {
+   "orgId": 279,
+   "name": "Lehman College",
+   "state": "NY",
+   "conference": "City University of New York Athletic Conference",
+   "site": "www.lehmanathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.lehmanathletics.com/"
+  },
+  {
+   "orgId": 24317,
+   "name": "Lesley University",
+   "state": "MA",
+   "conference": "North Atlantic Conference",
+   "site": "lesleyathletics.com",
+   "men": false,
+   "women": false,
+   "readFrom": "https://lesleyathletics.com/"
+  },
+  {
+   "orgId": 8490,
+   "name": "LeTourneau University",
+   "state": "TX",
+   "conference": "Southern Collegiate Athletic Conference",
+   "site": "www.letuathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.letuathletics.com/"
+  },
+  {
+   "orgId": 22235,
+   "name": "Lewis & Clark College",
+   "state": "OR",
+   "conference": "Northwest Conference",
+   "site": "www.golcathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://golcathletics.com/"
+  },
+  {
+   "orgId": 1179,
+   "name": "Linfield University",
+   "state": "OR",
+   "conference": "Northwest Conference",
+   "site": "golinfieldwildcats.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://golinfieldwildcats.com/"
+  },
+  {
+   "orgId": 364,
+   "name": "Loras College",
+   "state": "IA",
+   "conference": "American Rivers Conference",
+   "site": "www.duhawks.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.duhawks.com/"
+  },
+  {
+   "orgId": 372,
+   "name": "Luther College",
+   "state": "IA",
+   "conference": "Midwest Conference",
+   "site": "sports.luther.edu",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 373,
+   "name": "Lycoming College",
+   "state": "PA",
+   "conference": "Landmark Conference",
+   "site": "lycomingathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://lycomingathletics.com/"
+  },
+  {
+   "orgId": 22989,
+   "name": "Lyon College",
+   "state": "AR",
+   "conference": "St. Louis Intercollegiate Athletic Conference",
+   "site": "lyonscots.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://lyonscots.com/"
+  },
+  {
+   "orgId": 376,
+   "name": "Macalester College",
+   "state": "MN",
+   "conference": "Minnesota Intercollegiate Athletic Conference",
+   "site": "www.macalester.edu/athletics",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.macalester.edu/"
+  },
+  {
+   "orgId": 378,
+   "name": "Maine Maritime Academy",
+   "state": "ME",
+   "conference": "North Atlantic Conference",
+   "site": "www.marinersports.org",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.marinersports.org/"
+  },
+  {
+   "orgId": 1192,
+   "name": "Manchester University",
+   "state": "IN",
+   "conference": "Heartland Collegiate Athletic Conference",
+   "site": "www.muspartans.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.muspartans.com/"
+  },
+  {
+   "orgId": 382,
+   "name": "Manhattanville University",
+   "state": "NY",
+   "conference": "Skyline Conference",
+   "site": "www.govaliants.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.govaliants.com/"
+  },
+  {
+   "orgId": 1194,
+   "name": "Maranatha Baptist University",
+   "state": "WI",
+   "conference": "Independent",
+   "site": "mbusabercats.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://mbusabercats.com/"
+  },
+  {
+   "orgId": 1196,
+   "name": "Marian University (Wisconsin)",
+   "state": "WI",
+   "conference": "Northern Athletics Collegiate Conference",
+   "site": "www.sabreathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.sabreathletics.com/"
+  },
+  {
+   "orgId": 385,
+   "name": "Marietta College",
+   "state": "OH",
+   "conference": "Ohio Athletic Conference",
+   "site": "pioneers.marietta.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://pioneers.marietta.edu/"
+  },
+  {
+   "orgId": 8597,
+   "name": "Martin Luther College",
+   "state": "MN",
+   "conference": "Upper Midwest Athletic Conference",
+   "site": "www.mlcknights.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.mlcknights.com/"
+  },
+  {
+   "orgId": 389,
+   "name": "Mary Baldwin University",
+   "state": "VA",
+   "conference": "USA South Athletic Conference",
+   "site": "www.marybaldwinathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.marybaldwinathletics.com/"
+  },
+  {
+   "orgId": 394,
+   "name": "Marymount University (Virginia)",
+   "state": "VA",
+   "conference": "Atlantic East Conference",
+   "site": "www.marymountsaints.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.marymountsaints.com/"
+  },
+  {
+   "orgId": 396,
+   "name": "Maryville College (Tennessee)",
+   "state": "TN",
+   "conference": "Southern Athletic Association",
+   "site": "www.mcscots.com/landing/index",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.mcscots.com/"
+  },
+  {
+   "orgId": 397,
+   "name": "Marywood University",
+   "state": "PA",
+   "conference": "Middle Atlantic Conference Freedom",
+   "site": "www.marywoodpacers.com",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.marywoodpacers.com/"
+  },
+  {
+   "orgId": 486,
+   "name": "Massachusetts College of Liberal Arts",
+   "state": "MA",
+   "conference": "Massachusetts State Collegiate Athletic Conference",
+   "site": "athletics.mcla.edu",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 398,
+   "name": "Massachusetts Institute of Technology",
+   "state": "MA",
+   "conference": "New England Women's and Men's Athletic Conference",
+   "site": "www.mitathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.mitathletics.com/"
+  },
+  {
+   "orgId": 399,
+   "name": "Massachusetts Maritime Academy",
+   "state": "MA",
+   "conference": "Massachusetts State Collegiate Athletic Conference",
+   "site": "www.mmabucs.com",
+   "men": false,
+   "women": false,
+   "readFrom": "https://mmabucs.com/"
+  },
+  {
+   "orgId": 773,
+   "name": "McDaniel College",
+   "state": "MD",
+   "conference": "Centennial Conference",
+   "site": "www.mcdaniel.edu/athletics",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.mcdaniel.edu/"
+  },
+  {
+   "orgId": 8530,
+   "name": "McMurry University",
+   "state": "TX",
+   "conference": "American Southwest Conference",
+   "site": "www.mcmurrysports.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.mcmurrysports.com/"
+  },
+  {
+   "orgId": 403,
+   "name": "Medgar Evers College",
+   "state": "NY",
+   "conference": "City University of New York Athletic Conference",
+   "site": "www.mecathletics.com",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.mecathletics.com/"
+  },
+  {
+   "orgId": 409,
+   "name": "Meredith College",
+   "state": "NC",
+   "conference": "USA South Athletic Conference",
+   "site": "www.goavengingangels.com",
+   "men": false,
+   "women": true,
+   "readFrom": "https://www.goavengingangels.com/"
+  },
+  {
+   "orgId": 411,
+   "name": "Messiah University",
+   "state": "PA",
+   "conference": "Middle Atlantic Conference Commonwealth",
+   "site": "www.gomessiah.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.gomessiah.com/"
+  },
+  {
+   "orgId": 412,
+   "name": "Methodist University",
+   "state": "NC",
+   "conference": "USA South Athletic Conference",
+   "site": "www.mumonarchs.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.mumonarchs.com/"
+  },
+  {
+   "orgId": 420,
+   "name": "Middlebury College",
+   "state": "VT",
+   "conference": "New England Small College Athletic Conference",
+   "site": "www.middlebury.edu/athletics",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.middlebury.edu/"
+  },
+  {
+   "orgId": 424,
+   "name": "Millikin University",
+   "state": "IL",
+   "conference": "College Conference of Illinois & Wisconsin",
+   "site": "athletics.millikin.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.millikin.edu/"
+  },
+  {
+   "orgId": 426,
+   "name": "Millsaps College",
+   "state": "MS",
+   "conference": "Southern Athletic Association",
+   "site": "www.gomajors.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.gomajors.com/"
+  },
+  {
+   "orgId": 20220,
+   "name": "Milwaukee School of Engineering",
+   "state": "WI",
+   "conference": "Northern Athletics Collegiate Conference",
+   "site": "go-raiders.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://go-raiders.com/"
+  },
+  {
+   "orgId": 16142,
+   "name": "Misericordia University",
+   "state": "PA",
+   "conference": "Middle Atlantic Conference Freedom",
+   "site": "www.misericordia.edu/athletics",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.misericordia.edu/"
+  },
+  {
+   "orgId": 431,
+   "name": "Mississippi University for Women",
+   "state": "MS",
+   "conference": "St. Louis Intercollegiate Athletic Conference",
+   "site": "www.owlsathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.owlsathletics.com/"
+  },
+  {
+   "orgId": 30042,
+   "name": "Mitchell College",
+   "state": "CT",
+   "conference": "Great Northeast Athletic Conference",
+   "site": "www.mitchellathletics.com",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 438,
+   "name": "Monmouth College (Illinois)",
+   "state": "IL",
+   "conference": "Midwest Conference",
+   "site": "monmouthscots.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://monmouthscots.com/"
+  },
+  {
+   "orgId": 442,
+   "name": "Montclair State University",
+   "state": "NJ",
+   "conference": "New Jersey Athletic Conference",
+   "site": "www.montclairathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.montclairathletics.com/"
+  },
+  {
+   "orgId": 443,
+   "name": "Moravian University",
+   "state": "PA",
+   "conference": "Landmark Conference",
+   "site": "moraviansports.com/landing/index",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 30036,
+   "name": "Mount Aloysius College",
+   "state": "PA",
+   "conference": "Allegheny Mountain Collegiate Conference",
+   "site": "www.mountieathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.mountieathletics.com/"
+  },
+  {
+   "orgId": 449,
+   "name": "Mount Holyoke College",
+   "state": "MA",
+   "conference": "New England Women's and Men's Athletic Conference",
+   "site": "www.mtholyoke.edu/athletics",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.mtholyoke.edu/"
+  },
+  {
+   "orgId": 1468,
+   "name": "Mount Saint Mary College (New York)",
+   "state": "NY",
+   "conference": "Skyline Conference",
+   "site": "www.msmcknights.com",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.msmcknights.com/"
+  },
+  {
+   "orgId": 8567,
+   "name": "Mount St. Joseph University",
+   "state": "OH",
+   "conference": "Heartland Collegiate Athletic Conference",
+   "site": "www.msjlions.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.msjlions.com/"
+  },
+  {
+   "orgId": 453,
+   "name": "Muhlenberg College",
+   "state": "PA",
+   "conference": "Centennial Conference",
+   "site": "www.muhlenbergsports.com",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.muhlenbergsports.com/"
+  },
+  {
+   "orgId": 455,
+   "name": "Muskingum University",
+   "state": "OH",
+   "conference": "Ohio Athletic Conference",
+   "site": "www.fightingmuskies.com/landing/index",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.fightingmuskies.com/landing/index"
+  },
+  {
+   "orgId": 461,
+   "name": "Nazareth University",
+   "state": "NY",
+   "conference": "Empire 8",
+   "site": "www.nazathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.nazathletics.com/"
+  },
+  {
+   "orgId": 462,
+   "name": "Nebraska Wesleyan University",
+   "state": "NE",
+   "conference": "American Rivers Conference",
+   "site": "www.nwusports.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.nwusports.com/"
+  },
+  {
+   "orgId": 1254,
+   "name": "Neumann University",
+   "state": "PA",
+   "conference": "Middle Atlantic Conference Commonwealth",
+   "site": "www.neumannathletics.com",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.neumannathletics.com/"
+  },
+  {
+   "orgId": 467,
+   "name": "New England College",
+   "state": "NH",
+   "conference": "Great Northeast Athletic Conference",
+   "site": "athletics.nec.edu",
+   "men": false,
+   "women": false,
+   "readFrom": "https://athletics.nec.edu/"
+  },
+  {
+   "orgId": 479,
+   "name": "New York University",
+   "state": "NY",
+   "conference": "University Athletic Association",
+   "site": "www.gonyuathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.gonyuathletics.com/"
+  },
+  {
+   "orgId": 484,
+   "name": "Nichols College",
+   "state": "MA",
+   "conference": "Conference of New England",
+   "site": "www.nicholsathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.nicholsathletics.com/"
+  },
+  {
+   "orgId": 491,
+   "name": "North Carolina Wesleyan University",
+   "state": "NC",
+   "conference": "USA South Athletic Conference",
+   "site": "ncwsports.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://ncwsports.com/"
+  },
+  {
+   "orgId": 492,
+   "name": "North Central College",
+   "state": "IL",
+   "conference": "College Conference of Illinois & Wisconsin",
+   "site": "northcentralcardinals.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://northcentralcardinals.com/"
+  },
+  {
+   "orgId": 30039,
+   "name": "North Central University",
+   "state": "MN",
+   "conference": "Upper Midwest Athletic Conference",
+   "site": "www.ncurams.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.ncurams.com/"
+  },
+  {
+   "orgId": 496,
+   "name": "North Park University",
+   "state": "IL",
+   "conference": "College Conference of Illinois & Wisconsin",
+   "site": "www.northpark.edu/athletics",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.northpark.edu/"
+  },
+  {
+   "orgId": 511,
+   "name": "Norwich University",
+   "state": "VT",
+   "conference": "Great Northeast Athletic Conference",
+   "site": "www.norwichathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.norwichathletics.com/"
+  },
+  {
+   "orgId": 8600,
+   "name": "Notre Dame of Maryland University",
+   "state": "MD",
+   "conference": "United East Conference",
+   "site": "www.notredamegators.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.notredamegators.com/"
+  },
+  {
+   "orgId": 515,
+   "name": "Oberlin College",
+   "state": "OH",
+   "conference": "North Coast Athletic Conference",
+   "site": "www.goyeo.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.goyeo.com/"
+  },
+  {
+   "orgId": 516,
+   "name": "Occidental College",
+   "state": "CA",
+   "conference": "Southern California Intercollegiate Athletic Conf.",
+   "site": "www.oxyathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.oxyathletics.com/"
+  },
+  {
+   "orgId": 2713,
+   "name": "Oglethorpe University",
+   "state": "GA",
+   "conference": "Southern Athletic Association",
+   "site": "www.gopetrels.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.gopetrels.com/"
+  },
+  {
+   "orgId": 517,
+   "name": "Ohio Northern University",
+   "state": "OH",
+   "conference": "Ohio Athletic Conference",
+   "site": "onusports.com/landing/index",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 520,
+   "name": "Ohio Wesleyan University",
+   "state": "OH",
+   "conference": "North Coast Athletic Conference",
+   "site": "battlingbishops.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://battlingbishops.com/"
+  },
+  {
+   "orgId": 531,
+   "name": "Otterbein University",
+   "state": "OH",
+   "conference": "Ohio Athletic Conference",
+   "site": "www.otterbeincardinals.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.otterbeincardinals.com/"
+  },
+  {
+   "orgId": 1297,
+   "name": "Pacific Lutheran University",
+   "state": "WA",
+   "conference": "Northwest Conference",
+   "site": "www.golutes.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.golutes.com/"
+  },
+  {
+   "orgId": 2751,
+   "name": "Pacific University (Oregon)",
+   "state": "OR",
+   "conference": "Northwest Conference",
+   "site": "www.goboxers.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.goboxers.com/"
+  },
+  {
+   "orgId": 30044,
+   "name": "Penn State Berks College",
+   "state": "PA",
+   "conference": "United East Conference",
+   "site": "www.psuberksathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.psuberksathletics.com/"
+  },
+  {
+   "orgId": 30189,
+   "name": "Penn State Brandywine",
+   "state": "PA",
+   "conference": "United East Conference",
+   "site": "www.psubrandywineathletics.com/landing/index",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 30081,
+   "name": "Penn State Harrisburg",
+   "state": "PA",
+   "conference": "United East Conference",
+   "site": "athletics.hbg.psu.edu/landing/index",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 30114,
+   "name": "Penn State University, Abington",
+   "state": "PA",
+   "conference": "United East Conference",
+   "site": "www.abingtonsports.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.abingtonsports.com/"
+  },
+  {
+   "orgId": 25719,
+   "name": "Penn State University, Altoona",
+   "state": "PA",
+   "conference": "Allegheny Mountain Collegiate Conference",
+   "site": "www.psaltoonalions.com",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 30190,
+   "name": "Pennsylvania College of Technology",
+   "state": "PA",
+   "conference": "United East Conference",
+   "site": "athletics.pct.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.pct.edu/"
+  },
+  {
+   "orgId": 538,
+   "name": "Pennsylvania State Univ. Erie, the Behrend College",
+   "state": "PA",
+   "conference": "Allegheny Mountain Collegiate Conference",
+   "site": "PSBLions.com",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 542,
+   "name": "Pfeiffer University",
+   "state": "NC",
+   "conference": "USA South Athletic Conference",
+   "site": "www.gofalconsports.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.gofalconsports.com/"
+  },
+  {
+   "orgId": 21830,
+   "name": "Piedmont University",
+   "state": "GA",
+   "conference": "Collegiate Conference of the South",
+   "site": "www.piedmontlions.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.piedmontlions.com/"
+  },
+  {
+   "orgId": 547,
+   "name": "Plattsburgh State University of New York",
+   "state": "NY",
+   "conference": "State University of New York Athletic Conference",
+   "site": "www.gocardinalsports.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.gocardinalsports.com/"
+  },
+  {
+   "orgId": 548,
+   "name": "Plymouth State University",
+   "state": "NH",
+   "conference": "Little East Conference",
+   "site": "athletics.plymouth.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.plymouth.edu/"
+  },
+  {
+   "orgId": 549,
+   "name": "Pomona-Pitzer Colleges",
+   "state": "CA",
+   "conference": "Southern California Intercollegiate Athletic Conf.",
+   "site": "www.sagehens.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.sagehens.com/"
+  },
+  {
+   "orgId": 2715,
+   "name": "Pratt Institute",
+   "state": "NY",
+   "conference": "Atlantic East Conference",
+   "site": "www.goprattgo.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.goprattgo.com/"
+  },
+  {
+   "orgId": 555,
+   "name": "Principia College",
+   "state": "IL",
+   "conference": "St. Louis Intercollegiate Athletic Conference",
+   "site": "www.principiaathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.principiaathletics.com/"
+  },
+  {
+   "orgId": 30029,
+   "name": "Purchase College, State University of New York",
+   "state": "NY",
+   "conference": "Skyline Conference",
+   "site": "www.purchasecollegeathletics.com",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.purchasecollegeathletics.com/"
+  },
+  {
+   "orgId": 564,
+   "name": "Ramapo College",
+   "state": "NJ",
+   "conference": "New Jersey Athletic Conference",
+   "site": "www.ramapoathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.ramapoathletics.com/"
+  },
+  {
+   "orgId": 566,
+   "name": "Randolph College",
+   "state": "VA",
+   "conference": "Old Dominion Athletic Conf.",
+   "site": "www.randolphwildcats.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.randolphwildcats.com/"
+  },
+  {
+   "orgId": 565,
+   "name": "Randolph-Macon College",
+   "state": "VA",
+   "conference": "Old Dominion Athletic Conf.",
+   "site": "www.rmcathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.rmcathletics.com/"
+  },
+  {
+   "orgId": 30264,
+   "name": "Regent University",
+   "state": "VA",
+   "conference": "Coast-To-Coast Athletic Conference",
+   "site": "regentroyals.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://regentroyals.com/"
+  },
+  {
+   "orgId": 569,
+   "name": "Regis College (Massachusetts)",
+   "state": "MA",
+   "conference": "Great Northeast Athletic Conference",
+   "site": "www.goregispride.com",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 570,
+   "name": "Rensselaer Polytechnic Institute",
+   "state": "NY",
+   "conference": "Liberty League",
+   "site": "www.rpiathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.rpiathletics.com/"
+  },
+  {
+   "orgId": 571,
+   "name": "Rhode Island College",
+   "state": "RI",
+   "conference": "Little East Conference",
+   "site": "www.goanchormen.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.goanchormen.com/"
+  },
+  {
+   "orgId": 573,
+   "name": "Rhodes College",
+   "state": "TN",
+   "conference": "Southern Athletic Association",
+   "site": "www.rhodeslynx.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.rhodeslynx.com/"
+  },
+  {
+   "orgId": 577,
+   "name": "Ripon College",
+   "state": "WI",
+   "conference": "Midwest Conference",
+   "site": "riponredhawks.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://riponredhawks.com/"
+  },
+  {
+   "orgId": 18422,
+   "name": "Rivier University",
+   "state": "NH",
+   "conference": "Great Northeast Athletic Conference",
+   "site": "www.rivierathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.rivierathletics.com/"
+  },
+  {
+   "orgId": 578,
+   "name": "Roanoke College",
+   "state": "VA",
+   "conference": "Old Dominion Athletic Conf.",
+   "site": "maroons.roanoke.edu",
+   "men": false,
+   "women": false,
+   "readFrom": "https://maroons.roanoke.edu/"
+  },
+  {
+   "orgId": 580,
+   "name": "Rochester Institute of Technology",
+   "state": "NY",
+   "conference": "Liberty League",
+   "site": "www.ritathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.ritathletics.com/"
+  },
+  {
+   "orgId": 582,
+   "name": "Rockford University",
+   "state": "IL",
+   "conference": "Northern Athletics Collegiate Conference",
+   "site": "www.rockfordregents.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.rockfordregents.com/"
+  },
+  {
+   "orgId": 583,
+   "name": "Roger Williams University",
+   "state": "RI",
+   "conference": "Conference of New England",
+   "site": "www.rwuhawks.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.rwuhawks.com/"
+  },
+  {
+   "orgId": 585,
+   "name": "Rose-Hulman Institute of Technology",
+   "state": "IN",
+   "conference": "Heartland Collegiate Athletic Conference",
+   "site": "www.rose-hulman.edu/athletics",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.rose-hulman.edu/"
+  },
+  {
+   "orgId": 259,
+   "name": "Rowan University",
+   "state": "NJ",
+   "conference": "New Jersey Athletic Conference",
+   "site": "www.rowanathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.rowanathletics.com/"
+  },
+  {
+   "orgId": 11036,
+   "name": "Russell Sage College",
+   "state": "NY",
+   "conference": "Empire 8",
+   "site": "www.sagegators.com",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 588,
+   "name": "Rutgers, The State Univ. of New Jersey, Camden",
+   "state": "NJ",
+   "conference": "New Jersey Athletic Conference",
+   "site": "www.scarletraptors.com",
+   "men": true,
+   "women": true,
+   "readFrom": "http://www.scarletraptors.com/"
+  },
+  {
+   "orgId": 589,
+   "name": "Rutgers, The State Univ. of New Jersey, Newark",
+   "state": "NJ",
+   "conference": "New Jersey Athletic Conference",
+   "site": "www.rutgersnewarkathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.rutgersnewarkathletics.com/"
+  },
+  {
+   "orgId": 9684,
+   "name": "Saint Elizabeth University",
+   "state": "NJ",
+   "conference": "Atlantic East Conference",
+   "site": "seueagles.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://seueagles.com/"
+  },
+  {
+   "orgId": 600,
+   "name": "Saint Francis University ",
+   "state": "PA",
+   "conference": "Presidents' Athletic Conference",
+   "site": "www.sfuathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.sfuathletics.com/"
+  },
+  {
+   "orgId": 602,
+   "name": "Saint John's University (Minnesota)",
+   "state": "MN",
+   "conference": "Minnesota Intercollegiate Athletic Conference",
+   "site": "www.gojohnnies.com",
+   "men": true,
+   "women": false,
+   "readFrom": "https://www.gojohnnies.com/"
+  },
+  {
+   "orgId": 605,
+   "name": "Saint Joseph's College (Maine)",
+   "state": "ME",
+   "conference": "Great Northeast Athletic Conference",
+   "site": "www.gomonks.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.gomonks.com/"
+  },
+  {
+   "orgId": 8688,
+   "name": "Saint Mary's College (Indiana)",
+   "state": "IN",
+   "conference": "Michigan Intercollegiate Athletic Association",
+   "site": "belles.saintmarys.edu",
+   "men": false,
+   "women": true,
+   "readFrom": "https://belles.saintmarys.edu/"
+  },
+  {
+   "orgId": 612,
+   "name": "Saint Mary's University of Minnesota",
+   "state": "MN",
+   "conference": "Minnesota Intercollegiate Athletic Conference",
+   "site": "www.saintmaryssports.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.saintmaryssports.com/"
+  },
+  {
+   "orgId": 30064,
+   "name": "Saint Vincent College",
+   "state": "PA",
+   "conference": "Presidents' Athletic Conference",
+   "site": "www.athletics.stvincent.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.stvincent.edu/"
+  },
+  {
+   "orgId": 30041,
+   "name": "Salem College (North Carolina)",
+   "state": "NC",
+   "conference": "USA South Athletic Conference",
+   "site": "www.salem.edu/athletics",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.salem.edu/"
+  },
+  {
+   "orgId": 621,
+   "name": "Salem State University",
+   "state": "MA",
+   "conference": "Massachusetts State Collegiate Athletic Conference",
+   "site": "www.salemstatevikings.com",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 622,
+   "name": "Salisbury University",
+   "state": "MD",
+   "conference": "Coast-To-Coast Athletic Conference",
+   "site": "www.suseagulls.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.suseagulls.com/"
+  },
+  {
+   "orgId": 623,
+   "name": "Salve Regina University",
+   "state": "RI",
+   "conference": "New England Women's and Men's Athletic Conference",
+   "site": "www.salveathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.salveathletics.com/"
+  },
+  {
+   "orgId": 30163,
+   "name": "Sarah Lawrence College",
+   "state": "NY",
+   "conference": "Skyline Conference",
+   "site": "www.gogryphons.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.gogryphons.com/"
+  },
+  {
+   "orgId": 1355,
+   "name": "Schreiner University",
+   "state": "TX",
+   "conference": "American Southwest Conference",
+   "site": "www.schreinermountaineers.com",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 637,
+   "name": "Shenandoah University",
+   "state": "VA",
+   "conference": "Old Dominion Athletic Conf.",
+   "site": "www.suhornets.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.suhornets.com/"
+  },
+  {
+   "orgId": 640,
+   "name": "Simmons University",
+   "state": "MA",
+   "conference": "Great Northeast Athletic Conference",
+   "site": "athletics.simmons.edu",
+   "men": false,
+   "women": true,
+   "readFrom": "https://athletics.simmons.edu/"
+  },
+  {
+   "orgId": 641,
+   "name": "Simpson College",
+   "state": "IA",
+   "conference": "American Rivers Conference",
+   "site": "simpsonathletics.com",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 642,
+   "name": "Skidmore College",
+   "state": "NY",
+   "conference": "Liberty League",
+   "site": "skidmoreathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://skidmoreathletics.com/"
+  },
+  {
+   "orgId": 644,
+   "name": "Smith College",
+   "state": "MA",
+   "conference": "New England Women's and Men's Athletic Conference",
+   "site": "www.gosmithbears.com",
+   "men": false,
+   "women": true,
+   "readFrom": "https://www.gosmithbears.com/"
+  },
+  {
+   "orgId": 30164,
+   "name": "Southern Virginia University",
+   "state": "VA",
+   "conference": "USA South Athletic Conference",
+   "site": "knightathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://knightathletics.com/"
+  },
+  {
+   "orgId": 8746,
+   "name": "Southwestern University (Texas)",
+   "state": "TX",
+   "conference": "Southern Athletic Association",
+   "site": "www.southwesternpirates.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.southwesternpirates.com/"
+  },
+  {
+   "orgId": 23260,
+   "name": "Spalding University",
+   "state": "KY",
+   "conference": "St. Louis Intercollegiate Athletic Conference",
+   "site": "www.spaldingathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.spaldingathletics.com/"
+  },
+  {
+   "orgId": 673,
+   "name": "Springfield College",
+   "state": "MA",
+   "conference": "New England Women's and Men's Athletic Conference",
+   "site": "springfield.edu/directory/athletics",
+   "men": false,
+   "women": false,
+   "readFrom": "https://springfield.edu/"
+  },
+  {
+   "orgId": 597,
+   "name": "St. Catherine University",
+   "state": "MN",
+   "conference": "Minnesota Intercollegiate Athletic Conference",
+   "site": "www.stkatesathletics.com/index.aspx",
+   "men": false,
+   "women": true,
+   "readFrom": "https://www.stkatesathletics.com/"
+  },
+  {
+   "orgId": 601,
+   "name": "St. John Fisher University",
+   "state": "NY",
+   "conference": "Empire 8",
+   "site": "www.sjfathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.sjfathletics.com/"
+  },
+  {
+   "orgId": 30072,
+   "name": "St. Joseph's University NY (Brooklyn)",
+   "state": "NY",
+   "conference": "Skyline Conference",
+   "site": "sjbkathletics.com/landing/index",
+   "men": true,
+   "women": true,
+   "readFrom": "https://sjbkathletics.com/"
+  },
+  {
+   "orgId": 1340,
+   "name": "St. Joseph's University, New York L.I.",
+   "state": "NY",
+   "conference": "Skyline Conference",
+   "site": "www.sjliathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.sjliathletics.com/"
+  },
+  {
+   "orgId": 607,
+   "name": "St. Lawrence University",
+   "state": "NY",
+   "conference": "Liberty League",
+   "site": "www.saintsathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.saintsathletics.com/"
+  },
+  {
+   "orgId": 611,
+   "name": "St. Mary's College of Maryland",
+   "state": "MD",
+   "conference": "United East Conference",
+   "site": "www.smcmathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.smcmathletics.com/"
+  },
+  {
+   "orgId": 614,
+   "name": "St. Norbert College",
+   "state": "WI",
+   "conference": "Northern Athletics Collegiate Conference",
+   "site": "athletics.snc.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.snc.edu/"
+  },
+  {
+   "orgId": 615,
+   "name": "St. Olaf College",
+   "state": "MN",
+   "conference": "Minnesota Intercollegiate Athletic Conference",
+   "site": "athletics.stolaf.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.stolaf.edu/"
+  },
+  {
+   "orgId": 78,
+   "name": "State University of New York at Brockport",
+   "state": "NY",
+   "conference": "Empire 8",
+   "site": "gobrockport.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://gobrockport.com/"
+  },
+  {
+   "orgId": 30165,
+   "name": "State University of New York at Canton",
+   "state": "NY",
+   "conference": "State University of New York Athletic Conference",
+   "site": "www.rooathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.rooathletics.com/"
+  },
+  {
+   "orgId": 30083,
+   "name": "State University of New York at Cobleskill",
+   "state": "NY",
+   "conference": "State University of New York Athletic Conference",
+   "site": "fightingtigers.cobleskill.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://fightingtigers.cobleskill.edu/"
+  },
+  {
+   "orgId": 168,
+   "name": "State University of New York at Cortland",
+   "state": "NY",
+   "conference": "State University of New York Athletic Conference",
+   "site": "www.cortland.edu/athletics",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.cortland.edu/"
+  },
+  {
+   "orgId": 30225,
+   "name": "State University of New York at Delhi",
+   "state": "NY",
+   "conference": "North Atlantic Conference",
+   "site": "delhibroncos.com/landing/index",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 247,
+   "name": "State University of New York at Geneseo",
+   "state": "NY",
+   "conference": "Empire 8",
+   "site": "www.geneseoknights.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.geneseoknights.com/"
+  },
+  {
+   "orgId": 30067,
+   "name": "State University of New York at Morrisville",
+   "state": "NY",
+   "conference": "State University of New York Athletic Conference",
+   "site": "morrisvillemustangs.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://morrisvillemustangs.com/"
+  },
+  {
+   "orgId": 475,
+   "name": "State University of New York at New Paltz",
+   "state": "NY",
+   "conference": "New Jersey Athletic Conference",
+   "site": "www.nphawks.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.nphawks.com/"
+  },
+  {
+   "orgId": 524,
+   "name": "State University of New York at Old Westbury",
+   "state": "NY",
+   "conference": "Skyline Conference",
+   "site": "www.oldwestburypanthers.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.oldwestburypanthers.com/"
+  },
+  {
+   "orgId": 526,
+   "name": "State University of New York at Oneonta",
+   "state": "NY",
+   "conference": "State University of New York Athletic Conference",
+   "site": "www.oneontaathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.oneontaathletics.com/"
+  },
+  {
+   "orgId": 530,
+   "name": "State University of New York at Oswego",
+   "state": "NY",
+   "conference": "State University of New York Athletic Conference",
+   "site": "oswegolakers.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://oswegolakers.com/"
+  },
+  {
+   "orgId": 552,
+   "name": "State University of New York at Potsdam",
+   "state": "NY",
+   "conference": "State University of New York Athletic Conference",
+   "site": "www.potsdambears.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.potsdambears.com/"
+  },
+  {
+   "orgId": 478,
+   "name": "State University of New York Maritime College",
+   "state": "NY",
+   "conference": "Skyline Conference",
+   "site": "www.maritimeathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.maritimeathletics.com/"
+  },
+  {
+   "orgId": 9500,
+   "name": "State University of New York Polytechnic Institute",
+   "state": "NY",
+   "conference": "Empire 8",
+   "site": "wildcats.sunypoly.edu/landing/index",
+   "men": true,
+   "women": true,
+   "readFrom": "https://wildcats.sunypoly.edu/"
+  },
+  {
+   "orgId": 679,
+   "name": "Stevens Institute of Technology",
+   "state": "NJ",
+   "conference": "Middle Atlantic Conference Freedom",
+   "site": "www.stevensducks.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.stevensducks.com/"
+  },
+  {
+   "orgId": 21852,
+   "name": "Stevenson University",
+   "state": "MD",
+   "conference": "Middle Atlantic Conference Commonwealth",
+   "site": "www.gomustangsports.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.gomustangsports.com/"
+  },
+  {
+   "orgId": 681,
+   "name": "Stockton University",
+   "state": "NJ",
+   "conference": "New Jersey Athletic Conference",
+   "site": "www.stocktonathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.stocktonathletics.com/"
+  },
+  {
+   "orgId": 684,
+   "name": "Suffolk University",
+   "state": "MA",
+   "conference": "Conference of New England",
+   "site": "www.gosuffolkrams.com",
+   "men": false,
+   "women": false,
+   "readFrom": "http://www.gosuffolkrams.com/"
+  },
+  {
+   "orgId": 685,
+   "name": "Susquehanna University",
+   "state": "PA",
+   "conference": "Landmark Conference",
+   "site": "www.gosusqu.com",
+   "men": true,
+   "women": true,
+   "readFrom": "http://www.gosusqu.com/"
+  },
+  {
+   "orgId": 686,
+   "name": "Swarthmore College",
+   "state": "PA",
+   "conference": "Centennial Conference",
+   "site": "swarthmoreathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://swarthmoreathletics.com/"
+  },
+  {
+   "orgId": 687,
+   "name": "Sweet Briar College",
+   "state": "VA",
+   "conference": "Old Dominion Athletic Conf.",
+   "site": "www.vixenathletics.com",
+   "men": false,
+   "women": true,
+   "readFrom": "https://www.vixenathletics.com/"
+  },
+  {
+   "orgId": 1400,
+   "name": "Texas Lutheran University",
+   "state": "TX",
+   "conference": "Southern Collegiate Athletic Conference",
+   "site": "tlubulldogs.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://tlubulldogs.com/"
+  },
+  {
+   "orgId": 480,
+   "name": "The City College of New York",
+   "state": "NY",
+   "conference": "City University of New York Athletic Conference",
+   "site": "www.ccnyathletics.com",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.ccnyathletics.com/"
+  },
+  {
+   "orgId": 712,
+   "name": "The College of New Jersey",
+   "state": "NJ",
+   "conference": "New Jersey Athletic Conference",
+   "site": "www.tcnjathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.tcnjathletics.com/"
+  },
+  {
+   "orgId": 618,
+   "name": "The College of St. Scholastica",
+   "state": "MN",
+   "conference": "Minnesota Intercollegiate Athletic Conference",
+   "site": "www.csssaints.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.csssaints.com/"
+  },
+  {
+   "orgId": 807,
+   "name": "The College of Wooster",
+   "state": "OH",
+   "conference": "North Coast Athletic Conference",
+   "site": "www.woosterathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.woosterathletics.com/"
+  },
+  {
+   "orgId": 242,
+   "name": "The State University of New York at Fredonia",
+   "state": "NY",
+   "conference": "State University of New York Athletic Conference",
+   "site": "www.fredoniabluedevils.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.fredoniabluedevils.com/"
+  },
+  {
+   "orgId": 525,
+   "name": "The University of Olivet ",
+   "state": "MI",
+   "conference": "Michigan Intercollegiate Athletic Association",
+   "site": "www.olivetcomets.com",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 707,
+   "name": "Thiel College",
+   "state": "PA",
+   "conference": "Presidents' Athletic Conference",
+   "site": "www.thielathletics.com",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.thielathletics.com/"
+  },
+  {
+   "orgId": 2758,
+   "name": "Thomas College",
+   "state": "ME",
+   "conference": "North Atlantic Conference",
+   "site": "www.thomasathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.thomasathletics.com/"
+  },
+  {
+   "orgId": 28749,
+   "name": "Transylvania University",
+   "state": "KY",
+   "conference": "Heartland Collegiate Athletic Conference",
+   "site": "www.transysports.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.transysports.com/"
+  },
+  {
+   "orgId": 30037,
+   "name": "Trine University",
+   "state": "IN",
+   "conference": "Michigan Intercollegiate Athletic Association",
+   "site": "www.trinethunder.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.trinethunder.com/"
+  },
+  {
+   "orgId": 713,
+   "name": "Trinity College (Connecticut)",
+   "state": "CT",
+   "conference": "New England Small College Athletic Conference",
+   "site": "www.bantamsports.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.bantamsports.com/"
+  },
+  {
+   "orgId": 715,
+   "name": "Trinity University (Texas)",
+   "state": "TX",
+   "conference": "Southern Athletic Association",
+   "site": "www.trinitytigers.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.trinitytigers.com/"
+  },
+  {
+   "orgId": 717,
+   "name": "Tufts University",
+   "state": "MA",
+   "conference": "New England Small College Athletic Conference",
+   "site": "www.gotuftsjumbos.com/landing/index",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.gotuftsjumbos.com/"
+  },
+  {
+   "orgId": 722,
+   "name": "U.S. Coast Guard Academy",
+   "state": "CT",
+   "conference": "New England Women's and Men's Athletic Conference",
+   "site": "coastguardathletics.com/index.aspx",
+   "men": true,
+   "women": true,
+   "readFrom": "https://coastguardathletics.com/"
+  },
+  {
+   "orgId": 724,
+   "name": "U.S. Merchant Marine Academy",
+   "state": "NY",
+   "conference": "Skyline Conference",
+   "site": "usmmasports.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://usmmasports.com/"
+  },
+  {
+   "orgId": 727,
+   "name": "Union College (New York)",
+   "state": "NY",
+   "conference": "Liberty League",
+   "site": "www.unionathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.unionathletics.com/"
+  },
+  {
+   "orgId": 113,
+   "name": "University of California, Santa Cruz",
+   "state": "CA",
+   "conference": "Coast-To-Coast Athletic Conference",
+   "site": "www.goslugs.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.goslugs.com/"
+  },
+  {
+   "orgId": 137,
+   "name": "University of Chicago",
+   "state": "IL",
+   "conference": "University Athletic Association",
+   "site": "athletics.uchicago.edu/landing/index",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.uchicago.edu/"
+  },
+  {
+   "orgId": 1044,
+   "name": "University of Dallas",
+   "state": "TX",
+   "conference": "Southern Collegiate Athletic Conference",
+   "site": "www.udallasathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.udallasathletics.com/"
+  },
+  {
+   "orgId": 192,
+   "name": "University of Dubuque",
+   "state": "IA",
+   "conference": "American Rivers Conference",
+   "site": "www.dbq.edu/Athletics",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.dbq.edu/"
+  },
+  {
+   "orgId": 272,
+   "name": "University of Hartford",
+   "state": "CT",
+   "conference": "Conference of New England",
+   "site": "hartfordhawks.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://hartfordhawks.com/"
+  },
+  {
+   "orgId": 341,
+   "name": "University of La Verne",
+   "state": "CA",
+   "conference": "Southern California Intercollegiate Athletic Conf.",
+   "site": "www.leopardathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.leopardathletics.com/"
+  },
+  {
+   "orgId": 374,
+   "name": "University of Lynchburg",
+   "state": "VA",
+   "conference": "Old Dominion Athletic Conf.",
+   "site": "www.lynchburgsports.com/landing/index",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.lynchburgsports.com/"
+  },
+  {
+   "orgId": 30040,
+   "name": "University of Maine at Presque Isle",
+   "state": "ME",
+   "conference": "North Atlantic Conference",
+   "site": "owls.umpi.edu/landing/index",
+   "men": true,
+   "women": true,
+   "readFrom": "https://owls.umpi.edu/"
+  },
+  {
+   "orgId": 379,
+   "name": "University of Maine, Farmington",
+   "state": "ME",
+   "conference": "North Atlantic Conference",
+   "site": "www.goUMFbeavers.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.goumfbeavers.com/"
+  },
+  {
+   "orgId": 1203,
+   "name": "University of Mary Hardin-Baylor",
+   "state": "TX",
+   "conference": "American Southwest Conference",
+   "site": "www.umhb.edu/athletics",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.umhb.edu/"
+  },
+  {
+   "orgId": 390,
+   "name": "University of Mary Washington",
+   "state": "VA",
+   "conference": "Coast-To-Coast Athletic Conference",
+   "site": "www.umweagles.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.umweagles.com/"
+  },
+  {
+   "orgId": 401,
+   "name": "University of Massachusetts Boston",
+   "state": "MA",
+   "conference": "Little East Conference",
+   "site": "www.beaconsathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.beaconsathletics.com/"
+  },
+  {
+   "orgId": 656,
+   "name": "University of Massachusetts, Dartmouth",
+   "state": "MA",
+   "conference": "Little East Conference",
+   "site": "www.corsairathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.corsairathletics.com/"
+  },
+  {
+   "orgId": 1226,
+   "name": "University of Minnesota, Morris",
+   "state": "MN",
+   "conference": "Upper Midwest Athletic Conference",
+   "site": "www.morriscougars.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.morriscougars.com/"
+  },
+  {
+   "orgId": 451,
+   "name": "University of Mount Saint Vincent",
+   "state": "NY",
+   "conference": "Skyline Conference",
+   "site": "umsvathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://umsvathletics.com/"
+  },
+  {
+   "orgId": 452,
+   "name": "University of Mount Union",
+   "state": "OH",
+   "conference": "Ohio Athletic Conference",
+   "site": "athletics.mountunion.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.mountunion.edu/"
+  },
+  {
+   "orgId": 1255,
+   "name": "University of New England",
+   "state": "ME",
+   "conference": "Conference of New England",
+   "site": "athletics.une.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.une.edu/"
+  },
+  {
+   "orgId": 30031,
+   "name": "University of Northwestern-St. Paul",
+   "state": "MN",
+   "conference": "Upper Midwest Athletic Conference",
+   "site": "unweagles.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://unweagles.com/"
+  },
+  {
+   "orgId": 1315,
+   "name": "University of Pittsburgh, Bradford",
+   "state": "PA",
+   "conference": "Allegheny Mountain Collegiate Conference",
+   "site": "athletics.pittbradford.org/landing/index",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 11839,
+   "name": "University of Pittsburgh, Greensburg",
+   "state": "PA",
+   "conference": "Allegheny Mountain Collegiate Conference",
+   "site": "pittgreensburgathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://pittgreensburgathletics.com/"
+  },
+  {
+   "orgId": 557,
+   "name": "University of Puget Sound",
+   "state": "WA",
+   "conference": "Northwest Conference",
+   "site": "www.loggerathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.loggerathletics.com/"
+  },
+  {
+   "orgId": 567,
+   "name": "University of Redlands",
+   "state": "CA",
+   "conference": "Southern California Intercollegiate Athletic Conf.",
+   "site": "www.goredlands.com",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.goredlands.com/"
+  },
+  {
+   "orgId": 581,
+   "name": "University of Rochester",
+   "state": "NY",
+   "conference": "University Athletic Association",
+   "site": "www.rochester.edu/athletics",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.rochester.edu/"
+  },
+  {
+   "orgId": 8687,
+   "name": "University of Saint Joseph (Connecticut)",
+   "state": "CT",
+   "conference": "Great Northeast Athletic Conference",
+   "site": "www.usjbluejays.com",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 633,
+   "name": "University of Scranton",
+   "state": "PA",
+   "conference": "Landmark Conference",
+   "site": "athletics.scranton.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.scranton.edu/"
+  },
+  {
+   "orgId": 662,
+   "name": "University of Southern Maine",
+   "state": "ME",
+   "conference": "Little East Conference",
+   "site": "www.southernmainehuskies.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.southernmainehuskies.com/"
+  },
+  {
+   "orgId": 2810,
+   "name": "University of St. Thomas (Texas)",
+   "state": "TX",
+   "conference": "Southern Collegiate Athletic Conference",
+   "site": "www.ustcelts.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.ustcelts.com/"
+  },
+  {
+   "orgId": 23008,
+   "name": "University of the Ozarks (Arkansas)",
+   "state": "AR",
+   "conference": "Southern Collegiate Athletic Conference",
+   "site": "www.uofoathletics.com/landing/index",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.uofoathletics.com/"
+  },
+  {
+   "orgId": 652,
+   "name": "University of the South",
+   "state": "TN",
+   "conference": "Southern Athletic Association",
+   "site": "sewaneetigers.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://sewaneetigers.com/"
+  },
+  {
+   "orgId": 30166,
+   "name": "University of Valley Forge",
+   "state": "PA",
+   "conference": "United East Conference",
+   "site": "uvfpatriots.com",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 793,
+   "name": "University of Wisconsin-Eau Claire",
+   "state": "WI",
+   "conference": "Wisconsin Intercollegiate Athletic Conference",
+   "site": "www.blugolds.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.blugolds.com/"
+  },
+  {
+   "orgId": 795,
+   "name": "University of Wisconsin-La Crosse",
+   "state": "WI",
+   "conference": "Wisconsin Intercollegiate Athletic Conference",
+   "site": "www.uwlathletics.com",
+   "men": false,
+   "women": true,
+   "readFrom": "https://www.uwlathletics.com/"
+  },
+  {
+   "orgId": 798,
+   "name": "University of Wisconsin-Oshkosh",
+   "state": "WI",
+   "conference": "Wisconsin Intercollegiate Athletic Conference",
+   "site": "uwoshkoshtitans.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://uwoshkoshtitans.com/"
+  },
+  {
+   "orgId": 800,
+   "name": "University of Wisconsin-Platteville",
+   "state": "WI",
+   "conference": "Wisconsin Intercollegiate Athletic Conference",
+   "site": "www.letsgopioneers.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.letsgopioneers.com/"
+  },
+  {
+   "orgId": 801,
+   "name": "University of Wisconsin-River Falls",
+   "state": "WI",
+   "conference": "Wisconsin Intercollegiate Athletic Conference",
+   "site": "www.uwrfsports.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.uwrfsports.com/"
+  },
+  {
+   "orgId": 802,
+   "name": "University of Wisconsin-Stevens Point",
+   "state": "WI",
+   "conference": "Wisconsin Intercollegiate Athletic Conference",
+   "site": "athletics.uwsp.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.uwsp.edu/"
+  },
+  {
+   "orgId": 803,
+   "name": "University of Wisconsin-Stout Polytechnic",
+   "state": "WI",
+   "conference": "Wisconsin Intercollegiate Athletic Conference",
+   "site": "stoutbluedevils.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://stoutbluedevils.com/"
+  },
+  {
+   "orgId": 804,
+   "name": "University of Wisconsin-Superior",
+   "state": "WI",
+   "conference": "Upper Midwest Athletic Conference",
+   "site": "www.uwsyellowjackets.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.uwsyellowjackets.com/"
+  },
+  {
+   "orgId": 805,
+   "name": "University of Wisconsin-Whitewater",
+   "state": "WI",
+   "conference": "Wisconsin Intercollegiate Athletic Conference",
+   "site": "www.uwwsports.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.uwwsports.com/"
+  },
+  {
+   "orgId": 730,
+   "name": "Ursinus College",
+   "state": "PA",
+   "conference": "Centennial Conference",
+   "site": "www.ursinusathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.ursinusathletics.com/"
+  },
+  {
+   "orgId": 733,
+   "name": "Utica University",
+   "state": "NY",
+   "conference": "Empire 8",
+   "site": "www.uticapioneers.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.uticapioneers.com/"
+  },
+  {
+   "orgId": 737,
+   "name": "Vassar College",
+   "state": "NY",
+   "conference": "Liberty League",
+   "site": "www.vassarathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.vassarathletics.com/"
+  },
+  {
+   "orgId": 123,
+   "name": "Vermont State University Castleton",
+   "state": "VT",
+   "conference": "Little East Conference",
+   "site": "www.castletonsports.com/landing/index",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.castletonsports.com/"
+  },
+  {
+   "orgId": 30065,
+   "name": "Vermont State University Lyndon",
+   "state": "VT",
+   "conference": "North Atlantic Conference",
+   "site": "www.lyndonhornets.com",
+   "men": true,
+   "women": true,
+   "readFrom": "http://www.lyndonhornets.com/"
+  },
+  {
+   "orgId": 324,
+   "name": "Vermont State University-Johnson",
+   "state": "VT",
+   "conference": "North Atlantic Conference",
+   "site": "nvubadgers.com/landing/index",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.nvubadgers.com/"
+  },
+  {
+   "orgId": 747,
+   "name": "Wabash College",
+   "state": "IN",
+   "conference": "North Coast Athletic Conference",
+   "site": "sports.wabash.edu",
+   "men": true,
+   "women": false,
+   "readFrom": "https://sports.wabash.edu/"
+  },
+  {
+   "orgId": 30236,
+   "name": "Warren Wilson College",
+   "state": "NC",
+   "conference": "Coast-To-Coast Athletic Conference",
+   "site": "warrenwilsonowls.com/landing/index",
+   "men": true,
+   "women": true,
+   "readFrom": "https://warrenwilsonowls.com/"
+  },
+  {
+   "orgId": 750,
+   "name": "Wartburg College",
+   "state": "IA",
+   "conference": "American Rivers Conference",
+   "site": "www.go-knights.net",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.go-knights.net/"
+  },
+  {
+   "orgId": 751,
+   "name": "Washington and Jefferson College",
+   "state": "PA",
+   "conference": "Presidents' Athletic Conference",
+   "site": "www.gopresidents.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.gopresidents.com/"
+  },
+  {
+   "orgId": 752,
+   "name": "Washington and Lee University",
+   "state": "VA",
+   "conference": "Old Dominion Athletic Conf.",
+   "site": "generalssports.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://generalssports.com/"
+  },
+  {
+   "orgId": 753,
+   "name": "Washington College (Maryland)",
+   "state": "MD",
+   "conference": "Centennial Conference",
+   "site": "www.WashingtonCollegeSports.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.washingtoncollegesports.com/"
+  },
+  {
+   "orgId": 755,
+   "name": "Washington University in St. Louis",
+   "state": "MO",
+   "conference": "University Athletic Association",
+   "site": "washubears.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://washubears.com/"
+  },
+  {
+   "orgId": 1434,
+   "name": "Waynesburg University",
+   "state": "PA",
+   "conference": "Presidents' Athletic Conference",
+   "site": "www.waynesburgsports.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.waynesburgsports.com/"
+  },
+  {
+   "orgId": 759,
+   "name": "Webster University",
+   "state": "MO",
+   "conference": "St. Louis Intercollegiate Athletic Conference",
+   "site": "websterathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://websterathletics.com/"
+  },
+  {
+   "orgId": 760,
+   "name": "Wellesley College",
+   "state": "MA",
+   "conference": "New England Women's and Men's Athletic Conference",
+   "site": "www.wellesleyblue.com",
+   "men": false,
+   "women": true,
+   "readFrom": "https://www.wellesleyblue.com/"
+  },
+  {
+   "orgId": 762,
+   "name": "Wentworth Institute of Technology",
+   "state": "MA",
+   "conference": "Conference of New England",
+   "site": "www.wentworthathletics.com",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 764,
+   "name": "Wesleyan University (Connecticut)",
+   "state": "CT",
+   "conference": "New England Small College Athletic Conference",
+   "site": "www.wesleyan.edu/athletics",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.wesleyan.edu/"
+  },
+  {
+   "orgId": 770,
+   "name": "Western Connecticut State University",
+   "state": "CT",
+   "conference": "Little East Conference",
+   "site": "www.westconnathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.westconnathletics.com/"
+  },
+  {
+   "orgId": 775,
+   "name": "Western New England University",
+   "state": "MA",
+   "conference": "Conference of New England",
+   "site": "www.wnegoldenbears.com",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.wnegoldenbears.com/"
+  },
+  {
+   "orgId": 777,
+   "name": "Westfield State University",
+   "state": "MA",
+   "conference": "Massachusetts State Collegiate Athletic Conference",
+   "site": "www.WestfieldStateOwls.com",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 1450,
+   "name": "Westminster College (Missouri)",
+   "state": "MO",
+   "conference": "St. Louis Intercollegiate Athletic Conference",
+   "site": "www.wcbluejays.com/landing/index",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.wcbluejays.com/"
+  },
+  {
+   "orgId": 1451,
+   "name": "Westminster College (Pennsylvania)",
+   "state": "PA",
+   "conference": "Presidents' Athletic Conference",
+   "site": "www.westminster.edu/athletics",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.westminster.edu/"
+  },
+  {
+   "orgId": 778,
+   "name": "Wheaton College (Illinois)",
+   "state": "IL",
+   "conference": "College Conference of Illinois & Wisconsin",
+   "site": "athletics.wheaton.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.wheaton.edu/"
+  },
+  {
+   "orgId": 779,
+   "name": "Wheaton College (Massachusetts)",
+   "state": "MA",
+   "conference": "New England Women's and Men's Athletic Conference",
+   "site": "wheatoncollegelyons.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://wheatoncollegelyons.com/"
+  },
+  {
+   "orgId": 780,
+   "name": "Whitman College",
+   "state": "WA",
+   "conference": "Northwest Conference",
+   "site": "www.whitman.edu/athletics",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.whitman.edu/"
+  },
+  {
+   "orgId": 781,
+   "name": "Whittier College",
+   "state": "CA",
+   "conference": "Southern California Intercollegiate Athletic Conf.",
+   "site": "www.wcpoets.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.wcpoets.com/"
+  },
+  {
+   "orgId": 1454,
+   "name": "Whitworth University",
+   "state": "WA",
+   "conference": "Northwest Conference",
+   "site": "www.whitworthpirates.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.whitworthpirates.com/"
+  },
+  {
+   "orgId": 783,
+   "name": "Widener University",
+   "state": "PA",
+   "conference": "Middle Atlantic Conference Commonwealth",
+   "site": "www.widenerpride.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.widenerpride.com/"
+  },
+  {
+   "orgId": 784,
+   "name": "Wilkes University",
+   "state": "PA",
+   "conference": "Landmark Conference",
+   "site": "www.gowilkesu.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.gowilkesu.com/"
+  },
+  {
+   "orgId": 785,
+   "name": "Willamette University",
+   "state": "OR",
+   "conference": "Northwest Conference",
+   "site": "willamette.prestosports.com/landing/index",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 787,
+   "name": "William Paterson University of New Jersey",
+   "state": "NJ",
+   "conference": "New Jersey Athletic Conference",
+   "site": "www.wpupioneers.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.wpupioneers.com/"
+  },
+  {
+   "orgId": 17094,
+   "name": "William Peace University",
+   "state": "NC",
+   "conference": "USA South Athletic Conference",
+   "site": "www.gopeacepacers.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.gopeacepacers.com/"
+  },
+  {
+   "orgId": 789,
+   "name": "Williams College",
+   "state": "MA",
+   "conference": "New England Small College Athletic Conference",
+   "site": "ephsports.williams.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://ephsports.williams.edu/"
+  },
+  {
+   "orgId": 1461,
+   "name": "Wilmington College (Ohio)",
+   "state": "OH",
+   "conference": "Ohio Athletic Conference",
+   "site": "www.wilmington.edu/athletics",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.wilmington.edu/"
+  },
+  {
+   "orgId": 12973,
+   "name": "Wilson College",
+   "state": "PA",
+   "conference": "United East Conference",
+   "site": "www.wilsonphoenix.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.wilsonphoenix.com/"
+  },
+  {
+   "orgId": 8911,
+   "name": "Wisconsin Lutheran College",
+   "state": "WI",
+   "conference": "Northern Athletics Collegiate Conference",
+   "site": "www.wlcsports.com/landing/index",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.wlcsports.com/"
+  },
+  {
+   "orgId": 806,
+   "name": "Wittenberg University",
+   "state": "OH",
+   "conference": "North Coast Athletic Conference",
+   "site": "www.wittenbergtigers.com",
+   "men": false,
+   "women": false,
+   "readFrom": "https://www.wittenbergtigers.com/"
+  },
+  {
+   "orgId": 808,
+   "name": "Worcester Polytechnic Institute",
+   "state": "MA",
+   "conference": "New England Women's and Men's Athletic Conference",
+   "site": "athletics.wpi.edu",
+   "men": true,
+   "women": true,
+   "readFrom": "https://athletics.wpi.edu/"
+  },
+  {
+   "orgId": 809,
+   "name": "Worcester State University",
+   "state": "MA",
+   "conference": "Massachusetts State Collegiate Athletic Conference",
+   "site": "www.wsulancers.com",
+   "men": null,
+   "women": null
+  },
+  {
+   "orgId": 814,
+   "name": "Yeshiva University",
+   "state": "NY",
+   "conference": "Skyline Conference",
+   "site": "www.yumacs.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.yumacs.com/"
+  },
+  {
+   "orgId": 2730,
+   "name": "York College (New York)",
+   "state": "NY",
+   "conference": "City University of New York Athletic Conference",
+   "site": "www.yorkathletics.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.yorkathletics.com/"
+  },
+  {
+   "orgId": 815,
+   "name": "York College (Pennsylvania)",
+   "state": "PA",
+   "conference": "Middle Atlantic Conference Commonwealth",
+   "site": "www.ycpspartans.com",
+   "men": true,
+   "women": true,
+   "readFrom": "https://www.ycpspartans.com/"
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
  "note": "Ground coordinates resolved from OpenStreetMap for clubs Wikidata and Wikipedia do not cover. Regenerate with scripts/geocode-osm.mjs.",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0 — https://www.openstreetmap.org/copyright",
- "generated": "2026-08-28",
+ "generated": "2026-08-29",
  "venues": {
   "Q115907719": null,
   "Q60750067": null,
@@ -991,6 +991,1938 @@
   },
   "wleague:west-seattle-rhodies-fc": null,
   "Q129485845@wleague": null,
-  "Q3196357": null
+  "Q3196357": null,
+  "Q86677609": null,
+  "Q2614598": null,
+  "Q12760457": null,
+  "Q16121558": null,
+  "Q7998498": null,
+  "Q873237": null,
+  "Q813584": null,
+  "Q16733604": {
+   "club": "Bibiani Gold Stars FC",
+   "league": "ghana",
+   "venue": "Dun's Park",
+   "matched": "Dun's Park",
+   "osm": "way/665592936",
+   "tag": "leisure=pitch",
+   "coord": [
+    -2.32058,
+    6.45844
+   ],
+   "kmFromTown": 27.1,
+   "town": [
+    -2.35,
+    6.21667
+   ]
+  },
+  "Q55615697": null,
+  "Q16734063": null,
+  "Q55634784": null,
+  "Q113320608": null,
+  "Q137324985": null,
+  "Q17619991": null,
+  "upsl:1826-academy": null,
+  "upsl:3-cities-fc": null,
+  "upsl:88thirty": {
+   "club": "88Thirty",
+   "league": "upsl",
+   "venue": "Lake Forest Sports Park",
+   "matched": "Lake Forest Sports Park",
+   "osm": "way/339837053",
+   "tag": "landuse=recreation_ground",
+   "coord": [
+    -117.65679,
+    33.6634
+   ],
+   "kmFromTown": 11.4,
+   "town": [
+    -117.78,
+    33.67
+   ]
+  },
+  "upsl:acoreano-sport": null,
+  "upsl:al-madinah-wichita-fc": null,
+  "upsl:alexandria-reds": {
+   "club": "Alexandria Reds",
+   "league": "upsl",
+   "venue": "Limerick Field",
+   "matched": "Limerick Street Recreational Field",
+   "osm": "way/444757895",
+   "tag": "leisure=park",
+   "coord": [
+    -77.06171,
+    38.79729
+   ],
+   "kmFromTown": 2.7,
+   "town": [
+    -77.05028,
+    38.82028
+   ]
+  },
+  "upsl:allstars-fc": {
+   "club": "Allstars FC",
+   "league": "upsl",
+   "venue": "Anzaldi Park",
+   "matched": "Anzaldi Park",
+   "osm": "way/805831593",
+   "tag": "leisure=park",
+   "coord": [
+    -74.15933,
+    40.87343
+   ],
+   "kmFromTown": 1.3,
+   "town": [
+    -74.16039,
+    40.86214
+   ]
+  },
+  "upsl:angelus": {
+   "club": "Angelus",
+   "league": "upsl",
+   "venue": "Macon Soccer Complex",
+   "matched": "Bloomfield Park Soccer Field",
+   "osm": "way/169865664",
+   "tag": "leisure=pitch",
+   "coord": [
+    -83.68044,
+    32.79112
+   ],
+   "kmFromTown": 20.7,
+   "town": [
+    -83.63806,
+    32.60861
+   ]
+  },
+  "upsl:apple-valley-storm": null,
+  "upsl:arlington-sa": {
+   "club": "Arlington SA",
+   "league": "upsl",
+   "venue": "Thomas Jefferson High School",
+   "matched": "Thomas Jefferson High School for Science and Technology",
+   "osm": "way/237606247",
+   "tag": "amenity=school",
+   "coord": [
+    -77.16881,
+    38.81989
+   ],
+   "kmFromTown": 8.5,
+   "town": [
+    -77.10833,
+    38.88028
+   ]
+  },
+  "upsl:asc-antelope-valley": null,
+  "upsl:athletic-wichita": null,
+  "upsl:atlanta-united-academy": {
+   "club": "Atlanta United Academy",
+   "league": "upsl",
+   "venue": "Atlanta United Training Ground",
+   "matched": "Children’s Healthcare of Atlanta Training Ground",
+   "osm": "way/567952990",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -84.49829,
+    33.93347
+   ],
+   "kmFromTown": 4.5,
+   "town": [
+    -84.54056,
+    33.95333
+   ]
+  },
+  "upsl:atletico-dallas-ii": {
+   "club": "Atletico Dallas II",
+   "league": "upsl",
+   "venue": "MoneyGram Soccer Park",
+   "matched": "MoneyGram Soccer Park at Elm Fork",
+   "osm": "way/471913943",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -96.90889,
+    32.8783
+   ],
+   "kmFromTown": 14.5,
+   "town": [
+    -96.80889,
+    32.77917
+   ]
+  },
+  "upsl:aysd-d1-academy-premier-north": {
+   "club": "AYSD D1 Academy Premier North",
+   "league": "upsl",
+   "venue": "Lake Forest Sports Park",
+   "matched": "Lake Forest Sports Park",
+   "osm": "way/339837053",
+   "tag": "landuse=recreation_ground",
+   "coord": [
+    -117.65679,
+    33.6634
+   ],
+   "kmFromTown": 15.4,
+   "town": [
+    -117.82306,
+    33.66944
+   ]
+  },
+  "upsl:bana-mboka-fc": {
+   "club": "Bana Mboka FC",
+   "league": "upsl",
+   "venue": "Norris Middle School",
+   "matched": "Norris Middle School",
+   "osm": "way/186709946",
+   "tag": "amenity=school",
+   "coord": [
+    -95.9797,
+    41.23639
+   ],
+   "kmFromTown": 4.3,
+   "town": [
+    -95.9375,
+    41.25861
+   ]
+  },
+  "upsl:barca-residency-academy-usa": null,
+  "upsl:beech-street-fc": null,
+  "upsl:bellevue-athletic": {
+   "club": "Bellevue Athletic",
+   "league": "upsl",
+   "venue": "Bellevue College Soccer Field",
+   "matched": "Bellevue College",
+   "osm": "way/55696671",
+   "tag": "amenity=college",
+   "coord": [
+    -122.14696,
+    47.58512
+   ],
+   "kmFromTown": 3.3,
+   "town": [
+    -122.15361,
+    47.61444
+   ]
+  },
+  "upsl:berber-city-fc": {
+   "club": "Berber City FC",
+   "league": "upsl",
+   "venue": "Stuart Field",
+   "matched": "Stuart Field",
+   "osm": "way/157657567",
+   "tag": "leisure=park",
+   "coord": [
+    -87.62877,
+    41.83887
+   ],
+   "kmFromTown": 4.8,
+   "town": [
+    -87.62778,
+    41.88194
+   ]
+  },
+  "upsl:blue-ridge-fc": null,
+  "upsl:boise-timbers": null,
+  "upsl:bold-city-sc": null,
+  "upsl:boston-street-fc": {
+   "club": "Boston Street FC",
+   "league": "upsl",
+   "venue": "Manning Field",
+   "matched": "Manning Field",
+   "osm": "way/801824423",
+   "tag": "leisure=park",
+   "coord": [
+    -70.95467,
+    42.47505
+   ],
+   "kmFromTown": 15.3,
+   "town": [
+    -71.05778,
+    42.36028
+   ]
+  },
+  "upsl:bowleys-athletic": {
+   "club": "Bowleys Athletic",
+   "league": "upsl",
+   "venue": "Eastern Regional Park",
+   "matched": "Eastern Regional Park",
+   "osm": "way/83058172",
+   "tag": "leisure=park",
+   "coord": [
+    -76.38682,
+    39.34358
+   ],
+   "kmFromTown": 2.5,
+   "town": [
+    -76.38833,
+    39.32139
+   ]
+  },
+  "upsl:briar-united-fc": null,
+  "upsl:capital-city-roots-fc": null,
+  "upsl:capitol-city-fc": {
+   "club": "Capitol City FC",
+   "league": "upsl",
+   "venue": "Mather Sports Complex",
+   "matched": "Mather Sports Complex",
+   "osm": "way/785826574",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -121.30128,
+    38.57127
+   ],
+   "kmFromTown": 16.8,
+   "town": [
+    -121.49444,
+    38.58167
+   ]
+  },
+  "upsl:cardinal-fc": null,
+  "upsl:cb-captains-fc": null,
+  "upsl:central-valley-premier-fc": {
+   "club": "Central Valley Premier FC",
+   "league": "upsl",
+   "venue": "Riverway Sports Park",
+   "matched": "Riverway Sports Park",
+   "osm": "way/496205018",
+   "tag": "leisure=park",
+   "coord": [
+    -119.30139,
+    36.36138
+   ],
+   "kmFromTown": 3.5,
+   "town": [
+    -119.2925,
+    36.33028
+   ]
+  },
+  "upsl:chattanooga-kaistorms-fc": null,
+  "upsl:chivas-kansas": null,
+  "upsl:city-sc-san-diego": {
+   "club": "City SC San Diego",
+   "league": "upsl",
+   "venue": "Aviara Park",
+   "matched": "Aviara Community Park",
+   "osm": "way/73773536",
+   "tag": "leisure=park",
+   "coord": [
+    -117.28114,
+    33.11473
+   ],
+   "kmFromTown": 1.7,
+   "town": [
+    -117.29694,
+    33.12194
+   ]
+  },
+  "upsl:club-atletico-omaha": {
+   "club": "Club Atletico Omaha",
+   "league": "upsl",
+   "venue": "Westview High School",
+   "matched": "Westview High School",
+   "osm": "way/900389696",
+   "tag": "amenity=school",
+   "coord": [
+    -96.16148,
+    41.32458
+   ],
+   "kmFromTown": 20.1,
+   "town": [
+    -95.9375,
+    41.25861
+   ]
+  },
+  "upsl:columbus-astray": null,
+  "upsl:combine-academy": null,
+  "upsl:cumberland-valley-sc": null,
+  "upsl:deportivo-olimpico": {
+   "club": "Deportivo Olimpico",
+   "league": "upsl",
+   "venue": "Dave Boyd Field",
+   "matched": "Dave Boyd Field",
+   "osm": "way/165929112",
+   "tag": "leisure=pitch",
+   "coord": [
+    -120.43953,
+    34.9395
+   ],
+   "kmFromTown": 12.5,
+   "town": [
+    -120.57306,
+    34.96556
+   ]
+  },
+  "upsl:deportivo-rose-city": {
+   "club": "Deportivo Rose City",
+   "league": "upsl",
+   "venue": "Eastside Timbers Sports Complex",
+   "matched": "Eastside Timbers Sports Complex",
+   "osm": "way/1207626191",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -122.48335,
+    45.48842
+   ],
+   "kmFromTown": 15.9,
+   "town": [
+    -122.68194,
+    45.52
+   ]
+  },
+  "upsl:detroit-arsenal": {
+   "club": "Detroit Arsenal",
+   "league": "upsl",
+   "venue": "Evolution Sportsplex",
+   "matched": "Evolution Sportsplex",
+   "osm": "way/1088591805",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -83.24793,
+    42.63289
+   ],
+   "kmFromTown": 10.7,
+   "town": [
+    -83.13389,
+    42.68056
+   ]
+  },
+  "upsl:detroit-metro-fc": {
+   "club": "Detroit Metro FC",
+   "league": "upsl",
+   "venue": "Legacy Center Sports Complex",
+   "matched": "Legacy Center Sports Complex",
+   "osm": "way/844748375",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -83.76356,
+    42.46737
+   ],
+   "kmFromTown": 6.8,
+   "town": [
+    -83.78389,
+    42.52667
+   ]
+  },
+  "upsl:detroit-united": null,
+  "upsl:dodge-city-toros-fc": null,
+  "upsl:drita-sc": null,
+  "upsl:east-county-revolution-fc": null,
+  "upsl:emory-fc": {
+   "club": "Emory FC",
+   "league": "upsl",
+   "venue": "Fred Selfe Stadium",
+   "matched": "Fred Selfe Stadium",
+   "osm": "way/723043902",
+   "tag": "leisure=stadium",
+   "coord": [
+    -81.82774,
+    36.77291
+   ],
+   "kmFromTown": 1.7,
+   "town": [
+    -81.82861,
+    36.78861
+   ]
+  },
+  "upsl:empire-sc": null,
+  "upsl:ethos-academy-chicago": null,
+  "upsl:fall-river-fc": {
+   "club": "Fall River FC",
+   "league": "upsl",
+   "venue": "Britland Park",
+   "matched": "Britland Park",
+   "osm": "way/29819329",
+   "tag": "leisure=park",
+   "coord": [
+    -71.14398,
+    41.69551
+   ],
+   "kmFromTown": 1.2,
+   "town": [
+    -71.15556,
+    41.70139
+   ]
+  },
+  "upsl:fc-1974-libertyville": {
+   "club": "FC 1974 Libertyville",
+   "league": "upsl",
+   "venue": "Libertyville Township Soccer Complex",
+   "matched": "Libertyville Township Soccer Complex",
+   "osm": "way/372742949",
+   "tag": "leisure=park",
+   "coord": [
+    -87.99764,
+    42.30157
+   ],
+   "kmFromTown": 4.7,
+   "town": [
+    -87.945,
+    42.28417
+   ]
+  },
+  "upsl:fc-bandera": null,
+  "upsl:fc-columbus-elite": null,
+  "upsl:fc-tampa-rangers": null,
+  "upsl:fc-ulqini": null,
+  "upsl:florida-badgers-fc": null,
+  "upsl:florida-elite-fc-wolves": null,
+  "upsl:florida-premier-fc": null,
+  "upsl:florida-soccer-soldiers": null,
+  "upsl:force-football-club": null,
+  "upsl:foro-soccer-club": null,
+  "upsl:fountain-city-athletic": null,
+  "upsl:fullerton-disciples-fc": {
+   "club": "Fullerton Disciples FC",
+   "league": "upsl",
+   "venue": "Lake Forest Sports Park",
+   "matched": "Lake Forest Sports Park",
+   "osm": "way/339837053",
+   "tag": "landuse=recreation_ground",
+   "coord": [
+    -117.65679,
+    33.6634
+   ],
+   "kmFromTown": 34.8,
+   "town": [
+    -117.92861,
+    33.88
+   ]
+  },
+  "upsl:fut-ohio-sc": null,
+  "upsl:gala-fc": null,
+  "upsl:garwo-united-fc": null,
+  "upsl:gastonia-city-fc": {
+   "club": "Gastonia City FC",
+   "league": "upsl",
+   "venue": "George Poston Park",
+   "matched": "George Poston Park",
+   "osm": "way/480956008",
+   "tag": "leisure=park",
+   "coord": [
+    -81.10975,
+    35.28432
+   ],
+   "kmFromTown": 7.9,
+   "town": [
+    -81.18556,
+    35.24917
+   ]
+  },
+  "upsl:gastonia-fc-strikers": null,
+  "upsl:georgia-impact-sc": null,
+  "upsl:giuseppe-rossi-academy": {
+   "club": "Giuseppe Rossi Academy",
+   "league": "upsl",
+   "venue": "Lyndhurst Recreation Center",
+   "matched": "Lyndhurst Recreation Center",
+   "osm": "way/258998758",
+   "tag": "landuse=recreation_ground",
+   "coord": [
+    -74.11118,
+    40.80321
+   ],
+   "kmFromTown": 0.6,
+   "town": [
+    -74.11326,
+    40.79798
+   ]
+  },
+  "upsl:granite-city-fc": null,
+  "upsl:haiti-united-fc": null,
+  "upsl:houston-fc": {
+   "club": "Houston FC",
+   "league": "upsl",
+   "venue": "Westbury Christian School Athletic Complex",
+   "matched": "Westbury Christian School Athletic Complex",
+   "osm": "way/1233447828",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -95.5095,
+    29.67003
+   ],
+   "kmFromTown": 16.9,
+   "town": [
+    -95.36528,
+    29.75667
+   ]
+  },
+  "upsl:indy-gladiators-sc": null,
+  "upsl:inter-miami-cf-academy": null,
+  "upsl:ironbound-scp": null,
+  "upsl:irvine-fc": {
+   "club": "Irvine FC",
+   "league": "upsl",
+   "venue": "Lake Forest Sports Park",
+   "matched": "Lake Forest Sports Park",
+   "osm": "way/339837053",
+   "tag": "landuse=recreation_ground",
+   "coord": [
+    -117.65679,
+    33.6634
+   ],
+   "kmFromTown": 15.4,
+   "town": [
+    -117.82306,
+    33.66944
+   ]
+  },
+  "upsl:jaguars-united-fc": {
+   "club": "Jaguars United FC",
+   "league": "upsl",
+   "venue": "Hormel Stadium",
+   "matched": "Hormel Stadium",
+   "osm": "way/80394074",
+   "tag": "leisure=pitch",
+   "coord": [
+    -71.09682,
+    42.4084
+   ],
+   "kmFromTown": 3.5,
+   "town": [
+    -71.05417,
+    42.40833
+   ]
+  },
+  "upsl:kalonji-pro-profile": null,
+  "upsl:kansas-city-legends": null,
+  "upsl:karen-football-association": {
+   "club": "Karen Football Association",
+   "league": "upsl",
+   "venue": "North End Community Center",
+   "matched": "North End Community Center",
+   "osm": "way/207682587",
+   "tag": "leisure=park",
+   "coord": [
+    -93.10729,
+    44.97288
+   ],
+   "kmFromTown": 2.8,
+   "town": [
+    -93.10389,
+    44.94778
+   ]
+  },
+  "upsl:kissimmee-fc": {
+   "club": "Kissimmee FC",
+   "league": "upsl",
+   "venue": "Airport Lakes Park",
+   "matched": "Airport Lakes Park",
+   "osm": "relation/1207835",
+   "tag": "leisure=park",
+   "coord": [
+    -81.31734,
+    28.46033
+   ],
+   "kmFromTown": 19.7,
+   "town": [
+    -81.41278,
+    28.30417
+   ]
+  },
+  "upsl:ks-wisloka-chicago": null,
+  "upsl:laguna-united-fc": {
+   "club": "Laguna United FC",
+   "league": "upsl",
+   "venue": "La Paz Sports Park",
+   "matched": "La Paz Sports Park",
+   "osm": "way/172093839",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -117.71137,
+    33.55372
+   ],
+   "kmFromTown": 2.6,
+   "town": [
+    -117.7025,
+    33.53194
+   ]
+  },
+  "upsl:lake-country-united-fc": null,
+  "upsl:lax-fc": null,
+  "upsl:leal-united-sc": {
+   "club": "Leal United SC",
+   "league": "upsl",
+   "venue": "Kilbourne Run Sports Park",
+   "matched": "Kilbourne Run Sports Park",
+   "osm": "way/465938754",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -82.93699,
+    40.06886
+   ],
+   "kmFromTown": 17.7,
+   "town": [
+    -82.78472,
+    39.96
+   ]
+  },
+  "upsl:lightning-sc": null,
+  "upsl:mahoning-trumbull-united-sc": null,
+  "upsl:manitou-fc": null,
+  "upsl:manu-ledesma-academy": null,
+  "upsl:mint-hill-fc": {
+   "club": "Mint Hill FC",
+   "league": "upsl",
+   "venue": "Mint Hill Veterans Memorial Park",
+   "matched": "Mint Hill Veterans Memorial Park",
+   "osm": "way/469113966",
+   "tag": "leisure=park",
+   "coord": [
+    -80.63298,
+    35.17684
+   ],
+   "kmFromTown": 1.8,
+   "town": [
+    -80.65278,
+    35.17833
+   ]
+  },
+  "upsl:morazan-zla-fc": {
+   "club": "Morazan ZLA FC",
+   "league": "upsl",
+   "venue": "Rose Park",
+   "matched": "Rose Park",
+   "osm": "way/461995022",
+   "tag": "leisure=park",
+   "coord": [
+    -86.78334,
+    36.14352
+   ],
+   "kmFromTown": 2.2,
+   "town": [
+    -86.77444,
+    36.16222
+   ]
+  },
+  "upsl:new-york-braveheart-sc": null,
+  "upsl:next-level-soccer": null,
+  "upsl:ny-empire-fc": {
+   "club": "NY Empire FC",
+   "league": "upsl",
+   "venue": "SUSA Orlin & Cohen Sports Complex",
+   "matched": "Orlin & Cohen -SUSA Sports Complex",
+   "osm": "way/609585040",
+   "tag": "leisure=park",
+   "coord": [
+    -73.19875,
+    40.76514
+   ],
+   "kmFromTown": 9.4,
+   "town": [
+    -73.3,
+    40.8
+   ]
+  },
+  "upsl:ofc-barca": null,
+  "upsl:ohio-international-fc": {
+   "club": "Ohio International FC",
+   "league": "upsl",
+   "venue": "Kilbourne Run Sports Park",
+   "matched": "Kilbourne Run Sports Park",
+   "osm": "way/465938754",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -82.93699,
+    40.06886
+   ],
+   "kmFromTown": 13,
+   "town": [
+    -83.00056,
+    39.96222
+   ]
+  },
+  "upsl:omaha-street-fc": null,
+  "upsl:osner-s-fc": null,
+  "upsl:pachuca-georgia": {
+   "club": "Pachuca Georgia",
+   "league": "upsl",
+   "venue": "Bethesda Park",
+   "matched": "Bethesda Park",
+   "osm": "relation/11158295",
+   "tag": "leisure=park",
+   "coord": [
+    -84.08625,
+    33.90284
+   ],
+   "kmFromTown": 5.3,
+   "town": [
+    -84.14083,
+    33.88889
+   ]
+  },
+  "upsl:parkland-soccer-club": null,
+  "upsl:pcu-pelicans-sc": {
+   "club": "PCU Pelicans SC",
+   "league": "upsl",
+   "venue": "Eckerd College Walter Fuller Soccer Complex",
+   "matched": "Eckerd College",
+   "osm": "way/42335669",
+   "tag": "amenity=university",
+   "coord": [
+    -82.68554,
+    27.71427
+   ],
+   "kmFromTown": 12.1,
+   "town": [
+    -82.67056,
+    27.82222
+   ]
+  },
+  "upsl:pennsylvania-classics": {
+   "club": "Pennsylvania Classics",
+   "league": "upsl",
+   "venue": "Donald H. Funk Field at Willis & Martha Herr Stadium",
+   "matched": "Donald H. Funk Field",
+   "osm": "way/836856071",
+   "tag": "leisure=pitch",
+   "coord": [
+    -76.28987,
+    40.0744
+   ],
+   "kmFromTown": 4.1,
+   "town": [
+    -76.30444,
+    40.03972
+   ]
+  },
+  "upsl:philadelphia-lone-star-fc": {
+   "club": "Philadelphia Lone Star FC",
+   "league": "upsl",
+   "venue": "YSC Sports Stadium",
+   "matched": "YSC Sports",
+   "osm": "way/557714736",
+   "tag": "leisure=pitch",
+   "coord": [
+    -75.40368,
+    40.07731
+   ],
+   "kmFromTown": 4,
+   "town": [
+    -75.38778,
+    40.04389
+   ]
+  },
+  "upsl:philadelphia-union-iii": null,
+  "upsl:pinnacle-fc": {
+   "club": "Pinnacle FC",
+   "league": "upsl",
+   "venue": "Oakland University Dome",
+   "matched": "Oakland University",
+   "osm": "way/40437408",
+   "tag": "amenity=university",
+   "coord": [
+    -83.20656,
+    42.66663
+   ],
+   "kmFromTown": 3.2,
+   "town": [
+    -83.23417,
+    42.6875
+   ]
+  },
+  "upsl:plantation-fc": null,
+  "upsl:playmaker-fc": {
+   "club": "Playmaker FC",
+   "league": "upsl",
+   "venue": "Lake Forest Sports Park",
+   "matched": "Lake Forest Sports Park",
+   "osm": "way/339837053",
+   "tag": "landuse=recreation_ground",
+   "coord": [
+    -117.65679,
+    33.6634
+   ],
+   "kmFromTown": 11.4,
+   "town": [
+    -117.78,
+    33.67
+   ]
+  },
+  "upsl:pre-college-da": null,
+  "upsl:pro-finish-management-fc": {
+   "club": "Pro-finish Management FC",
+   "league": "upsl",
+   "venue": "OrthoCarolina Sportsplex",
+   "matched": "CSA OrthoCarolina Sportsplex",
+   "osm": "way/971242325",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -80.88731,
+    35.06079
+   ],
+   "kmFromTown": 35.7,
+   "town": [
+    -80.65167,
+    35.31778
+   ]
+  },
+  "upsl:provo-utah-fc": null,
+  "upsl:red-hook-fc": {
+   "club": "Red Hook FC",
+   "league": "upsl",
+   "venue": "Red Hook Field",
+   "matched": "Red Hook Soccer Field 6",
+   "osm": "way/1185861092",
+   "tag": "leisure=pitch",
+   "coord": [
+    -74.00174,
+    40.67183
+   ],
+   "kmFromTown": 5,
+   "town": [
+    -73.95,
+    40.65
+   ]
+  },
+  "upsl:river-mountain-fc": {
+   "club": "River Mountain FC",
+   "league": "upsl",
+   "venue": "Wardle Fields Regional Park",
+   "matched": "Wardle Fields Regional Park",
+   "osm": "way/482890488",
+   "tag": "leisure=park",
+   "coord": [
+    -111.96093,
+    40.49535
+   ],
+   "kmFromTown": 12.4,
+   "town": [
+    -111.97611,
+    40.60639
+   ]
+  },
+  "upsl:rochester-fc": {
+   "club": "Rochester FC",
+   "league": "upsl",
+   "venue": "RCTC Stadium",
+   "matched": "RCTC Football",
+   "osm": "way/139487093",
+   "tag": "leisure=pitch",
+   "coord": [
+    -92.42138,
+    44.01833
+   ],
+   "kmFromTown": 4.6,
+   "town": [
+    -92.47859,
+    44.0143
+   ]
+  },
+  "upsl:rsl-arizona": {
+   "club": "RSL Arizona",
+   "league": "upsl",
+   "venue": "Reach 11 Sports Complex",
+   "matched": "Reach 11 Sports Complex",
+   "osm": "way/71501124",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -112.02601,
+    33.68501
+   ],
+   "kmFromTown": 23.3,
+   "town": [
+    -111.92611,
+    33.49306
+   ]
+  },
+  "upsl:rush-select-academy": null,
+  "upsl:ryogoku-soccer-academy": null,
+  "upsl:san-fernando-valley-fc": {
+   "club": "San Fernando Valley FC",
+   "league": "upsl",
+   "venue": "Sepulveda Basin Sports Complex",
+   "matched": "Sepulveda Basin Sports Complex",
+   "osm": "way/135245342",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -118.50357,
+    34.18297
+   ],
+   "kmFromTown": 8.9,
+   "town": [
+    -118.45,
+    34.25
+   ]
+  },
+  "upsl:san-juan-sc": null,
+  "upsl:sarasota-paradise": {
+   "club": "Sarasota Paradise",
+   "league": "upsl",
+   "venue": "Premier Sports Campus",
+   "matched": "Premier Sports Campus",
+   "osm": "way/891937554",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -82.38164,
+    27.43457
+   ],
+   "kmFromTown": 18.1,
+   "town": [
+    -82.54361,
+    27.35833
+   ]
+  },
+  "upsl:scenic-city-sc": {
+   "club": "Scenic City SC",
+   "league": "upsl",
+   "venue": "Chattanooga School for the Liberal Arts",
+   "matched": "Chattanooga State Area Vocational Technical School",
+   "osm": "node/356794003",
+   "tag": "amenity=school",
+   "coord": [
+    -85.24051,
+    35.10091
+   ],
+   "kmFromTown": 4,
+   "town": [
+    -85.24839,
+    35.06596
+   ]
+  },
+  "upsl:scu-heat": {
+   "club": "SCU Heat",
+   "league": "upsl",
+   "venue": "Southeastern Freight Lines Soccer Complex",
+   "matched": "SCUFC Southeastern Freight Lines Soccer Center",
+   "osm": "way/1180006437",
+   "tag": "leisure=park",
+   "coord": [
+    -81.04044,
+    34.07018
+   ],
+   "kmFromTown": 7.8,
+   "town": [
+    -81.03472,
+    34.00056
+   ]
+  },
+  "upsl:sfc-1924": null,
+  "upsl:shark-coast-fc": null,
+  "upsl:shock-city-fc": null,
+  "upsl:sioux-falls-thunder-fc": null,
+  "upsl:snohomish-united": null,
+  "upsl:socal-united": {
+   "club": "SoCal United",
+   "league": "upsl",
+   "venue": "Lake Forest Sports Park",
+   "matched": "Lake Forest Sports Park",
+   "osm": "way/339837053",
+   "tag": "landuse=recreation_ground",
+   "coord": [
+    -117.65679,
+    33.6634
+   ],
+   "kmFromTown": 16.8,
+   "town": [
+    -117.81361,
+    33.73972
+   ]
+  },
+  "upsl:sonoma-valley-united-fc": {
+   "club": "Sonoma Valley United FC",
+   "league": "upsl",
+   "venue": "Arnold Field Stadium",
+   "matched": "Arnold Field",
+   "osm": "node/358831712",
+   "tag": "leisure=park",
+   "coord": [
+    -122.45748,
+    38.29714
+   ],
+   "kmFromTown": 0.6,
+   "town": [
+    -122.45778,
+    38.29194
+   ]
+  },
+  "upsl:south-carolina-surf": null,
+  "upsl:south-coast-union": {
+   "club": "South Coast Union",
+   "league": "upsl",
+   "venue": "Greater New Bedford Voc-Tech",
+   "matched": "Greater New Bedford Regional Vocational Technical High School",
+   "osm": "way/312458783",
+   "tag": "amenity=school",
+   "coord": [
+    -70.93748,
+    41.69067
+   ],
+   "kmFromTown": 6.1,
+   "town": [
+    -70.93472,
+    41.63611
+   ]
+  },
+  "upsl:sporting-wichita-sc": null,
+  "upsl:ssl-fc": null,
+  "upsl:st-paul-blackhawks": null,
+  "upsl:state-48-sporting-fc": {
+   "club": "State 48 Sporting FC",
+   "league": "upsl",
+   "venue": "Glendale Heroes Park",
+   "matched": "Glendale Heroes Regional Park",
+   "osm": "way/415932496",
+   "tag": "leisure=park",
+   "coord": [
+    -112.23383,
+    33.52582
+   ],
+   "kmFromTown": 12.8,
+   "town": [
+    -112.32444,
+    33.61306
+   ]
+  },
+  "upsl:stetson-fa": {
+   "club": "Stetson FA",
+   "league": "upsl",
+   "venue": "Rinker Field",
+   "matched": "Rinker Intramural Field",
+   "osm": "way/170820682",
+   "tag": "landuse=recreation_ground",
+   "coord": [
+    -81.30217,
+    29.0384
+   ],
+   "kmFromTown": 2.8,
+   "town": [
+    -81.27806,
+    29.025
+   ]
+  },
+  "upsl:sun-city-fc": {
+   "club": "Sun City FC",
+   "league": "upsl",
+   "venue": "Julius & Irene Lowenberg Stadium",
+   "matched": "C. Julius & Irene Lowenberg Stadium",
+   "osm": "way/788114232",
+   "tag": "leisure=stadium",
+   "coord": [
+    -106.58673,
+    31.8969
+   ],
+   "kmFromTown": 17.9,
+   "town": [
+    -106.48861,
+    31.75917
+   ]
+  },
+  "upsl:super-stars-fc": null,
+  "upsl:superior-city-fc": null,
+  "upsl:tar-devils-sc": null,
+  "upsl:tbd-fc": null,
+  "upsl:tennessee-tempo-fc": null,
+  "upsl:thurston-county-sa": {
+   "club": "Thurston County SA",
+   "league": "upsl",
+   "venue": "Salish Middle School",
+   "matched": "Salish Middle School",
+   "osm": "way/687294848",
+   "tag": "amenity=school",
+   "coord": [
+    -122.75773,
+    47.08085
+   ],
+   "kmFromTown": 11.9,
+   "town": [
+    -122.90083,
+    47.03778
+   ]
+  },
+  "upsl:tri-cities-badgers-fc": {
+   "club": "Tri-Cities Badgers FC",
+   "league": "upsl",
+   "venue": "Championship Field at Lawrence Scott Park",
+   "matched": "Lawrence Scott Park",
+   "osm": "way/224388295",
+   "tag": "leisure=park",
+   "coord": [
+    -119.20193,
+    46.22477
+   ],
+   "kmFromTown": 6.1,
+   "town": [
+    -119.12528,
+    46.23861
+   ]
+  },
+  "upsl:ufa-lawrenceville": null,
+  "upsl:uma-fc": {
+   "club": "UMA FC",
+   "league": "upsl",
+   "venue": "Lanett High School Lafayette Christian School",
+   "matched": "Lanett High School",
+   "osm": "way/133168879",
+   "tag": "amenity=school",
+   "coord": [
+    -85.19742,
+    32.85632
+   ],
+   "kmFromTown": 25.3,
+   "town": [
+    -85.03194,
+    33.03667
+   ]
+  },
+  "upsl:unations-fc": {
+   "club": "Unations FC",
+   "league": "upsl",
+   "venue": "Morse Field",
+   "matched": "Morse Field",
+   "osm": "way/495302997",
+   "tag": "leisure=pitch",
+   "coord": [
+    -71.79027,
+    42.24932
+   ],
+   "kmFromTown": 2.6,
+   "town": [
+    -71.7989,
+    42.2714
+   ]
+  },
+  "upsl:union-des-bateaux-fc": null,
+  "upsl:union-latina-fc": null,
+  "upsl:urbana-city-fc": null,
+  "upsl:utah-athletic": null,
+  "upsl:utah-rangers-fc": null,
+  "upsl:valle-verde-fc": {
+   "club": "Valle Verde FC",
+   "league": "upsl",
+   "venue": "Les Schwab Sports Park",
+   "matched": "Les Schwab Sports Park at Bob Keefer Center",
+   "osm": "way/245553561",
+   "tag": "leisure=park",
+   "coord": [
+    -122.9824,
+    44.04151
+   ],
+   "kmFromTown": 2.8,
+   "town": [
+    -123.01083,
+    44.05694
+   ]
+  },
+  "upsl:valley-559-fc": {
+   "club": "Valley 559 FC",
+   "league": "upsl",
+   "venue": "Keith Tice Park",
+   "matched": "Keith Tice Park",
+   "osm": "way/61218241",
+   "tag": "leisure=park",
+   "coord": [
+    -119.76699,
+    36.8615
+   ],
+   "kmFromTown": 12.4,
+   "town": [
+    -119.76667,
+    36.75
+   ]
+  },
+  "upsl:vancouver-colima-fc": {
+   "club": "Vancouver Colima FC",
+   "league": "upsl",
+   "venue": "Harmony Sports Complex",
+   "matched": "Harmony Sports Complex",
+   "osm": "way/671359299",
+   "tag": "leisure=pitch",
+   "coord": [
+    -122.47956,
+    45.63127
+   ],
+   "kmFromTown": 14.9,
+   "town": [
+    -122.67167,
+    45.63111
+   ]
+  },
+  "upsl:vancouver-victory": {
+   "club": "Vancouver Victory",
+   "league": "upsl",
+   "venue": "Harmony Sports Complex",
+   "matched": "Harmony Sports Complex",
+   "osm": "way/671359299",
+   "tag": "leisure=pitch",
+   "coord": [
+    -122.47956,
+    45.63127
+   ],
+   "kmFromTown": 14.9,
+   "town": [
+    -122.67167,
+    45.63111
+   ]
+  },
+  "upsl:virginia-dream-fc": null,
+  "upsl:viva-cv": null,
+  "upsl:vlora-fc": {
+   "club": "Vlora FC",
+   "league": "upsl",
+   "venue": "Macalester Stadium",
+   "matched": "Macalester Stadium",
+   "osm": "way/306714438",
+   "tag": "leisure=stadium",
+   "coord": [
+    -93.16806,
+    44.93518
+   ],
+   "kmFromTown": 20.5,
+   "town": [
+    -93.2775,
+    44.76778
+   ]
+  },
+  "upsl:west-florida-flames": null,
+  "upsl:worthington-community-fc": {
+   "club": "Worthington Community FC",
+   "league": "upsl",
+   "venue": "Trojan Field",
+   "matched": "Trojan Field",
+   "osm": "way/1355391956",
+   "tag": "leisure=pitch",
+   "coord": [
+    -95.6005,
+    43.62997
+   ],
+   "kmFromTown": 1.2,
+   "town": [
+    -95.59639,
+    43.62
+   ]
+  },
+  "upsl:yuta-kickers-fc": {
+   "club": "Yuta Kickers FC",
+   "league": "upsl",
+   "venue": "Lakeside Sports Complex",
+   "matched": "Lakeside Sports Park",
+   "osm": "way/28355811",
+   "tag": "leisure=park",
+   "coord": [
+    -111.73938,
+    40.29168
+   ],
+   "kmFromTown": 8.5,
+   "town": [
+    -111.66083,
+    40.24444
+   ]
+  },
+  "apsl:ac-arlington-fc": null,
+  "apsl:alianza-fc": null,
+  "apsl:alliance-sc": {
+   "club": "Alliance SC",
+   "league": "apsl",
+   "venue": "Empower College & Career Center Stadium",
+   "matched": "Empower College and Career Center",
+   "osm": "way/615430108",
+   "tag": "amenity=school",
+   "coord": [
+    -83.59734,
+    34.10314
+   ],
+   "kmFromTown": 2.7,
+   "town": [
+    -83.59028,
+    34.12667
+   ]
+  },
+  "apsl:baltimore-city-academy": null,
+  "apsl:baltimore-city-f-c": null,
+  "apsl:caribbean-fca": null,
+  "apsl:carrollton-old-boys": {
+   "club": "Carrollton Old Boys",
+   "league": "apsl",
+   "venue": "Coppell Middle School",
+   "matched": "Coppell Middle School East",
+   "osm": "way/454346924",
+   "tag": "amenity=school",
+   "coord": [
+    -96.96821,
+    32.96177
+   ],
+   "kmFromTown": 7.3,
+   "town": [
+    -96.89028,
+    32.95361
+   ]
+  },
+  "apsl:cavaliers-united-fc": null,
+  "apsl:central-park-rangers": {
+   "club": "Central Park Rangers",
+   "league": "apsl",
+   "venue": "Jack McManus Field",
+   "matched": "Jack McManus Field",
+   "osm": "way/108220717",
+   "tag": "leisure=pitch",
+   "coord": [
+    -73.94584,
+    40.76714
+   ],
+   "kmFromTown": 7.9,
+   "town": [
+    -74.0061,
+    40.7128
+   ]
+  },
+  "apsl:chiefs-united": null,
+  "apsl:christos-fc": null,
+  "apsl:doxa-sc": {
+   "club": "Doxa SC",
+   "league": "apsl",
+   "venue": "Joseph F. Fosina Field",
+   "matched": "Joseph F. Fosina Field",
+   "osm": "way/138176168",
+   "tag": "leisure=pitch",
+   "coord": [
+    -73.77305,
+    40.93099
+   ],
+   "kmFromTown": 2.6,
+   "town": [
+    -73.78194,
+    40.90861
+   ]
+  },
+  "apsl:drita-sc": null,
+  "apsl:falcons-fc": {
+   "club": "Falcons FC",
+   "league": "apsl",
+   "venue": "James P. Falzone Field",
+   "matched": "James P. Falzone Memorial Park",
+   "osm": "relation/11863605",
+   "tag": "landuse=recreation_ground",
+   "coord": [
+    -71.22808,
+    42.41041
+   ],
+   "kmFromTown": 3.8,
+   "town": [
+    -71.23611,
+    42.37639
+   ]
+  },
+  "apsl:fitchburg-fc": {
+   "club": "Fitchburg FC",
+   "league": "apsl",
+   "venue": "Game On Fitchburg",
+   "matched": "Game On Fitchburg",
+   "osm": "way/1086440378",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -71.85667,
+    42.57028
+   ],
+   "kmFromTown": 4.6,
+   "town": [
+    -71.80278,
+    42.58333
+   ]
+  },
+  "apsl:foro-sc": null,
+  "apsl:georgia-united-fc": {
+   "club": "Georgia United FC",
+   "league": "apsl",
+   "venue": "The Best Academy",
+   "matched": "BEST Academy",
+   "osm": "way/269547813",
+   "tag": "building=school",
+   "coord": [
+    -84.47934,
+    33.78868
+   ],
+   "kmFromTown": 9.4,
+   "town": [
+    -84.39,
+    33.74889
+   ]
+  },
+  "apsl:german-american-kickers": null,
+  "apsl:germantown-city-fc": null,
+  "apsl:glastonbury-celtic": null,
+  "apsl:hermandad-connecticut": {
+   "club": "Hermandad Connecticut",
+   "league": "apsl",
+   "venue": "Municipal Stadium",
+   "matched": "Municipal Stadium",
+   "osm": "way/43442457",
+   "tag": "landuse=recreation_ground",
+   "coord": [
+    -73.06996,
+    41.57842
+   ],
+   "kmFromTown": 3.4,
+   "town": [
+    -73.04139,
+    41.55611
+   ]
+  },
+  "apsl:hoboken-fc-1912": null,
+  "apsl:hoverla-fc": null,
+  "apsl:imlay-city-fc": null,
+  "apsl:inter-detroit": null,
+  "apsl:intra-united-sc": null,
+  "apsl:jersey-shore-boca": null,
+  "apsl:ko-elites": {
+   "club": "KO Elites",
+   "league": "apsl",
+   "venue": "Annie Fisher School",
+   "matched": "Annie Fisher STEM Magnet School",
+   "osm": "way/1486402918",
+   "tag": "amenity=school",
+   "coord": [
+    -72.70788,
+    41.79315
+   ],
+   "kmFromTown": 4.4,
+   "town": [
+    -72.67417,
+    41.7625
+   ]
+  },
+  "apsl:leros-sc": {
+   "club": "Leros SC",
+   "league": "apsl",
+   "venue": "Susa Orlin & Cohen Sports Complex",
+   "matched": "Orlin & Cohen -SUSA Sports Complex",
+   "osm": "way/609585040",
+   "tag": "leisure=park",
+   "coord": [
+    -73.19875,
+    40.76514
+   ],
+   "kmFromTown": 2.1,
+   "town": [
+    -73.19917,
+    40.78417
+   ]
+  },
+  "apsl:livonia-city-fc": null,
+  "apsl:medford-strikers": {
+   "club": "Medford Strikers",
+   "league": "apsl",
+   "venue": "Universal Soccer Academy",
+   "matched": "Universal Soccer Academy",
+   "osm": "node/13324753351",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -74.74979,
+    39.89517
+   ],
+   "kmFromTown": 7.1,
+   "town": [
+    -74.82247,
+    39.86427
+   ]
+  },
+  "apsl:monroe-united": null,
+  "apsl:new-york-international": {
+   "club": "New York International",
+   "league": "apsl",
+   "venue": "Jack McManus Field",
+   "matched": "Jack McManus Field",
+   "osm": "way/108220717",
+   "tag": "leisure=pitch",
+   "coord": [
+    -73.94584,
+    40.76714
+   ],
+   "kmFromTown": 7.9,
+   "town": [
+    -74.0061,
+    40.7128
+   ]
+  },
+  "apsl:northern-virginia-fc": null,
+  "apsl:oaklyn-united-fc": null,
+  "apsl:patuxent-fa-apsl": {
+   "club": "Patuxent FA APSL",
+   "league": "apsl",
+   "venue": "Chancellors Run Regional Park",
+   "matched": "Chancellors Run Regional Park",
+   "osm": "way/48116919",
+   "tag": "leisure=park",
+   "coord": [
+    -76.4977,
+    38.26756
+   ],
+   "kmFromTown": 3.4,
+   "town": [
+    -76.49722,
+    38.23667
+   ]
+  },
+  "apsl:philadelphia-heritage-sc": null,
+  "apsl:praia-kapital": {
+   "club": "Praia Kapital",
+   "league": "apsl",
+   "venue": "Ceylon Park",
+   "matched": "Ceylon Park",
+   "osm": "way/29869670",
+   "tag": "leisure=park",
+   "coord": [
+    -71.07378,
+    42.3104
+   ],
+   "kmFromTown": 5.7,
+   "town": [
+    -71.05778,
+    42.36028
+   ]
+  },
+  "apsl:richmond-county-fc": null,
+  "apsl:sc-gwinnett": null,
+  "apsl:sc-vistula-garfield": {
+   "club": "SC Vistula Garfield",
+   "league": "apsl",
+   "venue": "Garfield High School",
+   "matched": "Garfield High School",
+   "osm": "node/357742483",
+   "tag": "amenity=school",
+   "coord": [
+    -74.11264,
+    40.8826
+   ],
+   "kmFromTown": 0.5,
+   "town": [
+    -74.10825,
+    40.8798
+   ]
+  },
+  "apsl:sewell-old-boys": {
+   "club": "Sewell Old Boys",
+   "league": "apsl",
+   "venue": "South Philadelphia Supersite",
+   "matched": "South Philadelphia Supersite",
+   "osm": "way/708075129",
+   "tag": "landuse=recreation_ground",
+   "coord": [
+    -75.16748,
+    39.91288
+   ],
+   "kmFromTown": 16.4,
+   "town": [
+    -75.14444,
+    39.76639
+   ]
+  },
+  "apsl:south-coast-union": {
+   "club": "South Coast Union",
+   "league": "apsl",
+   "venue": "New Bedford Technical High School",
+   "matched": "Greater New Bedford Regional Vocational Technical High School",
+   "osm": "way/312458783",
+   "tag": "amenity=school",
+   "coord": [
+    -70.93748,
+    41.69067
+   ],
+   "kmFromTown": 6.1,
+   "town": [
+    -70.93472,
+    41.63611
+   ]
+  },
+  "apsl:terminus-fc": {
+   "club": "Terminus FC",
+   "league": "apsl",
+   "venue": "Brook Run Park",
+   "matched": "Brook Run Park",
+   "osm": "way/516698103",
+   "tag": "leisure=park",
+   "coord": [
+    -84.30172,
+    33.93231
+   ],
+   "kmFromTown": 22,
+   "town": [
+    -84.39,
+    33.74889
+   ]
+  },
+  "apsl:texas-coyotes": {
+   "club": "Texas Coyotes",
+   "league": "apsl",
+   "venue": "Rolling Hills Soccer Complex",
+   "matched": "Rolling Hills Rugby and Soccer Complex",
+   "osm": "node/356844600",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -97.28831,
+    32.67345
+   ],
+   "kmFromTown": 10.1,
+   "town": [
+    -97.3325,
+    32.75639
+   ]
+  },
+  "apsl:texas-rage-fc": {
+   "club": "Texas Rage FC",
+   "league": "apsl",
+   "venue": "Willow Springs Middle School",
+   "matched": "Willow Springs Middle School",
+   "osm": "way/1138442701",
+   "tag": "building=school",
+   "coord": [
+    -96.59279,
+    33.084
+   ],
+   "kmFromTown": 3.4,
+   "town": [
+    -96.57611,
+    33.11083
+   ]
+  },
+  "apsl:va-marauders-fc": null,
+  "apsl:wave-fc": {
+   "club": "Wave FC",
+   "league": "apsl",
+   "venue": "Norfolk Christian School",
+   "matched": "Norfolk Christian High School",
+   "osm": "way/414060261",
+   "tag": "amenity=school",
+   "coord": [
+    -76.27203,
+    36.90485
+   ],
+   "kmFromTown": 26.9,
+   "town": [
+    -75.97778,
+    36.85
+   ]
+  },
+  "apsl:wc-predators": null,
+  "apsl:wildcat-fc": {
+   "club": "Wildcat FC",
+   "league": "apsl",
+   "venue": "Municipal Stadium",
+   "matched": "Municipal Stadium",
+   "osm": "way/43442457",
+   "tag": "landuse=recreation_ground",
+   "coord": [
+    -73.06996,
+    41.57842
+   ],
+   "kmFromTown": 3.4,
+   "town": [
+    -73.04139,
+    41.55611
+   ]
+  },
+  "apsl:world-class-fc": {
+   "club": "World Class FC",
+   "league": "apsl",
+   "venue": "Evolution Sportsplex",
+   "matched": "Evolution Sportsplex",
+   "osm": "way/1088591805",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -83.24793,
+    42.63289
+   ],
+   "kmFromTown": 6.2,
+   "town": [
+    -83.23417,
+    42.6875
+   ]
+  },
+  "apsl:zum-schneider-fc-03": {
+   "club": "Zum Schneider FC 03",
+   "league": "apsl",
+   "venue": "Jack McManus Field",
+   "matched": "Jack McManus Field",
+   "osm": "way/108220717",
+   "tag": "leisure=pitch",
+   "coord": [
+    -73.94584,
+    40.76714
+   ],
+   "kmFromTown": 7.9,
+   "town": [
+    -74.0061,
+    40.7128
+   ]
+  },
+  "wpsl:atlanta-fire-united": null,
+  "wpsl:austin-rise-fc": {
+   "club": "Austin Rise FC",
+   "league": "wpsl",
+   "venue": "House Park Stadium",
+   "matched": "House Park",
+   "osm": "way/355593731",
+   "tag": "leisure=pitch",
+   "coord": [
+    -97.75003,
+    30.27868
+   ],
+   "kmFromTown": 1.4,
+   "town": [
+    -97.74306,
+    30.26722
+   ]
+  },
+  "wpsl:fc-davis": null,
+  "wpsl:fc-dayton": null,
+  "wpsl:fc-monmouth": {
+   "club": "FC Monmouth",
+   "league": "wpsl",
+   "venue": "Count Basie Park",
+   "matched": "Count Basie Park",
+   "osm": "way/39680958",
+   "tag": "leisure=park",
+   "coord": [
+    -74.06798,
+    40.34041
+   ],
+   "kmFromTown": 8.9,
+   "town": [
+    -74.15,
+    40.29
+   ]
+  },
+  "wpsl:fc-pride": null,
+  "wpsl:fc-tucson": {
+   "club": "FC Tucson",
+   "league": "wpsl",
+   "venue": "Kino North Stadium",
+   "matched": "Kino North Stadium",
+   "osm": "way/871061880",
+   "tag": "leisure=stadium",
+   "coord": [
+    -110.92748,
+    32.18017
+   ],
+   "kmFromTown": 4.6,
+   "town": [
+    -110.92639,
+    32.22167
+   ]
+  },
+  "wpsl:fever-united": null,
+  "wpsl:fresno-freeze": {
+   "club": "Fresno Freeze",
+   "league": "wpsl",
+   "venue": "Keith Tice Park",
+   "matched": "Keith Tice Park",
+   "osm": "way/61218241",
+   "tag": "leisure=park",
+   "coord": [
+    -119.76699,
+    36.8615
+   ],
+   "kmFromTown": 12.4,
+   "town": [
+    -119.76667,
+    36.75
+   ]
+  },
+  "wpsl:houston-futsal-sc": null,
+  "wpsl:kansas-rush-wichita": {
+   "club": "Kansas Rush Wichita",
+   "league": "wpsl",
+   "venue": "Stryker Sports Complex",
+   "matched": "Stryker Sports Complex",
+   "osm": "way/469523350",
+   "tag": "leisure=sports_centre",
+   "coord": [
+    -97.21407,
+    37.73604
+   ],
+   "kmFromTown": 11.9,
+   "town": [
+    -97.33611,
+    37.68889
+   ]
+  },
+  "wpsl:mankato-united-soccer-club": null,
+  "wpsl:missouri-rush": null,
+  "wpsl:nashville-rhythm-f-c": null,
+  "wpsl:new-york-dutch-lions-fc": {
+   "club": "New York Dutch Lions FC",
+   "league": "wpsl",
+   "venue": "Long Island University - Brooklyn Campus",
+   "matched": "Long Island University Brooklyn Campus",
+   "osm": "way/250366069",
+   "tag": "building=university",
+   "coord": [
+    -73.98028,
+    40.69075
+   ],
+   "kmFromTown": 5.2,
+   "town": [
+    -73.95,
+    40.65
+   ]
+  },
+  "wpsl:rochester-ny-fc": null,
+  "wpsl:royals-az": null,
+  "wpsl:san-ramon-fc": {
+   "club": "San Ramon FC",
+   "league": "wpsl",
+   "venue": "Tiffany Roberts Field",
+   "matched": "Tiffany Roberts Soccer Field",
+   "osm": "way/595247739",
+   "tag": "leisure=pitch",
+   "coord": [
+    -121.89665,
+    37.75129
+   ],
+   "kmFromTown": 7.8,
+   "town": [
+    -121.97806,
+    37.78
+   ]
+  },
+  "wpsl:seattle-reign-fc-ii": {
+   "club": "Seattle Reign FC II",
+   "league": "wpsl",
+   "venue": "Starfire Field",
+   "matched": "Field #10",
+   "osm": "way/355774482",
+   "tag": "leisure=pitch",
+   "coord": [
+    -122.24988,
+    47.47233
+   ],
+   "kmFromTown": 15.8,
+   "town": [
+    -122.33,
+    47.60389
+   ]
+  },
+  "wpsl:so-cal-union-fc": null,
+  "wpsl:southern-california-eagles": null,
+  "ncaad2m:virginia-state-university": {
+   "club": "Virginia State University",
+   "league": "ncaad2m",
+   "venue": "Rogers Stadium (Capacity 7,909)",
+   "matched": "Rogers Stadium",
+   "osm": "relation/7240303",
+   "tag": "leisure=stadium",
+   "coord": [
+    -77.42209,
+    37.24099
+   ],
+   "kmFromTown": 0.4,
+   "town": [
+    -77.4195,
+    37.23834
+   ]
+  },
+  "ncaad2w:virginia-state-university": {
+   "club": "Virginia State University",
+   "league": "ncaad2w",
+   "venue": "Rogers Stadium (Capacity 7,909)",
+   "matched": "Rogers Stadium",
+   "osm": "relation/7240303",
+   "tag": "leisure=stadium",
+   "coord": [
+    -77.42209,
+    37.24099
+   ],
+   "kmFromTown": 0.4,
+   "town": [
+    -77.4195,
+    37.23834
+   ]
+  }
  }
 }

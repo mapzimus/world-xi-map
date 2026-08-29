@@ -481,5 +481,102 @@
    28.59439
   ],
   "source": "wikipedia"
+ },
+ "usl2:charlotte-independence-ii": {
+  "crest": "https://upload.wikimedia.org/wikipedia/en/thumb/3/31/Charlotte_Independence_SC_lgo.png/250px-Charlotte_Independence_SC_lgo.png",
+  "note": "crest recovered from enwiki infobox (Charlotte Independence Soccer Club); name and country (US) verified against Charlotte Independence Soccer Club"
+ },
+ "usl2:sc-united-bantams": {
+  "crest": "https://upload.wikimedia.org/wikipedia/en/thumb/1/17/Logo_for_SC_United_Bantams_%28PDL_franchise%29.jpg/250px-Logo_for_SC_United_Bantams_%28PDL_franchise%29.jpg",
+  "note": "crest recovered from enwiki infobox (SC United FC); name and country (US) verified against SC United Bantams"
+ },
+ "usl2:dothan-united-dragons": {
+  "crest": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a6/Dothan_United_logo.png/250px-Dothan_United_logo.png",
+  "note": "crest recovered from enwiki infobox (Dothan United Soccer Club); name and country (US) verified against Dothan United Dragons"
+ },
+ "usl2:mississippi-brilla": {
+  "crest": "https://upload.wikimedia.org/wikipedia/en/thumb/7/71/Mississippi_Brilla_FC_logo.png/250px-Mississippi_Brilla_FC_logo.png",
+  "note": "crest recovered from enwiki infobox (Mississippi Brilla FC); name and country (US) verified against Mississippi Brilla"
+ },
+ "usl2:hill-country-lobos": {
+  "crest": "https://upload.wikimedia.org/wikipedia/en/1/17/Hill_County_Lobos_logo.png",
+  "note": "crest recovered from enwiki infobox (Hill Country Lobos); name and country (US) verified against Hill Country Lobos"
+ },
+ "usl2:flatirons-fc": {
+  "crest": "https://commons.wikimedia.org/wiki/Special:FilePath/Flatirons%20FC%20logo.png?width=128",
+  "note": "crest recovered from wikidata P154; name and country (US) verified against Flatirons FC"
+ },
+ "wleague:long-island-rough-riders-women": {
+  "crest": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/LI_rough_riders_wordmark.png/250px-LI_rough_riders_wordmark.png",
+  "note": "crest recovered from enwiki infobox (Long Island Rough Riders (women)); name and country (US) verified against Long Island Rough Riders women"
+ },
+ "wleague:hartford-athletic": {
+  "crest": "https://commons.wikimedia.org/wiki/Special:FilePath/Hartford%20Athletic%20wordmark%20stacked%20blue.png?width=128",
+  "note": "crest recovered from wikidata P154; name and country (US) verified against Hartford Athletic"
+ },
+ "wleague:flower-city-1872": {
+  "crest": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a2/Flower_City_1872.png/250px-Flower_City_1872.png",
+  "note": "crest recovered from enwiki infobox (Flower City 1872); name and country (US) verified against Flower City 1872"
+ },
+ "wleague:dayton-dutch-lions-fc": {
+  "crest": "https://upload.wikimedia.org/wikipedia/en/thumb/e/e6/Dayton_Dutch_Lions_FC_logo.svg/250px-Dayton_Dutch_Lions_FC_logo.svg.png",
+  "note": "crest recovered from enwiki infobox (Dayton Dutch Lions); name and country (US) verified against Dayton Dutch Lions"
+ },
+ "wleague:fc-miami-city": {
+  "crest": "https://upload.wikimedia.org/wikipedia/en/thumb/3/33/FC_Miami_City_logo.png/250px-FC_Miami_City_logo.png",
+  "note": "crest recovered from enwiki infobox (FC Miami City); name and country (US) verified against FC Miami City"
+ },
+ "wleague:south-georgia-tormenta-fc": {
+  "crest": "https://upload.wikimedia.org/wikipedia/en/thumb/5/5c/Tormenta_FC_logo.svg/250px-Tormenta_FC_logo.svg.png",
+  "note": "crest recovered from enwiki infobox (Tormenta FC); name and country (US) verified against Tormenta FC"
+ },
+ "wleague:port-city-fc": {
+  "crest": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Port_City_FC_2025_logo.png/250px-Port_City_FC_2025_logo.png",
+  "note": "crest recovered from enwiki infobox (Port City FC); name and country (US) verified against Port City FC"
+ },
+ "Q86677609": {
+  "coord": [
+   19.91194,
+   50.06361
+  ],
+  "precision": "venue",
+  "source": "wikipedia",
+  "note": "Henryk Reyman Synerise Arena resolved to the Wikipedia article \"Henryk Reyman Municipal Stadium\" (searched \"Henryk Reyman Synerise Arena\"), 1.8 km from the club's town"
+ },
+ "Q137324985": {
+  "coord": [
+   -74.13561,
+   4.62355
+  ],
+  "precision": "venue",
+  "source": "wikipedia",
+  "note": "Metropolitano de Techo resolved to the Wikipedia article \"Estadio Metropolitano de Techo\" (searched \"Metropolitano de Techo\"), 12.0 km from the club's town"
+ },
+ "Q2614598": {
+  "coord": [
+   19.68581,
+   44.74837
+  ],
+  "precision": "venue",
+  "source": "osm",
+  "note": "FK Mačva Stadium matched OpenStreetMap way/387429367 \"Стадион ФК Мачва\" (leisure=stadium) via \"FK Mačva Stadium, Šabac\", 1.1 km from the club's town"
+ },
+ "Q873237": {
+  "coord": [
+   -0.70435,
+   5.53018
+  ],
+  "precision": "venue",
+  "source": "osm",
+  "note": "Swedru Sports Stadium matched OpenStreetMap way/154364341 \"Agona Swedru Stadium\" (leisure=stadium) via \"Swedru Stadium\", 0.2 km from the club's town"
+ },
+ "Q16733604": {
+  "coord": [
+   -2.32058,
+   6.45844
+  ],
+  "precision": "venue",
+  "source": "osm",
+  "note": "Dun's Park matched OpenStreetMap way/665592936 \"Dun's Park\" (leisure=pitch) via \"Dun's Park, Bibiani\", 27.1 km from the club's town"
  }
 }

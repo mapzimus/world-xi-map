@@ -32,12 +32,15 @@ const USER_AGENT = "WorldXIMap/0.1 (https://github.com/mapzimus/world-xi-map)";
 // the legend. `usa` is deliberately mixed: it holds one country's whole
 // pyramid, men's and women's tiers together, which is the point of it.
 const GROUPS = [
-  { key: "top",      label: "Top men's leagues",         genders: ["men"] },
-  { key: "usa",      label: "United States — the pyramid", genders: ["men", "women"] },
-  { key: "eu",       label: "More Europe — men",         genders: ["men"] },
-  { key: "americas", label: "Americas — men",            genders: ["men"] },
-  { key: "rest",     label: "Asia, Africa & Pacific — men", genders: ["men"] },
-  { key: "women",    label: "Women — rest of the world", genders: ["women"] },
+  { key: "top",      label: "Top men's leagues",           genders: ["men"] },
+  { key: "england",  label: "England — the pyramid",        genders: ["men"] },
+  { key: "usa",      label: "United States — the pyramid",  genders: ["men", "women"] },
+  { key: "eu",       label: "More Europe — men",            genders: ["men"] },
+  { key: "americas", label: "Americas — men",               genders: ["men"] },
+  { key: "africa",   label: "Africa — men",                 genders: ["men"] },
+  { key: "asia",     label: "Asia & Pacific — men",         genders: ["men"] },
+  { key: "ncaa",     label: "NCAA college soccer",          genders: ["men", "women"] },
+  { key: "women",    label: "Women — rest of the world",    genders: ["women"] },
 ];
 
 const LEAGUES = [
@@ -46,7 +49,7 @@ const LEAGUES = [
   { key: "bundesliga", label: "Bundesliga",                     country: "Germany",       gender: "men",   color: "#f0c23a", bbox: [5.5, 47.2, 15.1, 55.1], group: "top" },
   { key: "seriea",     label: "Serie A",                        country: "Italy",         gender: "men",   color: "#2ec4a2", bbox: [6.5, 36.5, 18.6, 47.2], group: "top" },
   { key: "ligue1",     label: "Ligue 1",                        country: "France",        gender: "men",   color: "#4aa3ff", bbox: [-5.2, 41.2, 9.7, 51.2], group: "top" },
-  { key: "championship", label: "EFL Championship",             country: "England",       gender: "men",   color: "#b39ddb", bbox: [-5.3, 49.8, 2.1, 56], group: "eu" },
+  { key: "championship", label: "EFL Championship",             country: "England",       gender: "men",   color: "#b39ddb", bbox: [-5.3, 49.8, 2.1, 56], tier: "D2", group: "england" },
   { key: "eredivisie", label: "Eredivisie",                     country: "Netherlands",   gender: "men",   color: "#ff8c1a", bbox: [3.2, 50.7, 7.3, 53.6], group: "eu" },
   { key: "primeira",   label: "Primeira Liga",                  country: "Portugal",      gender: "men",   color: "#0e8f62", bbox: [-31.5, 32.4, -6, 42.3], group: "eu" },
   { key: "scotprem",   label: "Scottish Premiership",           country: "Scotland",      gender: "men",   color: "#3d5aa8", bbox: [-7.8, 54.5, 0, 58.8], group: "eu" },
@@ -63,12 +66,21 @@ const LEAGUES = [
   { key: "nwsl",       label: "National Women's Soccer League", country: "United States", gender: "women", color: "#9be15d", bbox: [-125, 24, -66, 49.5], group: "usa", tier: "D1 · women" },
   { key: "uslsuper",   label: "USL Super League",               country: "United States", gender: "women", color: "#f06292", bbox: [-125, 24, -66, 50], group: "usa", tier: "D1 · women" },
   { key: "wleague",    label: "USL W League",                   country: "United States", gender: "women", color: "#ce93d8", bbox: [-125, 24, -66, 50], group: "usa", tier: "pre-professional · women" },
+  { key: "upsl",       label: "United Premier Soccer League",    country: "United States", gender: "men",   color: "#bcaaa4", bbox: [-180, 15, -64, 72], group: "usa", tier: "amateur · men & women" },
+  { key: "apsl",       label: "American Premier Soccer League",  country: "United States", gender: "men",   color: "#8d6e63", bbox: [-180, 15, -64, 72], group: "usa", tier: "amateur · men" },
+  { key: "wpsl",       label: "Women's Premier Soccer League",   country: "United States", gender: "women", color: "#f48fb1", bbox: [-180, 15, -64, 72], group: "usa", tier: "pre-professional · women" },
+  { key: "ncaad1m",    label: "NCAA Division I — men",           country: "United States", gender: "men",   color: "#4fc3f7", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · men" },
+  { key: "ncaad1w",    label: "NCAA Division I — women",         country: "United States", gender: "women", color: "#81d4fa", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · women" },
+  { key: "ncaad2m",    label: "NCAA Division II — men",          country: "United States", gender: "men",   color: "#4db6ac", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · men" },
+  { key: "ncaad2w",    label: "NCAA Division II — women",        country: "United States", gender: "women", color: "#80cbc4", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · women" },
+  { key: "ncaad3m",    label: "NCAA Division III — men",         country: "United States", gender: "men",   color: "#9575cd", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · men" },
+  { key: "ncaad3w",    label: "NCAA Division III — women",       country: "United States", gender: "women", color: "#b39ddb", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · women" },
   { key: "ligamx",     label: "Liga MX",                        country: "Mexico",        gender: "men",   color: "#43a047", bbox: [-118, 17.9, -86, 33.5], group: "americas" },
   { key: "brasileirao", label: "Brasileirão Série A",           country: "Brazil",        gender: "men",   color: "#fdd835", bbox: [-58, -31, -34, 0], group: "americas" },
   { key: "argprimera", label: "Primera División",               country: "Argentina",     gender: "men",   color: "#8ecae6", bbox: [-69.5, -38.5, -56, -24], group: "americas" },
-  { key: "saudipro",   label: "Saudi Pro League",               country: "Saudi Arabia",  gender: "men",   color: "#0d9488", bbox: [34, 16, 52, 32.5], group: "rest" },
-  { key: "j1",         label: "J1 League",                      country: "Japan",         gender: "men",   color: "#ba68c8", bbox: [128, 31, 142, 44], group: "rest" },
-  { key: "kleague1",   label: "K League 1",                     country: "South Korea",   gender: "men",   color: "#00acc1", bbox: [124, 33, 131, 39], group: "rest" },
+  { key: "saudipro",   label: "Saudi Pro League",               country: "Saudi Arabia",  gender: "men",   color: "#0d9488", bbox: [34, 16, 52, 32.5], group: "asia" },
+  { key: "j1",         label: "J1 League",                      country: "Japan",         gender: "men",   color: "#ba68c8", bbox: [128, 31, 142, 44], group: "asia" },
+  { key: "kleague1",   label: "K League 1",                     country: "South Korea",   gender: "men",   color: "#00acc1", bbox: [124, 33, 131, 39], group: "asia" },
   { key: "wsl",        label: "Women's Super League",           country: "England",       gender: "women", color: "#ff7ab8", bbox: [-7, 49.8, 2.1, 56], group: "women" },
   { key: "ligaf",      label: "Liga F",                         country: "Spain",         gender: "women", color: "#ffb300", bbox: [-18.5, 27.5, 4.5, 44], group: "women" },
   { key: "frauenbl",   label: "Frauen-Bundesliga",              country: "Germany",       gender: "women", color: "#ce93d8", bbox: [5.5, 47.2, 15.1, 55.1], group: "women" },
@@ -80,15 +92,71 @@ const LEAGUES = [
   { key: "swiss",      label: "Swiss Super League",              country: "Switzerland",   gender: "men",   color: "#ef6c00", bbox: [5.8, 45.7, 10.6, 47.9], group: "eu" },
   { key: "austria",    label: "Austrian Bundesliga",             country: "Austria",       gender: "men",   color: "#8d6e63", bbox: [9.4, 46.3, 17.2, 49.1], group: "eu" },
   { key: "greece",     label: "Super League Greece",             country: "Greece",        gender: "men",   color: "#5c6bc0", bbox: [19.3, 34.7, 28.3, 41.8], group: "eu" },
-  { key: "csl",        label: "Chinese Super League",            country: "China",         gender: "men",   color: "#ffa726", bbox: [73, 18, 135, 53.6], group: "rest" },
-  { key: "egypt",      label: "Egyptian Premier League",         country: "Egypt",         gender: "men",   color: "#26a69a", bbox: [24.7, 21.7, 37, 31.7], group: "rest" },
-  { key: "psl",        label: "South African Premiership",       country: "South Africa",  gender: "men",   color: "#7cb342", bbox: [16, -35, 33, -22], group: "rest" },
-  { key: "isl",        label: "Indian Super League",             country: "India",         gender: "men",   color: "#ec407a", bbox: [68, 6.5, 97.5, 35.6], group: "rest" },
-  { key: "aleaguem",   label: "A-League Men",                    country: "Australia & NZ", gender: "men",  color: "#42a5f5", bbox: [112, -47.5, 179, -10], group: "rest" },
+  { key: "csl",        label: "Chinese Super League",            country: "China",         gender: "men",   color: "#ffa726", bbox: [73, 18, 135, 53.6], group: "asia" },
+  { key: "egypt",      label: "Egyptian Premier League",         country: "Egypt",         gender: "men",   color: "#26a69a", bbox: [24.7, 21.7, 37, 31.7], group: "africa" },
+  { key: "psl",        label: "South African Premiership",       country: "South Africa",  gender: "men",   color: "#7cb342", bbox: [16, -35, 33, -22], group: "africa" },
+  { key: "isl",        label: "Indian Super League",             country: "India",         gender: "men",   color: "#ec407a", bbox: [68, 6.5, 97.5, 35.6], group: "asia" },
+  { key: "aleaguem",   label: "A-League Men",                    country: "Australia & NZ", gender: "men",  color: "#42a5f5", bbox: [112, -47.5, 179, -10], group: "asia" },
   { key: "ligamxfem",  label: "Liga MX Femenil",                 country: "Mexico",        gender: "women", color: "#aed581", bbox: [-118, 17.9, -86, 33.5], group: "women" },
   { key: "aleaguew",   label: "A-League Women",                  country: "Australia & NZ", gender: "women", color: "#80deea", bbox: [112, -47.5, 179, -10], group: "women" },
   { key: "eredivisiev", label: "Eredivisie Vrouwen",             country: "Netherlands",   gender: "women", color: "#ffcc80", bbox: [3.2, 50.7, 7.3, 53.6], group: "women" },
   { key: "damallsvenskan", label: "Damallsvenskan",              country: "Sweden",        gender: "women", color: "#f48fb1", bbox: [10.5, 55, 24.5, 69.5], group: "women" },
+
+  // --- England, below the Championship -------------------------------------
+  { key: "efl1",       label: "EFL League One",                  country: "England",       gender: "men",   color: "#6d8fff", bbox: [-7, 49.8, 2.1, 56], tier: "D3", group: "england" },
+  { key: "efl2",       label: "EFL League Two",                  country: "England",       gender: "men",   color: "#9aa9ff", bbox: [-7, 49.8, 2.1, 56], tier: "D4", group: "england" },
+  { key: "natlge",     label: "National League",                 country: "England",       gender: "men",   color: "#c3b5fd", bbox: [-7, 49.8, 2.1, 56], tier: "D5", group: "england" },
+
+  // --- second tiers of the big five (and the Netherlands) ------------------
+  { key: "bundesliga2", label: "2. Bundesliga",                  country: "Germany",       gender: "men",   color: "#d4a72c", bbox: [5.5, 47.2, 15.1, 55.1], tier: "D2", group: "eu" },
+  { key: "serieb",     label: "Serie B",                         country: "Italy",         gender: "men",   color: "#d96a5a", bbox: [6.6, 35.4, 18.6, 47.1], tier: "D2", group: "eu" },
+  { key: "laliga2",    label: "Segunda División",                country: "Spain",         gender: "men",   color: "#e08a6a", bbox: [-18.5, 27.5, 4.5, 44], tier: "D2", group: "eu" },
+  { key: "ligue2",     label: "Ligue 2",                         country: "France",        gender: "men",   color: "#7f9cd6", bbox: [-5.2, 41.3, 9.6, 51.1], tier: "D2", group: "eu" },
+  { key: "eerste",     label: "Eerste Divisie",                  country: "Netherlands",   gender: "men",   color: "#d98a3a", bbox: [3.2, 50.7, 7.3, 53.6], tier: "D2", group: "eu" },
+
+  // --- the rest of Europe ---------------------------------------------------
+  { key: "poland",     label: "Ekstraklasa",                     country: "Poland",        gender: "men",   color: "#d64545", bbox: [14.1, 49, 24.2, 54.9], group: "eu" },
+  { key: "czech",      label: "Czech First League",              country: "Czechia",       gender: "men",   color: "#4f9bd6", bbox: [12.1, 48.5, 18.9, 51.1], group: "eu" },
+  { key: "croatia",    label: "Croatian Football League",        country: "Croatia",       gender: "men",   color: "#e05b5b", bbox: [13.4, 42.3, 19.5, 46.6], group: "eu" },
+  { key: "serbia",     label: "Serbian SuperLiga",               country: "Serbia",        gender: "men",   color: "#b0453f", bbox: [18.8, 42.2, 23.0, 46.2], group: "eu" },
+  { key: "romania",    label: "Liga I",                          country: "Romania",       gender: "men",   color: "#f2c14e", bbox: [20.2, 43.6, 29.7, 48.3], group: "eu" },
+  { key: "ukraine",    label: "Ukrainian Premier League",        country: "Ukraine",       gender: "men",   color: "#5bc0eb", bbox: [22.1, 44.3, 40.2, 52.4], group: "eu" },
+  { key: "russia",     label: "Russian Premier League",          country: "Russia",        gender: "men",   color: "#8fa1b3", bbox: [19.6, 41.2, 180, 82], group: "eu" },
+  { key: "hungary",    label: "Nemzeti Bajnokság I",             country: "Hungary",       gender: "men",   color: "#4caf50", bbox: [16.1, 45.7, 22.9, 48.6], group: "eu" },
+  { key: "bulgaria",   label: "First Professional League",       country: "Bulgaria",      gender: "men",   color: "#2e9e6b", bbox: [22.3, 41.2, 28.6, 44.2], group: "eu" },
+  { key: "slovakia",   label: "Slovak First Football League",    country: "Slovakia",      gender: "men",   color: "#7e57c2", bbox: [16.8, 47.7, 22.6, 49.6], group: "eu" },
+  { key: "slovenia",   label: "Slovenian PrvaLiga",              country: "Slovenia",      gender: "men",   color: "#26c6da", bbox: [13.3, 45.4, 16.6, 46.9], group: "eu" },
+  { key: "finland",    label: "Veikkausliiga",                   country: "Finland",       gender: "men",   color: "#64b5f6", bbox: [19.1, 59.7, 31.6, 70.1], group: "eu" },
+  { key: "ireland",    label: "League of Ireland Premier Div.",  country: "Ireland",       gender: "men",   color: "#43a047", bbox: [-10.7, 51.4, -5.3, 55.4], group: "eu" },
+
+  // --- Africa ---------------------------------------------------------------
+  { key: "morocco",    label: "Botola Pro",                      country: "Morocco",       gender: "men",   color: "#c1440e", bbox: [-17.1, 21, -1, 36], group: "africa" },
+  { key: "nigeria",    label: "Nigeria Premier Football League", country: "Nigeria",       gender: "men",   color: "#2e7d32", bbox: [2.6, 4.2, 14.7, 13.9], group: "africa" },
+  { key: "algeria",    label: "Ligue Professionnelle 1",         country: "Algeria",       gender: "men",   color: "#00897b", bbox: [-8.7, 18.9, 12, 37.1], group: "africa" },
+  { key: "tunisia",    label: "Ligue Professionnelle 1",         country: "Tunisia",       gender: "men",   color: "#d84315", bbox: [7.5, 30.2, 11.6, 37.6], group: "africa" },
+  { key: "ghana",      label: "Ghana Premier League",            country: "Ghana",         gender: "men",   color: "#fbc02d", bbox: [-3.3, 4.7, 1.2, 11.2], group: "africa" },
+
+  // --- Asia -----------------------------------------------------------------
+  { key: "iran",       label: "Persian Gulf Pro League",         country: "Iran",          gender: "men",   color: "#00838f", bbox: [44, 25, 63.4, 39.8], group: "asia" },
+  { key: "thailand",   label: "Thai League 1",                   country: "Thailand",      gender: "men",   color: "#d81b60", bbox: [97.3, 5.6, 105.7, 20.5], group: "asia" },
+  { key: "indonesia",  label: "Super League",                    country: "Indonesia",     gender: "men",   color: "#e53935", bbox: [95, -11, 141, 6], group: "asia" },
+  { key: "uzbekistan", label: "Uzbekistan Super League",         country: "Uzbekistan",    gender: "men",   color: "#039be5", bbox: [55.9, 37.2, 73.2, 45.6], group: "asia" },
+  { key: "uae",        label: "UAE Pro League",                  country: "UAE",           gender: "men",   color: "#6a1b9a", bbox: [51.5, 22.6, 56.4, 26.1], group: "asia" },
+  { key: "qatar",      label: "Qatar Stars League",              country: "Qatar",         gender: "men",   color: "#ad1457", bbox: [50.7, 24.4, 51.7, 26.2], group: "asia" },
+  { key: "vietnam",    label: "V.League 1",                      country: "Vietnam",       gender: "men",   color: "#c62828", bbox: [102.1, 8.2, 109.5, 23.4], group: "asia" },
+  { key: "malaysia",   label: "Malaysia Super League",           country: "Malaysia",      gender: "men",   color: "#1565c0", bbox: [99.6, 0.8, 119.3, 7.4], group: "asia" },
+  { key: "iraq",       label: "Iraq Stars League",               country: "Iraq",          gender: "men",   color: "#558b2f", bbox: [38.8, 29, 48.6, 37.4], group: "asia" },
+
+  // --- the Americas ---------------------------------------------------------
+  { key: "canada",     label: "Canadian Premier League",         country: "Canada",        gender: "men",   color: "#e53935", bbox: [-141, 41.7, -52.6, 70], group: "americas" },
+  { key: "costarica",  label: "Liga FPD",                        country: "Costa Rica",    gender: "men",   color: "#1e88e5", bbox: [-86, 8, -82.5, 11.2], group: "americas" },
+  { key: "colombia",   label: "Categoría Primera A",             country: "Colombia",      gender: "men",   color: "#fdd835", bbox: [-79.1, -4.3, -66.8, 12.6], group: "americas" },
+  { key: "chile",      label: "Primera División",                country: "Chile",         gender: "men",   color: "#d32f2f", bbox: [-75.7, -56, -66.4, -17.5], group: "americas" },
+  { key: "uruguay",    label: "Primera División",                country: "Uruguay",       gender: "men",   color: "#29b6f6", bbox: [-58.5, -35.0, -53.1, -30.1], group: "americas" },
+  { key: "peru",       label: "Liga 1",                          country: "Peru",          gender: "men",   color: "#ef5350", bbox: [-81.4, -18.4, -68.6, 0.1], group: "americas" },
+  { key: "ecuador",    label: "LigaPro Serie A",                 country: "Ecuador",       gender: "men",   color: "#ffb300", bbox: [-92.1, -5.0, -75.2, 1.7], group: "americas" },
+  { key: "bolivia",    label: "División Profesional",            country: "Bolivia",       gender: "men",   color: "#66bb6a", bbox: [-69.7, -22.9, -57.5, -9.7], group: "americas" },
+  { key: "venezuela",  label: "Liga FUTVE",                      country: "Venezuela",     gender: "men",   color: "#8e24aa", bbox: [-73.4, 0.6, -59.8, 12.2], group: "americas" },
 ];
 
 for (const lg of LEAGUES) {
@@ -222,6 +290,13 @@ async function crestForArticle(article) {
   return result;
 }
 
+// Crests committed alongside the data, for the clubs no free source carries.
+const crestDir = path.join(root, "data", "crests");
+const localCrests = new Set(
+  fs.existsSync(crestDir)
+    ? fs.readdirSync(crestDir).filter((f) => f.endsWith(".png")).map((f) => f.slice(0, -4))
+    : []);
+
 // P154 Commons files render via Special:FilePath, also as 128px thumbs
 const commonsThumb = (fileUri) =>
   `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(decodeURIComponent(fileUri.replace("http://commons.wikimedia.org/wiki/Special:FilePath/", "")))}?width=128`;
@@ -236,7 +311,7 @@ const geoCache = fs.existsSync(geoCachePath) ? JSON.parse(fs.readFileSync(geoCac
 let geoDirty = false;
 let geoSinceFlush = 0;
 
-const GEO_CACHE_V = 3;
+const GEO_CACHE_V = 4;
 const round5 = (n) => Math.round(n * 1e5) / 1e5;
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -316,26 +391,31 @@ const NEAR_TOWN_KM = 40;
 async function geocodeByLabel(label, near) {
   if (!label || !near) return null;
   const key = `label:${label}`;
-  const hit = geoCache[key];
-  if (hit && hit.v === GEO_CACHE_V && !refresh) return hit.result;
-  let coord = null;
-  const found = await fetchJson(`https://www.wikidata.org/w/api.php?action=wbsearchentities` +
-    `&search=${encodeURIComponent(label)}&language=en&format=json&limit=5&type=item`);
-  const ids = (found.search ?? []).map((x) => x.id);
-  if (ids.length) {
-    const ents = await fetchJson(`https://www.wikidata.org/w/api.php?action=wbgetentities` +
-      `&ids=${ids.join("|")}&props=claims&format=json`);
-    for (const qid of ids) {
-      const p = ents.entities?.[qid]?.claims?.P625?.[0]?.mainsnak?.datavalue?.value;
-      if (!p) continue;
-      const candidate = [round5(p.longitude), round5(p.latitude)];
-      if (haversineKm(near, candidate) <= NEAR_TOWN_KM) { coord = candidate; break; }
+  // The cache holds the search *candidates*, not the accepted answer. Caching
+  // the answer keyed on the label alone silently handed the second club with a
+  // ground called "Alumni Stadium" the first club's coordinate — which is how
+  // Delaware State ended up 946 km away, in Boston. The proximity guard has to
+  // be applied per club, so it is applied on the way out of the cache.
+  let candidates = geoCache[key]?.v === GEO_CACHE_V && !refresh ? geoCache[key].candidates : null;
+  if (!candidates) {
+    candidates = [];
+    const found = await fetchJson(`https://www.wikidata.org/w/api.php?action=wbsearchentities` +
+      `&search=${encodeURIComponent(label)}&language=en&format=json&limit=5&type=item`);
+    const ids = (found.search ?? []).map((x) => x.id);
+    if (ids.length) {
+      const ents = await fetchJson(`https://www.wikidata.org/w/api.php?action=wbgetentities` +
+        `&ids=${ids.join("|")}&props=claims&format=json`);
+      for (const qid of ids) {
+        const p = ents.entities?.[qid]?.claims?.P625?.[0]?.mainsnak?.datavalue?.value;
+        if (p) candidates.push([round5(p.longitude), round5(p.latitude)]);
+      }
     }
+    geoCache[key] = { v: GEO_CACHE_V, candidates };
+    geoDirty = true;
+    if (++geoSinceFlush >= 25) saveGeoCache();
   }
-  geoCache[key] = { v: GEO_CACHE_V, result: coord ? { coord, source: "wikidata" } : null };
-  geoDirty = true;
-  if (++geoSinceFlush >= 25) saveGeoCache();
-  return geoCache[key].result;
+  const coord = candidates.find((c) => haversineKm(near, c) <= NEAR_TOWN_KM) ?? null;
+  return coord ? { coord, source: "wikidata" } : null;
 }
 
 function saveGeoCache() {
@@ -361,6 +441,15 @@ const osmVenues = fs.existsSync(osmPath) ? (JSON.parse(fs.readFileSync(osmPath, 
 const groundPath = path.join(root, "data", "ground-locations.json");
 const groundLocations = fs.existsSync(groundPath)
   ? (JSON.parse(fs.readFileSync(groundPath, "utf8")).venues ?? {})
+  : {};
+
+// NCAA programmes are placed on their campus, not a ground: a university is
+// not a football club, and Wikidata carries no home venue (P115) for any of
+// them. These are campus centroids and are emitted with precision "campus",
+// which the map labels approximate exactly as it does a club on its town.
+const campusPath = path.join(root, "data", "ncaa-campuses.json");
+const ncaaCampuses = fs.existsSync(campusPath)
+  ? (JSON.parse(fs.readFileSync(campusPath, "utf8")).campuses ?? {})
   : {};
 
 // Rosters are data and can be hand-edited, so the pipeline does not trust them
@@ -415,16 +504,46 @@ for (const league of LEAGUES) {
     // Resolve the ground before the town, and say which one we ended up on.
     // A trailing "(Town)" is a Wikipedia disambiguator, not part of the name,
     // so the bare name is tried too.
+    // An NCAA placement short-circuits the ground and town lookups. Where the
+    // programme's article names its ground as a wikilink the coordinate is that
+    // stadium's own, and the record says precision "venue"; otherwise it is the
+    // campus centroid, and says so.
+    const campus = !coord ? ncaaCampuses[base] : null;
+    if (campus?.coord) {
+      coord = campus.coord;
+      precision = campus.precision ?? "campus";
+      source = campus.source ?? "wikidata";
+      if (campus.venue && !o.venue) venueName = campus.venue;
+    }
+    // 686 programmes name a ground whose article does not exist. Those names
+    // are searchable, but "Ranger Field" or "Soccer Complex" will match
+    // somewhere in the world if asked without qualification — so the campus
+    // doubles as the guard: a hit is only accepted within 35 km of it.
+    // Otherwise the programme keeps its campus pin and says so.
+    if (precision === "campus" && cleanVenue(entry.venue)) {
+      const near = await geocodeByLabel(cleanVenue(entry.venue), coord);
+      if (near) { coord = near.coord; precision = "venue"; source = near.source; }
+    }
     const rosterVenue = cleanVenue(entry.venue);
+    // The town is resolved first so it can vet the ground. Looking a ground up
+    // by title alone accepts any article that happens to carry that name:
+    // "Blackburn High School" is in Melbourne and "Lions Stadium" is in
+    // Queensland, which is where two Nebraska and Minnesota clubs ended up.
+    // Distinctive stadium names are fine either way; generic American ones are
+    // a coin flip across the planet without this.
+    const townCoord = !coord && entry.city ? await geocode(entry.city) : null;
     if (!coord && rosterVenue) {
       const bare = rosterVenue.replace(/\s*\([^)]*\)\s*$/, "").trim();
       for (const candidate of bare && bare !== rosterVenue ? [rosterVenue, bare] : [rosterVenue]) {
         const hit = await geocode(candidate);
-        if (hit) { coord = hit.coord; precision = "venue"; source = hit.source; break; }
+        if (!hit) continue;
+        if (townCoord && haversineKm(townCoord.coord, hit.coord) > NEAR_TOWN_KM) {
+          warnings.push(`${league.label} / ${name} (${id}): "${candidate}" resolves ${Math.round(haversineKm(townCoord.coord, hit.coord))} km from ${entry.city}, rejected`);
+          continue;
+        }
+        coord = hit.coord; precision = "venue"; source = hit.source; break;
       }
     }
-    // only pay for the town lookup when the ground did not resolve
-    const townCoord = !coord && entry.city ? await geocode(entry.city) : null;
     if (!coord && rosterVenue) {
       const byLabel = await geocodeByLabel(rosterVenue, townCoord?.coord ?? null);
       if (byLabel) { coord = byLabel.coord; precision = "venue"; source = byLabel.source; }
@@ -457,8 +576,17 @@ for (const league of LEAGUES) {
     if (!inBbox(coord, league.bbox)) {
       warnings.push(`${league.label} / ${name} (${id}): coordinate ${coord} outside ${league.country} bbox`);
     }
-    if (!capacity) warnings.push(`${league.label} / ${name} (${id}): no capacity`);
+    if (!capacity && precision !== "campus") warnings.push(`${league.label} / ${name} (${id}): no capacity`);
+    // A crest committed under data/crests wins: those are the clubs Wikipedia
+    // and Wikidata have nothing for, fetched by scripts/fetch-crests.mjs. The
+    // path stays relative to the data file so the hosted mirror resolves it too.
     let crest = o.crest ?? null;
+    if (!crest && localCrests.has(base)) crest = `crests/${base}.png`;
+    if (!crest && localCrests.has(id)) crest = `crests/${id}.png`;
+    // The programme's own crest is already a resolved thumbnail URL; the
+    // institution's is a Commons file that still needs one.
+    if (!crest && campus?.crest) crest = campus.crest;
+    if (!crest && campus?.logo) crest = commonsThumb(campus.logo);
     if (!crest && club.article) crest = await crestForArticle(club.article);
     if (!crest && club.logo) crest = commonsThumb(club.logo);
     features.push({
@@ -516,7 +644,10 @@ if (!checkOnly) {
     type: "FeatureCollection",
     metadata: {
       generated: new Date().toISOString().slice(0, 10),
-      seasons: "2025-26 Europe & Saudi Arabia · 2026 Americas & Korea · 2026-27 Japan",
+      // Every league's roster comes from a named season article, and they do not
+      // all run to the same calendar. The exact article per league is recorded
+      // in data/roster-sources.json rather than summarised away here.
+      seasons: "2026-27 Europe, Africa & much of Asia · 2026 the Americas, Japan & Korea · a few leagues still on 2025-26",
       source: "Wikidata (CC0) and Wikipedia; rosters hand-curated; some grounds geocoded from OpenStreetMap and the US Census Bureau",
       attribution: "Club and stadium data from Wikidata (CC0) and Wikipedia. " +
                    "Grounds marked source \"osm\" are © OpenStreetMap contributors, ODbL 1.0 " +
