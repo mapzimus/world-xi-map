@@ -9041,35 +9041,57 @@
    "venue": "CBU Soccer Stadium"
   },
   {
-   "name": "California Polytechnic State University, San Luis Obispo (Cal Poly)",
+   "name": "California Polytechnic State University, San Luis Obispo",
    "id": "ncaad1m:california-polytechnic-state-university-san-luis-obispo-cal-poly",
    "city": "San Luis Obispo, California",
+   "aka": [
+    "Cal Poly",
+    "California Polytechnic State University, San Luis Obispo (Cal Poly)"
+   ],
    "venue": "Mustang Memorial Field",
    "capacity": 11075
   },
   {
-   "name": "California State University, Bakersfield (Bakersfield/Cal State Bakersfield)",
+   "name": "California State University, Bakersfield",
    "id": "ncaad1m:california-state-university-bakersfield-bakersfield-cal-state-bakersfield",
    "city": "Bakersfield, California",
+   "aka": [
+    "Bakersfield",
+    "Cal State Bakersfield",
+    "California State University, Bakersfield (Bakersfield/Cal State Bakersfield)"
+   ],
    "venue": "Main Soccer Field",
    "capacity": 2000
   },
   {
-   "name": "California State University, Fullerton (Cal State Fullerton)",
+   "name": "California State University, Fullerton",
    "id": "ncaad1m:california-state-university-fullerton-cal-state-fullerton",
    "city": "Fullerton, California",
+   "aka": [
+    "Cal State Fullerton",
+    "California State University, Fullerton (Cal State Fullerton)"
+   ],
    "venue": "Titan Stadium"
   },
   {
-   "name": "California State University, Northridge (Cal State Northridge/CSUN)",
+   "name": "California State University, Northridge",
    "id": "ncaad1m:california-state-university-northridge-cal-state-northridge-csun",
    "city": "Northridge, Los Angeles, California",
+   "aka": [
+    "Cal State Northridge",
+    "CSUN",
+    "California State University, Northridge (Cal State Northridge/CSUN)"
+   ],
    "venue": "Matador Soccer Field"
   },
   {
-   "name": "California State University, Sacramento (Sacramento State)",
+   "name": "California State University, Sacramento",
    "id": "ncaad1m:california-state-university-sacramento-sacramento-state",
    "city": "Sacramento, California",
+   "aka": [
+    "Sacramento State",
+    "California State University, Sacramento (Sacramento State)"
+   ],
    "venue": "Hornet Field"
   },
   {
@@ -9127,9 +9149,13 @@
    "capacity": 1300
   },
   {
-   "name": "College of Charleston (Charleston)",
+   "name": "College of Charleston",
    "id": "ncaad1m:college-of-charleston-charleston",
    "city": "Charleston, South Carolina",
+   "aka": [
+    "Charleston",
+    "College of Charleston (Charleston)"
+   ],
    "venue": "Ralph Lundy Field at Patriots Point"
   },
   {
@@ -9140,9 +9166,13 @@
    "capacity": 1320
   },
   {
-   "name": "College of William & Mary (William & Mary)",
+   "name": "College of William & Mary",
    "id": "ncaad1m:college-of-william-mary-william-mary",
    "city": "Williamsburg, Virginia",
+   "aka": [
+    "William & Mary",
+    "College of William & Mary (William & Mary)"
+   ],
    "venue": "Albert–Daly Field",
    "capacity": 2271
   },
@@ -9217,9 +9247,13 @@
    "capacity": 2200
   },
   {
-   "name": "East Tennessee State University (ETSU)",
+   "name": "East Tennessee State University",
    "id": "ncaad1m:east-tennessee-state-university-etsu",
    "city": "Johnson City, Tennessee",
+   "aka": [
+    "ETSU",
+    "East Tennessee State University (ETSU)"
+   ],
    "venue": "Summers-Taylor Stadium",
    "capacity": 2000
   },
@@ -9250,23 +9284,35 @@
    "venue": "University Stadium"
   },
   {
-   "name": "Florida Atlantic University (FAU)",
+   "name": "Florida Atlantic University",
    "id": "ncaad1m:florida-atlantic-university-fau",
    "city": "Boca Raton, Florida",
+   "aka": [
+    "FAU",
+    "Florida Atlantic University (FAU)"
+   ],
    "venue": "FAU Soccer Stadium",
    "capacity": 1000
   },
   {
-   "name": "Florida Gulf Coast University (FGCU)",
+   "name": "Florida Gulf Coast University",
    "id": "ncaad1m:florida-gulf-coast-university-fgcu",
    "city": "Fort Myers, Florida",
+   "aka": [
+    "FGCU",
+    "Florida Gulf Coast University (FGCU)"
+   ],
    "venue": "FGCU Soccer Complex",
    "capacity": 1500
   },
   {
-   "name": "Florida International University (FIU)",
+   "name": "Florida International University",
    "id": "ncaad1m:florida-international-university-fiu",
    "city": "Miami, Florida",
+   "aka": [
+    "FIU",
+    "Florida International University (FIU)"
+   ],
    "venue": "FIU Soccer Stadium",
    "capacity": 2000
   },
@@ -9375,16 +9421,24 @@
    "capacity": 7086
   },
   {
-   "name": "Indiana University Bloomington (Indiana)",
+   "name": "Indiana University Bloomington",
    "id": "ncaad1m:indiana-university-bloomington-indiana",
    "city": "Bloomington, Indiana",
+   "aka": [
+    "Indiana",
+    "Indiana University Bloomington (Indiana)"
+   ],
    "venue": "Bill Armstrong Stadium",
    "capacity": 6500
   },
   {
-   "name": "Indiana University Indianapolis (IU Indy)",
+   "name": "Indiana University Indianapolis",
    "id": "ncaad1m:indiana-university-indianapolis-iu-indy",
    "city": "Indianapolis, Indiana",
+   "aka": [
+    "IU Indy",
+    "Indiana University Indianapolis (IU Indy)"
+   ],
    "venue": "Michael A. Carroll Stadium"
   },
   {
@@ -9454,9 +9508,13 @@
    "capacity": 1500
   },
   {
-   "name": "Long Island University (LIU)",
+   "name": "Long Island University",
    "id": "ncaad1m:long-island-university-liu",
    "city": "Brookville, New York",
+   "aka": [
+    "LIU",
+    "Long Island University (LIU)"
+   ],
    "venue": "LIU Soccer Park"
   },
   {
@@ -9563,9 +9621,13 @@
    "capacity": 1000
   },
   {
-   "name": "New Jersey Institute of Technology (NJIT)",
+   "name": "New Jersey Institute of Technology",
    "id": "ncaad1m:new-jersey-institute-of-technology-njit",
    "city": "Newark, New Jersey",
+   "aka": [
+    "NJIT",
+    "New Jersey Institute of Technology (NJIT)"
+   ],
    "venue": "Lubetkin Field at Mal Simon Stadium"
   },
   {
@@ -9576,9 +9638,13 @@
    "capacity": 1200
   },
   {
-   "name": "North Carolina State University (NC State)",
+   "name": "North Carolina State University",
    "id": "ncaad1m:north-carolina-state-university-nc-state",
    "city": "Raleigh, North Carolina",
+   "aka": [
+    "NC State",
+    "North Carolina State University (NC State)"
+   ],
    "venue": "Dail Soccer Field",
    "capacity": 3000
   },
@@ -9590,9 +9656,13 @@
    "capacity": 7000
   },
   {
-   "name": "Northern Illinois University (NIU)",
+   "name": "Northern Illinois University",
    "id": "ncaad1m:northern-illinois-university-niu",
    "city": "DeKalb, Illinois",
+   "aka": [
+    "NIU",
+    "Northern Illinois University (NIU)"
+   ],
    "venue": "NIU Soccer Complex",
    "capacity": 1500
   },
@@ -9643,9 +9713,13 @@
    "capacity": 1500
   },
   {
-   "name": "Pennsylvania State University (Penn State)",
+   "name": "Pennsylvania State University",
    "id": "ncaad1m:pennsylvania-state-university-penn-state",
    "city": "University Park, Pennsylvania",
+   "aka": [
+    "Penn State",
+    "Pennsylvania State University (Penn State)"
+   ],
    "venue": "Jeffrey Field",
    "capacity": 5000
   },
@@ -9670,15 +9744,23 @@
    "capacity": 3000
   },
   {
-   "name": "Purdue University Fort Wayne (Purdue Fort Wayne)",
+   "name": "Purdue University Fort Wayne",
    "id": "ncaad1m:purdue-university-fort-wayne-purdue-fort-wayne",
    "city": "Fort Wayne, Indiana",
+   "aka": [
+    "Purdue Fort Wayne",
+    "Purdue University Fort Wayne (Purdue Fort Wayne)"
+   ],
    "venue": "Hefner Soccer Complex"
   },
   {
-   "name": "Queens University of Charlotte [Queens (NC)]",
+   "name": "Queens University of Charlotte",
    "id": "ncaad1m:queens-university-of-charlotte-queens-nc",
    "city": "Charlotte, North Carolina",
+   "aka": [
+    "Queens (NC)",
+    "Queens University of Charlotte [Queens (NC)]"
+   ],
    "venue": "Sports Complex at Marion Diehl Park"
   },
   {
@@ -9708,9 +9790,13 @@
    "venue": "North Athletic Complex"
   },
   {
-   "name": "Rutgers University–New Brunswick (Rutgers)",
+   "name": "Rutgers University–New Brunswick",
    "id": "ncaad1m:rutgers-university-new-brunswick-rutgers",
    "city": "Piscataway, New Jersey",
+   "aka": [
+    "Rutgers",
+    "Rutgers University–New Brunswick (Rutgers)"
+   ],
    "venue": "Yurcak Field",
    "capacity": 5000
   },
@@ -9789,16 +9875,25 @@
    "venue": "Hickey Field"
   },
   {
-   "name": "Southern Illinois University Edwardsville (SIU Edwardsville/SIUE)",
+   "name": "Southern Illinois University Edwardsville",
    "id": "ncaad1m:southern-illinois-university-edwardsville-siu-edwardsville-siue",
    "city": "Edwardsville, Illinois",
+   "aka": [
+    "SIU Edwardsville",
+    "SIUE",
+    "Southern Illinois University Edwardsville (SIU Edwardsville/SIUE)"
+   ],
    "venue": "Ralph Korte Stadium",
    "capacity": 4000
   },
   {
-   "name": "Southern Methodist University (SMU)",
+   "name": "Southern Methodist University",
    "id": "ncaad1m:southern-methodist-university-smu",
    "city": "Dallas, Texas",
+   "aka": [
+    "SMU",
+    "Southern Methodist University (SMU)"
+   ],
    "venue": "Washburne Stadium",
    "capacity": 2577
   },
@@ -9855,30 +9950,48 @@
    "capacity": 500
   },
   {
-   "name": "United States Air Force Academy (Air Force)",
+   "name": "United States Air Force Academy",
    "id": "ncaad1m:united-states-air-force-academy-air-force",
    "city": "USAF Academy, Colorado",
+   "aka": [
+    "Air Force",
+    "United States Air Force Academy (Air Force)"
+   ],
    "venue": "Cadet Soccer Stadium",
    "capacity": 1000
   },
   {
-   "name": "United States Military Academy (Army/Army West Point)",
+   "name": "United States Military Academy",
    "id": "ncaad1m:united-states-military-academy-army-army-west-point",
    "city": "West Point, New York",
+   "aka": [
+    "Army",
+    "Army West Point",
+    "United States Military Academy (Army/Army West Point)"
+   ],
    "venue": "Malek Stadium at Clinton Field",
    "capacity": 1500
   },
   {
-   "name": "United States Naval Academy (Navy/Annapolis)",
+   "name": "United States Naval Academy",
    "id": "ncaad1m:united-states-naval-academy-navy-annapolis",
    "city": "Annapolis, Maryland",
+   "aka": [
+    "Navy",
+    "Annapolis",
+    "United States Naval Academy (Navy/Annapolis)"
+   ],
    "venue": "Glenn Warner Soccer Facility",
    "capacity": 2500
   },
   {
-   "name": "University at Albany (Albany)",
+   "name": "University at Albany",
    "id": "ncaad1m:university-at-albany-albany",
    "city": "Albany, New York",
+   "aka": [
+    "Albany",
+    "University at Albany (Albany)"
+   ],
    "venue": "Bob Ford Field at Tom & Mary Casey Stadium",
    "capacity": 8500
   },
@@ -9890,58 +10003,92 @@
    "capacity": 5800
   },
   {
-   "name": "University of Alabama at Birmingham (UAB)",
+   "name": "University of Alabama at Birmingham",
    "id": "ncaad1m:university-of-alabama-at-birmingham-uab",
    "city": "Birmingham, Alabama",
+   "aka": [
+    "UAB",
+    "University of Alabama at Birmingham (UAB)"
+   ],
    "venue": "PNC Field",
    "capacity": 5000
   },
   {
-   "name": "University of California, Berkeley (California/Cal)",
+   "name": "University of California, Berkeley",
    "id": "ncaad1m:university-of-california-berkeley-california-cal",
    "city": "Berkeley, California",
+   "aka": [
+    "California",
+    "Cal",
+    "University of California, Berkeley (California/Cal)"
+   ],
    "venue": "Edwards Stadium",
    "capacity": 22000
   },
   {
-   "name": "University of California, Davis (UC Davis)",
+   "name": "University of California, Davis",
    "id": "ncaad1m:university-of-california-davis-uc-davis",
    "city": "Davis, California",
+   "aka": [
+    "UC Davis",
+    "University of California, Davis (UC Davis)"
+   ],
    "venue": "Aggie Soccer Field",
    "capacity": 1000
   },
   {
-   "name": "University of California, Irvine (UC Irvine)",
+   "name": "University of California, Irvine",
    "id": "ncaad1m:university-of-california-irvine-uc-irvine",
    "city": "Irvine, California",
+   "aka": [
+    "UC Irvine",
+    "University of California, Irvine (UC Irvine)"
+   ],
    "venue": "Anteater Stadium",
    "capacity": 2500
   },
   {
-   "name": "University of California, Los Angeles (UCLA)",
+   "name": "University of California, Los Angeles",
    "id": "ncaad1m:university-of-california-los-angeles-ucla",
    "city": "Los Angeles, California",
+   "aka": [
+    "UCLA",
+    "University of California, Los Angeles (UCLA)"
+   ],
    "venue": "Wallis Annenberg Stadium",
    "capacity": 3000
   },
   {
-   "name": "University of California, Riverside (UC Riverside)",
+   "name": "University of California, Riverside",
    "id": "ncaad1m:university-of-california-riverside-uc-riverside",
    "city": "Riverside, California",
+   "aka": [
+    "UC Riverside",
+    "University of California, Riverside (UC Riverside)"
+   ],
    "venue": "UCR Soccer Stadium",
    "capacity": 878
   },
   {
-   "name": "University of California, San Diego (UC San Diego/UCSD)",
+   "name": "University of California, San Diego",
    "id": "ncaad1m:university-of-california-san-diego-uc-san-diego-ucsd",
    "city": "La Jolla, San Diego, California",
+   "aka": [
+    "UC San Diego",
+    "UCSD",
+    "University of California, San Diego (UC San Diego/UCSD)"
+   ],
    "venue": "Triton Soccer Stadium",
    "capacity": 750
   },
   {
-   "name": "University of California, Santa Barbara (UC Santa Barbara)",
+   "name": "University of California, Santa Barbara",
    "id": "ncaad1m:university-of-california-santa-barbara-uc-santa-barbara",
    "city": "Santa Barbara, California",
+   "aka": [
+    "UC Santa Barbara",
+    "University of California, Santa Barbara (UC Santa Barbara)"
+   ],
    "venue": "Harder Stadium",
    "capacity": 17000
   },
@@ -9952,16 +10099,24 @@
    "venue": "Bill Stephens"
   },
   {
-   "name": "University of Central Florida (UCF)",
+   "name": "University of Central Florida",
    "id": "ncaad1m:university-of-central-florida-ucf",
    "city": "Orlando, Florida",
+   "aka": [
+    "UCF",
+    "University of Central Florida (UCF)"
+   ],
    "venue": "UCF Soccer and Track Stadium",
    "capacity": 2000
   },
   {
-   "name": "University of Connecticut (UConn)",
+   "name": "University of Connecticut",
    "id": "ncaad1m:university-of-connecticut-uconn",
    "city": "Storrs, Connecticut",
+   "aka": [
+    "UConn",
+    "University of Connecticut (UConn)"
+   ],
    "venue": "Morrone Stadium",
    "capacity": 5100
   },
@@ -10001,9 +10156,13 @@
    "capacity": 2500
   },
   {
-   "name": "University of Illinois Chicago (UIC)",
+   "name": "University of Illinois Chicago",
    "id": "ncaad1m:university-of-illinois-chicago-uic",
    "city": "Chicago, Illinois",
+   "aka": [
+    "UIC",
+    "University of Illinois Chicago (UIC)"
+   ],
    "venue": "Flames Field",
    "capacity": 1000
   },
@@ -10022,30 +10181,46 @@
    "capacity": 5300
   },
   {
-   "name": "University of Maryland, Baltimore County (UMBC)",
+   "name": "University of Maryland, Baltimore County",
    "id": "ncaad1m:university-of-maryland-baltimore-county-umbc",
    "city": "Catonsville, Maryland",
+   "aka": [
+    "UMBC",
+    "University of Maryland, Baltimore County (UMBC)"
+   ],
    "venue": "Retriever Soccer Park",
    "capacity": 2000
   },
   {
-   "name": "University of Maryland, College Park (Maryland)",
+   "name": "University of Maryland, College Park",
    "id": "ncaad1m:university-of-maryland-college-park-maryland",
    "city": "College Park, Maryland",
+   "aka": [
+    "Maryland",
+    "University of Maryland, College Park (Maryland)"
+   ],
    "venue": "Ludwig Field",
    "capacity": 7000
   },
   {
-   "name": "University of Massachusetts Amherst (UMass)",
+   "name": "University of Massachusetts Amherst",
    "id": "ncaad1m:university-of-massachusetts-amherst-umass",
    "city": "Amherst, Massachusetts",
+   "aka": [
+    "UMass",
+    "University of Massachusetts Amherst (UMass)"
+   ],
    "venue": "Rudd Field",
    "capacity": 800
   },
   {
-   "name": "University of Massachusetts Lowell (UMass Lowell)",
+   "name": "University of Massachusetts Lowell",
    "id": "ncaad1m:university-of-massachusetts-lowell-umass-lowell",
    "city": "Lowell, Massachusetts",
+   "aka": [
+    "UMass Lowell",
+    "University of Massachusetts Lowell (UMass Lowell)"
+   ],
    "venue": "Cushing Field Complex",
    "capacity": 800
   },
@@ -10064,22 +10239,34 @@
    "capacity": 2200
   },
   {
-   "name": "University of Missouri–Kansas City (Kansas City)",
+   "name": "University of Missouri–Kansas City",
    "id": "ncaad1m:university-of-missouri-kansas-city-kansas-city",
    "city": "Kansas City, Missouri",
+   "aka": [
+    "Kansas City",
+    "University of Missouri–Kansas City (Kansas City)"
+   ],
    "venue": "Durwood Soccer Stadium"
   },
   {
-   "name": "University of Nebraska Omaha (Omaha)",
+   "name": "University of Nebraska Omaha",
    "id": "ncaad1m:university-of-nebraska-omaha-omaha",
    "city": "Omaha, Nebraska",
+   "aka": [
+    "Omaha",
+    "University of Nebraska Omaha (Omaha)"
+   ],
    "venue": "Al F. Caniglia Field",
    "capacity": 6000
   },
   {
-   "name": "University of Nevada, Las Vegas (UNLV)",
+   "name": "University of Nevada, Las Vegas",
    "id": "ncaad1m:university-of-nevada-las-vegas-unlv",
    "city": "Las Vegas, Nevada",
+   "aka": [
+    "UNLV",
+    "University of Nevada, Las Vegas (UNLV)"
+   ],
    "venue": "Memorial Soccer Field",
    "capacity": 2500
   },
@@ -10097,36 +10284,57 @@
    "venue": "Kathy Zolad Stadium"
   },
   {
-   "name": "University of North Carolina at Asheville (UNC Asheville)",
+   "name": "University of North Carolina at Asheville",
    "id": "ncaad1m:university-of-north-carolina-at-asheville-unc-asheville",
    "city": "Asheville, North Carolina",
+   "aka": [
+    "UNC Asheville",
+    "University of North Carolina at Asheville (UNC Asheville)"
+   ],
    "venue": "Greenwood Soccer Field"
   },
   {
-   "name": "University of North Carolina at Chapel Hill (North Carolina)",
+   "name": "University of North Carolina at Chapel Hill",
    "id": "ncaad1m:university-of-north-carolina-at-chapel-hill-north-carolina",
    "city": "Chapel Hill, North Carolina",
+   "aka": [
+    "North Carolina",
+    "University of North Carolina at Chapel Hill (North Carolina)"
+   ],
    "venue": "Dorrance Field",
    "capacity": 4200
   },
   {
-   "name": "University of North Carolina at Charlotte (Charlotte)",
+   "name": "University of North Carolina at Charlotte",
    "id": "ncaad1m:university-of-north-carolina-at-charlotte-charlotte",
    "city": "Charlotte, North Carolina",
+   "aka": [
+    "Charlotte",
+    "University of North Carolina at Charlotte (Charlotte)"
+   ],
    "venue": "Transamerica Field",
    "capacity": 4000
   },
   {
-   "name": "University of North Carolina at Greensboro (UNC Greensboro)",
+   "name": "University of North Carolina at Greensboro",
    "id": "ncaad1m:university-of-north-carolina-at-greensboro-unc-greensboro",
    "city": "Greensboro, North Carolina",
+   "aka": [
+    "UNC Greensboro",
+    "University of North Carolina at Greensboro (UNC Greensboro)"
+   ],
    "venue": "UNCG Soccer Stadium",
    "capacity": 3540
   },
   {
-   "name": "University of North Carolina Wilmington (UNC Wilmington/UNCW)",
+   "name": "University of North Carolina Wilmington",
    "id": "ncaad1m:university-of-north-carolina-wilmington-unc-wilmington-uncw",
    "city": "Wilmington, North Carolina",
+   "aka": [
+    "UNC Wilmington",
+    "UNCW",
+    "University of North Carolina Wilmington (UNC Wilmington/UNCW)"
+   ],
    "venue": "UNCW Soccer Stadium",
    "capacity": 5000
   },
@@ -10145,16 +10353,24 @@
    "capacity": 2500
   },
   {
-   "name": "University of Pennsylvania (Penn)",
+   "name": "University of Pennsylvania",
    "id": "ncaad1m:university-of-pennsylvania-penn",
    "city": "Philadelphia, Pennsylvania",
+   "aka": [
+    "Penn",
+    "University of Pennsylvania (Penn)"
+   ],
    "venue": "Rhodes Field",
    "capacity": 1000
   },
   {
-   "name": "University of Pittsburgh (Pitt)",
+   "name": "University of Pittsburgh",
    "id": "ncaad1m:university-of-pittsburgh-pitt",
    "city": "Pittsburgh, Pennsylvania",
+   "aka": [
+    "Pitt",
+    "University of Pittsburgh (Pitt)"
+   ],
    "venue": "Ambrose Urbanic Field",
    "capacity": 735
   },
@@ -10194,9 +10410,13 @@
    "capacity": 5700
   },
   {
-   "name": "University of South Carolina Upstate (USC Upstate)",
+   "name": "University of South Carolina Upstate",
    "id": "ncaad1m:university-of-south-carolina-upstate-usc-upstate",
    "city": "Spartanburg, South Carolina",
+   "aka": [
+    "USC Upstate",
+    "University of South Carolina Upstate (USC Upstate)"
+   ],
    "venue": "County University Soccer Stadium"
   },
   {
@@ -10219,16 +10439,24 @@
    "venue": "South Soccer Field"
   },
   {
-   "name": "University of Texas Rio Grande Valley (UTRGV)",
+   "name": "University of Texas Rio Grande Valley",
    "id": "ncaad1m:university-of-texas-rio-grande-valley-utrgv",
    "city": "Edinburg, Texas",
+   "aka": [
+    "UTRGV",
+    "University of Texas Rio Grande Valley (UTRGV)"
+   ],
    "venue": "UTRGV Soccer and Track & Field Complex",
    "capacity": 1250
   },
   {
-   "name": "University of the Incarnate Word (UIW)",
+   "name": "University of the Incarnate Word",
    "id": "ncaad1m:university-of-the-incarnate-word-uiw",
    "city": "San Antonio & Alamo Heights, Texas",
+   "aka": [
+    "UIW",
+    "University of the Incarnate Word (UIW)"
+   ],
    "venue": "Gayle and Tom Benson Stadium"
   },
   {
@@ -10272,23 +10500,35 @@
    "venue": "UWF Soccer Complex"
   },
   {
-   "name": "University of Wisconsin–Green Bay (Green Bay)",
+   "name": "University of Wisconsin–Green Bay",
    "id": "ncaad1m:university-of-wisconsin-green-bay-green-bay",
    "city": "Green Bay, Wisconsin",
+   "aka": [
+    "Green Bay",
+    "University of Wisconsin–Green Bay (Green Bay)"
+   ],
    "venue": "Festival Foods Field at Aldo Santaga Stadium",
    "capacity": 3500
   },
   {
-   "name": "University of Wisconsin–Madison (Wisconsin)",
+   "name": "University of Wisconsin–Madison",
    "id": "ncaad1m:university-of-wisconsin-madison-wisconsin",
    "city": "Madison, Wisconsin",
+   "aka": [
+    "Wisconsin",
+    "University of Wisconsin–Madison (Wisconsin)"
+   ],
    "venue": "Dan McClimon Memorial Track/Soccer Complex",
    "capacity": 2000
   },
   {
-   "name": "University of Wisconsin–Milwaukee (Milwaukee)",
+   "name": "University of Wisconsin–Milwaukee",
    "id": "ncaad1m:university-of-wisconsin-milwaukee-milwaukee",
    "city": "Milwaukee, Wisconsin",
+   "aka": [
+    "Milwaukee",
+    "University of Wisconsin–Milwaukee (Milwaukee)"
+   ],
    "venue": "Engelmann Stadium"
   },
   {
@@ -10311,23 +10551,35 @@
    "capacity": 1000
   },
   {
-   "name": "Virginia Commonwealth University (VCU)",
+   "name": "Virginia Commonwealth University",
    "id": "ncaad1m:virginia-commonwealth-university-vcu",
    "city": "Richmond, Virginia",
+   "aka": [
+    "VCU",
+    "Virginia Commonwealth University (VCU)"
+   ],
    "venue": "Sports Backers Stadium",
    "capacity": 3250
   },
   {
-   "name": "Virginia Military Institute (VMI)",
+   "name": "Virginia Military Institute",
    "id": "ncaad1m:virginia-military-institute-vmi",
    "city": "Lexington, Virginia",
+   "aka": [
+    "VMI",
+    "Virginia Military Institute (VMI)"
+   ],
    "venue": "Patchin Field",
    "capacity": 1000
   },
   {
-   "name": "Virginia Polytechnic Institute and State University (Virginia Tech)",
+   "name": "Virginia Tech",
    "id": "ncaad1m:virginia-polytechnic-institute-and-state-university-virginia-tech",
    "city": "Blacksburg, Virginia",
+   "aka": [
+    "Virginia Polytechnic Institute and State University",
+    "Virginia Polytechnic Institute and State University (Virginia Tech)"
+   ],
    "venue": "Thompson Field",
    "capacity": 2500
   },
@@ -10401,18 +10653,6 @@
    "venue": "Elmer Gray Stadium"
   },
   {
-   "name": "Air Force",
-   "id": "ncaad1w:air-force",
-   "city": "USAF Academy, Colorado",
-   "venue": "Falcon Stadium"
-  },
-  {
-   "name": "Akron",
-   "id": "ncaad1w:akron",
-   "city": "Akron, Ohio",
-   "venue": "InfoCision Stadium-Summa Field"
-  },
-  {
    "name": "Alabama",
    "id": "ncaad1w:alabama",
    "city": "Tuscaloosa, Alabama",
@@ -10431,21 +10671,18 @@
    "venue": "ASU Stadium"
   },
   {
-   "name": "Albany",
-   "id": "ncaad1w:albany",
-   "city": "Albany, New York",
-   "venue": "Bob Ford Field at Tom & Mary Casey Stadium"
-  },
-  {
    "name": "Alcorn State",
    "id": "ncaad1w:alcorn-state",
    "city": "Lorman, Mississippi",
    "venue": "Spinks-Casem Stadium"
   },
   {
-   "name": "American",
+   "name": "American University",
    "id": "ncaad1w:american",
    "city": "Washington, District of Columbia",
+   "aka": [
+    "American"
+   ],
    "venue": "Reeves Field and Greenberg Track"
   },
   {
@@ -10486,12 +10723,6 @@
    "venue": "Simmons Bank Field"
   },
   {
-   "name": "Army",
-   "id": "ncaad1w:army",
-   "city": "West Point, New York",
-   "venue": "Michie Stadium"
-  },
-  {
    "name": "Auburn",
    "id": "ncaad1w:auburn",
    "city": "Auburn, Alabama",
@@ -10516,21 +10747,30 @@
    "venue": "Betty Lou Mays Soccer Field"
   },
   {
-   "name": "Bellarmine",
+   "name": "Bellarmine University",
    "id": "ncaad1w:bellarmine",
    "city": "Louisville, Kentucky",
+   "aka": [
+    "Bellarmine"
+   ],
    "venue": "Owsley B. Frazier Stadium"
   },
   {
-   "name": "Belmont",
+   "name": "Belmont University",
    "id": "ncaad1w:belmont",
    "city": "Nashville, Tennessee",
+   "aka": [
+    "Belmont"
+   ],
    "venue": "E.S. Rose Park"
   },
   {
-   "name": "Binghamton",
+   "name": "Binghamton University",
    "id": "ncaad1w:binghamton",
-   "city": "Binghamton, New York"
+   "city": "Binghamton, New York",
+   "aka": [
+    "Binghamton"
+   ]
   },
   {
    "name": "Boise State",
@@ -10551,27 +10791,39 @@
    "venue": "Nickerson Field (1953–97)"
   },
   {
-   "name": "Bowling Green",
+   "name": "Bowling Green State University",
    "id": "ncaad1w:bowling-green",
    "city": "Bowling Green, Ohio",
+   "aka": [
+    "Bowling Green"
+   ],
    "venue": "Doyt Perry Stadium"
   },
   {
-   "name": "Brown",
+   "name": "Brown University",
    "id": "ncaad1w:brown",
    "city": "Providence, Rhode Island",
+   "aka": [
+    "Brown"
+   ],
    "venue": "Stevenson Field"
   },
   {
-   "name": "Bryant",
+   "name": "Bryant University",
    "id": "ncaad1w:bryant",
    "city": "Smithfield, Rhode Island",
+   "aka": [
+    "Bryant"
+   ],
    "venue": "Beirne Stadium"
   },
   {
-   "name": "Bucknell",
+   "name": "Bucknell University",
    "id": "ncaad1w:bucknell",
    "city": "Lewisburg, Pennsylvania",
+   "aka": [
+    "Bucknell"
+   ],
    "venue": "Emmitt Field at Holmes Stadium}}"
   },
   {
@@ -10581,9 +10833,12 @@
    "venue": "Broadview Stadium (football, soccer)"
   },
   {
-   "name": "Butler",
+   "name": "Butler University",
    "id": "ncaad1w:butler",
    "city": "Indianapolis, Indiana",
+   "aka": [
+    "Butler"
+   ],
    "venue": "Bud and Jackie Sellick Bowl"
   },
   {
@@ -10594,63 +10849,86 @@
    "capacity": 4200
   },
   {
-   "name": "Cal Poly",
+   "name": "California Baptist University",
+   "id": "ncaad1w:california-baptist",
+   "city": "Riverside, California",
+   "aka": [
+    "California Baptist"
+   ],
+   "venue": "CBU Soccer Stadium"
+  },
+  {
+   "name": "California Polytechnic State University, San Luis Obispo",
    "id": "ncaad1w:cal-poly",
    "city": "San Luis Obispo, California",
+   "aka": [
+    "Cal Poly"
+   ],
    "venue": "Alex G. Spanos Stadium"
   },
   {
-   "name": "Cal State Bakersfield",
+   "name": "California State University, Bakersfield",
    "id": "ncaad1w:cal-state-bakersfield",
    "city": "Bakersfield, California",
+   "aka": [
+    "Bakersfield",
+    "Cal State Bakersfield"
+   ],
    "venue": "Main Soccer Field",
    "capacity": 2000
   },
   {
-   "name": "Cal State Fullerton",
+   "name": "California State University, Fullerton",
    "id": "ncaad1w:cal-state-fullerton",
    "city": "Fullerton, California",
+   "aka": [
+    "Cal State Fullerton"
+   ],
    "venue": "Titan Stadium"
   },
   {
-   "name": "Cal State Northridge",
+   "name": "California State University, Northridge",
    "id": "ncaad1w:cal-state-northridge",
    "city": "Northridge (Los Angeles), California",
+   "aka": [
+    "Cal State Northridge",
+    "CSUN"
+   ],
    "venue": "Matador Soccer Field"
   },
   {
-   "name": "California",
-   "id": "ncaad1w:california",
-   "city": "Berkeley, California",
-   "venue": "Edwards Stadium"
+   "name": "California State University, Sacramento",
+   "id": "ncaad1w:sacramento-state",
+   "city": "Sacramento, California",
+   "aka": [
+    "Sacramento State"
+   ],
+   "venue": "Hornet Field"
   },
   {
-   "name": "California Baptist",
-   "id": "ncaad1w:california-baptist",
-   "city": "Riverside, California",
-   "venue": "CBU Soccer Stadium"
-  },
-  {
-   "name": "Campbell",
+   "name": "Campbell University",
    "id": "ncaad1w:campbell",
    "city": "Buies Creek, North Carolina",
+   "aka": [
+    "Campbell"
+   ],
    "venue": "Eakes Athletics Complex"
   },
   {
-   "name": "Canisius",
+   "name": "Canisius University",
    "id": "ncaad1w:canisius",
-   "city": "Buffalo, New York"
+   "city": "Buffalo, New York",
+   "aka": [
+    "Canisius"
+   ]
   },
   {
-   "name": "Central Arkansas",
-   "id": "ncaad1w:central-arkansas",
-   "city": "Conway, Arkansas",
-   "venue": "Bill Stephens Track/Soccer Complex"
-  },
-  {
-   "name": "Central Connecticut",
+   "name": "Central Connecticut State University",
    "id": "ncaad1w:central-connecticut",
    "city": "New Britain, Connecticut",
+   "aka": [
+    "Central Connecticut"
+   ],
    "venue": "Central Connecticut Soccer Field"
   },
   {
@@ -10660,22 +10938,10 @@
    "venue": "Kelly/Shorts Stadium"
   },
   {
-   "name": "Charleston",
-   "id": "ncaad1w:charleston",
-   "city": "Charleston, South Carolina",
-   "venue": "Ralph Lundy Field at Patriots Point"
-  },
-  {
    "name": "Charleston Southern",
    "id": "ncaad1w:charleston-southern",
    "city": "North Charleston, South Carolina",
    "venue": "CSU Soccer Field"
-  },
-  {
-   "name": "Charlotte",
-   "id": "ncaad1w:charlotte",
-   "city": "Charlotte, North Carolina",
-   "venue": "Transamerica Field"
   },
   {
    "name": "Chattanooga",
@@ -10684,9 +10950,12 @@
    "venue": "Finley Stadium (football, soccer)"
   },
   {
-   "name": "Chicago State",
+   "name": "Chicago State University",
    "id": "ncaad1w:chicago-state",
    "city": "Chicago, Illinois",
+   "aka": [
+    "Chicago State"
+   ],
    "venue": "SeatGeek Stadium (Bridgeview)"
   },
   {
@@ -10696,28 +10965,68 @@
    "venue": "Nippert Stadium"
   },
   {
-   "name": "Clemson",
+   "name": "Clemson University",
    "id": "ncaad1w:clemson",
    "city": "Clemson, South Carolina",
+   "aka": [
+    "Clemson"
+   ],
    "venue": "Riggs Field"
   },
   {
-   "name": "Cleveland State",
+   "name": "Cleveland State University",
    "id": "ncaad1w:cleveland-state",
    "city": "Cleveland, Ohio",
+   "aka": [
+    "Cleveland State"
+   ],
    "venue": "Krenzler Field"
   },
   {
-   "name": "Coastal Carolina",
+   "name": "Coastal Carolina University",
    "id": "ncaad1w:coastal-carolina",
    "city": "Conway, South Carolina",
+   "aka": [
+    "Coastal Carolina"
+   ],
    "venue": "CCU Soccer Complex"
   },
   {
-   "name": "Colgate",
+   "name": "Colgate University",
    "id": "ncaad1w:colgate",
    "city": "Hamilton, New York",
+   "aka": [
+    "Colgate"
+   ],
    "venue": "Crown Field at Andy Kerr Stadium"
+  },
+  {
+   "name": "College of Charleston",
+   "id": "ncaad1w:charleston",
+   "city": "Charleston, South Carolina",
+   "aka": [
+    "Charleston"
+   ],
+   "venue": "Ralph Lundy Field at Patriots Point"
+  },
+  {
+   "name": "College of the Holy Cross",
+   "id": "ncaad1w:holy-cross",
+   "city": "Worcester, Massachusetts",
+   "aka": [
+    "Holy Cross"
+   ],
+   "venue": "Linda Johnson Smith Soccer Stadium"
+  },
+  {
+   "name": "College of William & Mary",
+   "id": "ncaad1w:william-mary",
+   "city": "Williamsburg, Virginia",
+   "aka": [
+    "William & Mary"
+   ],
+   "venue": "Albert-Daly Field",
+   "capacity": 2271
   },
   {
    "name": "Colorado",
@@ -10737,46 +11046,49 @@
    "venue": "Sonny Lubick Field at Canvas Stadium (2017–present)"
   },
   {
-   "name": "Columbia",
+   "name": "Columbia University",
    "id": "ncaad1w:columbia",
    "city": "New York (New York City), New York",
+   "aka": [
+    "Columbia"
+   ],
    "venue": "Rocco B. Commisso Soccer Stadium"
   },
   {
-   "name": "Cornell",
+   "name": "Cornell University",
    "id": "ncaad1w:cornell",
    "city": "Ithaca, New York",
+   "aka": [
+    "Cornell"
+   ],
    "venue": "Berman Field"
   },
   {
-   "name": "Creighton",
+   "name": "Creighton University",
    "id": "ncaad1w:creighton",
    "city": "Omaha, Nebraska",
+   "aka": [
+    "Creighton"
+   ],
    "venue": "Morrison Stadium"
   },
   {
-   "name": "Dartmouth",
+   "name": "Dartmouth College",
    "id": "ncaad1w:dartmouth",
    "city": "Hanover, New Hampshire",
+   "aka": [
+    "Dartmouth"
+   ],
    "venue": "Burnham Field"
   },
   {
-   "name": "Davidson",
+   "name": "Davidson College",
    "id": "ncaad1w:davidson",
    "city": "Davidson, North Carolina",
+   "aka": [
+    "Davidson"
+   ],
    "venue": "Davidson College Stadium"
-  },
-  {
-   "name": "Dayton",
-   "id": "ncaad1w:dayton",
-   "city": "Dayton, Ohio",
-   "venue": "Baujan Field"
-  },
-  {
-   "name": "Delaware",
-   "id": "ncaad1w:delaware",
-   "city": "Newark, Delaware",
-   "venue": "Stuart and Suzanne Grant Stadium"
   },
   {
    "name": "Delaware State",
@@ -10785,45 +11097,48 @@
    "venue": "Alumni Stadium"
   },
   {
-   "name": "Denver",
-   "id": "ncaad1w:denver",
-   "city": "Denver, Colorado",
-   "venue": "University of Denver Soccer Stadium"
-  },
-  {
-   "name": "DePaul",
+   "name": "DePaul University",
    "id": "ncaad1w:depaul",
    "city": "Chicago, Illinois",
+   "aka": [
+    "DePaul"
+   ],
    "venue": "Wish Field"
   },
   {
-   "name": "Detroit Mercy",
-   "id": "ncaad1w:detroit-mercy",
-   "city": "Detroit, Michigan",
-   "venue": "Titan Field"
-  },
-  {
-   "name": "Drake",
+   "name": "Drake University",
    "id": "ncaad1w:drake",
    "city": "Des Moines, Iowa",
+   "aka": [
+    "Drake"
+   ],
    "venue": "Drake Stadium (football, track)"
   },
   {
-   "name": "Drexel",
+   "name": "Drexel University",
    "id": "ncaad1w:drexel",
    "city": "Philadelphia, Pennsylvania",
+   "aka": [
+    "Drexel"
+   ],
    "venue": "Vidas Field"
   },
   {
-   "name": "Duke",
+   "name": "Duke University",
    "id": "ncaad1w:duke",
    "city": "Durham, North Carolina",
+   "aka": [
+    "Duke"
+   ],
    "venue": "Koskinen Stadium"
   },
   {
-   "name": "Duquesne",
+   "name": "Duquesne University",
    "id": "ncaad1w:duquesne",
    "city": "Pittsburgh, Pennsylvania",
+   "aka": [
+    "Duquesne"
+   ],
    "venue": "Arthur J. Rooney Athletic Field"
   },
   {
@@ -10833,9 +11148,13 @@
    "venue": "Dowdy–Ficklen Stadium"
   },
   {
-   "name": "East Tennessee State",
+   "name": "East Tennessee State University",
    "id": "ncaad1w:east-tennessee-state",
    "city": "Johnson City, Tennessee",
+   "aka": [
+    "ETSU",
+    "East Tennessee State"
+   ],
    "venue": "Summers-Taylor Stadium"
   },
   {
@@ -10846,9 +11165,12 @@
    "capacity": 500
   },
   {
-   "name": "Eastern Illinois",
+   "name": "Eastern Illinois University",
    "id": "ncaad1w:eastern-illinois",
    "city": "Charleston, Illinois",
+   "aka": [
+    "Eastern Illinois"
+   ],
    "venue": "O’Brien Field"
   },
   {
@@ -10870,33 +11192,30 @@
    "venue": "Roos Field"
   },
   {
-   "name": "Elon",
+   "name": "Elon University",
    "id": "ncaad1w:elon",
    "city": "Elon, North Carolina",
+   "aka": [
+    "Elon"
+   ],
    "venue": "Rudd Field"
   },
   {
-   "name": "Evansville",
-   "id": "ncaad1w:evansville",
-   "city": "Evansville, Indiana",
-   "venue": "Arad McCutchan Stadium"
-  },
-  {
-   "name": "Fairfield",
+   "name": "Fairfield University",
    "id": "ncaad1w:fairfield",
    "city": "Fairfield, Connecticut",
+   "aka": [
+    "Fairfield"
+   ],
    "venue": "Lessing Field"
   },
   {
-   "name": "Fairleigh Dickinson",
+   "name": "Fairleigh Dickinson University",
    "id": "ncaad1w:fairleigh-dickinson",
-   "city": "Madison, New Jersey"
-  },
-  {
-   "name": "FIU",
-   "id": "ncaad1w:fiu",
-   "city": "Miami, Florida",
-   "venue": "FIU Soccer Stadium"
+   "city": "Madison, New Jersey",
+   "aka": [
+    "Fairleigh Dickinson"
+   ]
   },
   {
    "name": "Florida",
@@ -10906,16 +11225,33 @@
    "capacity": 1500
   },
   {
-   "name": "Florida Atlantic",
+   "name": "Florida Atlantic University",
    "id": "ncaad1w:florida-atlantic",
    "city": "Boca Raton, Florida",
+   "aka": [
+    "FAU",
+    "Florida Atlantic"
+   ],
    "venue": "FAU Soccer Stadium"
   },
   {
-   "name": "Florida Gulf Coast",
+   "name": "Florida Gulf Coast University",
    "id": "ncaad1w:florida-gulf-coast",
    "city": "Fort Myers, Florida",
+   "aka": [
+    "FGCU",
+    "Florida Gulf Coast"
+   ],
    "venue": "FGCU Soccer Complex"
+  },
+  {
+   "name": "Florida International University",
+   "id": "ncaad1w:fiu",
+   "city": "Miami, Florida",
+   "aka": [
+    "FIU"
+   ],
+   "venue": "FIU Soccer Stadium"
   },
   {
    "name": "Florida State",
@@ -10925,9 +11261,12 @@
    "capacity": 1600
   },
   {
-   "name": "Fordham",
+   "name": "Fordham University",
    "id": "ncaad1w:fordham",
    "city": "Bronx (New York City), New York",
+   "aka": [
+    "Fordham"
+   ],
    "venue": "Jack Coffey Field"
   },
   {
@@ -10937,33 +11276,48 @@
    "venue": "Fresno State Soccer and Lacrosse Stadium"
   },
   {
-   "name": "Furman",
+   "name": "Furman University",
    "id": "ncaad1w:furman",
    "city": "Greenville, South Carolina",
+   "aka": [
+    "Furman"
+   ],
    "venue": "Stone Stadium"
   },
   {
-   "name": "Gardner–Webb",
+   "name": "Gardner–Webb University",
    "id": "ncaad1w:gardner-webb",
    "city": "Boilings Springs, North Carolina",
+   "aka": [
+    "Gardner–Webb"
+   ],
    "venue": "Greene–Harbison Stadium"
   },
   {
-   "name": "George Mason",
+   "name": "George Mason University",
    "id": "ncaad1w:george-mason",
    "city": "Fairfax, Virginia",
+   "aka": [
+    "George Mason"
+   ],
    "venue": "George Mason Stadium"
   },
   {
-   "name": "George Washington",
+   "name": "George Washington University",
    "id": "ncaad1w:george-washington",
    "city": "Washington, District of Columbia",
+   "aka": [
+    "George Washington"
+   ],
    "venue": "Mount Vernon Athletic Fields"
   },
   {
-   "name": "Georgetown",
+   "name": "Georgetown University",
    "id": "ncaad1w:georgetown",
    "city": "Washington, District of Columbia",
+   "aka": [
+    "Georgetown"
+   ],
    "venue": "Shaw Field"
   },
   {
@@ -10973,21 +11327,30 @@
    "venue": "Dooley Field at Sanford Stadium"
   },
   {
-   "name": "Georgia Southern",
+   "name": "Georgia Southern University",
    "id": "ncaad1w:georgia-southern",
    "city": "Statesboro, Georgia",
+   "aka": [
+    "Georgia Southern"
+   ],
    "venue": "Eagle Field"
   },
   {
-   "name": "Georgia State",
+   "name": "Georgia State University",
    "id": "ncaad1w:georgia-state",
    "city": "Atlanta, Georgia",
+   "aka": [
+    "Georgia State"
+   ],
    "venue": "GSU Soccer Field"
   },
   {
-   "name": "Gonzaga",
+   "name": "Gonzaga University",
    "id": "ncaad1w:gonzaga",
-   "city": "Spokane, Washington"
+   "city": "Spokane, Washington",
+   "aka": [
+    "Gonzaga"
+   ]
   },
   {
    "name": "Grambling State",
@@ -10996,16 +11359,13 @@
    "venue": "GSU Soccer Complex"
   },
   {
-   "name": "Grand Canyon",
+   "name": "Grand Canyon University",
    "id": "ncaad1w:grand-canyon",
    "city": "Phoenix, Arizona",
+   "aka": [
+    "Grand Canyon"
+   ],
    "venue": "GCU Stadium"
-  },
-  {
-   "name": "Green Bay",
-   "id": "ncaad1w:green-bay",
-   "city": "Green Bay, Wisconsin",
-   "venue": "Festival Foods Field at Aldo Santaga Stadium"
   },
   {
    "name": "Hampton",
@@ -11014,9 +11374,12 @@
    "venue": "Armstrong Stadium"
   },
   {
-   "name": "Harvard",
+   "name": "Harvard University",
    "id": "ncaad1w:harvard",
    "city": "Boston, Massachusetts",
+   "aka": [
+    "Harvard"
+   ],
    "venue": "Jordan Field, Ohiri Field"
   },
   {
@@ -11026,20 +11389,20 @@
    "venue": "Waipiʻo Peninsula Soccer Stadium"
   },
   {
-   "name": "High Point",
+   "name": "High Point University",
    "id": "ncaad1w:high-point",
-   "city": "High Point, North Carolina"
+   "city": "High Point, North Carolina",
+   "aka": [
+    "High Point"
+   ]
   },
   {
-   "name": "Hofstra",
+   "name": "Hofstra University",
    "id": "ncaad1w:hofstra",
-   "city": "Hempstead, New York"
-  },
-  {
-   "name": "Holy Cross",
-   "id": "ncaad1w:holy-cross",
-   "city": "Worcester, Massachusetts",
-   "venue": "Linda Johnson Smith Soccer Stadium"
+   "city": "Hempstead, New York",
+   "aka": [
+    "Hofstra"
+   ]
   },
   {
    "name": "Houston",
@@ -11048,16 +11411,22 @@
    "venue": "TDECU Stadium"
   },
   {
-   "name": "Houston Christian",
+   "name": "Houston Christian University",
    "id": "ncaad1w:houston-christian",
    "city": "Houston, Texas",
+   "aka": [
+    "Houston Christian"
+   ],
    "venue": "Sorrels Field",
    "capacity": 500
   },
   {
-   "name": "Howard",
+   "name": "Howard University",
    "id": "ncaad1w:howard",
    "city": "Washington, District of Columbia",
+   "aka": [
+    "Howard"
+   ],
    "venue": "William H. Greene Stadium"
   },
   {
@@ -11085,27 +11454,36 @@
    "venue": "Hancock Stadium"
   },
   {
-   "name": "Incarnate Word",
-   "id": "ncaad1w:incarnate-word",
-   "city": "San Antonio, Texas",
-   "venue": "Gayle and Tom Benson Stadium"
-  },
-  {
-   "name": "Indiana",
-   "id": "ncaad1w:indiana",
-   "city": "Bloomington, Indiana",
-   "venue": "Bill Armstrong Stadium"
-  },
-  {
    "name": "Indiana State",
    "id": "ncaad1w:indiana-state",
    "city": "Terre Haute, Indiana",
    "venue": "Memorial Stadium (football, soccer)"
   },
   {
-   "name": "Iona",
+   "name": "Indiana University Bloomington",
+   "id": "ncaad1w:indiana",
+   "city": "Bloomington, Indiana",
+   "aka": [
+    "Indiana"
+   ],
+   "venue": "Bill Armstrong Stadium"
+  },
+  {
+   "name": "Indiana University Indianapolis",
+   "id": "ncaad1w:iu-indy",
+   "city": "Indianapolis, Indiana",
+   "aka": [
+    "IU Indy"
+   ],
+   "venue": "Michael A. Carroll Stadium"
+  },
+  {
+   "name": "Iona University",
    "id": "ncaad1w:iona",
    "city": "New Rochelle, New York",
+   "aka": [
+    "Iona"
+   ],
    "venue": "Mazzella Field"
   },
   {
@@ -11121,22 +11499,10 @@
    "venue": "Jack Trice Stadium"
   },
   {
-   "name": "IU Indy",
-   "id": "ncaad1w:iu-indy",
-   "city": "Indianapolis, Indiana",
-   "venue": "Michael A. Carroll Stadium"
-  },
-  {
    "name": "Jackson State",
    "id": "ncaad1w:jackson-state",
    "city": "Jackson, Mississippi",
    "venue": "Mississippi Veterans Memorial Stadium"
-  },
-  {
-   "name": "Jacksonville",
-   "id": "ncaad1w:jacksonville",
-   "city": "Jacksonville, Florida",
-   "venue": "Southern Oak Stadium"
   },
   {
    "name": "Jacksonville State",
@@ -11145,9 +11511,21 @@
    "venue": "AmFirst Stadium"
   },
   {
-   "name": "James Madison",
+   "name": "Jacksonville University",
+   "id": "ncaad1w:jacksonville",
+   "city": "Jacksonville, Florida",
+   "aka": [
+    "Jacksonville"
+   ],
+   "venue": "Southern Oak Stadium"
+  },
+  {
+   "name": "James Madison University",
    "id": "ncaad1w:james-madison",
    "city": "Harrisonburg, Virginia",
+   "aka": [
+    "James Madison"
+   ],
    "venue": "Sentara Park"
   },
   {
@@ -11155,12 +11533,6 @@
    "id": "ncaad1w:kansas",
    "city": "Lawrence, Kansas",
    "venue": "Rock Chalk Park"
-  },
-  {
-   "name": "Kansas City",
-   "id": "ncaad1w:kansas-city",
-   "city": "Kansas City, Missouri",
-   "venue": "Durwood Soccer Stadium"
   },
   {
    "name": "Kansas State",
@@ -11181,21 +11553,21 @@
    "venue": "Zoeller Field at Dix Stadium"
   },
   {
-   "name": "Kentucky",
-   "id": "ncaad1w:kentucky",
-   "city": "Lexington, Kentucky",
-   "venue": "Kroger Field"
-  },
-  {
-   "name": "La Salle",
+   "name": "La Salle University",
    "id": "ncaad1w:la-salle",
    "city": "Philadelphia, Pennsylvania",
+   "aka": [
+    "La Salle"
+   ],
    "venue": "McCarthy Stadium"
   },
   {
-   "name": "Lafayette",
+   "name": "Lafayette College",
    "id": "ncaad1w:lafayette",
    "city": "Easton, Pennsylvania",
+   "aka": [
+    "Lafayette"
+   ],
    "venue": "Mike Bourger '44 Field at Oaks Stadium"
   },
   {
@@ -11206,33 +11578,48 @@
    "capacity": 500
   },
   {
-   "name": "Le Moyne",
+   "name": "Le Moyne College",
    "id": "ncaad1w:le-moyne",
    "city": "Syracuse, New York",
+   "aka": [
+    "Le Moyne"
+   ],
    "venue": "Ted Grant Field"
   },
   {
-   "name": "Lehigh",
+   "name": "Lehigh University",
    "id": "ncaad1w:lehigh",
    "city": "Bethlehem, Pennsylvania",
+   "aka": [
+    "Lehigh"
+   ],
    "venue": "Ulrich Sports Complex"
   },
   {
-   "name": "Liberty",
+   "name": "Liberty University",
    "id": "ncaad1w:liberty",
    "city": "Lynchburg, Virginia",
+   "aka": [
+    "Liberty"
+   ],
    "venue": "Osborne Stadium"
   },
   {
-   "name": "Lindenwood",
+   "name": "Lindenwood University",
    "id": "ncaad1w:lindenwood",
    "city": "St. Charles, Missouri",
+   "aka": [
+    "Lindenwood"
+   ],
    "venue": "Hunter Stadium"
   },
   {
-   "name": "Lipscomb",
+   "name": "Lipscomb University",
    "id": "ncaad1w:lipscomb",
    "city": "Nashville, Tennessee",
+   "aka": [
+    "Lipscomb"
+   ],
    "venue": "Lipscomb Soccer Complex"
   },
   {
@@ -11242,21 +11629,27 @@
    "venue": "Coleman Sports & Recreation Complex"
   },
   {
-   "name": "LIU",
-   "id": "ncaad1w:liu",
-   "city": "Brookville, New York",
-   "venue": "LIU Soccer Park"
-  },
-  {
    "name": "Long Beach State",
    "id": "ncaad1w:long-beach-state",
    "city": "Long Beach, California",
    "venue": "George Allen Field"
   },
   {
-   "name": "Longwood",
+   "name": "Long Island University",
+   "id": "ncaad1w:liu",
+   "city": "Brookville, New York",
+   "aka": [
+    "LIU"
+   ],
+   "venue": "LIU Soccer Park"
+  },
+  {
+   "name": "Longwood University",
    "id": "ncaad1w:longwood",
    "city": "Farmville, Virginia",
+   "aka": [
+    "Longwood"
+   ],
    "venue": "Longwood University Athletics Complex"
   },
   {
@@ -11278,28 +11671,33 @@
    "venue": "Groseclose Track at Brown Stadium"
   },
   {
-   "name": "Louisville",
-   "id": "ncaad1w:louisville",
-   "city": "Louisville, Kentucky",
-   "venue": "Lynn Stadium"
+   "name": "Loyola Marymount University",
+   "id": "ncaad1w:loyola-marymount",
+   "city": "Los Angeles, California",
+   "aka": [
+    "Loyola Marymount"
+   ],
+   "venue": "Sullivan Field"
   },
   {
-   "name": "Loyola (MD)",
-   "id": "ncaad1w:loyola-md",
-   "city": "Baltimore, Maryland",
-   "venue": "Ridley Athletic Complex"
-  },
-  {
-   "name": "Loyola Chicago",
+   "name": "Loyola University Chicago",
    "id": "ncaad1w:loyola-chicago",
    "city": "Chicago, Illinois",
+   "aka": [
+    "Loyola Chicago"
+   ],
    "venue": "Loyola Soccer Park"
   },
   {
-   "name": "Loyola Marymount",
-   "id": "ncaad1w:loyola-marymount",
-   "city": "Los Angeles, California",
-   "venue": "Sullivan Field"
+   "name": "Loyola University Maryland",
+   "id": "ncaad1w:loyola-md",
+   "city": "Baltimore, Maryland",
+   "aka": [
+    "MD",
+    "Loyola",
+    "Loyola (MD)"
+   ],
+   "venue": "Ridley Athletic Complex"
   },
   {
    "name": "LSU",
@@ -11315,33 +11713,39 @@
    "venue": "Alfond Stadium"
   },
   {
-   "name": "Manhattan",
+   "name": "Manhattan University",
    "id": "ncaad1w:manhattan",
-   "city": "Riverdale (Bronx, New York City), New York"
+   "city": "Riverdale (Bronx, New York City), New York",
+   "aka": [
+    "Manhattan"
+   ]
   },
   {
-   "name": "Marist",
+   "name": "Marist University",
    "id": "ncaad1w:marist",
    "city": "Poughkeepsie, New York",
+   "aka": [
+    "Marist"
+   ],
    "venue": "Tenney Stadium"
   },
   {
-   "name": "Marquette",
+   "name": "Marquette University",
    "id": "ncaad1w:marquette",
    "city": "Milwaukee, Wisconsin",
+   "aka": [
+    "Marquette"
+   ],
    "venue": "Valley Fields"
   },
   {
-   "name": "Marshall",
+   "name": "Marshall University",
    "id": "ncaad1w:marshall",
    "city": "Huntington, West Virginia",
+   "aka": [
+    "Marshall"
+   ],
    "venue": "Veterans Memorial Soccer Complex"
-  },
-  {
-   "name": "Maryland",
-   "id": "ncaad1w:maryland",
-   "city": "College Park, Maryland",
-   "venue": "Ludwig Field"
   },
   {
    "name": "McNeese",
@@ -11350,52 +11754,57 @@
    "venue": "Cowgirl Field"
   },
   {
-   "name": "Memphis",
-   "id": "ncaad1w:memphis",
-   "city": "Memphis, Tennessee",
-   "venue": "Mike Rose Soccer Complex"
-  },
-  {
-   "name": "Mercer",
+   "name": "Mercer University",
    "id": "ncaad1w:mercer",
    "city": "Macon, Georgia",
+   "aka": [
+    "Mercer"
+   ],
    "venue": "Betts Stadium"
   },
   {
-   "name": "Mercyhurst",
+   "name": "Mercyhurst University",
    "id": "ncaad1w:mercyhurst",
    "city": "Erie, Pennsylvania",
+   "aka": [
+    "Mercyhurst"
+   ],
    "venue": "Saxon Stadium"
   },
   {
-   "name": "Merrimack",
+   "name": "Merrimack College",
    "id": "ncaad1w:merrimack",
    "city": "North Andover, Massachusetts",
+   "aka": [
+    "Merrimack"
+   ],
    "venue": "Martone-Mejail Field"
   },
   {
    "name": "Miami (FL)",
    "id": "ncaad1w:miami-fl",
    "city": "Coral Gables, Florida",
+   "aka": [
+    "FL"
+   ],
    "venue": "Cobb Stadium"
   },
   {
    "name": "Miami (OH)",
    "id": "ncaad1w:miami-oh",
    "city": "Oxford, Ohio",
+   "aka": [
+    "OH"
+   ],
    "venue": "Yager Stadium"
   },
   {
-   "name": "Michigan",
-   "id": "ncaad1w:michigan",
-   "city": "Ann Arbor, Michigan",
-   "venue": "U-M Soccer Stadium",
-   "capacity": 2200
-  },
-  {
-   "name": "Michigan State",
+   "name": "Michigan State University",
    "id": "ncaad1w:michigan-state",
    "city": "East Lansing, Michigan",
+   "aka": [
+    "Michigan State"
+   ],
    "venue": "Spartan Stadium"
   },
   {
@@ -11403,12 +11812,6 @@
    "id": "ncaad1w:middle-tennessee",
    "city": "Murfreesboro, Tennessee",
    "venue": "Dean A. Hayes Stadium"
-  },
-  {
-   "name": "Milwaukee",
-   "id": "ncaad1w:milwaukee",
-   "city": "Milwaukee, Wisconsin",
-   "venue": "Engelmann Stadium"
   },
   {
    "name": "Minnesota",
@@ -11429,15 +11832,21 @@
    "venue": "Faurot Field (\"The Zou\") at Memorial Stadium"
   },
   {
-   "name": "Missouri State",
+   "name": "Missouri State University",
    "id": "ncaad1w:missouri-state",
    "city": "Springfield, Missouri",
+   "aka": [
+    "Missouri State"
+   ],
    "venue": "Allison South Stadium"
   },
   {
-   "name": "Monmouth",
+   "name": "Monmouth University",
    "id": "ncaad1w:monmouth",
    "city": "West Long Branch, New Jersey",
+   "aka": [
+    "Monmouth"
+   ],
    "venue": "Kessler Stadium"
   },
   {
@@ -11453,27 +11862,18 @@
    "venue": "Phil Simms Stadium"
   },
   {
-   "name": "Mount St. Mary's",
+   "name": "Mount St. Mary's University",
    "id": "ncaad1w:mount-st-mary-s",
-   "city": "Emmitsburg, Maryland"
+   "city": "Emmitsburg, Maryland",
+   "aka": [
+    "Mount St. Mary's"
+   ]
   },
   {
    "name": "Murray State",
    "id": "ncaad1w:murray-state",
    "city": "Murray, Kentucky",
    "venue": "Roy Stewart Stadium"
-  },
-  {
-   "name": "Navy",
-   "id": "ncaad1w:navy",
-   "city": "Annapolis, Maryland",
-   "venue": "Navy–Marine Corps Memorial Stadium"
-  },
-  {
-   "name": "NC State",
-   "id": "ncaad1w:nc-state",
-   "city": "Raleigh, North Carolina",
-   "venue": "Dail Soccer Field"
   },
   {
    "name": "Nebraska",
@@ -11488,16 +11888,13 @@
    "venue": "Mackay Stadium"
   },
   {
-   "name": "New Hampshire",
-   "id": "ncaad1w:new-hampshire",
-   "city": "Durham, New Hampshire",
-   "venue": "Bremner Field"
-  },
-  {
-   "name": "New Haven",
-   "id": "ncaad1w:new-haven",
-   "city": "West Haven, Connecticut",
-   "venue": "Kathy Zolad Stadium"
+   "name": "New Jersey Institute of Technology",
+   "id": "ncaad1w:njit",
+   "city": "Newark, New Jersey",
+   "aka": [
+    "NJIT"
+   ],
+   "venue": "Lubetkin Field at Mal Simon Stadium"
   },
   {
    "name": "New Mexico",
@@ -11512,9 +11909,12 @@
    "venue": "NM State Soccer Athletic Complex"
   },
   {
-   "name": "Niagara",
+   "name": "Niagara University",
    "id": "ncaad1w:niagara",
    "city": "Niagara University, New York",
+   "aka": [
+    "Niagara"
+   ],
    "venue": "Niagara Field"
   },
   {
@@ -11524,23 +11924,19 @@
    "capacity": 1000
   },
   {
-   "name": "NJIT",
-   "id": "ncaad1w:njit",
-   "city": "Newark, New Jersey",
-   "venue": "Lubetkin Field at Mal Simon Stadium"
-  },
-  {
    "name": "North Alabama",
    "id": "ncaad1w:north-alabama",
    "city": "Florence, Alabama",
    "venue": "Cox Creek Sports Complex"
   },
   {
-   "name": "North Carolina",
-   "id": "ncaad1w:north-carolina",
-   "city": "Chapel Hill, North Carolina",
-   "venue": "Dorrance Field",
-   "capacity": 4200
+   "name": "North Carolina State University",
+   "id": "ncaad1w:nc-state",
+   "city": "Raleigh, North Carolina",
+   "aka": [
+    "NC State"
+   ],
+   "venue": "Dail Soccer Field"
   },
   {
    "name": "North Dakota",
@@ -11556,21 +11952,18 @@
    "capacity": 2600
   },
   {
-   "name": "North Florida",
-   "id": "ncaad1w:north-florida",
-   "city": "Jacksonville, Florida",
-   "venue": "Hodges Stadium"
-  },
-  {
    "name": "North Texas",
    "id": "ncaad1w:north-texas",
    "city": "Denton, Texas",
    "venue": "DATCU Stadium"
   },
   {
-   "name": "Northeastern",
+   "name": "Northeastern University",
    "id": "ncaad1w:northeastern",
    "city": "Boston, Massachusetts",
+   "aka": [
+    "Northeastern"
+   ],
    "venue": "Parsons Field"
   },
   {
@@ -11586,9 +11979,13 @@
    "venue": "Jackson Stadium"
   },
   {
-   "name": "Northern Illinois",
+   "name": "Northern Illinois University",
    "id": "ncaad1w:northern-illinois",
    "city": "DeKalb, Illinois",
+   "aka": [
+    "NIU",
+    "Northern Illinois"
+   ],
    "venue": "NIU Soccer and Track & Field Complex"
   },
   {
@@ -11598,16 +11995,13 @@
    "venue": "UNI-Dome"
   },
   {
-   "name": "Northern Kentucky",
+   "name": "Northern Kentucky University",
    "id": "ncaad1w:northern-kentucky",
    "city": "Highland Heights, Kentucky",
+   "aka": [
+    "Northern Kentucky"
+   ],
    "venue": "Scudamore Field at NKU Soccer Stadium"
-  },
-  {
-   "name": "Northwestern",
-   "id": "ncaad1w:northwestern",
-   "city": "Evanston, Illinois",
-   "venue": "Martin Stadium (temporary)"
   },
   {
    "name": "Northwestern State",
@@ -11616,15 +12010,21 @@
    "venue": "Lady Demon Soccer Complex"
   },
   {
-   "name": "Notre Dame",
-   "id": "ncaad1w:notre-dame",
-   "city": "Notre Dame, Indiana",
-   "venue": "Alumni Stadium"
+   "name": "Northwestern University",
+   "id": "ncaad1w:northwestern",
+   "city": "Evanston, Illinois",
+   "aka": [
+    "Northwestern"
+   ],
+   "venue": "Martin Stadium (temporary)"
   },
   {
-   "name": "Oakland",
+   "name": "Oakland University",
    "id": "ncaad1w:oakland",
-   "city": "Rochester, Michigan"
+   "city": "Rochester, Michigan",
+   "aka": [
+    "Oakland"
+   ]
   },
   {
    "name": "Ohio",
@@ -11633,9 +12033,12 @@
    "venue": "Peden Stadium"
   },
   {
-   "name": "Ohio State",
+   "name": "Ohio State University",
    "id": "ncaad1w:ohio-state",
    "city": "Columbus, Ohio",
+   "aka": [
+    "Ohio State"
+   ],
    "venue": "Ohio Stadium"
   },
   {
@@ -11651,9 +12054,12 @@
    "venue": "Boone Pickens Stadium"
   },
   {
-   "name": "Old Dominion",
+   "name": "Old Dominion University",
    "id": "ncaad1w:old-dominion",
    "city": "Norfolk, Virginia",
+   "aka": [
+    "Old Dominion"
+   ],
    "venue": "Old Dominion Soccer Complex"
   },
   {
@@ -11663,15 +12069,12 @@
    "venue": "Vaught–Hemingway Stadium"
   },
   {
-   "name": "Omaha",
-   "id": "ncaad1w:omaha",
-   "city": "Omaha, Nebraska",
-   "venue": "Al F. Caniglia Field"
-  },
-  {
-   "name": "Oral Roberts",
+   "name": "Oral Roberts University",
    "id": "ncaad1w:oral-roberts",
-   "city": "Tulsa, Oklahoma"
+   "city": "Tulsa, Oklahoma",
+   "aka": [
+    "Oral Roberts"
+   ]
   },
   {
    "name": "Oregon",
@@ -11680,27 +12083,21 @@
    "venue": "Papé Field"
   },
   {
-   "name": "Oregon State",
+   "name": "Oregon State University",
    "id": "ncaad1w:oregon-state",
    "city": "Corvallis, Oregon",
+   "aka": [
+    "Oregon State"
+   ],
    "venue": "Paul Lorenz Field at Patrick Wayne Valley Stadium"
   },
   {
-   "name": "Pacific",
-   "id": "ncaad1w:pacific",
-   "city": "Stockton, California",
-   "venue": "Knoles Field"
-  },
-  {
-   "name": "Penn",
-   "id": "ncaad1w:penn",
-   "city": "Philadelphia, Pennsylvania",
-   "venue": "Rhodes Field"
-  },
-  {
-   "name": "Penn State",
+   "name": "Pennsylvania State University",
    "id": "ncaad1w:penn-state",
    "city": "University Park, Pennsylvania",
+   "aka": [
+    "Penn State"
+   ],
    "venue": "Jeffrey Field",
    "capacity": 5000
   },
@@ -11709,18 +12106,6 @@
    "id": "ncaad1w:pepperdine",
    "city": "Malibu, California",
    "venue": "Tari Frahm Rokus Field"
-  },
-  {
-   "name": "Pittsburgh",
-   "id": "ncaad1w:pittsburgh",
-   "city": "Pittsburgh, Pennsylvania",
-   "venue": "Ambrose Urbanic Field"
-  },
-  {
-   "name": "Portland",
-   "id": "ncaad1w:portland",
-   "city": "Portland, Oregon",
-   "venue": "Merlo Field"
   },
   {
    "name": "Portland State",
@@ -11735,21 +12120,30 @@
    "venue": "Panther Stadium at Blackshear Field"
   },
   {
-   "name": "Presbyterian",
+   "name": "Presbyterian College",
    "id": "ncaad1w:presbyterian",
    "city": "Clinton, South Carolina",
+   "aka": [
+    "Presbyterian"
+   ],
    "venue": "Edens Field at Martin Stadium"
   },
   {
-   "name": "Princeton",
+   "name": "Princeton University",
    "id": "ncaad1w:princeton",
    "city": "Princeton, New Jersey",
+   "aka": [
+    "Princeton"
+   ],
    "venue": "Roberts Stadium"
   },
   {
-   "name": "Providence",
+   "name": "Providence College",
    "id": "ncaad1w:providence",
    "city": "Providence, Rhode Island",
+   "aka": [
+    "Providence"
+   ],
    "venue": "Chapey Field at Anderson Stadium"
   },
   {
@@ -11759,34 +12153,41 @@
    "venue": "Folk Field"
   },
   {
-   "name": "Purdue Fort Wayne",
+   "name": "Purdue University Fort Wayne",
    "id": "ncaad1w:purdue-fort-wayne",
    "city": "Fort Wayne, Indiana",
+   "aka": [
+    "Purdue Fort Wayne"
+   ],
    "venue": "Hefner Soccer Complex"
   },
   {
-   "name": "Queens",
+   "name": "Queens University of Charlotte",
    "id": "ncaad1w:queens",
    "city": "Charlotte, North Carolina",
+   "aka": [
+    "Queens (NC)",
+    "Queens"
+   ],
    "venue": "Sports Complex at Marion Diehl Park"
   },
   {
-   "name": "Quinnipiac",
+   "name": "Quinnipiac University",
    "id": "ncaad1w:quinnipiac",
    "city": "Hamden, Connecticut",
+   "aka": [
+    "Quinnipiac"
+   ],
    "venue": "Quinnipiac Soccer Stadium"
   },
   {
-   "name": "Radford",
+   "name": "Radford University",
    "id": "ncaad1w:radford",
    "city": "Radford, Virginia",
+   "aka": [
+    "Radford"
+   ],
    "venue": "Patrick D. Cupp Stadium"
-  },
-  {
-   "name": "Rhode Island",
-   "id": "ncaad1w:rhode-island",
-   "city": "Kingston, Rhode Island",
-   "venue": "URI Soccer Complex"
   },
   {
    "name": "Rice",
@@ -11801,56 +12202,74 @@
    "venue": "E. Claiborne Robins Stadium"
   },
   {
-   "name": "Rider",
+   "name": "Rider University",
    "id": "ncaad1w:rider",
-   "city": "Lawrenceville, New Jersey"
+   "city": "Lawrenceville, New Jersey",
+   "aka": [
+    "Rider"
+   ]
   },
   {
-   "name": "Robert Morris",
+   "name": "Robert Morris University",
    "id": "ncaad1w:robert-morris",
    "city": "Moon Township, Pennsylvania",
+   "aka": [
+    "Robert Morris"
+   ],
    "venue": "North Athletic Complex"
   },
   {
-   "name": "Rutgers",
+   "name": "Rutgers University–New Brunswick",
    "id": "ncaad1w:rutgers",
    "city": "Piscataway, New Jersey",
+   "aka": [
+    "Rutgers"
+   ],
    "venue": "Yurcak Field"
   },
   {
-   "name": "Sacramento State",
-   "id": "ncaad1w:sacramento-state",
-   "city": "Sacramento, California",
-   "venue": "Hornet Field"
-  },
-  {
-   "name": "Sacred Heart",
+   "name": "Sacred Heart University",
    "id": "ncaad1w:sacred-heart",
    "city": "Fairfield, Connecticut",
+   "aka": [
+    "Sacred Heart"
+   ],
    "venue": "Campus Field"
   },
   {
-   "name": "Saint Joseph's",
+   "name": "Saint Joseph's University",
    "id": "ncaad1w:saint-joseph-s",
    "city": "Philadelphia, Pennsylvania",
+   "aka": [
+    "Saint Joseph's"
+   ],
    "venue": "Sweeney Field"
   },
   {
-   "name": "Saint Louis",
+   "name": "Saint Louis University",
    "id": "ncaad1w:saint-louis",
    "city": "St. Louis, Missouri",
+   "aka": [
+    "Saint Louis"
+   ],
    "venue": "Robert R. Hermann Stadium"
   },
   {
-   "name": "Saint Mary's",
+   "name": "Saint Mary's College of California",
    "id": "ncaad1w:saint-mary-s",
    "city": "Moraga, California",
+   "aka": [
+    "Saint Mary's"
+   ],
    "venue": "Saint Mary's Stadium"
   },
   {
-   "name": "Saint Peter's",
+   "name": "Saint Peter's University",
    "id": "ncaad1w:saint-peter-s",
    "city": "Jersey City, New Jersey",
+   "aka": [
+    "Saint Peter's"
+   ],
    "venue": "Joseph J. Jaroschak Field"
   },
   {
@@ -11866,76 +12285,62 @@
    "venue": "Pete Hanna Stadium"
   },
   {
-   "name": "San Diego",
-   "id": "ncaad1w:san-diego",
-   "city": "San Diego, California",
-   "venue": "Torero Stadium"
-  },
-  {
-   "name": "San Diego State",
+   "name": "San Diego State University",
    "id": "ncaad1w:san-diego-state",
    "city": "San Diego, California",
+   "aka": [
+    "San Diego State"
+   ],
    "venue": "SDSU Sports Deck"
   },
   {
-   "name": "San Francisco",
-   "id": "ncaad1w:san-francisco",
-   "city": "San Francisco, California",
-   "venue": "Negoesco Stadium"
-  },
-  {
-   "name": "San Jose State",
+   "name": "San Jose State University",
    "id": "ncaad1w:san-jose-state",
    "city": "San Jose, California",
+   "aka": [
+    "San Jose State"
+   ],
    "venue": "Spartan Soccer Complex"
   },
   {
-   "name": "Santa Clara",
+   "name": "Santa Clara University",
    "id": "ncaad1w:santa-clara",
    "city": "Santa Clara, California",
+   "aka": [
+    "Santa Clara"
+   ],
    "venue": "Stevens Stadium"
   },
   {
-   "name": "Seattle",
+   "name": "Seattle University",
    "id": "ncaad1w:seattle",
-   "city": "Seattle, Washington"
+   "city": "Seattle, Washington",
+   "aka": [
+    "Seattle"
+   ]
   },
   {
-   "name": "Seton Hall",
+   "name": "Seton Hall University",
    "id": "ncaad1w:seton-hall",
    "city": "South Orange, New Jersey",
+   "aka": [
+    "Seton Hall"
+   ],
    "venue": "Owen T. Carroll Field"
   },
   {
-   "name": "Siena",
+   "name": "Siena University",
    "id": "ncaad1w:siena",
-   "city": "Loudonville, New York"
-  },
-  {
-   "name": "SIU Edwardsville",
-   "id": "ncaad1w:siu-edwardsville",
-   "city": "Edwardsville, Illinois",
-   "venue": "Ralph Korte Stadium",
-   "capacity": 4000
-  },
-  {
-   "name": "SMU",
-   "id": "ncaad1w:smu",
-   "city": "Dallas, Texas",
-   "venue": "Westcott Field"
+   "city": "Loudonville, New York",
+   "aka": [
+    "Siena"
+   ]
   },
   {
    "name": "South Alabama",
    "id": "ncaad1w:south-alabama",
    "city": "Mobile, Alabama",
    "venue": "Hancock Whitney Stadium"
-  },
-  {
-   "name": "South Carolina",
-   "id": "ncaad1w:south-carolina",
-   "city": "Columbia, South Carolina",
-   "venue": "Eugene E. Stone III Stadium",
-   "capacity": 5700
   },
   {
    "name": "South Carolina State",
@@ -11954,12 +12359,6 @@
    "id": "ncaad1w:south-dakota-state",
    "city": "Brookings, South Dakota",
    "venue": "Dana J. Dykhouse Stadium"
-  },
-  {
-   "name": "South Florida",
-   "id": "ncaad1w:south-florida",
-   "city": "Tampa, Florida",
-   "venue": "Corbett Stadium"
   },
   {
    "name": "Southeast Missouri State",
@@ -11986,10 +12385,24 @@
    "venue": "Saluki Stadium"
   },
   {
-   "name": "Southern Indiana",
-   "id": "ncaad1w:southern-indiana",
-   "city": "Evansville, Indiana",
-   "venue": "Strassweg Field"
+   "name": "Southern Illinois University Edwardsville",
+   "id": "ncaad1w:siu-edwardsville",
+   "city": "Edwardsville, Illinois",
+   "aka": [
+    "SIU Edwardsville",
+    "SIUE"
+   ],
+   "venue": "Ralph Korte Stadium",
+   "capacity": 4000
+  },
+  {
+   "name": "Southern Methodist University",
+   "id": "ncaad1w:smu",
+   "city": "Dallas, Texas",
+   "aka": [
+    "SMU"
+   ],
+   "venue": "Westcott Field"
   },
   {
    "name": "Southern Miss",
@@ -12004,26 +12417,29 @@
    "venue": "Thunderbird Park Complex"
   },
   {
-   "name": "St. Bonaventure",
+   "name": "St. Bonaventure University",
    "id": "ncaad1w:st-bonaventure",
    "city": "St. Bonaventure, New York",
+   "aka": [
+    "St. Bonaventure"
+   ],
    "venue": "Tom and Michelle Marra Athletics Field Complex"
   },
   {
-   "name": "St. John's",
+   "name": "St. John's University",
    "id": "ncaad1w:st-john-s",
-   "city": "Jamaica, New York"
+   "city": "Jamaica, New York",
+   "aka": [
+    "St. John's"
+   ]
   },
   {
-   "name": "St. Thomas",
-   "id": "ncaad1w:st-thomas",
-   "city": "Saint Paul, Minnesota",
-   "venue": "South Soccer Field"
-  },
-  {
-   "name": "Stanford",
+   "name": "Stanford University",
    "id": "ncaad1w:stanford",
    "city": "Stanford, California",
+   "aka": [
+    "Stanford"
+   ],
    "venue": "Maloney Field at Laird Q. Cagan Stadium"
   },
   {
@@ -12033,27 +12449,39 @@
    "venue": "SFA Soccer Field"
   },
   {
-   "name": "Stetson",
+   "name": "Stetson University",
    "id": "ncaad1w:stetson",
    "city": "DeLand, Florida",
+   "aka": [
+    "Stetson"
+   ],
    "venue": "Athletic Training Center"
   },
   {
-   "name": "Stonehill",
+   "name": "Stonehill College",
    "id": "ncaad1w:stonehill",
    "city": "Easton, Massachusetts",
+   "aka": [
+    "Stonehill"
+   ],
    "venue": "Skyhawk Field"
   },
   {
-   "name": "Stony Brook",
+   "name": "Stony Brook University",
    "id": "ncaad1w:stony-brook",
    "city": "Stony Brook, New York",
+   "aka": [
+    "Stony Brook"
+   ],
    "venue": "Kenneth P. LaValle Stadium"
   },
   {
-   "name": "Syracuse",
+   "name": "Syracuse University",
    "id": "ncaad1w:syracuse",
    "city": "Syracuse, New York",
+   "aka": [
+    "Syracuse"
+   ],
    "venue": "SU Soccer Stadium"
   },
   {
@@ -12069,9 +12497,12 @@
    "venue": "Amon G. Carter Stadium"
   },
   {
-   "name": "Temple",
+   "name": "Temple University",
    "id": "ncaad1w:temple",
    "city": "Philadelphia, Pennsylvania",
+   "aka": [
+    "Temple"
+   ],
    "venue": "Temple Sports Complex"
   },
   {
@@ -12149,115 +12580,595 @@
    "venue": "Colley Track/Soccer Complex"
   },
   {
-   "name": "Tulsa",
-   "id": "ncaad1w:tulsa",
-   "city": "Tulsa, Oklahoma",
-   "venue": "Skelly Field at H. A. Chapman Stadium",
-   "capacity": 30000
+   "name": "United States Air Force Academy",
+   "id": "ncaad1w:air-force",
+   "city": "USAF Academy, Colorado",
+   "aka": [
+    "Air Force"
+   ],
+   "venue": "Falcon Stadium"
   },
   {
-   "name": "UAB",
+   "name": "United States Military Academy",
+   "id": "ncaad1w:army",
+   "city": "West Point, New York",
+   "aka": [
+    "Army",
+    "Army West Point"
+   ],
+   "venue": "Michie Stadium"
+  },
+  {
+   "name": "United States Naval Academy",
+   "id": "ncaad1w:navy",
+   "city": "Annapolis, Maryland",
+   "aka": [
+    "Navy",
+    "Annapolis"
+   ],
+   "venue": "Navy–Marine Corps Memorial Stadium"
+  },
+  {
+   "name": "University at Albany",
+   "id": "ncaad1w:albany",
+   "city": "Albany, New York",
+   "aka": [
+    "Albany"
+   ],
+   "venue": "Bob Ford Field at Tom & Mary Casey Stadium"
+  },
+  {
+   "name": "University of Akron",
+   "id": "ncaad1w:akron",
+   "city": "Akron, Ohio",
+   "aka": [
+    "Akron"
+   ],
+   "venue": "InfoCision Stadium-Summa Field"
+  },
+  {
+   "name": "University of Alabama at Birmingham",
    "id": "ncaad1w:uab",
    "city": "Birmingham, Alabama",
+   "aka": [
+    "UAB"
+   ],
    "venue": "PNC Field"
   },
   {
-   "name": "UC Davis",
+   "name": "University of California, Berkeley",
+   "id": "ncaad1w:california",
+   "city": "Berkeley, California",
+   "aka": [
+    "California",
+    "Cal"
+   ],
+   "venue": "Edwards Stadium"
+  },
+  {
+   "name": "University of California, Davis",
    "id": "ncaad1w:uc-davis",
    "city": "Davis, California",
+   "aka": [
+    "UC Davis"
+   ],
    "venue": "Aggie Soccer Field"
   },
   {
-   "name": "UC Irvine",
+   "name": "University of California, Irvine",
    "id": "ncaad1w:uc-irvine",
    "city": "Irvine, California",
+   "aka": [
+    "UC Irvine"
+   ],
    "venue": "Anteater Stadium"
   },
   {
-   "name": "UC Riverside",
+   "name": "University of California, Los Angeles",
+   "id": "ncaad1w:ucla",
+   "city": "Los Angeles, California",
+   "aka": [
+    "UCLA"
+   ],
+   "venue": "Wallis Annenberg Stadium"
+  },
+  {
+   "name": "University of California, Riverside",
    "id": "ncaad1w:uc-riverside",
    "city": "Riverside, California",
+   "aka": [
+    "UC Riverside"
+   ],
    "venue": "UC Riverside Soccer Stadium"
   },
   {
-   "name": "UC San Diego",
+   "name": "University of California, San Diego",
    "id": "ncaad1w:uc-san-diego",
    "city": "La Jolla (San Diego), California",
+   "aka": [
+    "UC San Diego",
+    "UCSD"
+   ],
    "venue": "Triton Soccer Stadium"
   },
   {
-   "name": "UC Santa Barbara",
+   "name": "University of California, Santa Barbara",
    "id": "ncaad1w:uc-santa-barbara",
    "city": "Santa Barbara, California",
+   "aka": [
+    "UC Santa Barbara"
+   ],
    "venue": "Harder Stadium"
   },
   {
-   "name": "UCF",
+   "name": "University of Central Arkansas",
+   "id": "ncaad1w:central-arkansas",
+   "city": "Conway, Arkansas",
+   "aka": [
+    "Central Arkansas"
+   ],
+   "venue": "Bill Stephens Track/Soccer Complex"
+  },
+  {
+   "name": "University of Central Florida",
    "id": "ncaad1w:ucf",
    "city": "Orlando, Florida",
+   "aka": [
+    "UCF"
+   ],
    "venue": "UCF Soccer and Track Stadium",
    "capacity": 2000
   },
   {
-   "name": "UCLA",
-   "id": "ncaad1w:ucla",
-   "city": "Los Angeles, California",
-   "venue": "Wallis Annenberg Stadium"
-  },
-  {
-   "name": "UConn",
+   "name": "University of Connecticut",
    "id": "ncaad1w:uconn",
    "city": "Storrs, Connecticut",
+   "aka": [
+    "UConn"
+   ],
    "venue": "Joseph J. Morrone Stadium",
    "capacity": 5100
   },
   {
-   "name": "UIC",
+   "name": "University of Dayton",
+   "id": "ncaad1w:dayton",
+   "city": "Dayton, Ohio",
+   "aka": [
+    "Dayton"
+   ],
+   "venue": "Baujan Field"
+  },
+  {
+   "name": "University of Delaware",
+   "id": "ncaad1w:delaware",
+   "city": "Newark, Delaware",
+   "aka": [
+    "Delaware"
+   ],
+   "venue": "Stuart and Suzanne Grant Stadium"
+  },
+  {
+   "name": "University of Denver",
+   "id": "ncaad1w:denver",
+   "city": "Denver, Colorado",
+   "aka": [
+    "Denver"
+   ],
+   "venue": "University of Denver Soccer Stadium"
+  },
+  {
+   "name": "University of Detroit Mercy",
+   "id": "ncaad1w:detroit-mercy",
+   "city": "Detroit, Michigan",
+   "aka": [
+    "Detroit Mercy"
+   ],
+   "venue": "Titan Field"
+  },
+  {
+   "name": "University of Evansville",
+   "id": "ncaad1w:evansville",
+   "city": "Evansville, Indiana",
+   "aka": [
+    "Evansville"
+   ],
+   "venue": "Arad McCutchan Stadium"
+  },
+  {
+   "name": "University of Illinois Chicago",
    "id": "ncaad1w:uic",
    "city": "Chicago, Illinois",
+   "aka": [
+    "UIC"
+   ],
    "venue": "Flames Field"
   },
   {
-   "name": "UMass",
-   "id": "ncaad1w:umass",
-   "city": "Amherst, Massachusetts",
-   "venue": "Warren McGuirk Alumni Stadium"
+   "name": "University of Kentucky",
+   "id": "ncaad1w:kentucky",
+   "city": "Lexington, Kentucky",
+   "aka": [
+    "Kentucky"
+   ],
+   "venue": "Kroger Field"
   },
   {
-   "name": "UMass Lowell",
-   "id": "ncaad1w:umass-lowell",
-   "city": "Lowell, Massachusetts",
-   "venue": "Cushing Field Complex"
+   "name": "University of Louisville",
+   "id": "ncaad1w:louisville",
+   "city": "Louisville, Kentucky",
+   "aka": [
+    "Louisville"
+   ],
+   "venue": "Lynn Stadium"
   },
   {
-   "name": "UMBC",
+   "name": "University of Maryland, Baltimore County",
    "id": "ncaad1w:umbc",
    "city": "Catonsville, Maryland",
+   "aka": [
+    "UMBC"
+   ],
    "venue": "Retriever Soccer Park"
   },
   {
-   "name": "UNC Asheville",
+   "name": "University of Maryland, College Park",
+   "id": "ncaad1w:maryland",
+   "city": "College Park, Maryland",
+   "aka": [
+    "Maryland"
+   ],
+   "venue": "Ludwig Field"
+  },
+  {
+   "name": "University of Massachusetts Amherst",
+   "id": "ncaad1w:umass",
+   "city": "Amherst, Massachusetts",
+   "aka": [
+    "UMass"
+   ],
+   "venue": "Warren McGuirk Alumni Stadium"
+  },
+  {
+   "name": "University of Massachusetts Lowell",
+   "id": "ncaad1w:umass-lowell",
+   "city": "Lowell, Massachusetts",
+   "aka": [
+    "UMass Lowell"
+   ],
+   "venue": "Cushing Field Complex"
+  },
+  {
+   "name": "University of Memphis",
+   "id": "ncaad1w:memphis",
+   "city": "Memphis, Tennessee",
+   "aka": [
+    "Memphis"
+   ],
+   "venue": "Mike Rose Soccer Complex"
+  },
+  {
+   "name": "University of Michigan",
+   "id": "ncaad1w:michigan",
+   "city": "Ann Arbor, Michigan",
+   "aka": [
+    "Michigan"
+   ],
+   "venue": "U-M Soccer Stadium",
+   "capacity": 2200
+  },
+  {
+   "name": "University of Missouri–Kansas City",
+   "id": "ncaad1w:kansas-city",
+   "city": "Kansas City, Missouri",
+   "aka": [
+    "Kansas City"
+   ],
+   "venue": "Durwood Soccer Stadium"
+  },
+  {
+   "name": "University of Nebraska Omaha",
+   "id": "ncaad1w:omaha",
+   "city": "Omaha, Nebraska",
+   "aka": [
+    "Omaha"
+   ],
+   "venue": "Al F. Caniglia Field"
+  },
+  {
+   "name": "University of Nevada, Las Vegas",
+   "id": "ncaad1w:unlv",
+   "city": "Las Vegas, Nevada",
+   "aka": [
+    "UNLV"
+   ],
+   "venue": "Peter Johann Soccer Field"
+  },
+  {
+   "name": "University of New Hampshire",
+   "id": "ncaad1w:new-hampshire",
+   "city": "Durham, New Hampshire",
+   "aka": [
+    "New Hampshire"
+   ],
+   "venue": "Bremner Field"
+  },
+  {
+   "name": "University of New Haven",
+   "id": "ncaad1w:new-haven",
+   "city": "West Haven, Connecticut",
+   "aka": [
+    "New Haven"
+   ],
+   "venue": "Kathy Zolad Stadium"
+  },
+  {
+   "name": "University of North Carolina at Asheville",
    "id": "ncaad1w:unc-asheville",
    "city": "Asheville, North Carolina",
+   "aka": [
+    "UNC Asheville"
+   ],
    "venue": "Greenwood Soccer Field"
   },
   {
-   "name": "UNC Greensboro",
+   "name": "University of North Carolina at Chapel Hill",
+   "id": "ncaad1w:north-carolina",
+   "city": "Chapel Hill, North Carolina",
+   "aka": [
+    "North Carolina"
+   ],
+   "venue": "Dorrance Field",
+   "capacity": 4200
+  },
+  {
+   "name": "University of North Carolina at Charlotte",
+   "id": "ncaad1w:charlotte",
+   "city": "Charlotte, North Carolina",
+   "aka": [
+    "Charlotte"
+   ],
+   "venue": "Transamerica Field"
+  },
+  {
+   "name": "University of North Carolina at Greensboro",
    "id": "ncaad1w:unc-greensboro",
    "city": "Greensboro, North Carolina",
+   "aka": [
+    "UNC Greensboro"
+   ],
    "venue": "UNCG Soccer Stadium"
   },
   {
-   "name": "UNC Wilmington",
+   "name": "University of North Carolina Wilmington",
    "id": "ncaad1w:unc-wilmington",
    "city": "Wilmington, North Carolina",
+   "aka": [
+    "UNC Wilmington",
+    "UNCW"
+   ],
    "venue": "UNC Wilmington Soccer Stadium"
   },
   {
-   "name": "UNLV",
-   "id": "ncaad1w:unlv",
-   "city": "Las Vegas, Nevada",
-   "venue": "Peter Johann Soccer Field"
+   "name": "University of North Florida",
+   "id": "ncaad1w:north-florida",
+   "city": "Jacksonville, Florida",
+   "aka": [
+    "North Florida"
+   ],
+   "venue": "Hodges Stadium"
+  },
+  {
+   "name": "University of Notre Dame",
+   "id": "ncaad1w:notre-dame",
+   "city": "Notre Dame, Indiana",
+   "aka": [
+    "Notre Dame"
+   ],
+   "venue": "Alumni Stadium"
+  },
+  {
+   "name": "University of Pennsylvania",
+   "id": "ncaad1w:penn",
+   "city": "Philadelphia, Pennsylvania",
+   "aka": [
+    "Penn"
+   ],
+   "venue": "Rhodes Field"
+  },
+  {
+   "name": "University of Pittsburgh",
+   "id": "ncaad1w:pittsburgh",
+   "city": "Pittsburgh, Pennsylvania",
+   "aka": [
+    "Pitt",
+    "Pittsburgh"
+   ],
+   "venue": "Ambrose Urbanic Field"
+  },
+  {
+   "name": "University of Portland",
+   "id": "ncaad1w:portland",
+   "city": "Portland, Oregon",
+   "aka": [
+    "Portland"
+   ],
+   "venue": "Merlo Field"
+  },
+  {
+   "name": "University of Rhode Island",
+   "id": "ncaad1w:rhode-island",
+   "city": "Kingston, Rhode Island",
+   "aka": [
+    "Rhode Island"
+   ],
+   "venue": "URI Soccer Complex"
+  },
+  {
+   "name": "University of San Diego",
+   "id": "ncaad1w:san-diego",
+   "city": "San Diego, California",
+   "aka": [
+    "San Diego"
+   ],
+   "venue": "Torero Stadium"
+  },
+  {
+   "name": "University of San Francisco",
+   "id": "ncaad1w:san-francisco",
+   "city": "San Francisco, California",
+   "aka": [
+    "San Francisco"
+   ],
+   "venue": "Negoesco Stadium"
+  },
+  {
+   "name": "University of South Carolina",
+   "id": "ncaad1w:south-carolina",
+   "city": "Columbia, South Carolina",
+   "aka": [
+    "South Carolina"
+   ],
+   "venue": "Eugene E. Stone III Stadium",
+   "capacity": 5700
+  },
+  {
+   "name": "University of South Carolina Upstate",
+   "id": "ncaad1w:usc-upstate",
+   "city": "Spartanburg, South Carolina",
+   "aka": [
+    "USC Upstate"
+   ],
+   "venue": "County University Soccer Stadium"
+  },
+  {
+   "name": "University of South Florida",
+   "id": "ncaad1w:south-florida",
+   "city": "Tampa, Florida",
+   "aka": [
+    "South Florida"
+   ],
+   "venue": "Corbett Stadium"
+  },
+  {
+   "name": "University of Southern Indiana",
+   "id": "ncaad1w:southern-indiana",
+   "city": "Evansville, Indiana",
+   "aka": [
+    "Southern Indiana"
+   ],
+   "venue": "Strassweg Field"
+  },
+  {
+   "name": "University of St. Thomas",
+   "id": "ncaad1w:st-thomas",
+   "city": "Saint Paul, Minnesota",
+   "aka": [
+    "St. Thomas"
+   ],
+   "venue": "South Soccer Field"
+  },
+  {
+   "name": "University of Texas Rio Grande Valley",
+   "id": "ncaad1w:ut-rio-grande-valley",
+   "city": "Edinburg, Texas",
+   "aka": [
+    "UTRGV",
+    "UT Rio Grande Valley"
+   ],
+   "venue": "UTRGV Soccer and Track & Field Complex"
+  },
+  {
+   "name": "University of the Incarnate Word",
+   "id": "ncaad1w:incarnate-word",
+   "city": "San Antonio, Texas",
+   "aka": [
+    "UIW",
+    "Incarnate Word"
+   ],
+   "venue": "Gayle and Tom Benson Stadium"
+  },
+  {
+   "name": "University of the Pacific",
+   "id": "ncaad1w:pacific",
+   "city": "Stockton, California",
+   "aka": [
+    "Pacific"
+   ],
+   "venue": "Knoles Field"
+  },
+  {
+   "name": "University of Tulsa",
+   "id": "ncaad1w:tulsa",
+   "city": "Tulsa, Oklahoma",
+   "aka": [
+    "Tulsa"
+   ],
+   "venue": "Skelly Field at H. A. Chapman Stadium",
+   "capacity": 30000
+  },
+  {
+   "name": "University of Vermont",
+   "id": "ncaad1w:vermont",
+   "city": "Burlington, Vermont",
+   "aka": [
+    "Vermont"
+   ],
+   "venue": "Virtue Field"
+  },
+  {
+   "name": "University of Virginia",
+   "id": "ncaad1w:virginia",
+   "city": "Charlottesville, Virginia",
+   "aka": [
+    "Virginia"
+   ],
+   "venue": "Klöckner Stadium"
+  },
+  {
+   "name": "University of Washington",
+   "id": "ncaad1w:washington",
+   "city": "Seattle, Washington",
+   "aka": [
+    "Washington"
+   ],
+   "venue": "Husky Soccer Stadium",
+   "capacity": 2200
+  },
+  {
+   "name": "University of West Florida",
+   "id": "ncaad1w:west-florida",
+   "city": "Pensacola, Florida",
+   "aka": [
+    "West Florida"
+   ],
+   "venue": "UWF Soccer Complex"
+  },
+  {
+   "name": "University of Wisconsin–Green Bay",
+   "id": "ncaad1w:green-bay",
+   "city": "Green Bay, Wisconsin",
+   "aka": [
+    "Green Bay"
+   ],
+   "venue": "Festival Foods Field at Aldo Santaga Stadium"
+  },
+  {
+   "name": "University of Wisconsin–Madison",
+   "id": "ncaad1w:wisconsin",
+   "city": "Madison, Wisconsin",
+   "aka": [
+    "Wisconsin"
+   ],
+   "venue": "McClimon Stadium"
+  },
+  {
+   "name": "University of Wisconsin–Milwaukee",
+   "id": "ncaad1w:milwaukee",
+   "city": "Milwaukee, Wisconsin",
+   "aka": [
+    "Milwaukee"
+   ],
+   "venue": "Engelmann Stadium"
   },
   {
    "name": "USC",
@@ -12266,22 +13177,10 @@
    "venue": "Rawlinson Stadium"
   },
   {
-   "name": "USC Upstate",
-   "id": "ncaad1w:usc-upstate",
-   "city": "Spartanburg, South Carolina",
-   "venue": "County University Soccer Stadium"
-  },
-  {
    "name": "UT Martin",
    "id": "ncaad1w:ut-martin",
    "city": "Martin, Tennessee",
    "venue": "Hardy M. Graham Stadium"
-  },
-  {
-   "name": "UT Rio Grande Valley",
-   "id": "ncaad1w:ut-rio-grande-valley",
-   "city": "Edinburg, Texas",
-   "venue": "UTRGV Soccer and Track & Field Complex"
   },
   {
    "name": "Utah",
@@ -12297,15 +13196,21 @@
    "venue": "Chuck & Gloria Bell Soccer Field"
   },
   {
-   "name": "Utah Tech",
+   "name": "Utah Tech University",
    "id": "ncaad1w:utah-tech",
    "city": "St. George, Utah",
+   "aka": [
+    "Utah Tech"
+   ],
    "venue": "Greater Zion Stadium"
   },
   {
-   "name": "Utah Valley",
+   "name": "Utah Valley University",
    "id": "ncaad1w:utah-valley",
    "city": "Orem, Utah",
+   "aka": [
+    "Utah Valley"
+   ],
    "venue": "UCCU Stadium"
   },
   {
@@ -12333,29 +13238,32 @@
    "venue": "FirstBank Stadium"
   },
   {
-   "name": "VCU",
+   "name": "Villanova University",
+   "id": "ncaad1w:villanova",
+   "city": "Villanova, Pennsylvania",
+   "aka": [
+    "Villanova"
+   ],
+   "venue": "Higgins Soccer Complex"
+  },
+  {
+   "name": "Virginia Commonwealth University",
    "id": "ncaad1w:vcu",
    "city": "Richmond, Virginia",
+   "aka": [
+    "VCU"
+   ],
    "venue": "Sports Backers Stadium",
    "capacity": 3250
   },
   {
-   "name": "Vermont",
-   "id": "ncaad1w:vermont",
-   "city": "Burlington, Vermont",
-   "venue": "Virtue Field"
-  },
-  {
-   "name": "Villanova",
-   "id": "ncaad1w:villanova",
-   "city": "Villanova, Pennsylvania",
-   "venue": "Higgins Soccer Complex"
-  },
-  {
-   "name": "Virginia",
-   "id": "ncaad1w:virginia",
-   "city": "Charlottesville, Virginia",
-   "venue": "Klöckner Stadium"
+   "name": "Virginia Military Institute",
+   "id": "ncaad1w:vmi",
+   "city": "Lexington, Virginia",
+   "aka": [
+    "VMI"
+   ],
+   "venue": "Patchin Field"
   },
   {
    "name": "Virginia Tech",
@@ -12364,29 +13272,19 @@
    "venue": "Thompson Field"
   },
   {
-   "name": "VMI",
-   "id": "ncaad1w:vmi",
-   "city": "Lexington, Virginia",
-   "venue": "Patchin Field"
-  },
-  {
    "name": "Wagner",
    "id": "ncaad1w:wagner",
    "city": "Staten Island (New York City), New York",
    "venue": "Hameline Field"
   },
   {
-   "name": "Wake Forest",
+   "name": "Wake Forest University",
    "id": "ncaad1w:wake-forest",
    "city": "Winston-Salem, North Carolina",
+   "aka": [
+    "Wake Forest"
+   ],
    "venue": "Spry Soccer Stadium"
-  },
-  {
-   "name": "Washington",
-   "id": "ncaad1w:washington",
-   "city": "Seattle, Washington",
-   "venue": "Husky Soccer Stadium",
-   "capacity": 2200
   },
   {
    "name": "Washington State",
@@ -12401,21 +13299,18 @@
    "venue": "Wildcat Soccer Field"
   },
   {
-   "name": "West Florida",
-   "id": "ncaad1w:west-florida",
-   "city": "Pensacola, Florida",
-   "venue": "UWF Soccer Complex"
-  },
-  {
    "name": "West Georgia",
    "id": "ncaad1w:west-georgia",
    "city": "Carrollton, Georgia",
    "venue": "University Soccer Field"
   },
   {
-   "name": "West Virginia",
+   "name": "West Virginia University",
    "id": "ncaad1w:west-virginia",
    "city": "Morgantown, West Virginia",
+   "aka": [
+    "West Virginia"
+   ],
    "venue": "Dick Dlesk Soccer Stadium",
    "capacity": 1650
   },
@@ -12426,9 +13321,12 @@
    "venue": "E. J. Whitmire Stadium"
   },
   {
-   "name": "Western Illinois",
+   "name": "Western Illinois University",
    "id": "ncaad1w:western-illinois",
    "city": "Macomb, Illinois",
+   "aka": [
+    "Western Illinois"
+   ],
    "venue": "MacKenzie Alumni Field"
   },
   {
@@ -12438,40 +13336,39 @@
    "venue": "Houchens Industries -"
   },
   {
-   "name": "Western Michigan",
+   "name": "Western Michigan University",
    "id": "ncaad1w:western-michigan",
    "city": "Kalamazoo, Michigan",
+   "aka": [
+    "Western Michigan"
+   ],
    "venue": "WMU Soccer Complex"
   },
   {
-   "name": "William & Mary",
-   "id": "ncaad1w:william-mary",
-   "city": "Williamsburg, Virginia",
-   "venue": "Albert-Daly Field",
-   "capacity": 2271
-  },
-  {
-   "name": "Winthrop",
+   "name": "Winthrop University",
    "id": "ncaad1w:winthrop",
    "city": "Rock Hill, South Carolina",
+   "aka": [
+    "Winthrop"
+   ],
    "venue": "Eagle Field"
   },
   {
-   "name": "Wisconsin",
-   "id": "ncaad1w:wisconsin",
-   "city": "Madison, Wisconsin",
-   "venue": "McClimon Stadium"
-  },
-  {
-   "name": "Wofford",
+   "name": "Wofford College",
    "id": "ncaad1w:wofford",
    "city": "Spartanburg, South Carolina",
+   "aka": [
+    "Wofford"
+   ],
    "venue": "Snyder Field"
   },
   {
-   "name": "Wright State",
+   "name": "Wright State University",
    "id": "ncaad1w:wright-state",
    "city": "Dayton, Ohio",
+   "aka": [
+    "Wright State"
+   ],
    "venue": "Alumni Field"
   },
   {
@@ -12481,14 +13378,20 @@
    "venue": "Madrid Sports Complex"
   },
   {
-   "name": "Xavier",
+   "name": "Xavier University",
    "id": "ncaad1w:xavier",
-   "city": "Cincinnati, Ohio"
+   "city": "Cincinnati, Ohio",
+   "aka": [
+    "Xavier"
+   ]
   },
   {
-   "name": "Yale",
+   "name": "Yale University",
    "id": "ncaad1w:yale",
    "city": "New Haven, Connecticut",
+   "aka": [
+    "Yale"
+   ],
    "venue": "Reese Stadium"
   },
   {
@@ -12573,21 +13476,33 @@
    "city": "Caldwell, New Jersey"
   },
   {
-   "name": "California State Polytechnic University, Humboldt (Cal Poly Humboldt)",
+   "name": "California State Polytechnic University, Humboldt",
    "id": "ncaad2m:california-state-polytechnic-university-humboldt-cal-poly-humboldt",
    "city": "Arcata, California",
+   "aka": [
+    "Cal Poly Humboldt",
+    "California State Polytechnic University, Humboldt (Cal Poly Humboldt)"
+   ],
    "venue": "College Creek Soccer Field"
   },
   {
-   "name": "California State Polytechnic University, Pomona (Cal Poly Pomona)",
+   "name": "California State Polytechnic University, Pomona",
    "id": "ncaad2m:california-state-polytechnic-university-pomona-cal-poly-pomona",
    "city": "Pomona, California",
+   "aka": [
+    "Cal Poly Pomona",
+    "California State Polytechnic University, Pomona (Cal Poly Pomona)"
+   ],
    "venue": "Kellogg Stadium"
   },
   {
-   "name": "California State University, Chico (Chico State)",
+   "name": "California State University, Chico",
    "id": "ncaad2m:california-state-university-chico-chico-state",
    "city": "Chico, California",
+   "aka": [
+    "Chico State",
+    "California State University, Chico (Chico State)"
+   ],
    "venue": "University Soccer Stadium"
   },
   {
@@ -12962,9 +13877,12 @@
    "venue": "LMU Soccer Complex"
   },
   {
-   "name": "Lincoln University",
+   "name": "Lincoln University (Missouri)",
    "id": "ncaad2m:lincoln-university",
    "city": "Jefferson City, Missouri",
+   "aka": [
+    "Missouri"
+   ],
    "venue": "Dwight T. Reed Stadium"
   },
   {
@@ -13112,9 +14030,14 @@
    "city": "West Palm Beach, Florida"
   },
   {
-   "name": "Pennsylvania Western University, California (PennWest California)",
+   "name": "Pennsylvania Western University – California",
    "id": "ncaad2m:pennsylvania-western-university-california-pennwest-california",
    "city": "California, Pennsylvania",
+   "aka": [
+    "PennWest California",
+    "Pennsylvania Western University, California",
+    "Pennsylvania Western University, California (PennWest California)"
+   ],
    "venue": "Adamson Stadium"
   },
   {
@@ -13318,9 +14241,13 @@
    "venue": "Dustdevil Soccer Field"
   },
   {
-   "name": "Thomas Jefferson University (Jefferson)",
+   "name": "Thomas Jefferson University",
    "id": "ncaad2m:thomas-jefferson-university-jefferson",
    "city": "Philadelphia, Pennsylvania",
+   "aka": [
+    "Jefferson",
+    "Thomas Jefferson University (Jefferson)"
+   ],
    "venue": "Ravenhill Field"
   },
   {
@@ -13347,9 +14274,12 @@
    "venue": "James S. Stokes Stadium"
   },
   {
-   "name": "Tusculum College",
+   "name": "Tusculum University",
    "id": "ncaad2m:tusculum-college",
-   "city": "Greeneville, Tennessee"
+   "city": "Greeneville, Tennessee",
+   "aka": [
+    "Tusculum College"
+   ]
   },
   {
    "name": "Tuskegee University",
@@ -13375,9 +14305,13 @@
    "city": "Bridgeport, Connecticut"
   },
   {
-   "name": "University of California, Merced (UC Merced)",
+   "name": "University of California, Merced",
    "id": "ncaad2m:university-of-california-merced-uc-merced",
-   "city": "Merced, California"
+   "city": "Merced, California",
+   "aka": [
+    "UC Merced",
+    "University of California, Merced (UC Merced)"
+   ]
   },
   {
    "name": "University of Charleston",
@@ -13386,9 +14320,13 @@
    "venue": "UC Stadium at Laidley Field"
   },
   {
-   "name": "University of Colorado Colorado Springs (UCCS)",
+   "name": "University of Colorado Colorado Springs",
    "id": "ncaad2m:university-of-colorado-colorado-springs-uccs",
    "city": "Colorado Springs, Colorado",
+   "aka": [
+    "UCCS",
+    "University of Colorado Colorado Springs (UCCS)"
+   ],
    "venue": "Mountain Lion Stadium"
   },
   {
@@ -13487,9 +14425,13 @@
    "venue": "Tiger Stadium"
   },
   {
-   "name": "University of Wisconsin–Parkside (Parkside)",
+   "name": "University of Wisconsin–Parkside",
    "id": "ncaad2m:university-of-wisconsin-parkside-parkside",
    "city": "Kenosha, Wisconsin",
+   "aka": [
+    "Parkside",
+    "University of Wisconsin–Parkside (Parkside)"
+   ],
    "venue": "Wood Road Field"
   },
   {
@@ -13699,26 +14641,33 @@
    "city": "Caldwell, New Jersey"
   },
   {
-   "name": "California State Polytechnic University, Humboldt (Cal Poly Humboldt)",
+   "name": "California State Polytechnic University, Humboldt",
    "id": "ncaad2w:california-state-polytechnic-university-humboldt-cal-poly-humboldt",
    "city": "Arcata, California",
+   "aka": [
+    "Cal Poly Humboldt",
+    "California State Polytechnic University, Humboldt (Cal Poly Humboldt)"
+   ],
    "venue": "College Creek Soccer Field"
   },
   {
-   "name": "California State Polytechnic University, Pomona (Cal Poly Pomona)",
+   "name": "California State Polytechnic University, Pomona",
    "id": "ncaad2w:california-state-polytechnic-university-pomona-cal-poly-pomona",
    "city": "Pomona, California",
+   "aka": [
+    "Cal Poly Pomona",
+    "California State Polytechnic University, Pomona (Cal Poly Pomona)"
+   ],
    "venue": "Kellogg Stadium"
   },
   {
-   "name": "California State University San Marcos",
-   "id": "ncaad2w:california-state-university-san-marcos",
-   "city": "San Marcos, California"
-  },
-  {
-   "name": "California State University, Chico (Chico State)",
+   "name": "California State University, Chico",
    "id": "ncaad2w:california-state-university-chico-chico-state",
    "city": "Chico, California",
+   "aka": [
+    "Chico State",
+    "California State University, Chico (Chico State)"
+   ],
    "venue": "University Soccer Stadium"
   },
   {
@@ -13750,6 +14699,14 @@
    "id": "ncaad2w:california-state-university-san-bernardino",
    "city": "San Bernardino, California",
    "venue": "Premier Field"
+  },
+  {
+   "name": "California State University, San Marcos",
+   "id": "ncaad2w:california-state-university-san-marcos",
+   "city": "San Marcos, California",
+   "aka": [
+    "California State University San Marcos"
+   ]
   },
   {
    "name": "California State University, Stanislaus",
@@ -14169,12 +15126,18 @@
    "name": "Lincoln University (Missouri)",
    "id": "ncaad2w:lincoln-university-missouri",
    "city": "Jefferson City, Missouri",
+   "aka": [
+    "Missouri"
+   ],
    "venue": "Dwight T. Reed Stadium"
   },
   {
    "name": "Lincoln University (Pennsylvania)",
    "id": "ncaad2w:lincoln-university-pennsylvania",
    "city": "Chester County, Pennsylvania",
+   "aka": [
+    "Pennsylvania"
+   ],
    "venue": "LU Athletics Stadium"
   },
   {
@@ -14393,21 +15356,33 @@
    "city": "West Palm Beach, Florida"
   },
   {
-   "name": "Pennsylvania Western University – California (PennWest California)",
+   "name": "Pennsylvania Western University – California",
    "id": "ncaad2w:pennsylvania-western-university-california-pennwest-california",
    "city": "California, Pennsylvania",
+   "aka": [
+    "PennWest California",
+    "Pennsylvania Western University – California (PennWest California)"
+   ],
    "venue": "Adamson Stadium"
   },
   {
-   "name": "Pennsylvania Western University – Clarion (PennWest Clarion)",
+   "name": "Pennsylvania Western University – Clarion",
    "id": "ncaad2w:pennsylvania-western-university-clarion-pennwest-clarion",
    "city": "California, Pennsylvania",
+   "aka": [
+    "PennWest Clarion",
+    "Pennsylvania Western University – Clarion (PennWest Clarion)"
+   ],
    "venue": "Memorial Stadium"
   },
   {
-   "name": "Pennsylvania Western University – Edinboro (PennWest Edinboro)",
+   "name": "Pennsylvania Western University – Edinboro",
    "id": "ncaad2w:pennsylvania-western-university-edinboro-pennwest-edinboro",
    "city": "Edinboro, Pennsylvania",
+   "aka": [
+    "PennWest Edinboro",
+    "Pennsylvania Western University – Edinboro (PennWest Edinboro)"
+   ],
    "venue": "Sox Harrison Stadium"
   },
   {
@@ -14635,9 +15610,13 @@
    "venue": "Pioneer Soccer Park"
   },
   {
-   "name": "Thomas Jefferson University (Jefferson)",
+   "name": "Thomas Jefferson University",
    "id": "ncaad2w:thomas-jefferson-university-jefferson",
-   "city": "Philadelphia, Pennsylvania"
+   "city": "Philadelphia, Pennsylvania",
+   "aka": [
+    "Jefferson",
+    "Thomas Jefferson University (Jefferson)"
+   ]
   },
   {
    "name": "Thomas More University",
@@ -14655,9 +15634,13 @@
    "city": "Nashville, Tennessee"
   },
   {
-   "name": "Truman State University (Truman)",
+   "name": "Truman State University",
    "id": "ncaad2w:truman-state-university-truman",
    "city": "Kirksville, Missouri",
+   "aka": [
+    "Truman",
+    "Truman State University (Truman)"
+   ],
    "venue": "James S. Stokes Stadium"
   },
   {
@@ -14688,9 +15671,13 @@
    "city": "Bridgeport, Connecticut"
   },
   {
-   "name": "University of California, Merced (UC Merced)",
+   "name": "University of California, Merced",
    "id": "ncaad2w:university-of-california-merced-uc-merced",
-   "city": "Merced, California"
+   "city": "Merced, California",
+   "aka": [
+    "UC Merced",
+    "University of California, Merced (UC Merced)"
+   ]
   },
   {
    "name": "University of Central Missouri",
@@ -14714,6 +15701,9 @@
    "name": "University of Colorado Colorado Springs",
    "id": "ncaad2w:university-of-colorado-colorado-springs",
    "city": "Colorado Springs, Colorado",
+   "aka": [
+    "UCCS"
+   ],
    "venue": "Mountain Lion Stadium"
   },
   {
@@ -14865,7 +15855,10 @@
   {
    "name": "University of Wisconsin–Parkside",
    "id": "ncaad2w:university-of-wisconsin-parkside",
-   "city": "Kenosha, Wisconsin"
+   "city": "Kenosha, Wisconsin",
+   "aka": [
+    "Parkside"
+   ]
   },
   {
    "name": "Upper Iowa University",
@@ -20353,9 +21346,13 @@
    "city": null
   },
   {
-   "name": "Augustana College (Illinois)",
+   "name": "Augustana College",
    "id": "ncaad3m:augustana-college-illinois",
-   "city": null
+   "city": null,
+   "aka": [
+    "Illinois",
+    "Augustana College (Illinois)"
+   ]
   },
   {
    "name": "Aurora University",
@@ -20383,6 +21380,11 @@
    "city": null
   },
   {
+   "name": "Bard College",
+   "id": "ncaad3m:bard-college",
+   "city": null
+  },
+  {
    "name": "Baruch College",
    "id": "ncaad3m:baruch-college",
    "city": null
@@ -20403,9 +21405,18 @@
    "city": null
   },
   {
-   "name": "Benedictine University (Illinois)",
-   "id": "ncaad3m:benedictine-university-illinois",
+   "name": "Beloit College",
+   "id": "ncaad3m:beloit-college",
    "city": null
+  },
+  {
+   "name": "Benedictine University",
+   "id": "ncaad3m:benedictine-university-illinois",
+   "city": null,
+   "aka": [
+    "Illinois",
+    "Benedictine University (Illinois)"
+   ]
   },
   {
    "name": "Berea College",
@@ -20423,8 +21434,17 @@
    "city": null
   },
   {
-   "name": "Bethel University (Minnesota)",
+   "name": "Bethel University",
    "id": "ncaad3m:bethel-university-minnesota",
+   "city": null,
+   "aka": [
+    "Minnesota",
+    "Bethel University (Minnesota)"
+   ]
+  },
+  {
+   "name": "Bowdoin College",
+   "id": "ncaad3m:bowdoin-college",
    "city": null
   },
   {
@@ -20436,6 +21456,15 @@
    "name": "Brevard College",
    "id": "ncaad3m:brevard-college",
    "city": null
+  },
+  {
+   "name": "Bridgewater College",
+   "id": "ncaad3m:bridgewater-college-virginia",
+   "city": null,
+   "aka": [
+    "Virginia",
+    "Bridgewater College (Virginia)"
+   ]
   },
   {
    "name": "Brooklyn College",
@@ -20473,9 +21502,18 @@
    "city": null
   },
   {
-   "name": "Carroll University (Wisconsin)",
-   "id": "ncaad3m:carroll-university-wisconsin",
+   "name": "Capital University",
+   "id": "ncaad3m:capital-university",
    "city": null
+  },
+  {
+   "name": "Carroll University",
+   "id": "ncaad3m:carroll-university-wisconsin",
+   "city": null,
+   "aka": [
+    "Wisconsin",
+    "Carroll University (Wisconsin)"
+   ]
   },
   {
    "name": "Carthage College",
@@ -20493,9 +21531,22 @@
    "city": null
   },
   {
-   "name": "Centenary University (New Jersey)",
+   "name": "Centenary University",
    "id": "ncaad3m:centenary-university-new-jersey",
-   "city": null
+   "city": null,
+   "aka": [
+    "New Jersey",
+    "Centenary University (New Jersey)"
+   ]
+  },
+  {
+   "name": "Central College",
+   "id": "ncaad3m:central-college-iowa",
+   "city": null,
+   "aka": [
+    "Iowa",
+    "Central College (Iowa)"
+   ]
   },
   {
    "name": "Centre College",
@@ -20523,9 +21574,13 @@
    "city": null
   },
   {
-   "name": "Clark University (Massachusetts)",
+   "name": "Clark University",
    "id": "ncaad3m:clark-university-massachusetts",
-   "city": null
+   "city": null,
+   "aka": [
+    "Massachusetts",
+    "Clark University (Massachusetts)"
+   ]
   },
   {
    "name": "Clarkson University",
@@ -20545,6 +21600,11 @@
   {
    "name": "Colby-Sawyer College",
    "id": "ncaad3m:colby-sawyer-college",
+   "city": null
+  },
+  {
+   "name": "Colorado College",
+   "id": "ncaad3m:colorado-college",
    "city": null
   },
   {
@@ -20578,9 +21638,13 @@
    "city": null
   },
   {
-   "name": "Crown College (Minnesota)",
+   "name": "Crown College",
    "id": "ncaad3m:crown-college-minnesota",
-   "city": null
+   "city": null,
+   "aka": [
+    "Minnesota",
+    "Crown College (Minnesota)"
+   ]
   },
   {
    "name": "Dean College",
@@ -20608,9 +21672,13 @@
    "city": null
   },
   {
-   "name": "Dominican University (Illinois)",
+   "name": "Dominican University",
    "id": "ncaad3m:dominican-university-illinois",
-   "city": null
+   "city": null,
+   "aka": [
+    "Illinois",
+    "Dominican University (Illinois)"
+   ]
   },
   {
    "name": "Drew University",
@@ -20630,6 +21698,11 @@
   {
    "name": "Eastern Connecticut State University",
    "id": "ncaad3m:eastern-connecticut-state-university",
+   "city": null
+  },
+  {
+   "name": "Eastern Mennonite University",
+   "id": "ncaad3m:eastern-mennonite-university",
    "city": null
   },
   {
@@ -20653,14 +21726,23 @@
    "city": null
   },
   {
+   "name": "Elmira College",
+   "id": "ncaad3m:elmira-college",
+   "city": null
+  },
+  {
    "name": "Emerson College",
    "id": "ncaad3m:emerson-college",
    "city": null
   },
   {
-   "name": "Emmanuel College (Massachusetts)",
+   "name": "Emmanuel College",
    "id": "ncaad3m:emmanuel-college-massachusetts",
-   "city": null
+   "city": null,
+   "aka": [
+    "Massachusetts",
+    "Emmanuel College (Massachusetts)"
+   ]
   },
   {
    "name": "Emory University",
@@ -20680,6 +21762,11 @@
   {
    "name": "Ferrum College",
    "id": "ncaad3m:ferrum-college",
+   "city": null
+  },
+  {
+   "name": "Franciscan University of Steubenville",
+   "id": "ncaad3m:franciscan-university-of-steubenville",
    "city": null
   },
   {
@@ -20723,6 +21810,11 @@
    "city": null
   },
   {
+   "name": "Greenville University",
+   "id": "ncaad3m:greenville-university",
+   "city": null
+  },
+  {
    "name": "Grinnell College",
    "id": "ncaad3m:grinnell-college",
    "city": null
@@ -20733,8 +21825,23 @@
    "city": null
   },
   {
+   "name": "Guilford College",
+   "id": "ncaad3m:guilford-college",
+   "city": null
+  },
+  {
+   "name": "Gustavus Adolphus College",
+   "id": "ncaad3m:gustavus-adolphus-college",
+   "city": null
+  },
+  {
    "name": "Gwynedd Mercy University",
    "id": "ncaad3m:gwynedd-mercy-university",
+   "city": null
+  },
+  {
+   "name": "Hamilton College",
+   "id": "ncaad3m:hamilton-college",
    "city": null
   },
   {
@@ -20823,6 +21930,11 @@
    "city": null
   },
   {
+   "name": "Illinois Institute of Technology",
+   "id": "ncaad3m:illinois-institute-of-technology",
+   "city": null
+  },
+  {
    "name": "Illinois Wesleyan University",
    "id": "ncaad3m:illinois-wesleyan-university",
    "city": null
@@ -20853,9 +21965,13 @@
    "city": null
   },
   {
-   "name": "Johnson & Wales University (Providence)",
+   "name": "Johnson & Wales University",
    "id": "ncaad3m:johnson-wales-university-providence",
-   "city": null
+   "city": null,
+   "aka": [
+    "Providence",
+    "Johnson & Wales University (Providence)"
+   ]
   },
   {
    "name": "Johnson & Wales University Charlotte",
@@ -20873,6 +21989,11 @@
    "city": null
   },
   {
+   "name": "Keene State College",
+   "id": "ncaad3m:keene-state-college",
+   "city": null
+  },
+  {
    "name": "Kenyon College",
    "id": "ncaad3m:kenyon-college",
    "city": null
@@ -20881,6 +22002,20 @@
    "name": "Keuka College",
    "id": "ncaad3m:keuka-college",
    "city": null
+  },
+  {
+   "name": "Keystone College",
+   "id": "ncaad3m:keystone-college",
+   "city": null
+  },
+  {
+   "name": "King's College",
+   "id": "ncaad3m:king-s-college-pennsylvania",
+   "city": null,
+   "aka": [
+    "Pennsylvania",
+    "King's College (Pennsylvania)"
+   ]
   },
   {
    "name": "Knox College",
@@ -20953,6 +22088,11 @@
    "city": null
   },
   {
+   "name": "Macalester College",
+   "id": "ncaad3m:macalester-college",
+   "city": null
+  },
+  {
    "name": "Maine Maritime Academy",
    "id": "ncaad3m:maine-maritime-academy",
    "city": null
@@ -20973,9 +22113,13 @@
    "city": null
   },
   {
-   "name": "Marian University (Wisconsin)",
+   "name": "Marian University",
    "id": "ncaad3m:marian-university-wisconsin",
-   "city": null
+   "city": null,
+   "aka": [
+    "Wisconsin",
+    "Marian University (Wisconsin)"
+   ]
   },
   {
    "name": "Marietta College",
@@ -20993,13 +22137,26 @@
    "city": null
   },
   {
-   "name": "Marymount University (Virginia)",
+   "name": "Marymount University",
    "id": "ncaad3m:marymount-university-virginia",
-   "city": null
+   "city": null,
+   "aka": [
+    "Virginia",
+    "Marymount University (Virginia)"
+   ]
   },
   {
-   "name": "Maryville College (Tennessee)",
+   "name": "Maryville College",
    "id": "ncaad3m:maryville-college-tennessee",
+   "city": null,
+   "aka": [
+    "Tennessee",
+    "Maryville College (Tennessee)"
+   ]
+  },
+  {
+   "name": "Marywood University",
+   "id": "ncaad3m:marywood-university",
    "city": null
   },
   {
@@ -21008,8 +22165,18 @@
    "city": null
   },
   {
+   "name": "McDaniel College",
+   "id": "ncaad3m:mcdaniel-college",
+   "city": null
+  },
+  {
    "name": "McMurry University",
    "id": "ncaad3m:mcmurry-university",
+   "city": null
+  },
+  {
+   "name": "Medgar Evers College",
+   "id": "ncaad3m:medgar-evers-college",
    "city": null
   },
   {
@@ -21020,6 +22187,11 @@
   {
    "name": "Methodist University",
    "id": "ncaad3m:methodist-university",
+   "city": null
+  },
+  {
+   "name": "Middlebury College",
+   "id": "ncaad3m:middlebury-college",
    "city": null
   },
   {
@@ -21043,9 +22215,13 @@
    "city": null
   },
   {
-   "name": "Monmouth College (Illinois)",
+   "name": "Monmouth College",
    "id": "ncaad3m:monmouth-college-illinois",
-   "city": null
+   "city": null,
+   "aka": [
+    "Illinois",
+    "Monmouth College (Illinois)"
+   ]
   },
   {
    "name": "Montclair State University",
@@ -21058,8 +22234,22 @@
    "city": null
   },
   {
+   "name": "Mount Saint Mary College",
+   "id": "ncaad3m:mount-saint-mary-college-new-york",
+   "city": null,
+   "aka": [
+    "New York",
+    "Mount Saint Mary College (New York)"
+   ]
+  },
+  {
    "name": "Mount St. Joseph University",
    "id": "ncaad3m:mount-st-joseph-university",
+   "city": null
+  },
+  {
+   "name": "Muhlenberg College",
+   "id": "ncaad3m:muhlenberg-college",
    "city": null
   },
   {
@@ -21070,6 +22260,16 @@
   {
    "name": "Nebraska Wesleyan University",
    "id": "ncaad3m:nebraska-wesleyan-university",
+   "city": null
+  },
+  {
+   "name": "Neumann University",
+   "id": "ncaad3m:neumann-university",
+   "city": null
+  },
+  {
+   "name": "New England College",
+   "id": "ncaad3m:new-england-college",
    "city": null
   },
   {
@@ -21095,6 +22295,11 @@
   {
    "name": "North Central University",
    "id": "ncaad3m:north-central-university",
+   "city": null
+  },
+  {
+   "name": "North Park University",
+   "id": "ncaad3m:north-park-university",
    "city": null
   },
   {
@@ -21138,9 +22343,13 @@
    "city": null
   },
   {
-   "name": "Pacific University (Oregon)",
+   "name": "Pacific University",
    "id": "ncaad3m:pacific-university-oregon",
-   "city": null
+   "city": null,
+   "aka": [
+    "Oregon",
+    "Pacific University (Oregon)"
+   ]
   },
   {
    "name": "Penn State Berks College",
@@ -21190,6 +22399,11 @@
   {
    "name": "Principia College",
    "id": "ncaad3m:principia-college",
+   "city": null
+  },
+  {
+   "name": "Purchase College, State University of New York",
+   "id": "ncaad3m:purchase-college-state-university-of-new-york",
    "city": null
   },
   {
@@ -21253,6 +22467,11 @@
    "city": null
   },
   {
+   "name": "Rose-Hulman Institute of Technology",
+   "id": "ncaad3m:rose-hulman-institute-of-technology",
+   "city": null
+  },
+  {
    "name": "Rowan University",
    "id": "ncaad3m:rowan-university",
    "city": null
@@ -21278,14 +22497,22 @@
    "city": null
   },
   {
-   "name": "Saint John's University (Minnesota)",
+   "name": "Saint John's University",
    "id": "ncaad3m:saint-john-s-university-minnesota",
-   "city": null
+   "city": null,
+   "aka": [
+    "Minnesota",
+    "Saint John's University (Minnesota)"
+   ]
   },
   {
-   "name": "Saint Joseph's College (Maine)",
+   "name": "Saint Joseph's College",
    "id": "ncaad3m:saint-joseph-s-college-maine",
-   "city": null
+   "city": null,
+   "aka": [
+    "Maine",
+    "Saint Joseph's College (Maine)"
+   ]
   },
   {
    "name": "Saint Mary's University of Minnesota",
@@ -21328,9 +22555,13 @@
    "city": null
   },
   {
-   "name": "Southwestern University (Texas)",
+   "name": "Southwestern University",
    "id": "ncaad3m:southwestern-university-texas",
-   "city": null
+   "city": null,
+   "aka": [
+    "Texas",
+    "Southwestern University (Texas)"
+   ]
   },
   {
    "name": "Spalding University",
@@ -21343,9 +22574,13 @@
    "city": null
   },
   {
-   "name": "St. Joseph's University NY (Brooklyn)",
+   "name": "St. Joseph's University NY",
    "id": "ncaad3m:st-joseph-s-university-ny-brooklyn",
-   "city": null
+   "city": null,
+   "aka": [
+    "Brooklyn",
+    "St. Joseph's University NY (Brooklyn)"
+   ]
   },
   {
    "name": "St. Joseph's University, New York L.I.",
@@ -21385,6 +22620,11 @@
   {
    "name": "State University of New York at Cobleskill",
    "id": "ncaad3m:state-university-of-new-york-at-cobleskill",
+   "city": null
+  },
+  {
+   "name": "State University of New York at Cortland",
+   "id": "ncaad3m:state-university-of-new-york-at-cortland",
    "city": null
   },
   {
@@ -21463,6 +22703,11 @@
    "city": null
   },
   {
+   "name": "The City College of New York",
+   "id": "ncaad3m:the-city-college-of-new-york",
+   "city": null
+  },
+  {
    "name": "The College of New Jersey",
    "id": "ncaad3m:the-college-of-new-jersey",
    "city": null
@@ -21483,6 +22728,11 @@
    "city": null
   },
   {
+   "name": "Thiel College",
+   "id": "ncaad3m:thiel-college",
+   "city": null
+  },
+  {
    "name": "Thomas College",
    "id": "ncaad3m:thomas-college",
    "city": null
@@ -21498,14 +22748,22 @@
    "city": null
   },
   {
-   "name": "Trinity College (Connecticut)",
+   "name": "Trinity College",
    "id": "ncaad3m:trinity-college-connecticut",
-   "city": null
+   "city": null,
+   "aka": [
+    "Connecticut",
+    "Trinity College (Connecticut)"
+   ]
   },
   {
-   "name": "Trinity University (Texas)",
+   "name": "Trinity University",
    "id": "ncaad3m:trinity-university-texas",
-   "city": null
+   "city": null,
+   "aka": [
+    "Texas",
+    "Trinity University (Texas)"
+   ]
   },
   {
    "name": "Tufts University",
@@ -21523,9 +22781,13 @@
    "city": null
   },
   {
-   "name": "Union College (New York)",
+   "name": "Union College",
    "id": "ncaad3m:union-college-new-york",
-   "city": null
+   "city": null,
+   "aka": [
+    "New York",
+    "Union College (New York)"
+   ]
   },
   {
    "name": "University of California, Santa Cruz",
@@ -21565,6 +22827,11 @@
   {
    "name": "University of Maine, Farmington",
    "id": "ncaad3m:university-of-maine-farmington",
+   "city": null
+  },
+  {
+   "name": "University of Mary Hardin-Baylor",
+   "id": "ncaad3m:university-of-mary-hardin-baylor",
    "city": null
   },
   {
@@ -21618,6 +22885,11 @@
    "city": null
   },
   {
+   "name": "University of Redlands",
+   "id": "ncaad3m:university-of-redlands",
+   "city": null
+  },
+  {
    "name": "University of Scranton",
    "id": "ncaad3m:university-of-scranton",
    "city": null
@@ -21630,12 +22902,19 @@
   {
    "name": "University of St. Thomas (Texas)",
    "id": "ncaad3m:university-of-st-thomas-texas",
-   "city": null
+   "city": null,
+   "aka": [
+    "Texas"
+   ]
   },
   {
-   "name": "University of the Ozarks (Arkansas)",
+   "name": "University of the Ozarks",
    "id": "ncaad3m:university-of-the-ozarks-arkansas",
-   "city": null
+   "city": null,
+   "aka": [
+    "Arkansas",
+    "University of the Ozarks (Arkansas)"
+   ]
   },
   {
    "name": "University of the South",
@@ -21733,9 +23012,13 @@
    "city": null
   },
   {
-   "name": "Washington College (Maryland)",
+   "name": "Washington College",
    "id": "ncaad3m:washington-college-maryland",
-   "city": null
+   "city": null,
+   "aka": [
+    "Maryland",
+    "Washington College (Maryland)"
+   ]
   },
   {
    "name": "Washington University in St. Louis",
@@ -21753,24 +23036,55 @@
    "city": null
   },
   {
+   "name": "Wesleyan University",
+   "id": "ncaad3m:wesleyan-university-connecticut",
+   "city": null,
+   "aka": [
+    "Connecticut",
+    "Wesleyan University (Connecticut)"
+   ]
+  },
+  {
    "name": "Western Connecticut State University",
    "id": "ncaad3m:western-connecticut-state-university",
    "city": null
   },
   {
+   "name": "Western New England University",
+   "id": "ncaad3m:western-new-england-university",
+   "city": null
+  },
+  {
    "name": "Westminster College (Missouri)",
    "id": "ncaad3m:westminster-college-missouri",
-   "city": null
+   "city": null,
+   "aka": [
+    "Missouri"
+   ]
+  },
+  {
+   "name": "Westminster College (Pennsylvania)",
+   "id": "ncaad3m:westminster-college-pennsylvania",
+   "city": null,
+   "aka": [
+    "Pennsylvania"
+   ]
   },
   {
    "name": "Wheaton College (Illinois)",
    "id": "ncaad3m:wheaton-college-illinois",
-   "city": null
+   "city": null,
+   "aka": [
+    "Illinois"
+   ]
   },
   {
    "name": "Wheaton College (Massachusetts)",
    "id": "ncaad3m:wheaton-college-massachusetts",
-   "city": null
+   "city": null,
+   "aka": [
+    "Massachusetts"
+   ]
   },
   {
    "name": "Whittier College",
@@ -21830,12 +23144,18 @@
   {
    "name": "York College (New York)",
    "id": "ncaad3m:york-college-new-york",
-   "city": null
+   "city": null,
+   "aka": [
+    "New York"
+   ]
   },
   {
    "name": "York College (Pennsylvania)",
    "id": "ncaad3m:york-college-pennsylvania",
-   "city": null
+   "city": null,
+   "aka": [
+    "Pennsylvania"
+   ]
   }
  ],
  "ncaad3w": [
@@ -21900,9 +23220,13 @@
    "city": null
   },
   {
-   "name": "Augustana College (Illinois)",
+   "name": "Augustana College",
    "id": "ncaad3w:augustana-college-illinois",
-   "city": null
+   "city": null,
+   "aka": [
+    "Illinois",
+    "Augustana College (Illinois)"
+   ]
   },
   {
    "name": "Aurora University",
@@ -21930,6 +23254,11 @@
    "city": null
   },
   {
+   "name": "Bard College",
+   "id": "ncaad3w:bard-college",
+   "city": null
+  },
+  {
    "name": "Bates College",
    "id": "ncaad3w:bates-college",
    "city": null
@@ -21945,9 +23274,18 @@
    "city": null
   },
   {
-   "name": "Benedictine University (Illinois)",
-   "id": "ncaad3w:benedictine-university-illinois",
+   "name": "Beloit College",
+   "id": "ncaad3w:beloit-college",
    "city": null
+  },
+  {
+   "name": "Benedictine University",
+   "id": "ncaad3w:benedictine-university-illinois",
+   "city": null,
+   "aka": [
+    "Illinois",
+    "Benedictine University (Illinois)"
+   ]
   },
   {
    "name": "Berea College",
@@ -21965,8 +23303,17 @@
    "city": null
   },
   {
-   "name": "Bethel University (Minnesota)",
+   "name": "Bethel University",
    "id": "ncaad3w:bethel-university-minnesota",
+   "city": null,
+   "aka": [
+    "Minnesota",
+    "Bethel University (Minnesota)"
+   ]
+  },
+  {
+   "name": "Bowdoin College",
+   "id": "ncaad3w:bowdoin-college",
    "city": null
   },
   {
@@ -21978,6 +23325,15 @@
    "name": "Brevard College",
    "id": "ncaad3w:brevard-college",
    "city": null
+  },
+  {
+   "name": "Bridgewater College",
+   "id": "ncaad3w:bridgewater-college-virginia",
+   "city": null,
+   "aka": [
+    "Virginia",
+    "Bridgewater College (Virginia)"
+   ]
   },
   {
    "name": "Brooklyn College",
@@ -22015,9 +23371,18 @@
    "city": null
   },
   {
-   "name": "Carroll University (Wisconsin)",
-   "id": "ncaad3w:carroll-university-wisconsin",
+   "name": "Capital University",
+   "id": "ncaad3w:capital-university",
    "city": null
+  },
+  {
+   "name": "Carroll University",
+   "id": "ncaad3w:carroll-university-wisconsin",
+   "city": null,
+   "aka": [
+    "Wisconsin",
+    "Carroll University (Wisconsin)"
+   ]
   },
   {
    "name": "Carthage College",
@@ -22040,9 +23405,22 @@
    "city": null
   },
   {
-   "name": "Centenary University (New Jersey)",
+   "name": "Centenary University",
    "id": "ncaad3w:centenary-university-new-jersey",
-   "city": null
+   "city": null,
+   "aka": [
+    "New Jersey",
+    "Centenary University (New Jersey)"
+   ]
+  },
+  {
+   "name": "Central College",
+   "id": "ncaad3w:central-college-iowa",
+   "city": null,
+   "aka": [
+    "Iowa",
+    "Central College (Iowa)"
+   ]
   },
   {
    "name": "Centre College",
@@ -22070,9 +23448,13 @@
    "city": null
   },
   {
-   "name": "Clark University (Massachusetts)",
+   "name": "Clark University",
    "id": "ncaad3w:clark-university-massachusetts",
-   "city": null
+   "city": null,
+   "aka": [
+    "Massachusetts",
+    "Clark University (Massachusetts)"
+   ]
   },
   {
    "name": "Clarkson University",
@@ -22097,6 +23479,11 @@
   {
    "name": "College of Saint Benedict",
    "id": "ncaad3w:college-of-saint-benedict",
+   "city": null
+  },
+  {
+   "name": "Colorado College",
+   "id": "ncaad3w:colorado-college",
    "city": null
   },
   {
@@ -22130,9 +23517,13 @@
    "city": null
   },
   {
-   "name": "Crown College (Minnesota)",
+   "name": "Crown College",
    "id": "ncaad3w:crown-college-minnesota",
-   "city": null
+   "city": null,
+   "aka": [
+    "Minnesota",
+    "Crown College (Minnesota)"
+   ]
   },
   {
    "name": "Dean College",
@@ -22160,9 +23551,13 @@
    "city": null
   },
   {
-   "name": "Dominican University (Illinois)",
+   "name": "Dominican University",
    "id": "ncaad3w:dominican-university-illinois",
-   "city": null
+   "city": null,
+   "aka": [
+    "Illinois",
+    "Dominican University (Illinois)"
+   ]
   },
   {
    "name": "Drew University",
@@ -22182,6 +23577,11 @@
   {
    "name": "Eastern Connecticut State University",
    "id": "ncaad3w:eastern-connecticut-state-university",
+   "city": null
+  },
+  {
+   "name": "Eastern Mennonite University",
+   "id": "ncaad3w:eastern-mennonite-university",
    "city": null
   },
   {
@@ -22205,14 +23605,23 @@
    "city": null
   },
   {
+   "name": "Elmira College",
+   "id": "ncaad3w:elmira-college",
+   "city": null
+  },
+  {
    "name": "Emerson College",
    "id": "ncaad3w:emerson-college",
    "city": null
   },
   {
-   "name": "Emmanuel College (Massachusetts)",
+   "name": "Emmanuel College",
    "id": "ncaad3w:emmanuel-college-massachusetts",
-   "city": null
+   "city": null,
+   "aka": [
+    "Massachusetts",
+    "Emmanuel College (Massachusetts)"
+   ]
   },
   {
    "name": "Emory University",
@@ -22232,6 +23641,11 @@
   {
    "name": "Ferrum College",
    "id": "ncaad3w:ferrum-college",
+   "city": null
+  },
+  {
+   "name": "Franciscan University of Steubenville",
+   "id": "ncaad3w:franciscan-university-of-steubenville",
    "city": null
   },
   {
@@ -22270,6 +23684,11 @@
    "city": null
   },
   {
+   "name": "Greenville University",
+   "id": "ncaad3w:greenville-university",
+   "city": null
+  },
+  {
    "name": "Grinnell College",
    "id": "ncaad3w:grinnell-college",
    "city": null
@@ -22280,8 +23699,23 @@
    "city": null
   },
   {
+   "name": "Guilford College",
+   "id": "ncaad3w:guilford-college",
+   "city": null
+  },
+  {
+   "name": "Gustavus Adolphus College",
+   "id": "ncaad3w:gustavus-adolphus-college",
+   "city": null
+  },
+  {
    "name": "Gwynedd Mercy University",
    "id": "ncaad3w:gwynedd-mercy-university",
+   "city": null
+  },
+  {
+   "name": "Hamilton College",
+   "id": "ncaad3w:hamilton-college",
    "city": null
   },
   {
@@ -22365,6 +23799,11 @@
    "city": null
   },
   {
+   "name": "Illinois Institute of Technology",
+   "id": "ncaad3w:illinois-institute-of-technology",
+   "city": null
+  },
+  {
    "name": "Illinois Wesleyan University",
    "id": "ncaad3w:illinois-wesleyan-university",
    "city": null
@@ -22395,9 +23834,13 @@
    "city": null
   },
   {
-   "name": "Johnson & Wales University (Providence)",
+   "name": "Johnson & Wales University",
    "id": "ncaad3w:johnson-wales-university-providence",
-   "city": null
+   "city": null,
+   "aka": [
+    "Providence",
+    "Johnson & Wales University (Providence)"
+   ]
   },
   {
    "name": "Johnson & Wales University Charlotte",
@@ -22415,6 +23858,11 @@
    "city": null
   },
   {
+   "name": "Keene State College",
+   "id": "ncaad3w:keene-state-college",
+   "city": null
+  },
+  {
    "name": "Kenyon College",
    "id": "ncaad3w:kenyon-college",
    "city": null
@@ -22423,6 +23871,20 @@
    "name": "Keuka College",
    "id": "ncaad3w:keuka-college",
    "city": null
+  },
+  {
+   "name": "Keystone College",
+   "id": "ncaad3w:keystone-college",
+   "city": null
+  },
+  {
+   "name": "King's College",
+   "id": "ncaad3w:king-s-college-pennsylvania",
+   "city": null,
+   "aka": [
+    "Pennsylvania",
+    "King's College (Pennsylvania)"
+   ]
   },
   {
    "name": "Knox College",
@@ -22495,6 +23957,11 @@
    "city": null
   },
   {
+   "name": "Macalester College",
+   "id": "ncaad3w:macalester-college",
+   "city": null
+  },
+  {
    "name": "Maine Maritime Academy",
    "id": "ncaad3w:maine-maritime-academy",
    "city": null
@@ -22515,9 +23982,13 @@
    "city": null
   },
   {
-   "name": "Marian University (Wisconsin)",
+   "name": "Marian University",
    "id": "ncaad3w:marian-university-wisconsin",
-   "city": null
+   "city": null,
+   "aka": [
+    "Wisconsin",
+    "Marian University (Wisconsin)"
+   ]
   },
   {
    "name": "Marietta College",
@@ -22535,13 +24006,26 @@
    "city": null
   },
   {
-   "name": "Marymount University (Virginia)",
+   "name": "Marymount University",
    "id": "ncaad3w:marymount-university-virginia",
-   "city": null
+   "city": null,
+   "aka": [
+    "Virginia",
+    "Marymount University (Virginia)"
+   ]
   },
   {
-   "name": "Maryville College (Tennessee)",
+   "name": "Maryville College",
    "id": "ncaad3w:maryville-college-tennessee",
+   "city": null,
+   "aka": [
+    "Tennessee",
+    "Maryville College (Tennessee)"
+   ]
+  },
+  {
+   "name": "Marywood University",
+   "id": "ncaad3w:marywood-university",
    "city": null
   },
   {
@@ -22550,8 +24034,18 @@
    "city": null
   },
   {
+   "name": "McDaniel College",
+   "id": "ncaad3w:mcdaniel-college",
+   "city": null
+  },
+  {
    "name": "McMurry University",
    "id": "ncaad3w:mcmurry-university",
+   "city": null
+  },
+  {
+   "name": "Medgar Evers College",
+   "id": "ncaad3w:medgar-evers-college",
    "city": null
   },
   {
@@ -22567,6 +24061,11 @@
   {
    "name": "Methodist University",
    "id": "ncaad3w:methodist-university",
+   "city": null
+  },
+  {
+   "name": "Middlebury College",
+   "id": "ncaad3w:middlebury-college",
    "city": null
   },
   {
@@ -22590,9 +24089,13 @@
    "city": null
   },
   {
-   "name": "Monmouth College (Illinois)",
+   "name": "Monmouth College",
    "id": "ncaad3w:monmouth-college-illinois",
-   "city": null
+   "city": null,
+   "aka": [
+    "Illinois",
+    "Monmouth College (Illinois)"
+   ]
   },
   {
    "name": "Montclair State University",
@@ -22605,8 +24108,22 @@
    "city": null
   },
   {
+   "name": "Mount Saint Mary College",
+   "id": "ncaad3w:mount-saint-mary-college-new-york",
+   "city": null,
+   "aka": [
+    "New York",
+    "Mount Saint Mary College (New York)"
+   ]
+  },
+  {
    "name": "Mount St. Joseph University",
    "id": "ncaad3w:mount-st-joseph-university",
+   "city": null
+  },
+  {
+   "name": "Muhlenberg College",
+   "id": "ncaad3w:muhlenberg-college",
    "city": null
   },
   {
@@ -22617,6 +24134,16 @@
   {
    "name": "Nebraska Wesleyan University",
    "id": "ncaad3w:nebraska-wesleyan-university",
+   "city": null
+  },
+  {
+   "name": "Neumann University",
+   "id": "ncaad3w:neumann-university",
+   "city": null
+  },
+  {
+   "name": "New England College",
+   "id": "ncaad3w:new-england-college",
    "city": null
   },
   {
@@ -22642,6 +24169,11 @@
   {
    "name": "North Central University",
    "id": "ncaad3w:north-central-university",
+   "city": null
+  },
+  {
+   "name": "North Park University",
+   "id": "ncaad3w:north-park-university",
    "city": null
   },
   {
@@ -22685,9 +24217,13 @@
    "city": null
   },
   {
-   "name": "Pacific University (Oregon)",
+   "name": "Pacific University",
    "id": "ncaad3w:pacific-university-oregon",
-   "city": null
+   "city": null,
+   "aka": [
+    "Oregon",
+    "Pacific University (Oregon)"
+   ]
   },
   {
    "name": "Penn State Berks College",
@@ -22737,6 +24273,11 @@
   {
    "name": "Principia College",
    "id": "ncaad3w:principia-college",
+   "city": null
+  },
+  {
+   "name": "Purchase College, State University of New York",
+   "id": "ncaad3w:purchase-college-state-university-of-new-york",
    "city": null
   },
   {
@@ -22800,6 +24341,11 @@
    "city": null
   },
   {
+   "name": "Rose-Hulman Institute of Technology",
+   "id": "ncaad3w:rose-hulman-institute-of-technology",
+   "city": null
+  },
+  {
    "name": "Rowan University",
    "id": "ncaad3w:rowan-university",
    "city": null
@@ -22825,14 +24371,22 @@
    "city": null
   },
   {
-   "name": "Saint Joseph's College (Maine)",
+   "name": "Saint Joseph's College",
    "id": "ncaad3w:saint-joseph-s-college-maine",
-   "city": null
+   "city": null,
+   "aka": [
+    "Maine",
+    "Saint Joseph's College (Maine)"
+   ]
   },
   {
-   "name": "Saint Mary's College (Indiana)",
+   "name": "Saint Mary's College",
    "id": "ncaad3w:saint-mary-s-college-indiana",
-   "city": null
+   "city": null,
+   "aka": [
+    "Indiana",
+    "Saint Mary's College (Indiana)"
+   ]
   },
   {
    "name": "Saint Mary's University of Minnesota",
@@ -22843,6 +24397,15 @@
    "name": "Saint Vincent College",
    "id": "ncaad3w:saint-vincent-college",
    "city": null
+  },
+  {
+   "name": "Salem College",
+   "id": "ncaad3w:salem-college-north-carolina",
+   "city": null,
+   "aka": [
+    "North Carolina",
+    "Salem College (North Carolina)"
+   ]
   },
   {
    "name": "Salisbury University",
@@ -22885,9 +24448,13 @@
    "city": null
   },
   {
-   "name": "Southwestern University (Texas)",
+   "name": "Southwestern University",
    "id": "ncaad3w:southwestern-university-texas",
-   "city": null
+   "city": null,
+   "aka": [
+    "Texas",
+    "Southwestern University (Texas)"
+   ]
   },
   {
    "name": "Spalding University",
@@ -22905,9 +24472,13 @@
    "city": null
   },
   {
-   "name": "St. Joseph's University NY (Brooklyn)",
+   "name": "St. Joseph's University NY",
    "id": "ncaad3w:st-joseph-s-university-ny-brooklyn",
-   "city": null
+   "city": null,
+   "aka": [
+    "Brooklyn",
+    "St. Joseph's University NY (Brooklyn)"
+   ]
   },
   {
    "name": "St. Joseph's University, New York L.I.",
@@ -22947,6 +24518,11 @@
   {
    "name": "State University of New York at Cobleskill",
    "id": "ncaad3w:state-university-of-new-york-at-cobleskill",
+   "city": null
+  },
+  {
+   "name": "State University of New York at Cortland",
+   "id": "ncaad3w:state-university-of-new-york-at-cortland",
    "city": null
   },
   {
@@ -23030,6 +24606,11 @@
    "city": null
   },
   {
+   "name": "The City College of New York",
+   "id": "ncaad3w:the-city-college-of-new-york",
+   "city": null
+  },
+  {
    "name": "The College of New Jersey",
    "id": "ncaad3w:the-college-of-new-jersey",
    "city": null
@@ -23050,6 +24631,11 @@
    "city": null
   },
   {
+   "name": "Thiel College",
+   "id": "ncaad3w:thiel-college",
+   "city": null
+  },
+  {
    "name": "Thomas College",
    "id": "ncaad3w:thomas-college",
    "city": null
@@ -23065,14 +24651,22 @@
    "city": null
   },
   {
-   "name": "Trinity College (Connecticut)",
+   "name": "Trinity College",
    "id": "ncaad3w:trinity-college-connecticut",
-   "city": null
+   "city": null,
+   "aka": [
+    "Connecticut",
+    "Trinity College (Connecticut)"
+   ]
   },
   {
-   "name": "Trinity University (Texas)",
+   "name": "Trinity University",
    "id": "ncaad3w:trinity-university-texas",
-   "city": null
+   "city": null,
+   "aka": [
+    "Texas",
+    "Trinity University (Texas)"
+   ]
   },
   {
    "name": "Tufts University",
@@ -23090,9 +24684,13 @@
    "city": null
   },
   {
-   "name": "Union College (New York)",
+   "name": "Union College",
    "id": "ncaad3w:union-college-new-york",
-   "city": null
+   "city": null,
+   "aka": [
+    "New York",
+    "Union College (New York)"
+   ]
   },
   {
    "name": "University of California, Santa Cruz",
@@ -23132,6 +24730,11 @@
   {
    "name": "University of Maine, Farmington",
    "id": "ncaad3w:university-of-maine-farmington",
+   "city": null
+  },
+  {
+   "name": "University of Mary Hardin-Baylor",
+   "id": "ncaad3w:university-of-mary-hardin-baylor",
    "city": null
   },
   {
@@ -23185,6 +24788,11 @@
    "city": null
   },
   {
+   "name": "University of Redlands",
+   "id": "ncaad3w:university-of-redlands",
+   "city": null
+  },
+  {
    "name": "University of Scranton",
    "id": "ncaad3w:university-of-scranton",
    "city": null
@@ -23197,12 +24805,19 @@
   {
    "name": "University of St. Thomas (Texas)",
    "id": "ncaad3w:university-of-st-thomas-texas",
-   "city": null
+   "city": null,
+   "aka": [
+    "Texas"
+   ]
   },
   {
-   "name": "University of the Ozarks (Arkansas)",
+   "name": "University of the Ozarks",
    "id": "ncaad3w:university-of-the-ozarks-arkansas",
-   "city": null
+   "city": null,
+   "aka": [
+    "Arkansas",
+    "University of the Ozarks (Arkansas)"
+   ]
   },
   {
    "name": "University of the South",
@@ -23300,9 +24915,13 @@
    "city": null
   },
   {
-   "name": "Washington College (Maryland)",
+   "name": "Washington College",
    "id": "ncaad3w:washington-college-maryland",
-   "city": null
+   "city": null,
+   "aka": [
+    "Maryland",
+    "Washington College (Maryland)"
+   ]
   },
   {
    "name": "Washington University in St. Louis",
@@ -23325,24 +24944,55 @@
    "city": null
   },
   {
+   "name": "Wesleyan University",
+   "id": "ncaad3w:wesleyan-university-connecticut",
+   "city": null,
+   "aka": [
+    "Connecticut",
+    "Wesleyan University (Connecticut)"
+   ]
+  },
+  {
    "name": "Western Connecticut State University",
    "id": "ncaad3w:western-connecticut-state-university",
    "city": null
   },
   {
+   "name": "Western New England University",
+   "id": "ncaad3w:western-new-england-university",
+   "city": null
+  },
+  {
    "name": "Westminster College (Missouri)",
    "id": "ncaad3w:westminster-college-missouri",
-   "city": null
+   "city": null,
+   "aka": [
+    "Missouri"
+   ]
+  },
+  {
+   "name": "Westminster College (Pennsylvania)",
+   "id": "ncaad3w:westminster-college-pennsylvania",
+   "city": null,
+   "aka": [
+    "Pennsylvania"
+   ]
   },
   {
    "name": "Wheaton College (Illinois)",
    "id": "ncaad3w:wheaton-college-illinois",
-   "city": null
+   "city": null,
+   "aka": [
+    "Illinois"
+   ]
   },
   {
    "name": "Wheaton College (Massachusetts)",
    "id": "ncaad3w:wheaton-college-massachusetts",
-   "city": null
+   "city": null,
+   "aka": [
+    "Massachusetts"
+   ]
   },
   {
    "name": "Whittier College",
@@ -23402,12 +25052,678 @@
   {
    "name": "York College (New York)",
    "id": "ncaad3w:york-college-new-york",
-   "city": null
+   "city": null,
+   "aka": [
+    "New York"
+   ]
   },
   {
    "name": "York College (Pennsylvania)",
    "id": "ncaad3w:york-college-pennsylvania",
-   "city": null
+   "city": null,
+   "aka": [
+    "Pennsylvania"
+   ]
+  }
+ ],
+ "uws": [
+  {
+   "name": "AC Grand Rapids Academy",
+   "id": "uws:ac-grand-rapids-academy",
+   "city": "Grand Rapids, Michigan",
+   "venue": "MSA Fieldhouse"
+  },
+  {
+   "name": "Baltimore Blast",
+   "id": "uws:baltimore-blast",
+   "city": "Baltimore, Maryland",
+   "venue": null
+  },
+  {
+   "name": "Baltimore Lady Warriors",
+   "id": "uws:baltimore-lady-warriors",
+   "city": "Baltimore Maryland",
+   "venue": "TBD"
+  },
+  {
+   "name": "Berber City FC",
+   "id": "uws:berber-city-fc",
+   "city": "Chicago, Illinois",
+   "venue": "ComEd Recreation Center"
+  },
+  {
+   "name": "Chicago Inter Soccer Club",
+   "id": "uws:chicago-inter-soccer-club",
+   "city": "Chicago, Illinois",
+   "venue": "Chicago Inter Sports Complex"
+  },
+  {
+   "name": "Club Atletico Internacional",
+   "id": "uws:club-atletico-internacional",
+   "city": "Irvine, California",
+   "venue": "Great Park Sports Complex"
+  },
+  {
+   "name": "Connecticut Legends",
+   "id": "uws:connecticut-legends",
+   "city": "Bethany, Connecticut",
+   "venue": "CFC Park"
+  },
+  {
+   "name": "DeKalb County United",
+   "id": "uws:dekalb-county-united",
+   "city": "Dekalb, Illinois",
+   "venue": "Northern Illinois University",
+   "qid": "Q65091192"
+  },
+  {
+   "name": "FC Pontiac",
+   "id": "uws:fc-pontiac",
+   "city": "Pontiac, Michigan",
+   "venue": "Wisner Stadium"
+  },
+  {
+   "name": "Flint City AFC",
+   "id": "uws:flint-city-afc",
+   "city": "Flint, Michigan",
+   "venue": null
+  },
+  {
+   "name": "Force FC",
+   "id": "uws:force-fc",
+   "city": "Crystal Lake, Illinois",
+   "venue": "MAC Athletic Complex"
+  },
+  {
+   "name": "Lancaster FC",
+   "id": "uws:lancaster-fc",
+   "city": "Lancaster, Pennsylvania",
+   "venue": "Weaver Sports Complex"
+  },
+  {
+   "name": "Los Angeles SC",
+   "id": "uws:los-angeles-sc",
+   "city": "Los Angeles, California",
+   "venue": "TBD",
+   "qid": "Q3196357"
+  },
+  {
+   "name": "Maine Footy",
+   "id": "uws:maine-footy",
+   "city": "Portland, Maine",
+   "venue": "Memorial Stadium",
+   "qid": "Q135185371"
+  },
+  {
+   "name": "Maine Mystics",
+   "id": "uws:maine-mystics",
+   "city": "Auburn, Maine",
+   "venue": "Edward Little High School"
+  },
+  {
+   "name": "Michigan Jaguars FC",
+   "id": "uws:michigan-jaguars-fc",
+   "city": "Novi, Michigan",
+   "venue": null
+  },
+  {
+   "name": "Michigan Jaguars FC II",
+   "id": "uws:michigan-jaguars-fc-ii",
+   "city": "Novi, Michigan",
+   "venue": null
+  },
+  {
+   "name": "Michigan Legends FC",
+   "id": "uws:michigan-legends-fc",
+   "city": "Brighton, Michigan",
+   "venue": "Legacy Center"
+  },
+  {
+   "name": "Michigan Stars FC",
+   "id": "uws:michigan-stars-fc",
+   "city": "Washington Township, Michigan",
+   "venue": "Michigan Stars Sports Center",
+   "qid": "Q5425160"
+  },
+  {
+   "name": "Midland Fusion",
+   "id": "uws:midland-fusion",
+   "city": "Midland, Michigan",
+   "venue": "901 Soccer Dr"
+  },
+  {
+   "name": "Midwest United FC U23",
+   "id": "uws:midwest-united-fc-u23",
+   "city": "Grand Rapids, Michigan",
+   "venue": "Midwest United FC Soccer Complex"
+  },
+  {
+   "name": "MSI Pro",
+   "id": "uws:msi-pro",
+   "city": "Rockville, Maryland",
+   "venue": "Walt Whitman High School"
+  },
+  {
+   "name": "New England Mutiny",
+   "id": "uws:new-england-mutiny",
+   "city": "Ludlow, Massachusetts",
+   "venue": "Lusitano Stadium",
+   "qid": "Q3338937"
+  },
+  {
+   "name": "Pinnacle FC",
+   "id": "uws:pinnacle-fc",
+   "city": "Auburn Hills, Michigan",
+   "venue": null
+  },
+  {
+   "name": "Racing Power FC",
+   "id": "uws:racing-power-fc",
+   "city": "Baltimore, Maryland",
+   "venue": null
+  },
+  {
+   "name": "Rockford Raptors Soccer Club",
+   "id": "uws:rockford-raptors-soccer-club",
+   "city": "Loves Park, Illinois",
+   "venue": "Mercyhealth Sportscore"
+  },
+  {
+   "name": "San Fernando Valley FC",
+   "id": "uws:san-fernando-valley-fc",
+   "city": "Santa Monica, California",
+   "venue": "Santa Monica High School"
+  },
+  {
+   "name": "SoCal FC",
+   "id": "uws:socal-fc",
+   "city": "Torrance, California",
+   "venue": "TBD"
+  },
+  {
+   "name": "Troy City WFC",
+   "id": "uws:troy-city-wfc",
+   "city": "Troy, Michigan",
+   "venue": null
+  },
+  {
+   "name": "Tulip City United",
+   "id": "uws:tulip-city-united",
+   "city": "Holland, Michigan",
+   "venue": "Holland High School"
+  },
+  {
+   "name": "United City FC II",
+   "id": "uws:united-city-fc-ii",
+   "city": "La Cañada Flintridge, California",
+   "venue": "La Cañada High School"
+  },
+  {
+   "name": "Worcester Wanderers FC",
+   "id": "uws:worcester-wanderers-fc",
+   "city": "Worcester, Massachusetts",
+   "venue": "Worcester State University"
+  }
+ ],
+ "uws2": [
+  {
+   "name": "Chicago Rush",
+   "id": "uws2:chicago-rush",
+   "city": "Chicago, Illinois",
+   "venue": "TBD"
+  },
+  {
+   "name": "Crystal Lake Force II",
+   "id": "uws2:crystal-lake-force-ii",
+   "city": "Crystal Lake, Illinois",
+   "venue": "MAC Athletic Complex"
+  },
+  {
+   "name": "Firebirds SC",
+   "id": "uws2:firebirds-sc",
+   "city": "Lombard, Illinois",
+   "venue": "TBD"
+  },
+  {
+   "name": "River Light FC",
+   "id": "uws2:river-light-fc",
+   "city": "Aurora, Illinois",
+   "venue": "TBD"
+  },
+  {
+   "name": "Rockford Raptors Soccer Club II",
+   "id": "uws2:rockford-raptors-soccer-club-ii",
+   "city": "Loves Park, Illinois",
+   "venue": "Mercyhealth Sportscore"
+  },
+  {
+   "name": "Steel City FC",
+   "id": "uws2:steel-city-fc",
+   "city": "Pittsburgh, Pennsylvania",
+   "venue": "Founders Field (Chestwick)",
+   "qid": "Q121536522"
+  },
+  {
+   "name": "Steel United Hudson Valley II",
+   "id": "uws2:steel-united-hudson-valley-ii",
+   "city": "Bryn Mawr, Pennsylvania",
+   "venue": null
+  },
+  {
+   "name": "Team Chicago",
+   "id": "uws2:team-chicago",
+   "city": "Chicago, Illinois",
+   "venue": null
+  },
+  {
+   "name": "Western United FC II",
+   "id": "uws2:western-united-fc-ii",
+   "city": null,
+   "venue": null
+  },
+  {
+   "name": "Worcester Fuel FC II",
+   "id": "uws2:worcester-fuel-fc-ii",
+   "city": "Worcester, Massachusetts",
+   "venue": "Commerce Bank Field at Foley Stadium"
+  }
+ ],
+ "mwpl": [
+  {
+   "name": "1927 SC",
+   "id": "mwpl:1927-sc",
+   "city": "Fort Wayne, IN",
+   "venue": "Fort Wayne Sport Club Fields"
+  },
+  {
+   "name": "314 SC",
+   "id": "mwpl:314-sc",
+   "city": "Saint Louis, MO",
+   "venue": "Creve Coeur Park Soccer Complex"
+  },
+  {
+   "name": "AAC Eagles",
+   "id": "mwpl:aac-eagles",
+   "city": "Chicago, IL",
+   "venue": "Triton College",
+   "qid": "Q4647017"
+  },
+  {
+   "name": "AFC Columbia",
+   "id": "mwpl:afc-columbia",
+   "city": "Columbia, MO",
+   "venue": "R. Marvin Owens Field"
+  },
+  {
+   "name": "AFC Roscoe",
+   "id": "mwpl:afc-roscoe",
+   "city": "Chicago, IL",
+   "venue": "Lions for Hope Sports Complex"
+  },
+  {
+   "name": "Bavarian United SC",
+   "id": "mwpl:bavarian-united-sc",
+   "city": "Glendale, WI",
+   "venue": "Heartland Value Fund Stadium",
+   "qid": "Q6861677"
+  },
+  {
+   "name": "Berber City FC",
+   "id": "mwpl:berber-city-fc",
+   "city": "Chicago, IL",
+   "venue": "Illinois Institute of Technology"
+  },
+  {
+   "name": "BOHFS St. Louis",
+   "id": "mwpl:bohfs-st-louis",
+   "city": "Saint Louis, MO",
+   "venue": "St. Mary's High School"
+  },
+  {
+   "name": "Cedar Rapids Inferno",
+   "id": "mwpl:cedar-rapids-inferno",
+   "city": "Cedar Rapids, IA",
+   "venue": "Kingston Stadium"
+  },
+  {
+   "name": "Cedars FC",
+   "id": "mwpl:cedars-fc",
+   "city": "Dearborn, MI",
+   "venue": "Fordson High School"
+  },
+  {
+   "name": "Chicago City SC",
+   "id": "mwpl:chicago-city-sc",
+   "city": "Chicago, IL",
+   "venue": "Lions for Hope Sports Complex"
+  },
+  {
+   "name": "Chicago Ghost FC",
+   "id": "mwpl:chicago-ghost-fc",
+   "city": "Chicago, IL",
+   "venue": "Loyola Academy Munz"
+  },
+  {
+   "name": "Chicago House AC",
+   "id": "mwpl:chicago-house-ac",
+   "city": "Chicago, IL",
+   "venue": "Elmhurst University",
+   "qid": "Q105438686"
+  },
+  {
+   "name": "Chicago Soccer Academy",
+   "id": "mwpl:chicago-soccer-academy",
+   "city": "Chicago, IL",
+   "venue": "East Side Sports Complex"
+  },
+  {
+   "name": "Czarni Jaslo",
+   "id": "mwpl:czarni-jaslo",
+   "city": "Chicago, IL",
+   "venue": "Olympic Park, Schaumburg"
+  },
+  {
+   "name": "DeKalb County United",
+   "id": "mwpl:dekalb-county-united",
+   "city": "DeKalb, IL",
+   "venue": "NIU Soccer and Track & Field Complex",
+   "qid": "Q65091192"
+  },
+  {
+   "name": "Edgewater Castle FC",
+   "id": "mwpl:edgewater-castle-fc",
+   "city": "Chicago, IL",
+   "venue": "CIBC Fire Pitch",
+   "qid": "Q137427247"
+  },
+  {
+   "name": "Ehtar Belleville",
+   "id": "mwpl:ehtar-belleville",
+   "city": "Belleville, IL",
+   "venue": "Althoff Catholic High School"
+  },
+  {
+   "name": "FC Kirkwood",
+   "id": "mwpl:fc-kirkwood",
+   "city": "Kirkwood, MO",
+   "venue": "Sandhurst Soccer Complex"
+  },
+  {
+   "name": "FC Pontiac",
+   "id": "mwpl:fc-pontiac",
+   "city": "Pontiac, MI",
+   "venue": "Wisner Stadium"
+  },
+  {
+   "name": "FC Select",
+   "id": "mwpl:fc-select",
+   "city": "Chicago, IL",
+   "venue": "Lazier Field"
+  },
+  {
+   "name": "First City FC",
+   "id": "mwpl:first-city-fc",
+   "city": "Leavenworth, KS",
+   "venue": "Pioneer Stadium"
+  },
+  {
+   "name": "Futsal Factory Academy",
+   "id": "mwpl:futsal-factory-academy",
+   "city": "Dexter, MI",
+   "venue": "Dexter High School"
+  },
+  {
+   "name": "Goshen City FC",
+   "id": "mwpl:goshen-city-fc",
+   "city": "Goshen, IN",
+   "venue": "Goshen College Soccer Complex"
+  },
+  {
+   "name": "Grand Rapids SC",
+   "id": "mwpl:grand-rapids-sc",
+   "city": "Grand Rapids, MI",
+   "venue": "Mehney Field"
+  },
+  {
+   "name": "Great Plains FC",
+   "id": "mwpl:great-plains-fc",
+   "city": "Shawnee, KS",
+   "venue": "Maranatha Christian Academy"
+  },
+  {
+   "name": "Green Bay Glory",
+   "id": "mwpl:green-bay-glory",
+   "city": "Appleton, WI",
+   "venue": "Banta Bowl",
+   "qid": "Q74111025"
+  },
+  {
+   "name": "Holland Struikrovers",
+   "id": "mwpl:holland-struikrovers",
+   "city": "Holland, MI",
+   "venue": "Mac Bay Soccer Stadium"
+  },
+  {
+   "name": "JaHbat FC",
+   "id": "mwpl:jahbat-fc",
+   "city": "Evanston, IL",
+   "venue": "Evanston Township High School"
+  },
+  {
+   "name": "Lansing Common FC",
+   "id": "mwpl:lansing-common-fc",
+   "city": "Lansing, MI",
+   "venue": "Eastern High School Stadium"
+  },
+  {
+   "name": "Legends FC",
+   "id": "mwpl:legends-fc",
+   "city": "Brighton, MI",
+   "venue": "Legacy Center Sports Complex"
+  },
+  {
+   "name": "Madison Fire",
+   "id": "mwpl:madison-fire",
+   "city": "Madison, WI",
+   "venue": "Bank of Sun Prairie Stadium"
+  },
+  {
+   "name": "Michigan Development Academy",
+   "id": "mwpl:michigan-development-academy",
+   "city": "Pontiac, MI",
+   "venue": "UWM Sports Complex"
+  },
+  {
+   "name": "Michigan Jaguars FC",
+   "id": "mwpl:michigan-jaguars-fc",
+   "city": "Novi, MI",
+   "venue": "Walled Lake Central High School"
+  },
+  {
+   "name": "Midwest United FC U23",
+   "id": "mwpl:midwest-united-fc-u23",
+   "city": "Grand Rapids, MI",
+   "venue": "Midwest United FC Soccer Complex"
+  },
+  {
+   "name": "Oakland County FC",
+   "id": "mwpl:oakland-county-fc",
+   "city": "Royal Oak, MI",
+   "venue": "Royal Oak High School",
+   "qid": "Q22023810"
+  },
+  {
+   "name": "Pearl City SC",
+   "id": "mwpl:pearl-city-sc",
+   "city": "Muscatine, IA",
+   "venue": "Muscatine Soccer Complex"
+  },
+  {
+   "name": "River Light FC",
+   "id": "mwpl:river-light-fc",
+   "city": "Aurora, IL",
+   "venue": "Spartan Athletic Park"
+  },
+  {
+   "name": "RKC Third Coast II",
+   "id": "mwpl:rkc-third-coast-ii",
+   "city": "Mount Pleasant, WI",
+   "venue": "Pritchard Park Stadium"
+  },
+  {
+   "name": "Southeast Soccer Academy",
+   "id": "mwpl:southeast-soccer-academy",
+   "city": "Burlington, IA",
+   "venue": "Bracewell Stadium"
+  },
+  {
+   "name": "Southside FC",
+   "id": "mwpl:southside-fc",
+   "city": "Grandview, MO",
+   "venue": "Grandview High School"
+  },
+  {
+   "name": "St. Louis Fusion FC",
+   "id": "mwpl:st-louis-fusion-fc",
+   "city": "Saint Louis, MO",
+   "venue": "Lou Fusz Athletic Complex"
+  },
+  {
+   "name": "St. Louis Scott Gallagher U23",
+   "id": "mwpl:st-louis-scott-gallagher-u23",
+   "city": "Saint Louis, MO",
+   "venue": "World Wide Technology Soccer Park",
+   "qid": "Q19878051"
+  },
+  {
+   "name": "St. Louis Stars SC",
+   "id": "mwpl:st-louis-stars-sc",
+   "city": "Saint Louis, MO",
+   "venue": "Cottleville City Fields"
+  },
+  {
+   "name": "Steel City FC",
+   "id": "mwpl:steel-city-fc",
+   "city": "Joliet, IL",
+   "venue": "Duly Health and Care Field"
+  },
+  {
+   "name": "STL Development Academy",
+   "id": "mwpl:stl-development-academy",
+   "city": "Maryland Heights, MO",
+   "venue": "Sportport International"
+  },
+  {
+   "name": "Sueño FC",
+   "id": "mwpl:sueno-fc",
+   "city": "Bolingbrook, IL",
+   "venue": "Bolingbrook High School"
+  },
+  {
+   "name": "Toledo Villa FC",
+   "id": "mwpl:toledo-villa-fc",
+   "city": "Toledo, OH",
+   "venue": "Paul Hotmer Field",
+   "qid": "Q105063525"
+  },
+  {
+   "name": "Tulip City United SC",
+   "id": "mwpl:tulip-city-united-sc",
+   "city": "Holland, MI",
+   "venue": "Holland High School"
+  },
+  {
+   "name": "Union FC",
+   "id": "mwpl:union-fc",
+   "city": "Kansas City, MO",
+   "venue": "Paragon Star Sports Complex"
+  },
+  {
+   "name": "United Capital City Athletic",
+   "id": "mwpl:united-capital-city-athletic",
+   "city": "Jefferson City, MO",
+   "venue": "Mid America Bank Sports Complex"
+  },
+  {
+   "name": "Woodland FC",
+   "id": "mwpl:woodland-fc",
+   "city": "Overland Park, KS",
+   "venue": "Shawnee Mission District Stadium"
+  }
+ ],
+ "gcpl": [
+  {
+   "name": "BRSC Capitals",
+   "id": "gcpl:brsc-capitals",
+   "city": "Baton Rouge, Louisiana",
+   "venue": "Olympia Stadium"
+  },
+  {
+   "name": "Cajun Rush",
+   "id": "gcpl:cajun-rush",
+   "city": "Lafayette, Louisiana",
+   "venue": "LUS Fiber Stadium"
+  },
+  {
+   "name": "Central Louisiana FC",
+   "id": "gcpl:central-louisiana-fc",
+   "city": "Alexandria, Louisiana",
+   "venue": "Wildcat Field at Louisiana Christian University"
+  },
+  {
+   "name": "Gulf Coast United",
+   "id": "gcpl:gulf-coast-united",
+   "city": "Gulfport, Mississippi",
+   "venue": "Herbert Wilson Stadium"
+  },
+  {
+   "name": "Hattiesburg FC",
+   "id": "gcpl:hattiesburg-fc",
+   "city": "Hattiesburg, Mississippi",
+   "venue": null
+  },
+  {
+   "name": "Louisiana Krewe II",
+   "id": "gcpl:louisiana-krewe-ii",
+   "city": "Lafayette, Louisiana",
+   "venue": "LUS Fiber Field"
+  },
+  {
+   "name": "Mississippi Blues SC",
+   "id": "gcpl:mississippi-blues-sc",
+   "city": "Clinton, Mississippi",
+   "venue": "Freedom Ridge Park Stadium"
+  },
+  {
+   "name": "Pensacola FC",
+   "id": "gcpl:pensacola-fc",
+   "city": "Pensacola, Florida",
+   "venue": "Ashton Brosnaham Stadium",
+   "qid": "Q16847464"
+  },
+  {
+   "name": "Shreveport United",
+   "id": "gcpl:shreveport-united",
+   "city": "Shreveport, Louisiana",
+   "venue": "Cargill Park"
+  },
+  {
+   "name": "Tallahassee SC",
+   "id": "gcpl:tallahassee-sc",
+   "city": "Tallahassee, FL",
+   "venue": "Gene Cox Stadium"
+  },
+  {
+   "name": "Union 10 FC",
+   "id": "gcpl:union-10-fc",
+   "city": "Daphne, Alabama",
+   "venue": "Al Trione Complex"
+  },
+  {
+   "name": "Valdosta FC",
+   "id": "gcpl:valdosta-fc",
+   "city": "Valdosta, Georgia",
+   "venue": "North Lowndes Park"
   }
  ]
 }

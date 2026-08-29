@@ -80,7 +80,7 @@ async function boot({ blockReadback, blockBasemap }) {
     clubLayers: window.__worldxi?.mapLayers?.() ?? [],
     readout: document.querySelector("#readout")?.textContent?.trim() ?? "",
     shown: window.__worldxi?.shownClubCount?.() ?? null,
-    legendRows: document.querySelectorAll("[data-league]").length,
+    legendRows: document.querySelectorAll("#legend-list [data-league]").length,
     // shownClubCount counts the data, not the map — the whole point of the bug
     // was that those disagreed, so ask the map itself what it is drawing
     clubLayers: window.__worldxi?.mapLayers?.() ?? [],
@@ -116,6 +116,150 @@ console.log("\nBoots with the tile host unreachable");
   const r = await boot({ blockBasemap: true });
   ok("the club layers exist anyway", r.clubLayers.length > 0, `layers=[${r.clubLayers}] readout="${r.readout}"`);
   ok("clubs are on the map", (r.shown ?? 0) > 0, `shown=${r.shown}`);
+}
+
+// ---------------------------------------------------------------- facets
+// 99 leagues in a flat list of nine sections is a list nobody reads. Gender and
+// country narrow the list *and* the globe together, so what the legend shows is
+// always what the map draws — these check the two never come apart.
+
+console.log("\nThe gender and country facets narrow the list and the map together");
+{
+  const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } });
+  await ctx.route(/tiles\.openfreemap\.org/i, (r) => /styles?\//.test(r.request().url())
+    ? r.fulfill({ status: 200, contentType: "application/json", headers: { "access-control-allow-origin": "*" },
+        body: JSON.stringify({ version: 8, sources: {}, layers: [{ id: "bg", type: "background", paint: { "background-color": "#101828" } }] }) })
+    : r.fulfill({ status: 204, headers: { "access-control-allow-origin": "*" }, body: "" }));
+  await ctx.route(/upload\.wikimedia\.org/i, (r) =>
+    r.fulfill({ status: 200, contentType: "image/png", headers: { "access-control-allow-origin": "*" }, body: PNG }));
+  const page = await ctx.newPage();
+  const pageErrors = [];
+  page.on("pageerror", (e) => pageErrors.push(String(e)));
+  await page.goto(base, { waitUntil: "domcontentloaded", timeout: 60000 });
+  await page.waitForFunction(() => !!window.__worldxi?.leagues?.length, null, { timeout: 30000 });
+
+  const look = () => page.evaluate(() => ({
+    rows: [...document.querySelectorAll("#legend-list [data-league]")].map((el) => el.dataset.league),
+    on: window.__worldxi.state.on,
+    visible: window.__worldxi.state.visible,
+    filter: window.__worldxi.mapFilter(),
+    readout: document.querySelector("#readout").textContent.trim(),
+    summary: document.querySelector("#facet-summary").textContent.trim(),
+  }));
+  const setAll = () => page.evaluate(() =>
+    window.__worldxi.leagues.forEach((l) => window.__worldxi.setLeague(l.key, true)));
+
+  const countries = await page.evaluate(() => window.__worldxi.countries.map((c) => c.name));
+  ok("every country in the data is offered", countries.length === 65, `${countries.length} countries`);
+  ok("the country list is in the select", await page.locator("#country-filter option").count() === countries.length + 1);
+
+  await setAll();
+  const all = await look();
+
+  await page.evaluate(() => window.__worldxi.setFacet({ gender: "women" }));
+  const women = await look();
+  ok("women narrows the list", women.rows.length > 0 && women.rows.length < all.rows.length,
+     `${women.rows.length} of ${all.rows.length} rows`);
+  ok("and every row left is a women's league",
+     await page.evaluate((keys) => keys.every((k) => window.__worldxi.leagues.find((l) => l.key === k).gender === "women"), women.rows));
+  // As a set: the legend lists by section, the filter by the pipeline's own
+  // order, and only the membership has to agree.
+  const sameSet = (a, b) => a.length === b.length && new Set(a).size === new Set([...a, ...b]).size;
+  ok("the map filter matches the list exactly",
+     sameSet(women.filter[2][1], women.rows),
+     `filter=${women.filter[2][1].length} rows=${women.rows.length}`);
+  ok("the readout says why the map shrank", /women/i.test(women.readout), women.readout);
+
+  await page.evaluate(() => window.__worldxi.setFacet({ country: "United States" }));
+  const usw = await look();
+  ok("country composes with gender", usw.rows.length > 0 && usw.rows.length < women.rows.length,
+     `${usw.rows.length} rows`);
+  ok("nothing was switched off, only hidden",
+     usw.on.length === all.on.length && usw.visible.length === usw.rows.length,
+     `on=${usw.on.length} of ${all.on.length}`);
+
+  await page.evaluate(() => window.__worldxi.setFacet({ country: "Sweden", gender: "men" }));
+  const swe = await look();
+  ok("a country with one men's league lists one row", swe.rows.length === 1, `${swe.rows.length} rows`);
+
+  await page.evaluate(() => window.__worldxi.setFacet({ query: "damall" }));
+  const q = await look();
+  ok("the list filter narrows the list", q.rows.length === 0, `${q.rows.length} rows`);
+  ok("but the list filter never touches the map",
+     JSON.stringify(q.filter) === JSON.stringify(swe.filter), "map filter changed while typing");
+  ok("an empty list offers a way out", await page.locator(".legend-empty").count() === 1);
+
+  // Searching for a club the facets are hiding has to reach it.
+  await page.evaluate(() => window.__worldxi.setFacet({ gender: "women", country: "Japan", query: "" }));
+  const hit = (await page.evaluate(() => window.__worldxi.searchClubs("arsenal")))[0];
+  await page.evaluate((id) => window.__worldxi.selectClub(id), hit.id);
+  const found = await page.evaluate(() => window.__worldxi.state);
+  ok("search overrides the facets rather than flying to nothing",
+     found.gender === "all" && found.country === "" && found.visible.includes("epl"),
+     `gender=${found.gender} country="${found.country}"`);
+
+  // Facets survive a reload; a country that no longer exists does not.
+  await page.evaluate(() => window.__worldxi.setFacet({ gender: "women", country: "Sweden" }));
+  // Writes are debounced, and with every league switched on this page is busy
+  // decoding 4,182 stubbed crests — a fixed wait races the timer. Wait for the
+  // write itself.
+  await page.waitForFunction(() => (localStorage.getItem("worldxi.v3") ?? "").includes("Sweden"),
+    null, { timeout: 10000 });
+  await page.reload({ waitUntil: "domcontentloaded" });
+  await page.waitForFunction(() => !!window.__worldxi?.leagues?.length, null, { timeout: 30000 });
+  const back = await page.evaluate(() => window.__worldxi.state);
+  ok("facets survive a reload", back.gender === "women" && back.country === "Sweden",
+     `gender=${back.gender} country="${back.country}"`);
+
+  await page.evaluate(() => localStorage.setItem("worldxi.v3",
+    JSON.stringify({ v: 4, on: ["epl"], collapsed: [], gender: "women", country: "Atlantis" })));
+  await page.reload({ waitUntil: "domcontentloaded" });
+  await page.waitForFunction(() => !!window.__worldxi?.leagues?.length, null, { timeout: 30000 });
+  const junk = await page.evaluate(() => window.__worldxi.state);
+  ok("a saved country that is gone from the data is dropped, not obeyed",
+     junk.country === "" && junk.gender === "women", `country="${junk.country}"`);
+
+  // v3 predates the facets; its league choices are still good.
+  await page.evaluate(() => localStorage.setItem("worldxi.v3",
+    JSON.stringify({ v: 3, on: ["epl", "nwsl"], collapsed: ["eu"] })));
+  await page.reload({ waitUntil: "domcontentloaded" });
+  await page.waitForFunction(() => !!window.__worldxi?.leagues?.length, null, { timeout: 30000 });
+  const v3 = await page.evaluate(() => window.__worldxi.state);
+  ok("a v3 save is migrated, not discarded",
+     v3.on.length === 2 && v3.gender === "all" && v3.country === "", JSON.stringify(v3.on));
+
+  // The sections answer "where" only; a global "Women" bucket used to be the
+  // ninth, which is what the gender facet replaced.
+  await page.reload({ waitUntil: "domcontentloaded" });
+  await page.waitForFunction(() => !!window.__worldxi?.leagues?.length, null, { timeout: 30000 });
+  const grouping = await page.evaluate(() => {
+    const keys = [...document.querySelectorAll("#legend-list [data-group]")].map((el) => el.dataset.group);
+    return { keys, leagues: window.__worldxi.leagues.map((l) => l.group) };
+  });
+  ok("the sections are geographic, and there are eight",
+     grouping.keys.length === 8 && !grouping.keys.includes("women") && !grouping.keys.includes("other"),
+     grouping.keys.join(", "));
+  ok("every league lands in one of them",
+     grouping.leagues.every((g) => grouping.keys.includes(g)),
+     [...new Set(grouping.leagues.filter((g) => !grouping.keys.includes(g)))].join(", "));
+
+  // A save from before the regrouping names a group that no longer exists.
+  await page.evaluate(() => localStorage.setItem("worldxi.v3",
+    JSON.stringify({ v: 4, on: ["epl"], collapsed: ["women", "top"], gender: "all", country: "" })));
+  await page.reload({ waitUntil: "domcontentloaded" });
+  await page.waitForFunction(() => !!window.__worldxi?.leagues?.length, null, { timeout: 30000 });
+  const stale = await page.evaluate(() => window.__worldxi.state);
+  ok("a collapsed group that no longer exists is dropped, not obeyed",
+     !stale.collapsed.includes("women") && stale.collapsed.includes("top"), stale.collapsed.join(", "));
+
+  // The NCAA lists spell the same school two ways; the pipeline picks one and
+  // keeps the other as an alias so the short name people type still finds it.
+  const aliasHits = await page.evaluate(() => ["Cal Poly", "UCSD", "UConn"]
+    .map((q) => ({ q, hits: window.__worldxi.searchClubs(q).map((h) => h.name) })));
+  for (const { q, hits } of aliasHits) ok(`"${q}" finds its programme`, hits.length > 0, hits.join(", "));
+
+  ok("no page errors", pageErrors.length === 0, pageErrors[0] ?? "");
+  await ctx.close();
 }
 
 // ---------------------------------------------------------------- mobile

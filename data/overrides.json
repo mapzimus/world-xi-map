@@ -373,13 +373,14 @@
   "capacity": 3000
  },
  "Q29509701": {
-  "note": "SBV Excelsior Vrouwen: no venue on Wikidata; Van Donge & De Roo Stadion via Wikipedia",
+  "note": "SBV Excelsior Vrouwen: no venue on Wikidata; Van Donge & De Roo Stadion via Wikipedia; the women's side plays under the Excelsior Rotterdam crest and has none of its own",
   "venue": "Van Donge & De Roo Stadion",
   "coord": [
    4.52056,
    51.91694
   ],
-  "capacity": 4500
+  "capacity": 4500,
+  "crest": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Excelsior_Rotterdam_logo_2021.svg/250px-Excelsior_Rotterdam_logo_2021.svg.png"
  },
  "Q276848": {
   "note": "SC Heerenveen Vrouwen: no venue on Wikidata; Sportpark Skoatterwâld via Wikipedia",
@@ -578,5 +579,25 @@
   "precision": "venue",
   "source": "osm",
   "note": "Dun's Park matched OpenStreetMap way/665592936 \"Dun's Park\" (leisure=pitch) via \"Dun's Park, Bibiani\", 27.1 km from the club's town"
+ },
+ "Q597250": {
+  "note": "Botev Plovdiv: no P154 and an empty enwiki infobox image; the club's crest is on Commons as PFC Botev Plovdiv logo.svg, which Wikidata carries as P18",
+  "crest": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/PFC_Botev_Plovdiv_logo.svg/250px-PFC_Botev_Plovdiv_logo.svg.png"
+ },
+ "Q1770361": {
+  "note": "Jong Ajax: the reserve side plays under the AFC Ajax crest and has none of its own; parent crest reused, as Real Sociedad Femenino already does here",
+  "crest": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Logo_AFC_Ajax_%281928-1991%2C_2025-%29.png/250px-Logo_AFC_Ajax_%281928-1991%2C_2025-%29.png"
+ },
+ "Q13534332": {
+  "note": "Jong PSV: the reserve side plays under the PSV Eindhoven crest and has none of its own",
+  "crest": "https://upload.wikimedia.org/wikipedia/en/thumb/0/05/PSV_Eindhoven.svg/250px-PSV_Eindhoven.svg.png"
+ },
+ "Q1067750": {
+  "note": "Real Sociedad B: the reserve side plays under the Real Sociedad crest and has none of its own",
+  "crest": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f1/Real_Sociedad_logo.svg/250px-Real_Sociedad_logo.svg.png"
+ },
+ "Q1153841": {
+  "note": "AS Saint-Étienne Women: the women's side plays under the club crest and has none of its own",
+  "crest": "https://upload.wikimedia.org/wikipedia/en/thumb/2/25/AS_Saint-%C3%89tienne_logo.svg/250px-AS_Saint-%C3%89tienne_logo.svg.png"
  }
 }

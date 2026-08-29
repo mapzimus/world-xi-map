@@ -39,10 +39,26 @@ const LISTS = {
   upsl:  { page: "United Premier Soccer League",  label: "UPSL",  sections: ["Premier Division", "Division 1", "Women's Division"] },
   apsl:  { page: "American Premier Soccer League", label: "APSL", sections: ["History", "Current clubs", "Clubs"] },
   wpsl:  { page: "Women's Premier Soccer League",  label: "WPSL", sections: ["Current teams"] },
+  uws:   { page: "United Women's Soccer",          label: "UWS",  sections: ["League One"] },
+  uws2:  { page: "United Women's Soccer",          label: "UWS League Two", sections: ["League Two"] },
+  mwpl:  { page: "Midwest Premier League",         label: "MWPL", sections: ["Teams"] },
+  // The GCPL's club column carries the divisions each club enters — "BRSC
+  // Capitals - Premier, Women's" — and one club's former name. Neither is part
+  // of the club's name, and both would reach the map as one. `nameFix` is
+  // applied to that column only, and only for this league: the vocabulary is
+  // the league's own division names, so it cannot eat a real club name.
+  gcpl:  { page: "Gulf Coast Premier League",      label: "GCPL", sections: ["Teams"],
+           nameFix: [
+             [/\s*\(known as [^)]*\)/i, ""],
+             [/\s+-\s+(?:Men's|Women's|Premier|League Two|Developmental|\(?U19\)?|and|,|\s)+$/i, ""],
+           ] },
 };
 
 // A former-members table advertises itself: it records when the club left.
-const FORMER_COL = /^(final|last)\s+season|^(left|folded|departed|defunct)/i;
+// "Last UWS Season" and "Final NPSL season" both name the season a club left,
+// and neither matched a pattern anchored on "last season" — which let 103
+// folded UWS clubs through. Allow the league's own name in the middle.
+const FORMER_COL = /^(final|last)\b[\w\s]*\bseasons?\b|^(left|folded|departed|defunct)/i;
 const COL = {
   club:  /^(team|club|school)s?$/i,
   venue: /^(stadium|venue|ground|home ground|home venue|stadia)s?$/i,
@@ -79,7 +95,7 @@ const rosters = JSON.parse(fs.readFileSync(path.join(root, "data", "rosters.json
 const out = {};
 const notes = [];
 
-for (const [key, { page, sections }] of Object.entries(LISTS)) {
+for (const [key, { page, sections, nameFix = [] }] of Object.entries(LISTS)) {
   const j = await api(`https://en.wikipedia.org/w/api.php?action=parse&format=json&formatversion=2&prop=text&page=${encodeURIComponent(page)}`);
   if (j.error) { notes.push(`${key}: article missing (${page})`); continue; }
   const html = j.parse.text;
@@ -89,9 +105,19 @@ for (const [key, { page, sections }] of Object.entries(LISTS)) {
     const before = parts.slice(0, i).join("<table");
     const hs = [...before.matchAll(/<h([234])\b[^>]*>([\s\S]*?)<\/h\1>/g)];
     const heading = hs.length ? cellText(hs[hs.length - 1][2]) : "";
-    // an h4 like "Division II" sits inside its parent section, so match on any
-    // of the headings above the table rather than only the nearest
-    const trail = hs.slice(-3).map((h) => cellText(h[2]).toLowerCase());
+    // An h4 like "Division II" sits inside its parent section, so the table has
+    // to match any heading *above* it — but "above" means ancestors, not the
+    // last three seen. Taking the last three kept a sibling h2 in scope, so
+    // United Women's Soccer's "Former members" table still looked like it sat
+    // under "League One", and 103 folded clubs came with it. Pop back to the
+    // enclosing level the way a document outline does.
+    const stack = [];
+    for (const h of hs) {
+      const level = +h[1];
+      while (stack.length && stack[stack.length - 1].level >= level) stack.pop();
+      stack.push({ level, text: cellText(h[2]).toLowerCase() });
+    }
+    const trail = stack.map((h) => h.text);
     if (!sections.some((s) => trail.some((h) => h.startsWith(s.toLowerCase())))) continue;
 
     const grid = gridOf(parts[i]);
@@ -105,14 +131,15 @@ for (const [key, { page, sections }] of Object.entries(LISTS)) {
     let rows = 0;
     for (let r = 1; r < grid.length; r++) {
       const row = grid[r] ?? [];
-      const name = txt(row[iClub]);
+      const raw = txt(row[iClub]);
+      const name = nameFix.reduce((v, [re, to]) => v.replace(re, to), raw).trim();
       if (!name || COL.club.test(name)) continue;   // a repeated header row
       // A conference banner is one colspan cell across the whole width, which
       // gridOf spreads into every column — so the club column reads "Atlantic
       // Conference". A row whose cells are all the same value is a banner, not
       // a club.
       const filled = row.filter((v) => txt(v));
-      if (filled.length > 1 && filled.every((v) => txt(v) === name)) continue;
+      if (filled.length > 1 && filled.every((v) => txt(v) === raw)) continue;
       // The link must come from the club's own cell. Reading the first link in
       // the whole row picks up the region, the conference or the city instead,
       // which would attach a city's QID to a football club — 527 of 554 UPSL

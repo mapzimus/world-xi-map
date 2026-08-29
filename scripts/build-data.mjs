@@ -27,20 +27,20 @@ const overridesPath = path.join(root, "data", "overrides.json");
 const ENDPOINT = "https://query.wikidata.org/sparql";
 const USER_AGENT = "WorldXIMap/0.1 (https://github.com/mapzimus/world-xi-map)";
 
-// `genders` is the set a group may contain. Most groups are single-gender, so
-// a league landing in the wrong one is a build error rather than a surprise in
-// the legend. `usa` is deliberately mixed: it holds one country's whole
-// pyramid, men's and women's tiers together, which is the point of it.
+// The sections answer "where", and nothing else. Gender used to be a group of
+// its own — one global "Women" bucket — which filed Damallsvenskan away from
+// Allsvenskan and the WSL away from the rest of England, so the sections
+// answered neither "where" nor "who". Gender is a filter in the legend now, so
+// it has no business also being an axis of the list.
 const GROUPS = [
-  { key: "top",      label: "Top men's leagues",           genders: ["men"] },
-  { key: "england",  label: "England — the pyramid",        genders: ["men"] },
-  { key: "usa",      label: "United States — the pyramid",  genders: ["men", "women"] },
-  { key: "eu",       label: "More Europe — men",            genders: ["men"] },
-  { key: "americas", label: "Americas — men",               genders: ["men"] },
-  { key: "africa",   label: "Africa — men",                 genders: ["men"] },
-  { key: "asia",     label: "Asia & Pacific — men",         genders: ["men"] },
-  { key: "ncaa",     label: "NCAA college soccer",          genders: ["men", "women"] },
-  { key: "women",    label: "Women — rest of the world",    genders: ["women"] },
+  { key: "top",      label: "Start here — the big five" },
+  { key: "england",  label: "England" },
+  { key: "eu",       label: "Europe" },
+  { key: "usa",      label: "United States & Canada" },
+  { key: "ncaa",     label: "NCAA college soccer" },
+  { key: "americas", label: "Latin America" },
+  { key: "asia",     label: "Asia & Pacific" },
+  { key: "africa",   label: "Africa" },
 ];
 
 const LEAGUES = [
@@ -69,6 +69,13 @@ const LEAGUES = [
   { key: "upsl",       label: "United Premier Soccer League",    country: "United States", gender: "men",   color: "#bcaaa4", bbox: [-180, 15, -64, 72], group: "usa", tier: "amateur · men & women" },
   { key: "apsl",       label: "American Premier Soccer League",  country: "United States", gender: "men",   color: "#8d6e63", bbox: [-180, 15, -64, 72], group: "usa", tier: "amateur · men" },
   { key: "wpsl",       label: "Women's Premier Soccer League",   country: "United States", gender: "women", color: "#f48fb1", bbox: [-180, 15, -64, 72], group: "usa", tier: "pre-professional · women" },
+  { key: "uws",        label: "United Women's Soccer",           country: "United States", gender: "women", color: "#ef9a9a", bbox: [-180, 15, -64, 72], group: "usa", tier: "pre-professional · women" },
+  { key: "uws2",       label: "UWS League Two",                  country: "United States", gender: "women", color: "#c5e1a5", bbox: [-180, 15, -64, 72], group: "usa", tier: "amateur · women" },
+  { key: "mwpl",       label: "Midwest Premier League",          country: "United States", gender: "men",   color: "#4dd0e1", bbox: [-180, 15, -64, 72], group: "usa", tier: "amateur · men" },
+  // The GCPL runs men's, women's and League Two divisions, and several of its
+  // twelve clubs enter more than one. A league carries a single gender here, so
+  // this follows the UPSL's precedent and says so in the tier.
+  { key: "gcpl",       label: "Gulf Coast Premier League",       country: "United States", gender: "men",   color: "#ffd54f", bbox: [-180, 15, -64, 72], group: "usa", tier: "amateur · men & women" },
   { key: "ncaad1m",    label: "NCAA Division I — men",           country: "United States", gender: "men",   color: "#4fc3f7", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · men" },
   { key: "ncaad1w",    label: "NCAA Division I — women",         country: "United States", gender: "women", color: "#81d4fa", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · women" },
   { key: "ncaad2m",    label: "NCAA Division II — men",          country: "United States", gender: "men",   color: "#4db6ac", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · men" },
@@ -81,11 +88,11 @@ const LEAGUES = [
   { key: "saudipro",   label: "Saudi Pro League",               country: "Saudi Arabia",  gender: "men",   color: "#0d9488", bbox: [34, 16, 52, 32.5], group: "asia" },
   { key: "j1",         label: "J1 League",                      country: "Japan",         gender: "men",   color: "#ba68c8", bbox: [128, 31, 142, 44], group: "asia" },
   { key: "kleague1",   label: "K League 1",                     country: "South Korea",   gender: "men",   color: "#00acc1", bbox: [124, 33, 131, 39], group: "asia" },
-  { key: "wsl",        label: "Women's Super League",           country: "England",       gender: "women", color: "#ff7ab8", bbox: [-7, 49.8, 2.1, 56], group: "women" },
-  { key: "ligaf",      label: "Liga F",                         country: "Spain",         gender: "women", color: "#ffb300", bbox: [-18.5, 27.5, 4.5, 44], group: "women" },
-  { key: "frauenbl",   label: "Frauen-Bundesliga",              country: "Germany",       gender: "women", color: "#ce93d8", bbox: [5.5, 47.2, 15.1, 55.1], group: "women" },
-  { key: "serieafem",  label: "Serie A Femminile",              country: "Italy",         gender: "women", color: "#66d9e8", bbox: [6.5, 36.5, 18.6, 47.2], group: "women" },
-  { key: "premiereligue", label: "Première Ligue",              country: "France",        gender: "women", color: "#ffa8a8", bbox: [-5.2, 41.2, 9.7, 51.2], group: "women" },
+  { key: "wsl",        label: "Women's Super League",           country: "England",       gender: "women", color: "#ff7ab8", bbox: [-7, 49.8, 2.1, 56], group: "england" },
+  { key: "ligaf",      label: "Liga F",                         country: "Spain",         gender: "women", color: "#ffb300", bbox: [-18.5, 27.5, 4.5, 44], group: "eu" },
+  { key: "frauenbl",   label: "Frauen-Bundesliga",              country: "Germany",       gender: "women", color: "#ce93d8", bbox: [5.5, 47.2, 15.1, 55.1], group: "eu" },
+  { key: "serieafem",  label: "Serie A Femminile",              country: "Italy",         gender: "women", color: "#66d9e8", bbox: [6.5, 36.5, 18.6, 47.2], group: "eu" },
+  { key: "premiereligue", label: "Première Ligue",              country: "France",        gender: "women", color: "#ffa8a8", bbox: [-5.2, 41.2, 9.7, 51.2], group: "eu" },
   { key: "eliteserien", label: "Eliteserien",                   country: "Norway",        gender: "men",   color: "#e57373", bbox: [4, 57.5, 31.5, 71.5], group: "eu" },
   { key: "allsvenskan", label: "Allsvenskan",                    country: "Sweden",        gender: "men",   color: "#4db6ac", bbox: [10.5, 55, 24.5, 69.5], group: "eu" },
   { key: "superliga",  label: "Danish Superliga",                country: "Denmark",       gender: "men",   color: "#c62828", bbox: [7.8, 54.5, 15.3, 57.8], group: "eu" },
@@ -97,10 +104,10 @@ const LEAGUES = [
   { key: "psl",        label: "South African Premiership",       country: "South Africa",  gender: "men",   color: "#7cb342", bbox: [16, -35, 33, -22], group: "africa" },
   { key: "isl",        label: "Indian Super League",             country: "India",         gender: "men",   color: "#ec407a", bbox: [68, 6.5, 97.5, 35.6], group: "asia" },
   { key: "aleaguem",   label: "A-League Men",                    country: "Australia & NZ", gender: "men",  color: "#42a5f5", bbox: [112, -47.5, 179, -10], group: "asia" },
-  { key: "ligamxfem",  label: "Liga MX Femenil",                 country: "Mexico",        gender: "women", color: "#aed581", bbox: [-118, 17.9, -86, 33.5], group: "women" },
-  { key: "aleaguew",   label: "A-League Women",                  country: "Australia & NZ", gender: "women", color: "#80deea", bbox: [112, -47.5, 179, -10], group: "women" },
-  { key: "eredivisiev", label: "Eredivisie Vrouwen",             country: "Netherlands",   gender: "women", color: "#ffcc80", bbox: [3.2, 50.7, 7.3, 53.6], group: "women" },
-  { key: "damallsvenskan", label: "Damallsvenskan",              country: "Sweden",        gender: "women", color: "#f48fb1", bbox: [10.5, 55, 24.5, 69.5], group: "women" },
+  { key: "ligamxfem",  label: "Liga MX Femenil",                 country: "Mexico",        gender: "women", color: "#aed581", bbox: [-118, 17.9, -86, 33.5], group: "americas" },
+  { key: "aleaguew",   label: "A-League Women",                  country: "Australia & NZ", gender: "women", color: "#80deea", bbox: [112, -47.5, 179, -10], group: "asia" },
+  { key: "eredivisiev", label: "Eredivisie Vrouwen",             country: "Netherlands",   gender: "women", color: "#ffcc80", bbox: [3.2, 50.7, 7.3, 53.6], group: "eu" },
+  { key: "damallsvenskan", label: "Damallsvenskan",              country: "Sweden",        gender: "women", color: "#f48fb1", bbox: [10.5, 55, 24.5, 69.5], group: "eu" },
 
   // --- England, below the Championship -------------------------------------
   { key: "efl1",       label: "EFL League One",                  country: "England",       gender: "men",   color: "#6d8fff", bbox: [-7, 49.8, 2.1, 56], tier: "D3", group: "england" },
@@ -159,12 +166,13 @@ const LEAGUES = [
   { key: "venezuela",  label: "Liga FUTVE",                      country: "Venezuela",     gender: "men",   color: "#8e24aa", bbox: [-73.4, 0.6, -59.8, 12.2], group: "americas" },
 ];
 
+// A league in no group would never be listed, and an empty group is a heading
+// with nothing under it — both are silent in a way this legend cannot afford.
 for (const lg of LEAGUES) {
-  const group = GROUPS.find((g) => g.key === lg.group);
-  if (!group) throw new Error(`${lg.key}: unknown group "${lg.group}"`);
-  if (!group.genders.includes(lg.gender)) {
-    throw new Error(`${lg.key}: gender "${lg.gender}" not allowed in group "${lg.group}"`);
-  }
+  if (!GROUPS.some((g) => g.key === lg.group)) throw new Error(`${lg.key}: unknown group "${lg.group}"`);
+}
+for (const g of GROUPS) {
+  if (!LEAGUES.some((l) => l.group === g.key)) throw new Error(`group "${g.key}" holds no leagues`);
 }
 if (new Set(LEAGUES.map((l) => l.key)).size !== LEAGUES.length) throw new Error("duplicate league key");
 
@@ -257,6 +265,7 @@ function collect(rows) {
 // Wikipedia (not Commons), referenced by the club article's infobox `image`
 // parameter. Resolve it to a hotlinkable 128px thumbnail on upload.wikimedia.org.
 const crestCachePath = path.join(cacheDir, "crests.json");
+const crestMisses = new Set();   // this run only — see crestForArticle
 const crestCache = !refresh && fs.existsSync(crestCachePath) ? JSON.parse(fs.readFileSync(crestCachePath, "utf8")) : {};
 
 async function wikiApi(params) {
@@ -268,14 +277,28 @@ async function wikiApi(params) {
   return json;
 }
 
+// A club's crest in an infobox is not always a bare filename. Some articles
+// wrap it — Hanoi FC's is `image = {{Switcher|[[File:HN FC Logo.svg|200px]]|…`
+// — so look inside a [[File:…]] link first and fall back to the bare value.
+function infoboxImage(wt) {
+  const line = /\|[^\S\n]*image[^\S\n]*=[^\n]*/i.exec(wt)?.[0] ?? "";
+  const linked = /\[\[\s*(?:File|Image):([^|\]]+)/i.exec(line);
+  if (linked) return linked[1].trim();
+  const bare = /\|\s*image\s*=\s*(?:File:|Image:)?([^|\]\n{}]+?)\s*$/i.exec(line);
+  return bare?.[1]?.trim() || null;
+}
+
 async function crestForArticle(article) {
   if (article in crestCache) return crestCache[article];
+  // A miss is deliberately kept out of the on-disk cache. Hibernian's crest
+  // was frozen out of the map for a release because a null cached before the
+  // article carried one never expired, and nothing said so.
+  if (crestMisses.has(article)) return null;
   let result = null;
   try {
     const d = await wikiApi({ action: "parse", page: article, prop: "wikitext", section: "0" });
     const wt = d.parse?.wikitext ?? "";
-    const m = /\|\s*image\s*=\s*(?:\[\[)?(?:File:|Image:)?([^|\]\n]+?)(?:\s*[|\]\n])/i.exec(wt);
-    const file = m?.[1]?.trim();
+    const file = infoboxImage(wt);
     if (file) {
       const info = await wikiApi({ action: "query", titles: `File:${file}`, prop: "imageinfo", iiprop: "url", iiurlwidth: "128" });
       const thumb = info.query?.pages?.[0]?.imageinfo?.[0]?.thumburl;
@@ -284,6 +307,7 @@ async function crestForArticle(article) {
   } catch (err) {
     console.warn(`WARN crest lookup failed for ${article}: ${err.message}`);
   }
+  if (!result) { crestMisses.add(article); return null; }
   crestCache[article] = result;
   fs.mkdirSync(cacheDir, { recursive: true });
   fs.writeFileSync(crestCachePath, JSON.stringify(crestCache, null, 1));
@@ -605,6 +629,9 @@ for (const league of LEAGUES) {
         source,
         capacity,
         colors: club.colors,
+        // Short names people actually type — "Cal Poly", "UCSD", "Army" —
+        // kept out of the display name but searchable.
+        ...(entry.aka?.length ? { aka: entry.aka } : {}),
         crest,
         wikidata: qid ? `https://www.wikidata.org/wiki/${qid}` : null,
       },
@@ -614,6 +641,25 @@ for (const league of LEAGUES) {
   console.log(`${league.label}: ${count}/${roster.length} clubs${count === roster.length ? "" : " [INCOMPLETE]"}`);
   const missingCrests = features.filter((f) => f.properties.leagueKey === league.key && !f.properties.crest).length;
   if (missingCrests) console.log(`  ${missingCrests} without crest (will render as colored circles)`);
+}
+
+// Two differently-named institutions on one campus coordinate is how Fairleigh
+// Dickinson's Florham campus spent a release pinned 30 km away in Teaneck: one
+// Wikipedia article, two programmes, and nothing that said so. Report it, so
+// the next one is caught here and not by somebody looking at the map.
+{
+  const campusAt = new Map();
+  for (const f of features) {
+    if (f.properties.precision !== "campus") continue;
+    const k = f.geometry.coordinates.join(",");
+    if (!campusAt.has(k)) campusAt.set(k, new Set());
+    campusAt.get(k).add(f.properties.name);
+  }
+  const collisions = [...campusAt].filter(([, names]) => names.size > 1);
+  if (collisions.length) {
+    console.log(`\n${collisions.length} campus coordinate(s) shared by differently-named institutions:`);
+    for (const [k, names] of collisions) console.log(`   ${k}  ${[...names].join("  |  ")}`);
+  }
 }
 
 // Shared stadiums are legitimate (San Siro, Stadio Olimpico) — just note them.

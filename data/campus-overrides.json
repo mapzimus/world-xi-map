@@ -130,6 +130,15 @@
    "source": "census",
    "ref": "801 W Trade St, Charlotte NC",
    "note": "The Charlotte campus, which the shared article does not cover."
+  },
+  "Fairleigh Dickinson University, Florham": {
+   "coord": [
+    -74.42952,
+    40.77385
+   ],
+   "source": "census",
+   "ref": "285 Madison Ave, Madison NJ",
+   "note": "The Florham campus in Madison, which competes as its own Division III programme. It shares a Wikipedia article with the Metropolitan campus in Teaneck, 30 km away, where it was being pinned."
   }
  }
 }

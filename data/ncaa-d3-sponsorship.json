@@ -1,6 +1,6 @@
 {
  "generated": "2026-08-29",
- "note": "Which Division III institutions field a soccer team, read from each school's own athletics-site navigation. `men`/`women` null means the site could not be read, which is not the same as 'no team' — those schools are left out rather than guessed at.",
+ "note": "Which Division III institutions field a soccer team, read from each school's own athletics-site navigation. `men`/`women` null means the navigation could not be read, which is not the same as 'no team' — those schools are left out rather than guessed at. A false is only recorded for a page that listed other sports and not soccer; `sports` is how many it listed.",
  "institutions": [
   {
    "orgId": 4,
@@ -10,6 +10,7 @@
    "site": "www.adrianbulldogs.com",
    "men": true,
    "women": true,
+   "sports": 77,
    "readFrom": "https://www.adrianbulldogs.com/"
   },
   {
@@ -20,6 +21,7 @@
    "site": "www.ascscotties.com",
    "men": false,
    "women": true,
+   "sports": 14,
    "readFrom": "https://www.ascscotties.com/"
   },
   {
@@ -28,9 +30,8 @@
    "state": "CT",
    "conference": "Great Northeast Athletic Conference",
    "site": "www.albertusfalcons.com",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.albertusfalcons.com/"
+   "men": null,
+   "women": null
   },
   {
    "orgId": 15,
@@ -40,6 +41,7 @@
    "site": "www.gobrits.com",
    "men": true,
    "women": true,
+   "sports": 47,
    "readFrom": "https://www.gobrits.com/"
   },
   {
@@ -50,6 +52,7 @@
    "site": "www.albrightathletics.com",
    "men": true,
    "women": true,
+   "sports": 35,
    "readFrom": "https://www.albrightathletics.com/"
   },
   {
@@ -60,6 +63,7 @@
    "site": "www.alfredstateathletics.com",
    "men": false,
    "women": false,
+   "sports": 1,
    "readFrom": "https://www.alfredstateathletics.com/"
   },
   {
@@ -70,6 +74,7 @@
    "site": "www.gosaxons.com",
    "men": true,
    "women": true,
+   "sports": 36,
    "readFrom": "https://www.gosaxons.com/"
   },
   {
@@ -80,6 +85,7 @@
    "site": "www.alleghenygators.com",
    "men": true,
    "women": true,
+   "sports": 35,
    "readFrom": "https://www.alleghenygators.com/"
   },
   {
@@ -90,6 +96,7 @@
    "site": "www.almascots.com",
    "men": true,
    "women": true,
+   "sports": 45,
    "readFrom": "https://www.almascots.com/"
   },
   {
@@ -100,6 +107,7 @@
    "site": "athletics.alvernia.edu",
    "men": true,
    "women": true,
+   "sports": 39,
    "readFrom": "https://athletics.alvernia.edu/"
   },
   {
@@ -110,6 +118,7 @@
    "site": "athletics.alverno.edu",
    "men": false,
    "women": true,
+   "sports": 15,
    "readFrom": "https://athletics.alverno.edu/"
   },
   {
@@ -120,7 +129,8 @@
    "site": "athletics.amherst.edu/landing/index",
    "men": true,
    "women": true,
-   "readFrom": "https://athletics.amherst.edu/"
+   "sports": 41,
+   "readFrom": "https://athletics.amherst.edu/landing/index"
   },
   {
    "orgId": 939,
@@ -139,6 +149,7 @@
    "site": "www.arcadiaknights.com",
    "men": true,
    "women": true,
+   "sports": 48,
    "readFrom": "https://www.arcadiaknights.com/"
   },
   {
@@ -149,6 +160,7 @@
    "site": "www.asburyeagles.com",
    "men": false,
    "women": false,
+   "sports": 2,
    "readFrom": "https://www.asburyeagles.com/"
   },
   {
@@ -159,6 +171,7 @@
    "site": "athletics.augsburg.edu",
    "men": true,
    "women": true,
+   "sports": 32,
    "readFrom": "https://athletics.augsburg.edu/"
   },
   {
@@ -169,6 +182,7 @@
    "site": "www.athletics.augustana.edu",
    "men": true,
    "women": true,
+   "sports": 36,
    "readFrom": "https://www.athletics.augustana.edu/"
   },
   {
@@ -179,6 +193,7 @@
    "site": "athletics.aurora.edu",
    "men": true,
    "women": true,
+   "sports": 42,
    "readFrom": "https://athletics.aurora.edu/"
   },
   {
@@ -198,6 +213,7 @@
    "site": "www.averettcougars.com",
    "men": true,
    "women": true,
+   "sports": 36,
    "readFrom": "https://www.averettcougars.com/"
   },
   {
@@ -208,6 +224,7 @@
    "site": "athletics.apu.edu",
    "men": true,
    "women": true,
+   "sports": 26,
    "readFrom": "https://athletics.apu.edu/"
   },
   {
@@ -218,6 +235,7 @@
    "site": "www.babsonathletics.com",
    "men": true,
    "women": true,
+   "sports": 31,
    "readFrom": "https://www.babsonathletics.com/"
   },
   {
@@ -228,7 +246,8 @@
    "site": "www.bwyellowjackets.com/landing/index",
    "men": true,
    "women": true,
-   "readFrom": "https://www.bwyellowjackets.com/"
+   "sports": 31,
+   "readFrom": "https://www.bwyellowjackets.com/landing/index"
   },
   {
    "orgId": 962,
@@ -236,9 +255,10 @@
    "state": "NY",
    "conference": "Liberty League",
    "site": "www.bardathletics.com",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.bardathletics.com/"
+   "men": true,
+   "women": true,
+   "sports": 22,
+   "readFrom": "https://www.bardathletics.com/sitemap.xml"
   },
   {
    "orgId": 58,
@@ -248,6 +268,7 @@
    "site": "www.baruchathletics.com",
    "men": true,
    "women": false,
+   "sports": 26,
    "readFrom": "http://www.baruchathletics.com/"
   },
   {
@@ -258,6 +279,7 @@
    "site": "www.gobatesbobcats.com",
    "men": true,
    "women": true,
+   "sports": 54,
    "readFrom": "https://www.gobatesbobcats.com/"
   },
   {
@@ -268,6 +290,7 @@
    "site": "vwuathletics.com",
    "men": true,
    "women": true,
+   "sports": 48,
    "readFrom": "https://vwuathletics.com/"
   },
   {
@@ -278,6 +301,7 @@
    "site": "blazers.belhaven.edu",
    "men": true,
    "women": true,
+   "sports": 34,
    "readFrom": "https://blazers.belhaven.edu/"
   },
   {
@@ -286,9 +310,10 @@
    "state": "WI",
    "conference": "Midwest Conference",
    "site": "www.beloit.edu/bucs",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.beloit.edu/"
+   "men": true,
+   "women": true,
+   "sports": 24,
+   "readFrom": "https://www.beloit.edu/bucs"
   },
   {
    "orgId": 296,
@@ -298,6 +323,7 @@
    "site": "www.benueagles.com",
    "men": true,
    "women": true,
+   "sports": 26,
    "readFrom": "https://www.benueagles.com/"
   },
   {
@@ -308,6 +334,7 @@
    "site": "www.bereaathletics.com",
    "men": true,
    "women": true,
+   "sports": 32,
    "readFrom": "https://www.bereaathletics.com/"
   },
   {
@@ -318,6 +345,7 @@
    "site": "www.berryvikings.com",
    "men": true,
    "women": true,
+   "sports": 29,
    "readFrom": "https://www.berryvikings.com/"
   },
   {
@@ -326,9 +354,8 @@
    "state": "WV",
    "conference": "Presidents' Athletic Conference",
    "site": "bethanybison.com",
-   "men": false,
-   "women": false,
-   "readFrom": "https://bethanybison.com/"
+   "men": null,
+   "women": null
   },
   {
    "orgId": 30038,
@@ -338,6 +365,7 @@
    "site": "www.blcvikings.com",
    "men": true,
    "women": true,
+   "sports": 22,
    "readFrom": "https://www.blcvikings.com/"
   },
   {
@@ -348,6 +376,7 @@
    "site": "athletics.bethel.edu",
    "men": true,
    "women": true,
+   "sports": 29,
    "readFrom": "https://athletics.bethel.edu/"
   },
   {
@@ -356,9 +385,8 @@
    "state": "IL",
    "conference": "St. Louis Intercollegiate Athletic Conference",
    "site": "blackburnbeavers.com",
-   "men": false,
-   "women": false,
-   "readFrom": "http://blackburnbeavers.com/"
+   "men": null,
+   "women": null
   },
   {
    "orgId": 987,
@@ -366,9 +394,8 @@
    "state": "OH",
    "conference": "Heartland Collegiate Athletic Conference",
    "site": "www.blufftonbeavers.com",
-   "men": false,
-   "women": false,
-   "readFrom": "http://www.blufftonbeavers.com/"
+   "men": null,
+   "women": null
   },
   {
    "orgId": 69,
@@ -376,9 +403,10 @@
    "state": "ME",
    "conference": "New England Small College Athletic Conference",
    "site": "www.bowdoin.edu/athletics",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.bowdoin.edu/"
+   "men": true,
+   "women": true,
+   "sports": 59,
+   "readFrom": "https://www.bowdoin.edu/athletics"
   },
   {
    "orgId": 73,
@@ -388,6 +416,7 @@
    "site": "www.brandeisjudges.com",
    "men": true,
    "women": true,
+   "sports": 41,
    "readFrom": "https://www.brandeisjudges.com/"
   },
   {
@@ -398,6 +427,7 @@
    "site": "www.bctornados.com",
    "men": true,
    "women": true,
+   "sports": 36,
    "readFrom": "https://www.bctornados.com/"
   },
   {
@@ -406,9 +436,10 @@
    "state": "VA",
    "conference": "Old Dominion Athletic Conf.",
    "site": "www.bridgewatereagles.com",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.bridgewatereagles.com/"
+   "men": true,
+   "women": true,
+   "sports": 30,
+   "readFrom": "https://www.bridgewatereagles.com/sitemap.xml"
   },
   {
    "orgId": 76,
@@ -416,9 +447,8 @@
    "state": "MA",
    "conference": "Massachusetts State Collegiate Athletic Conference",
    "site": "www.bsubears.com",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.bsubears.com/"
+   "men": null,
+   "women": null
   },
   {
    "orgId": 79,
@@ -428,6 +458,7 @@
    "site": "brooklyncollegeathletics.com",
    "men": true,
    "women": true,
+   "sports": 20,
    "readFrom": "https://brooklyncollegeathletics.com/"
   },
   {
@@ -438,7 +469,8 @@
    "site": "www.brynmawr.edu/athletics",
    "men": false,
    "women": false,
-   "readFrom": "https://www.brynmawr.edu/"
+   "sports": 1,
+   "readFrom": "https://www.brynmawr.edu/athletics"
   },
   {
    "orgId": 84,
@@ -448,6 +480,7 @@
    "site": "www.bvuathletics.com",
    "men": true,
    "women": true,
+   "sports": 28,
    "readFrom": "https://www.bvuathletics.com/"
   },
   {
@@ -458,6 +491,7 @@
    "site": "www.buffalostateathletics.com",
    "men": true,
    "women": true,
+   "sports": 32,
    "readFrom": "https://www.buffalostateathletics.com/"
   },
   {
@@ -468,6 +502,7 @@
    "site": "www.cairnhighlanders.com",
    "men": true,
    "women": true,
+   "sports": 24,
    "readFrom": "https://www.cairnhighlanders.com/"
   },
   {
@@ -478,6 +513,7 @@
    "site": "www.gocaltech.com",
    "men": true,
    "women": true,
+   "sports": 20,
    "readFrom": "https://www.gocaltech.com/"
   },
   {
@@ -488,6 +524,7 @@
    "site": "www.clusports.com",
    "men": true,
    "women": true,
+   "sports": 49,
    "readFrom": "https://www.clusports.com/"
   },
   {
@@ -498,6 +535,7 @@
    "site": "calvinknights.com",
    "men": true,
    "women": true,
+   "sports": 35,
    "readFrom": "https://calvinknights.com/"
   },
   {
@@ -506,9 +544,10 @@
    "state": "OH",
    "conference": "Ohio Athletic Conference",
    "site": "www.capital.edu/athletics",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.capital.edu/"
+   "men": true,
+   "women": true,
+   "sports": 42,
+   "readFrom": "https://www.capital.edu/athletics"
   },
   {
    "orgId": 118,
@@ -516,9 +555,8 @@
    "state": "MN",
    "conference": "Minnesota Intercollegiate Athletic Conference",
    "site": "apps.carleton.edu/athletics",
-   "men": false,
-   "women": false,
-   "readFrom": "https://apps.carleton.edu/"
+   "men": null,
+   "women": null
   },
   {
    "orgId": 30253,
@@ -526,9 +564,8 @@
    "state": "PA",
    "conference": "Allegheny Mountain Collegiate Conference",
    "site": "athletics.carlow.edu/landing/index",
-   "men": false,
-   "women": false,
-   "readFrom": "http://athletics.carlow.edu/"
+   "men": null,
+   "women": null
   },
   {
    "orgId": 119,
@@ -536,9 +573,8 @@
    "state": "PA",
    "conference": "University Athletic Association",
    "site": "athletics.cmu.edu",
-   "men": false,
-   "women": false,
-   "readFrom": "https://athletics.cmu.edu/"
+   "men": null,
+   "women": null
   },
   {
    "orgId": 120,
@@ -548,6 +584,7 @@
    "site": "www.gopios.com",
    "men": true,
    "women": true,
+   "sports": 38,
    "readFrom": "https://www.gopios.com/"
   },
   {
@@ -558,6 +595,7 @@
    "site": "athletics.carthage.edu",
    "men": true,
    "women": true,
+   "sports": 39,
    "readFrom": "https://athletics.carthage.edu/"
   },
   {
@@ -568,6 +606,7 @@
    "site": "athletics.case.edu",
    "men": true,
    "women": true,
+   "sports": 25,
    "readFrom": "https://athletics.case.edu/"
   },
   {
@@ -578,6 +617,7 @@
    "site": "www.catholicathletics.com",
    "men": true,
    "women": true,
+   "sports": 33,
    "readFrom": "https://www.catholicathletics.com/"
   },
   {
@@ -588,6 +628,7 @@
    "site": "www.cedarcrestathletics.com",
    "men": false,
    "women": true,
+   "sports": 24,
    "readFrom": "https://www.cedarcrestathletics.com/"
   },
   {
@@ -596,9 +637,8 @@
    "state": "LA",
    "conference": "Southern Collegiate Athletic Conference",
    "site": "www.GoCentenary.com",
-   "men": false,
-   "women": false,
-   "readFrom": "https://gocentenary.com/"
+   "men": null,
+   "women": null
   },
   {
    "orgId": 12884,
@@ -608,6 +648,7 @@
    "site": "www.centenarycyclones.com",
    "men": true,
    "women": true,
+   "sports": 25,
    "readFrom": "https://www.centenarycyclones.com/"
   },
   {
@@ -616,9 +657,10 @@
    "state": "IA",
    "conference": "American Rivers Conference",
    "site": "www.central.edu/athletics",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.central.edu/"
+   "men": true,
+   "women": true,
+   "sports": 30,
+   "readFrom": "https://www.central.edu/athletics"
   },
   {
    "orgId": 132,
@@ -628,6 +670,7 @@
    "site": "www.centrecolonels.com",
    "men": true,
    "women": true,
+   "sports": 30,
    "readFrom": "https://www.centrecolonels.com/"
   },
   {
@@ -638,6 +681,7 @@
    "site": "www.chapmanathletics.com",
    "men": true,
    "women": true,
+   "sports": 23,
    "readFrom": "https://www.chapmanathletics.com/"
   },
   {
@@ -648,6 +692,7 @@
    "site": "www.gochathamcougars.com",
    "men": true,
    "women": true,
+   "sports": 36,
    "readFrom": "https://www.gochathamcougars.com/"
   },
   {
@@ -658,6 +703,7 @@
    "site": "CNUsports.com",
    "men": true,
    "women": true,
+   "sports": 39,
    "readFrom": "https://cnusports.com/"
   },
   {
@@ -668,6 +714,7 @@
    "site": "www.cmsathletics.org",
    "men": true,
    "women": true,
+   "sports": 24,
    "readFrom": "https://www.cmsathletics.org/"
   },
   {
@@ -678,6 +725,7 @@
    "site": "clarkathletics.com",
    "men": true,
    "women": true,
+   "sports": 35,
    "readFrom": "https://clarkathletics.com/"
   },
   {
@@ -688,6 +736,7 @@
    "site": "www.clarksonathletics.com",
    "men": true,
    "women": true,
+   "sports": 26,
    "readFrom": "https://www.clarksonathletics.com/"
   },
   {
@@ -698,6 +747,7 @@
    "site": "www.kohawkathletics.com",
    "men": true,
    "women": true,
+   "sports": 40,
    "readFrom": "https://www.kohawkathletics.com/"
   },
   {
@@ -708,6 +758,7 @@
    "site": "www.colby.edu/athletics",
    "men": true,
    "women": true,
+   "sports": 60,
    "readFrom": "https://www.colby.edu/athletics"
   },
   {
@@ -718,6 +769,7 @@
    "site": "www.colby-sawyerathletics.com",
    "men": true,
    "women": true,
+   "sports": 31,
    "readFrom": "https://www.colby-sawyerathletics.com/"
   },
   {
@@ -728,6 +780,7 @@
    "site": "www.gobennies.com",
    "men": false,
    "women": true,
+   "sports": 37,
    "readFrom": "https://www.gobennies.com/"
   },
   {
@@ -736,9 +789,10 @@
    "state": "CO",
    "conference": "Southern Collegiate Athletic Conference",
    "site": "www.cctigers.com",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.cctigers.com/"
+   "men": true,
+   "women": true,
+   "sports": 26,
+   "readFrom": "https://www.cctigers.com/sitemap.xml"
   },
   {
    "orgId": 161,
@@ -757,6 +811,7 @@
    "site": "www.CUCougars.com",
    "men": true,
    "women": true,
+   "sports": 29,
    "readFrom": "https://www.cucougars.com/"
   },
   {
@@ -767,7 +822,8 @@
    "site": "athletics.concordia.edu/index.aspx",
    "men": true,
    "women": true,
-   "readFrom": "https://athletics.concordia.edu/"
+   "sports": 28,
+   "readFrom": "https://athletics.concordia.edu/index.aspx"
   },
   {
    "orgId": 1036,
@@ -777,6 +833,7 @@
    "site": "www.cuwfalcons.com",
    "men": true,
    "women": true,
+   "sports": 55,
    "readFrom": "https://www.cuwfalcons.com/"
   },
   {
@@ -787,6 +844,7 @@
    "site": "camelathletics.com",
    "men": true,
    "women": true,
+   "sports": 55,
    "readFrom": "https://camelathletics.com/"
   },
   {
@@ -797,6 +855,7 @@
    "site": "www.cornellrams.com",
    "men": true,
    "women": true,
+   "sports": 29,
    "readFrom": "https://www.cornellrams.com/"
   },
   {
@@ -807,6 +866,7 @@
    "site": "athletics.covenant.edu",
    "men": true,
    "women": true,
+   "sports": 15,
    "readFrom": "https://athletics.covenant.edu/"
   },
   {
@@ -817,6 +877,7 @@
    "site": "www.athletics.crown.edu",
    "men": true,
    "women": true,
+   "sports": 29,
    "readFrom": "https://athletics.crown.edu/"
   },
   {
@@ -836,7 +897,8 @@
    "site": "www.deanbulldogs.com/landing/index",
    "men": true,
    "women": true,
-   "readFrom": "https://www.deanbulldogs.com/"
+   "sports": 25,
+   "readFrom": "https://www.deanbulldogs.com/landing/index"
   },
   {
    "orgId": 179,
@@ -855,6 +917,7 @@
    "site": "www.denisonbigred.com",
    "men": true,
    "women": true,
+   "sports": 32,
    "readFrom": "https://www.denisonbigred.com/"
   },
   {
@@ -865,7 +928,8 @@
    "site": "depauwtigers.com/landing/index",
    "men": true,
    "women": true,
-   "readFrom": "https://depauwtigers.com/"
+   "sports": 43,
+   "readFrom": "https://depauwtigers.com/landing/index"
   },
   {
    "orgId": 20,
@@ -875,6 +939,7 @@
    "site": "athletics.desales.edu",
    "men": true,
    "women": true,
+   "sports": 29,
    "readFrom": "https://athletics.desales.edu/"
   },
   {
@@ -885,6 +950,7 @@
    "site": "www.dickinsonathletics.com",
    "men": true,
    "women": true,
+   "sports": 47,
    "readFrom": "https://www.dickinsonathletics.com/"
   },
   {
@@ -895,6 +961,7 @@
    "site": "www.dustars.com",
    "men": true,
    "women": true,
+   "sports": 22,
    "readFrom": "https://www.dustars.com/"
   },
   {
@@ -905,6 +972,7 @@
    "site": "www.drewrangers.com",
    "men": true,
    "women": true,
+   "sports": 41,
    "readFrom": "https://www.drewrangers.com/"
   },
   {
@@ -915,6 +983,7 @@
    "site": "www.goearlham.com",
    "men": true,
    "women": true,
+   "sports": 37,
    "readFrom": "https://www.goearlham.com/"
   },
   {
@@ -925,6 +994,7 @@
    "site": "www.goetbutigers.com",
    "men": true,
    "women": true,
+   "sports": 32,
    "readFrom": "https://www.goetbutigers.com/"
   },
   {
@@ -935,6 +1005,7 @@
    "site": "gowarriorathletics.com",
    "men": true,
    "women": true,
+   "sports": 23,
    "readFrom": "https://gowarriorathletics.com/"
   },
   {
@@ -943,9 +1014,10 @@
    "state": "VA",
    "conference": "Old Dominion Athletic Conf.",
    "site": "www.emuroyals.com",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.emuroyals.com/"
+   "men": true,
+   "women": true,
+   "sports": 20,
+   "readFrom": "https://www.emuroyals.com/sitemap.xml"
   },
   {
    "orgId": 8968,
@@ -955,6 +1027,7 @@
    "site": "www.goeasterneagles.com",
    "men": true,
    "women": true,
+   "sports": 39,
    "readFrom": "https://www.goeasterneagles.com/"
   },
   {
@@ -965,6 +1038,7 @@
    "site": "www.EdgewoodEagles.com",
    "men": true,
    "women": true,
+   "sports": 34,
    "readFrom": "https://www.edgewoodeagles.com/"
   },
   {
@@ -975,6 +1049,7 @@
    "site": "www.etownbluejays.com",
    "men": true,
    "women": true,
+   "sports": 33,
    "readFrom": "https://www.etownbluejays.com/"
   },
   {
@@ -985,6 +1060,7 @@
    "site": "elmhurstbluejays.com",
    "men": true,
    "women": true,
+   "sports": 28,
    "readFrom": "https://elmhurstbluejays.com/"
   },
   {
@@ -993,9 +1069,10 @@
    "state": "NY",
    "conference": "Empire 8",
    "site": "athletics.elmira.edu",
-   "men": false,
-   "women": false,
-   "readFrom": "https://athletics.elmira.edu/"
+   "men": true,
+   "women": true,
+   "sports": 33,
+   "readFrom": "https://athletics.elmira.edu/sitemap.xml"
   },
   {
    "orgId": 532,
@@ -1014,6 +1091,7 @@
    "site": "www.emersonlions.com",
    "men": true,
    "women": true,
+   "sports": 17,
    "readFrom": "https://www.emersonlions.com/"
   },
   {
@@ -1024,6 +1102,7 @@
    "site": "www.goecsaints.com",
    "men": true,
    "women": true,
+   "sports": 35,
    "readFrom": "https://www.goecsaints.com/"
   },
   {
@@ -1034,6 +1113,7 @@
    "site": "www.emoryathletics.com",
    "men": true,
    "women": true,
+   "sports": 22,
    "readFrom": "https://www.emoryathletics.com/"
   },
   {
@@ -1062,6 +1142,7 @@
    "site": "www.fdudevils.com",
    "men": true,
    "women": true,
+   "sports": 27,
    "readFrom": "https://www.fdudevils.com/"
   },
   {
@@ -1072,6 +1153,7 @@
    "site": "www.farmingdalesports.com",
    "men": true,
    "women": true,
+   "sports": 22,
    "readFrom": "https://www.farmingdalesports.com/"
   },
   {
@@ -1082,6 +1164,7 @@
    "site": "www.ferrumpanthers.com",
    "men": true,
    "women": true,
+   "sports": 58,
    "readFrom": "https://www.ferrumpanthers.com/"
   },
   {
@@ -1108,9 +1191,10 @@
    "state": "OH",
    "conference": "Presidents' Athletic Conference",
    "site": "www.franciscanathletics.com",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.franciscanathletics.com/"
+   "men": true,
+   "women": true,
+   "sports": 28,
+   "readFrom": "https://www.franciscanathletics.com/sitemap.xml"
   },
   {
    "orgId": 239,
@@ -1120,6 +1204,7 @@
    "site": "www.godiplomats.com",
    "men": true,
    "women": true,
+   "sports": 36,
    "readFrom": "https://www.godiplomats.com/"
   },
   {
@@ -1130,7 +1215,8 @@
    "site": "franklingrizzlies.com/landing/index",
    "men": true,
    "women": true,
-   "readFrom": "https://franklingrizzlies.com/"
+   "sports": 44,
+   "readFrom": "https://franklingrizzlies.com/landing/index"
   },
   {
    "orgId": 245,
@@ -1140,6 +1226,7 @@
    "site": "www.gallaudetbison.com",
    "men": true,
    "women": false,
+   "sports": 27,
    "readFrom": "https://www.gallaudetbison.com/"
   },
   {
@@ -1150,6 +1237,7 @@
    "site": "athletics.geneva.edu",
    "men": true,
    "women": true,
+   "sports": 26,
    "readFrom": "https://athletics.geneva.edu/"
   },
   {
@@ -1160,6 +1248,7 @@
    "site": "www.gfubruins.com",
    "men": true,
    "women": true,
+   "sports": 28,
    "readFrom": "https://www.gfubruins.com/"
   },
   {
@@ -1170,6 +1259,7 @@
    "site": "www.gettysburgsports.com",
    "men": true,
    "women": true,
+   "sports": 42,
    "readFrom": "https://www.gettysburgsports.com/"
   },
   {
@@ -1180,7 +1270,8 @@
    "site": "athletics.gordon.edu/index.aspx",
    "men": true,
    "women": true,
-   "readFrom": "https://athletics.gordon.edu/"
+   "sports": 45,
+   "readFrom": "https://athletics.gordon.edu/index.aspx"
   },
   {
    "orgId": 1467,
@@ -1199,6 +1290,7 @@
    "site": "www.greensborocollegesports.com",
    "men": true,
    "women": true,
+   "sports": 34,
    "readFrom": "https://www.greensborocollegesports.com/"
   },
   {
@@ -1207,9 +1299,10 @@
    "state": "IL",
    "conference": "St. Louis Intercollegiate Athletic Conference",
    "site": "www.greenville.edu/athletics",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.greenville.edu/"
+   "men": true,
+   "women": true,
+   "sports": 49,
+   "readFrom": "https://www.greenville.edu/athletics"
   },
   {
    "orgId": 264,
@@ -1219,6 +1312,7 @@
    "site": "pioneers.grinnell.edu",
    "men": true,
    "women": true,
+   "sports": 25,
    "readFrom": "https://pioneers.grinnell.edu/"
   },
   {
@@ -1229,6 +1323,7 @@
    "site": "athletics.gcc.edu",
    "men": true,
    "women": true,
+   "sports": 27,
    "readFrom": "https://athletics.gcc.edu/"
   },
   {
@@ -1237,9 +1332,10 @@
    "state": "NC",
    "conference": "Old Dominion Athletic Conf.",
    "site": "www.guilford.edu/athletics",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.guilford.edu/"
+   "men": true,
+   "women": true,
+   "sports": 27,
+   "readFrom": "https://www.guilford.edu/athletics"
   },
   {
    "orgId": 266,
@@ -1247,9 +1343,10 @@
    "state": "MN",
    "conference": "Minnesota Intercollegiate Athletic Conference",
    "site": "www.gustavus.edu/athletics",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.gustavus.edu/"
+   "men": true,
+   "women": true,
+   "sports": 43,
+   "readFrom": "https://www.gustavus.edu/athletics"
   },
   {
    "orgId": 12399,
@@ -1259,6 +1356,7 @@
    "site": "gwyneddathletics.com",
    "men": true,
    "women": true,
+   "sports": 35,
    "readFrom": "https://gwyneddathletics.com/"
   },
   {
@@ -1267,9 +1365,10 @@
    "state": "NY",
    "conference": "New England Small College Athletic Conference",
    "site": "www.hamilton.edu/athletics",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.hamilton.edu/"
+   "men": true,
+   "women": true,
+   "sports": 54,
+   "readFrom": "https://www.hamilton.edu/athletics"
   },
   {
    "orgId": 268,
@@ -1279,6 +1378,7 @@
    "site": "www.hamlineathletics.com",
    "men": true,
    "women": true,
+   "sports": 26,
    "readFrom": "https://www.hamlineathletics.com/"
   },
   {
@@ -1289,6 +1389,7 @@
    "site": "www.hscathletics.com",
    "men": true,
    "women": false,
+   "sports": 16,
    "readFrom": "https://www.hscathletics.com/"
   },
   {
@@ -1299,7 +1400,8 @@
    "site": "athletics.hanover.edu/landing/index",
    "men": true,
    "women": true,
-   "readFrom": "https://athletics.hanover.edu/"
+   "sports": 41,
+   "readFrom": "https://athletics.hanover.edu/landing/index"
   },
   {
    "orgId": 271,
@@ -1309,6 +1411,7 @@
    "site": "hsuathletics.com",
    "men": true,
    "women": true,
+   "sports": 23,
    "readFrom": "https://hsuathletics.com/"
   },
   {
@@ -1319,6 +1422,7 @@
    "site": "www.hartwickhawks.com",
    "men": false,
    "women": false,
+   "sports": 1,
    "readFrom": "https://www.hartwickhawks.com/"
   },
   {
@@ -1329,6 +1433,7 @@
    "site": "www.haverfordathletics.com",
    "men": true,
    "women": true,
+   "sports": 46,
    "readFrom": "https://www.haverfordathletics.com/"
   },
   {
@@ -1339,6 +1444,7 @@
    "site": "bergathletics.com",
    "men": true,
    "women": true,
+   "sports": 30,
    "readFrom": "https://bergathletics.com/"
   },
   {
@@ -1349,6 +1455,7 @@
    "site": "www.hendrixwarriors.com",
    "men": true,
    "women": true,
+   "sports": 33,
    "readFrom": "https://www.hendrixwarriors.com/"
   },
   {
@@ -1359,6 +1466,7 @@
    "site": "www.hilberthawks.com",
    "men": true,
    "women": true,
+   "sports": 30,
    "readFrom": "https://www.hilberthawks.com/"
   },
   {
@@ -1369,6 +1477,7 @@
    "site": "www.hiramterriers.com",
    "men": true,
    "women": true,
+   "sports": 36,
    "readFrom": "https://www.hiramterriers.com/"
   },
   {
@@ -1379,6 +1488,7 @@
    "site": "www.hwsathletics.com",
    "men": true,
    "women": true,
+   "sports": 53,
    "readFrom": "https://www.hwsathletics.com/"
   },
   {
@@ -1389,6 +1499,7 @@
    "site": "www.hollinssports.com",
    "men": false,
    "women": true,
+   "sports": 20,
    "readFrom": "https://www.hollinssports.com/"
   },
   {
@@ -1399,6 +1510,7 @@
    "site": "www.hoodathletics.com",
    "men": true,
    "women": true,
+   "sports": 31,
    "readFrom": "https://www.hoodathletics.com/"
   },
   {
@@ -1409,6 +1521,7 @@
    "site": "athletics.hope.edu",
    "men": true,
    "women": true,
+   "sports": 49,
    "readFrom": "https://athletics.hope.edu/"
   },
   {
@@ -1419,6 +1532,7 @@
    "site": "athletics.houghton.edu",
    "men": true,
    "women": true,
+   "sports": 29,
    "readFrom": "https://athletics.houghton.edu/"
   },
   {
@@ -1429,6 +1543,7 @@
    "site": "www.hpusports.com",
    "men": true,
    "women": true,
+   "sports": 27,
    "readFrom": "https://www.hpusports.com/"
   },
   {
@@ -1439,6 +1554,7 @@
    "site": "www.huntercollegeathletics.com",
    "men": true,
    "women": false,
+   "sports": 30,
    "readFrom": "https://www.huntercollegeathletics.com/"
   },
   {
@@ -1458,6 +1574,7 @@
    "site": "www.hussoneagles.com",
    "men": true,
    "women": true,
+   "sports": 42,
    "readFrom": "https://www.hussoneagles.com/"
   },
   {
@@ -1468,6 +1585,7 @@
    "site": "www.illinoiscollegeathletics.com",
    "men": true,
    "women": true,
+   "sports": 40,
    "readFrom": "https://www.illinoiscollegeathletics.com/"
   },
   {
@@ -1476,9 +1594,10 @@
    "state": "IL",
    "conference": "Northern Athletics Collegiate Conference",
    "site": "www.illinoistechathletics.com",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.illinoistechathletics.com/"
+   "men": true,
+   "women": true,
+   "sports": 21,
+   "readFrom": "https://www.illinoistechathletics.com/sitemap.xml"
   },
   {
    "orgId": 300,
@@ -1488,6 +1607,7 @@
    "site": "www.iwusports.com",
    "men": true,
    "women": true,
+   "sports": 58,
    "readFrom": "https://www.iwusports.com/"
   },
   {
@@ -1498,6 +1618,7 @@
    "site": "www.gomightymacs.com",
    "men": true,
    "women": true,
+   "sports": 33,
    "readFrom": "https://www.gomightymacs.com/"
   },
   {
@@ -1508,6 +1629,7 @@
    "site": "athletics.ithaca.edu",
    "men": true,
    "women": true,
+   "sports": 37,
    "readFrom": "https://athletics.ithaca.edu/"
   },
   {
@@ -1518,6 +1640,7 @@
    "site": "www.jcusports.com",
    "men": true,
    "women": true,
+   "sports": 40,
    "readFrom": "https://www.jcusports.com/"
   },
   {
@@ -1528,6 +1651,7 @@
    "site": "www.johnjayathletics.com",
    "men": true,
    "women": true,
+   "sports": 26,
    "readFrom": "https://www.johnjayathletics.com/"
   },
   {
@@ -1538,6 +1662,7 @@
    "site": "www.hopkinssports.com",
    "men": true,
    "women": true,
+   "sports": 31,
    "readFrom": "https://www.hopkinssports.com/"
   },
   {
@@ -1548,6 +1673,7 @@
    "site": "providence.jwuathletics.com",
    "men": true,
    "women": true,
+   "sports": 27,
    "readFrom": "https://providence.jwuathletics.com/"
   },
   {
@@ -1558,6 +1684,7 @@
    "site": "charlotte.jwuathletics.com",
    "men": true,
    "women": true,
+   "sports": 18,
    "readFrom": "https://charlotte.jwuathletics.com/"
   },
   {
@@ -1577,7 +1704,8 @@
    "site": "hornets.kzoo.edu/landing/index",
    "men": true,
    "women": true,
-   "readFrom": "https://hornets.kzoo.edu/"
+   "sports": 35,
+   "readFrom": "https://hornets.kzoo.edu/landing/index"
   },
   {
    "orgId": 329,
@@ -1587,6 +1715,7 @@
    "site": "www.keanathletics.com",
    "men": true,
    "women": true,
+   "sports": 35,
    "readFrom": "https://www.keanathletics.com/"
   },
   {
@@ -1595,9 +1724,10 @@
    "state": "NH",
    "conference": "Little East Conference",
    "site": "www.keeneowls.com",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.keeneowls.com/"
+   "men": true,
+   "women": true,
+   "sports": 50,
+   "readFrom": "https://www.keeneowls.com/sitemap.xml"
   },
   {
    "orgId": 335,
@@ -1607,6 +1737,7 @@
    "site": "athletics.kenyon.edu",
    "men": true,
    "women": true,
+   "sports": 35,
    "readFrom": "https://athletics.kenyon.edu/"
   },
   {
@@ -1617,6 +1748,7 @@
    "site": "www.keukaathletics.com",
    "men": true,
    "women": true,
+   "sports": 21,
    "readFrom": "https://www.keukaathletics.com/"
   },
   {
@@ -1625,9 +1757,10 @@
    "state": "PA",
    "conference": "United East Conference",
    "site": "www.gokcgiants.com",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.gokcgiants.com/"
+   "men": true,
+   "women": true,
+   "sports": 22,
+   "readFrom": "https://www.gokcgiants.com/sitemap.xml"
   },
   {
    "orgId": 336,
@@ -1635,9 +1768,10 @@
    "state": "PA",
    "conference": "Middle Atlantic Conference Freedom",
    "site": "www.kings.edu/athletics",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.kings.edu/"
+   "men": true,
+   "women": true,
+   "sports": 38,
+   "readFrom": "https://www.kings.edu/athletics"
   },
   {
    "orgId": 337,
@@ -1647,6 +1781,7 @@
    "site": "prairiefire.knox.edu",
    "men": true,
    "women": true,
+   "sports": 25,
    "readFrom": "https://prairiefire.knox.edu/"
   },
   {
@@ -1655,9 +1790,8 @@
    "state": "PA",
    "conference": "Allegheny Mountain Collegiate Conference",
    "site": "larochesports.com",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.larochesports.com/"
+   "men": null,
+   "women": null
   },
   {
    "orgId": 1162,
@@ -1667,6 +1801,7 @@
    "site": "www.lagrangepanthers.com",
    "men": true,
    "women": true,
+   "sports": 26,
    "readFrom": "https://www.lagrangepanthers.com/"
   },
   {
@@ -1677,6 +1812,7 @@
    "site": "www.goforesters.com",
    "men": true,
    "women": true,
+   "sports": 29,
    "readFrom": "https://www.goforesters.com/"
   },
   {
@@ -1687,6 +1823,7 @@
    "site": "lakelandmuskies.com",
    "men": true,
    "women": true,
+   "sports": 29,
    "readFrom": "https://lakelandmuskies.com/"
   },
   {
@@ -1697,6 +1834,7 @@
    "site": "www.lbcchargers.com",
    "men": true,
    "women": true,
+   "sports": 33,
    "readFrom": "https://www.lbcchargers.com/"
   },
   {
@@ -1716,7 +1854,8 @@
    "site": "vikings.lawrence.edu/index.aspx",
    "men": true,
    "women": true,
-   "readFrom": "https://vikings.lawrence.edu/"
+   "sports": 44,
+   "readFrom": "https://vikings.lawrence.edu/index.aspx"
   },
   {
    "orgId": 351,
@@ -1726,6 +1865,7 @@
    "site": "www.godutchmen.com",
    "men": true,
    "women": true,
+   "sports": 37,
    "readFrom": "https://www.godutchmen.com/"
   },
   {
@@ -1736,6 +1876,7 @@
    "site": "www.lehmanathletics.com",
    "men": true,
    "women": true,
+   "sports": 31,
    "readFrom": "https://www.lehmanathletics.com/"
   },
   {
@@ -1744,9 +1885,8 @@
    "state": "MA",
    "conference": "North Atlantic Conference",
    "site": "lesleyathletics.com",
-   "men": false,
-   "women": false,
-   "readFrom": "https://lesleyathletics.com/"
+   "men": null,
+   "women": null
   },
   {
    "orgId": 8490,
@@ -1756,6 +1896,7 @@
    "site": "www.letuathletics.com",
    "men": true,
    "women": true,
+   "sports": 25,
    "readFrom": "https://www.letuathletics.com/"
   },
   {
@@ -1766,6 +1907,7 @@
    "site": "www.golcathletics.com",
    "men": true,
    "women": true,
+   "sports": 29,
    "readFrom": "https://golcathletics.com/"
   },
   {
@@ -1776,6 +1918,7 @@
    "site": "golinfieldwildcats.com",
    "men": true,
    "women": true,
+   "sports": 31,
    "readFrom": "https://golinfieldwildcats.com/"
   },
   {
@@ -1786,6 +1929,7 @@
    "site": "www.duhawks.com",
    "men": true,
    "women": true,
+   "sports": 32,
    "readFrom": "https://www.duhawks.com/"
   },
   {
@@ -1805,6 +1949,7 @@
    "site": "lycomingathletics.com",
    "men": true,
    "women": true,
+   "sports": 31,
    "readFrom": "https://lycomingathletics.com/"
   },
   {
@@ -1815,6 +1960,7 @@
    "site": "lyonscots.com",
    "men": true,
    "women": true,
+   "sports": 19,
    "readFrom": "https://lyonscots.com/"
   },
   {
@@ -1823,9 +1969,10 @@
    "state": "MN",
    "conference": "Minnesota Intercollegiate Athletic Conference",
    "site": "www.macalester.edu/athletics",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.macalester.edu/"
+   "men": true,
+   "women": true,
+   "sports": 30,
+   "readFrom": "https://www.macalester.edu/athletics"
   },
   {
    "orgId": 378,
@@ -1835,6 +1982,7 @@
    "site": "www.marinersports.org",
    "men": true,
    "women": true,
+   "sports": 36,
    "readFrom": "https://www.marinersports.org/"
   },
   {
@@ -1845,6 +1993,7 @@
    "site": "www.muspartans.com",
    "men": true,
    "women": true,
+   "sports": 38,
    "readFrom": "https://www.muspartans.com/"
   },
   {
@@ -1855,6 +2004,7 @@
    "site": "www.govaliants.com",
    "men": true,
    "women": true,
+   "sports": 31,
    "readFrom": "https://www.govaliants.com/"
   },
   {
@@ -1865,6 +2015,7 @@
    "site": "mbusabercats.com",
    "men": true,
    "women": true,
+   "sports": 21,
    "readFrom": "https://mbusabercats.com/"
   },
   {
@@ -1875,6 +2026,7 @@
    "site": "www.sabreathletics.com",
    "men": true,
    "women": true,
+   "sports": 30,
    "readFrom": "https://www.sabreathletics.com/"
   },
   {
@@ -1885,6 +2037,7 @@
    "site": "pioneers.marietta.edu",
    "men": true,
    "women": true,
+   "sports": 29,
    "readFrom": "https://pioneers.marietta.edu/"
   },
   {
@@ -1895,6 +2048,7 @@
    "site": "www.mlcknights.com",
    "men": true,
    "women": true,
+   "sports": 20,
    "readFrom": "https://www.mlcknights.com/"
   },
   {
@@ -1905,6 +2059,7 @@
    "site": "www.marybaldwinathletics.com",
    "men": true,
    "women": true,
+   "sports": 14,
    "readFrom": "https://www.marybaldwinathletics.com/"
   },
   {
@@ -1915,6 +2070,7 @@
    "site": "www.marymountsaints.com",
    "men": true,
    "women": true,
+   "sports": 27,
    "readFrom": "https://www.marymountsaints.com/"
   },
   {
@@ -1925,7 +2081,8 @@
    "site": "www.mcscots.com/landing/index",
    "men": true,
    "women": true,
-   "readFrom": "https://www.mcscots.com/"
+   "sports": 37,
+   "readFrom": "https://www.mcscots.com/landing/index"
   },
   {
    "orgId": 397,
@@ -1933,9 +2090,10 @@
    "state": "PA",
    "conference": "Middle Atlantic Conference Freedom",
    "site": "www.marywoodpacers.com",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.marywoodpacers.com/"
+   "men": true,
+   "women": true,
+   "sports": 32,
+   "readFrom": "https://www.marywoodpacers.com/sitemap.xml"
   },
   {
    "orgId": 486,
@@ -1954,6 +2112,7 @@
    "site": "www.mitathletics.com",
    "men": true,
    "women": true,
+   "sports": 58,
    "readFrom": "https://www.mitathletics.com/"
   },
   {
@@ -1962,9 +2121,8 @@
    "state": "MA",
    "conference": "Massachusetts State Collegiate Athletic Conference",
    "site": "www.mmabucs.com",
-   "men": false,
-   "women": false,
-   "readFrom": "https://mmabucs.com/"
+   "men": null,
+   "women": null
   },
   {
    "orgId": 773,
@@ -1972,9 +2130,10 @@
    "state": "MD",
    "conference": "Centennial Conference",
    "site": "www.mcdaniel.edu/athletics",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.mcdaniel.edu/"
+   "men": true,
+   "women": true,
+   "sports": 25,
+   "readFrom": "https://www.mcdaniel.edu/athletics"
   },
   {
    "orgId": 8530,
@@ -1984,6 +2143,7 @@
    "site": "www.mcmurrysports.com",
    "men": true,
    "women": true,
+   "sports": 36,
    "readFrom": "https://www.mcmurrysports.com/"
   },
   {
@@ -1992,9 +2152,10 @@
    "state": "NY",
    "conference": "City University of New York Athletic Conference",
    "site": "www.mecathletics.com",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.mecathletics.com/"
+   "men": true,
+   "women": true,
+   "sports": 23,
+   "readFrom": "https://www.mecathletics.com/sitemap.xml"
   },
   {
    "orgId": 409,
@@ -2004,6 +2165,7 @@
    "site": "www.goavengingangels.com",
    "men": false,
    "women": true,
+   "sports": 16,
    "readFrom": "https://www.goavengingangels.com/"
   },
   {
@@ -2014,6 +2176,7 @@
    "site": "www.gomessiah.com",
    "men": true,
    "women": true,
+   "sports": 37,
    "readFrom": "https://www.gomessiah.com/"
   },
   {
@@ -2024,6 +2187,7 @@
    "site": "www.mumonarchs.com",
    "men": true,
    "women": true,
+   "sports": 25,
    "readFrom": "https://www.mumonarchs.com/"
   },
   {
@@ -2032,9 +2196,10 @@
    "state": "VT",
    "conference": "New England Small College Athletic Conference",
    "site": "www.middlebury.edu/athletics",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.middlebury.edu/"
+   "men": true,
+   "women": true,
+   "sports": 62,
+   "readFrom": "https://www.middlebury.edu/athletics"
   },
   {
    "orgId": 424,
@@ -2044,6 +2209,7 @@
    "site": "athletics.millikin.edu",
    "men": true,
    "women": true,
+   "sports": 30,
    "readFrom": "https://athletics.millikin.edu/"
   },
   {
@@ -2054,6 +2220,7 @@
    "site": "www.gomajors.com",
    "men": true,
    "women": true,
+   "sports": 28,
    "readFrom": "https://www.gomajors.com/"
   },
   {
@@ -2064,6 +2231,7 @@
    "site": "go-raiders.com",
    "men": true,
    "women": true,
+   "sports": 31,
    "readFrom": "https://go-raiders.com/"
   },
   {
@@ -2072,9 +2240,8 @@
    "state": "PA",
    "conference": "Middle Atlantic Conference Freedom",
    "site": "www.misericordia.edu/athletics",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.misericordia.edu/"
+   "men": null,
+   "women": null
   },
   {
    "orgId": 431,
@@ -2084,6 +2251,7 @@
    "site": "www.owlsathletics.com",
    "men": true,
    "women": true,
+   "sports": 22,
    "readFrom": "https://www.owlsathletics.com/"
   },
   {
@@ -2103,6 +2271,7 @@
    "site": "monmouthscots.com",
    "men": true,
    "women": true,
+   "sports": 23,
    "readFrom": "https://monmouthscots.com/"
   },
   {
@@ -2113,6 +2282,7 @@
    "site": "www.montclairathletics.com",
    "men": true,
    "women": true,
+   "sports": 25,
    "readFrom": "https://www.montclairathletics.com/"
   },
   {
@@ -2132,6 +2302,7 @@
    "site": "www.mountieathletics.com",
    "men": true,
    "women": true,
+   "sports": 27,
    "readFrom": "https://www.mountieathletics.com/"
   },
   {
@@ -2140,9 +2311,8 @@
    "state": "MA",
    "conference": "New England Women's and Men's Athletic Conference",
    "site": "www.mtholyoke.edu/athletics",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.mtholyoke.edu/"
+   "men": null,
+   "women": null
   },
   {
    "orgId": 1468,
@@ -2150,9 +2320,10 @@
    "state": "NY",
    "conference": "Skyline Conference",
    "site": "www.msmcknights.com",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.msmcknights.com/"
+   "men": true,
+   "women": true,
+   "sports": 33,
+   "readFrom": "https://www.msmcknights.com/sitemap.xml"
   },
   {
    "orgId": 8567,
@@ -2162,6 +2333,7 @@
    "site": "www.msjlions.com",
    "men": true,
    "women": true,
+   "sports": 43,
    "readFrom": "https://www.msjlions.com/"
   },
   {
@@ -2170,9 +2342,10 @@
    "state": "PA",
    "conference": "Centennial Conference",
    "site": "www.muhlenbergsports.com",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.muhlenbergsports.com/"
+   "men": true,
+   "women": true,
+   "sports": 29,
+   "readFrom": "https://www.muhlenbergsports.com/sitemap.xml"
   },
   {
    "orgId": 455,
@@ -2180,9 +2353,8 @@
    "state": "OH",
    "conference": "Ohio Athletic Conference",
    "site": "www.fightingmuskies.com/landing/index",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.fightingmuskies.com/landing/index"
+   "men": null,
+   "women": null
   },
   {
    "orgId": 461,
@@ -2192,6 +2364,7 @@
    "site": "www.nazathletics.com",
    "men": true,
    "women": true,
+   "sports": 35,
    "readFrom": "https://www.nazathletics.com/"
   },
   {
@@ -2202,6 +2375,7 @@
    "site": "www.nwusports.com",
    "men": true,
    "women": true,
+   "sports": 32,
    "readFrom": "https://www.nwusports.com/"
   },
   {
@@ -2210,9 +2384,10 @@
    "state": "PA",
    "conference": "Middle Atlantic Conference Commonwealth",
    "site": "www.neumannathletics.com",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.neumannathletics.com/"
+   "men": true,
+   "women": true,
+   "sports": 33,
+   "readFrom": "https://www.neumannathletics.com/sitemap.xml"
   },
   {
    "orgId": 467,
@@ -2220,9 +2395,10 @@
    "state": "NH",
    "conference": "Great Northeast Athletic Conference",
    "site": "athletics.nec.edu",
-   "men": false,
-   "women": false,
-   "readFrom": "https://athletics.nec.edu/"
+   "men": true,
+   "women": true,
+   "sports": 43,
+   "readFrom": "https://athletics.nec.edu/sitemap.xml"
   },
   {
    "orgId": 479,
@@ -2232,6 +2408,7 @@
    "site": "www.gonyuathletics.com",
    "men": true,
    "women": true,
+   "sports": 32,
    "readFrom": "https://www.gonyuathletics.com/"
   },
   {
@@ -2242,6 +2419,7 @@
    "site": "www.nicholsathletics.com",
    "men": true,
    "women": true,
+   "sports": 45,
    "readFrom": "https://www.nicholsathletics.com/"
   },
   {
@@ -2252,6 +2430,7 @@
    "site": "ncwsports.com",
    "men": true,
    "women": true,
+   "sports": 23,
    "readFrom": "https://ncwsports.com/"
   },
   {
@@ -2262,6 +2441,7 @@
    "site": "northcentralcardinals.com",
    "men": true,
    "women": true,
+   "sports": 34,
    "readFrom": "https://northcentralcardinals.com/"
   },
   {
@@ -2272,6 +2452,7 @@
    "site": "www.ncurams.com",
    "men": true,
    "women": true,
+   "sports": 16,
    "readFrom": "https://www.ncurams.com/"
   },
   {
@@ -2280,9 +2461,10 @@
    "state": "IL",
    "conference": "College Conference of Illinois & Wisconsin",
    "site": "www.northpark.edu/athletics",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.northpark.edu/"
+   "men": true,
+   "women": true,
+   "sports": 30,
+   "readFrom": "https://www.northpark.edu/athletics"
   },
   {
    "orgId": 511,
@@ -2292,6 +2474,7 @@
    "site": "www.norwichathletics.com",
    "men": true,
    "women": true,
+   "sports": 29,
    "readFrom": "https://www.norwichathletics.com/"
   },
   {
@@ -2302,6 +2485,7 @@
    "site": "www.notredamegators.com",
    "men": true,
    "women": true,
+   "sports": 22,
    "readFrom": "https://www.notredamegators.com/"
   },
   {
@@ -2312,6 +2496,7 @@
    "site": "www.goyeo.com",
    "men": true,
    "women": true,
+   "sports": 29,
    "readFrom": "https://www.goyeo.com/"
   },
   {
@@ -2322,6 +2507,7 @@
    "site": "www.oxyathletics.com",
    "men": true,
    "women": true,
+   "sports": 26,
    "readFrom": "https://www.oxyathletics.com/"
   },
   {
@@ -2332,6 +2518,7 @@
    "site": "www.gopetrels.com",
    "men": true,
    "women": true,
+   "sports": 21,
    "readFrom": "https://www.gopetrels.com/"
   },
   {
@@ -2351,6 +2538,7 @@
    "site": "battlingbishops.com",
    "men": true,
    "women": true,
+   "sports": 31,
    "readFrom": "https://battlingbishops.com/"
   },
   {
@@ -2361,6 +2549,7 @@
    "site": "www.otterbeincardinals.com",
    "men": true,
    "women": true,
+   "sports": 37,
    "readFrom": "https://www.otterbeincardinals.com/"
   },
   {
@@ -2371,6 +2560,7 @@
    "site": "www.golutes.com",
    "men": true,
    "women": true,
+   "sports": 25,
    "readFrom": "https://www.golutes.com/"
   },
   {
@@ -2381,6 +2571,7 @@
    "site": "www.goboxers.com",
    "men": true,
    "women": true,
+   "sports": 41,
    "readFrom": "https://www.goboxers.com/"
   },
   {
@@ -2391,6 +2582,7 @@
    "site": "www.psuberksathletics.com",
    "men": true,
    "women": true,
+   "sports": 22,
    "readFrom": "https://www.psuberksathletics.com/"
   },
   {
@@ -2419,6 +2611,7 @@
    "site": "www.abingtonsports.com",
    "men": true,
    "women": true,
+   "sports": 22,
    "readFrom": "https://www.abingtonsports.com/"
   },
   {
@@ -2438,6 +2631,7 @@
    "site": "athletics.pct.edu",
    "men": true,
    "women": true,
+   "sports": 23,
    "readFrom": "https://athletics.pct.edu/"
   },
   {
@@ -2457,6 +2651,7 @@
    "site": "www.gofalconsports.com",
    "men": true,
    "women": true,
+   "sports": 26,
    "readFrom": "https://www.gofalconsports.com/"
   },
   {
@@ -2467,6 +2662,7 @@
    "site": "www.piedmontlions.com",
    "men": true,
    "women": true,
+   "sports": 31,
    "readFrom": "https://www.piedmontlions.com/"
   },
   {
@@ -2477,6 +2673,7 @@
    "site": "www.gocardinalsports.com",
    "men": true,
    "women": true,
+   "sports": 23,
    "readFrom": "https://www.gocardinalsports.com/"
   },
   {
@@ -2487,6 +2684,7 @@
    "site": "athletics.plymouth.edu",
    "men": true,
    "women": true,
+   "sports": 48,
    "readFrom": "https://athletics.plymouth.edu/"
   },
   {
@@ -2497,6 +2695,7 @@
    "site": "www.sagehens.com",
    "men": true,
    "women": true,
+   "sports": 43,
    "readFrom": "https://www.sagehens.com/"
   },
   {
@@ -2507,6 +2706,7 @@
    "site": "www.goprattgo.com",
    "men": true,
    "women": true,
+   "sports": 17,
    "readFrom": "https://www.goprattgo.com/"
   },
   {
@@ -2517,6 +2717,7 @@
    "site": "www.principiaathletics.com",
    "men": true,
    "women": true,
+   "sports": 23,
    "readFrom": "https://www.principiaathletics.com/"
   },
   {
@@ -2525,9 +2726,10 @@
    "state": "NY",
    "conference": "Skyline Conference",
    "site": "www.purchasecollegeathletics.com",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.purchasecollegeathletics.com/"
+   "men": true,
+   "women": true,
+   "sports": 26,
+   "readFrom": "https://www.purchasecollegeathletics.com/sitemap.xml"
   },
   {
    "orgId": 564,
@@ -2537,6 +2739,7 @@
    "site": "www.ramapoathletics.com",
    "men": true,
    "women": true,
+   "sports": 32,
    "readFrom": "https://www.ramapoathletics.com/"
   },
   {
@@ -2547,6 +2750,7 @@
    "site": "www.randolphwildcats.com",
    "men": true,
    "women": true,
+   "sports": 27,
    "readFrom": "https://www.randolphwildcats.com/"
   },
   {
@@ -2557,6 +2761,7 @@
    "site": "www.rmcathletics.com",
    "men": true,
    "women": true,
+   "sports": 27,
    "readFrom": "https://www.rmcathletics.com/"
   },
   {
@@ -2567,6 +2772,7 @@
    "site": "regentroyals.com",
    "men": true,
    "women": true,
+   "sports": 20,
    "readFrom": "https://regentroyals.com/"
   },
   {
@@ -2586,6 +2792,7 @@
    "site": "www.rpiathletics.com",
    "men": true,
    "women": true,
+   "sports": 35,
    "readFrom": "https://www.rpiathletics.com/"
   },
   {
@@ -2596,6 +2803,7 @@
    "site": "www.goanchormen.com",
    "men": true,
    "women": true,
+   "sports": 43,
    "readFrom": "https://www.goanchormen.com/"
   },
   {
@@ -2606,6 +2814,7 @@
    "site": "www.rhodeslynx.com",
    "men": true,
    "women": true,
+   "sports": 29,
    "readFrom": "https://www.rhodeslynx.com/"
   },
   {
@@ -2616,6 +2825,7 @@
    "site": "riponredhawks.com",
    "men": true,
    "women": true,
+   "sports": 26,
    "readFrom": "https://riponredhawks.com/"
   },
   {
@@ -2626,6 +2836,7 @@
    "site": "www.rivierathletics.com",
    "men": true,
    "women": true,
+   "sports": 19,
    "readFrom": "https://www.rivierathletics.com/"
   },
   {
@@ -2636,6 +2847,7 @@
    "site": "maroons.roanoke.edu",
    "men": false,
    "women": false,
+   "sports": 1,
    "readFrom": "https://maroons.roanoke.edu/"
   },
   {
@@ -2646,6 +2858,7 @@
    "site": "www.ritathletics.com",
    "men": true,
    "women": true,
+   "sports": 31,
    "readFrom": "https://www.ritathletics.com/"
   },
   {
@@ -2656,6 +2869,7 @@
    "site": "www.rockfordregents.com",
    "men": true,
    "women": true,
+   "sports": 32,
    "readFrom": "https://www.rockfordregents.com/"
   },
   {
@@ -2666,6 +2880,7 @@
    "site": "www.rwuhawks.com",
    "men": true,
    "women": true,
+   "sports": 38,
    "readFrom": "https://www.rwuhawks.com/"
   },
   {
@@ -2674,9 +2889,10 @@
    "state": "IN",
    "conference": "Heartland Collegiate Athletic Conference",
    "site": "www.rose-hulman.edu/athletics",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.rose-hulman.edu/"
+   "men": true,
+   "women": true,
+   "sports": 40,
+   "readFrom": "https://www.rose-hulman.edu/athletics"
   },
   {
    "orgId": 259,
@@ -2686,6 +2902,7 @@
    "site": "www.rowanathletics.com",
    "men": true,
    "women": true,
+   "sports": 32,
    "readFrom": "https://www.rowanathletics.com/"
   },
   {
@@ -2705,7 +2922,8 @@
    "site": "www.scarletraptors.com",
    "men": true,
    "women": true,
-   "readFrom": "http://www.scarletraptors.com/"
+   "sports": 17,
+   "readFrom": "https://www.scarletraptors.com/"
   },
   {
    "orgId": 589,
@@ -2715,6 +2933,7 @@
    "site": "www.rutgersnewarkathletics.com",
    "men": true,
    "women": true,
+   "sports": 25,
    "readFrom": "https://www.rutgersnewarkathletics.com/"
   },
   {
@@ -2725,6 +2944,7 @@
    "site": "seueagles.com",
    "men": true,
    "women": true,
+   "sports": 15,
    "readFrom": "https://seueagles.com/"
   },
   {
@@ -2735,6 +2955,7 @@
    "site": "www.sfuathletics.com",
    "men": true,
    "women": true,
+   "sports": 27,
    "readFrom": "https://www.sfuathletics.com/"
   },
   {
@@ -2745,6 +2966,7 @@
    "site": "www.gojohnnies.com",
    "men": true,
    "women": false,
+   "sports": 26,
    "readFrom": "https://www.gojohnnies.com/"
   },
   {
@@ -2755,6 +2977,7 @@
    "site": "www.gomonks.com",
    "men": true,
    "women": true,
+   "sports": 36,
    "readFrom": "https://www.gomonks.com/"
   },
   {
@@ -2765,6 +2988,7 @@
    "site": "belles.saintmarys.edu",
    "men": false,
    "women": true,
+   "sports": 17,
    "readFrom": "https://belles.saintmarys.edu/"
   },
   {
@@ -2775,6 +2999,7 @@
    "site": "www.saintmaryssports.com",
    "men": true,
    "women": true,
+   "sports": 31,
    "readFrom": "https://www.saintmaryssports.com/"
   },
   {
@@ -2785,6 +3010,7 @@
    "site": "www.athletics.stvincent.edu",
    "men": true,
    "women": true,
+   "sports": 36,
    "readFrom": "https://athletics.stvincent.edu/"
   },
   {
@@ -2794,8 +3020,9 @@
    "conference": "USA South Athletic Conference",
    "site": "www.salem.edu/athletics",
    "men": false,
-   "women": false,
-   "readFrom": "https://www.salem.edu/"
+   "women": true,
+   "sports": 17,
+   "readFrom": "https://www.salem.edu/athletics"
   },
   {
    "orgId": 621,
@@ -2814,6 +3041,7 @@
    "site": "www.suseagulls.com",
    "men": true,
    "women": true,
+   "sports": 29,
    "readFrom": "https://www.suseagulls.com/"
   },
   {
@@ -2824,6 +3052,7 @@
    "site": "www.salveathletics.com",
    "men": true,
    "women": true,
+   "sports": 25,
    "readFrom": "https://www.salveathletics.com/"
   },
   {
@@ -2834,6 +3063,7 @@
    "site": "www.gogryphons.com",
    "men": true,
    "women": true,
+   "sports": 25,
    "readFrom": "https://www.gogryphons.com/"
   },
   {
@@ -2853,6 +3083,7 @@
    "site": "www.suhornets.com",
    "men": true,
    "women": true,
+   "sports": 29,
    "readFrom": "https://www.suhornets.com/"
   },
   {
@@ -2863,6 +3094,7 @@
    "site": "athletics.simmons.edu",
    "men": false,
    "women": true,
+   "sports": 20,
    "readFrom": "https://athletics.simmons.edu/"
   },
   {
@@ -2882,6 +3114,7 @@
    "site": "skidmoreathletics.com",
    "men": true,
    "women": true,
+   "sports": 27,
    "readFrom": "https://skidmoreathletics.com/"
   },
   {
@@ -2892,6 +3125,7 @@
    "site": "www.gosmithbears.com",
    "men": false,
    "women": true,
+   "sports": 30,
    "readFrom": "https://www.gosmithbears.com/"
   },
   {
@@ -2902,6 +3136,7 @@
    "site": "knightathletics.com",
    "men": true,
    "women": true,
+   "sports": 29,
    "readFrom": "https://knightathletics.com/"
   },
   {
@@ -2912,6 +3147,7 @@
    "site": "www.southwesternpirates.com",
    "men": true,
    "women": true,
+   "sports": 41,
    "readFrom": "https://www.southwesternpirates.com/"
   },
   {
@@ -2922,6 +3158,7 @@
    "site": "www.spaldingathletics.com",
    "men": true,
    "women": true,
+   "sports": 22,
    "readFrom": "https://www.spaldingathletics.com/"
   },
   {
@@ -2930,9 +3167,8 @@
    "state": "MA",
    "conference": "New England Women's and Men's Athletic Conference",
    "site": "springfield.edu/directory/athletics",
-   "men": false,
-   "women": false,
-   "readFrom": "https://springfield.edu/"
+   "men": null,
+   "women": null
   },
   {
    "orgId": 597,
@@ -2942,7 +3178,8 @@
    "site": "www.stkatesathletics.com/index.aspx",
    "men": false,
    "women": true,
-   "readFrom": "https://www.stkatesathletics.com/"
+   "sports": 26,
+   "readFrom": "https://www.stkatesathletics.com/index.aspx"
   },
   {
    "orgId": 601,
@@ -2952,6 +3189,7 @@
    "site": "www.sjfathletics.com",
    "men": true,
    "women": true,
+   "sports": 37,
    "readFrom": "https://www.sjfathletics.com/"
   },
   {
@@ -2962,7 +3200,8 @@
    "site": "sjbkathletics.com/landing/index",
    "men": true,
    "women": true,
-   "readFrom": "https://sjbkathletics.com/"
+   "sports": 21,
+   "readFrom": "https://sjbkathletics.com/landing/index"
   },
   {
    "orgId": 1340,
@@ -2972,6 +3211,7 @@
    "site": "www.sjliathletics.com",
    "men": true,
    "women": true,
+   "sports": 36,
    "readFrom": "https://www.sjliathletics.com/"
   },
   {
@@ -2982,6 +3222,7 @@
    "site": "www.saintsathletics.com",
    "men": true,
    "women": true,
+   "sports": 43,
    "readFrom": "https://www.saintsathletics.com/"
   },
   {
@@ -2992,6 +3233,7 @@
    "site": "www.smcmathletics.com",
    "men": true,
    "women": true,
+   "sports": 27,
    "readFrom": "https://www.smcmathletics.com/"
   },
   {
@@ -3002,6 +3244,7 @@
    "site": "athletics.snc.edu",
    "men": true,
    "women": true,
+   "sports": 27,
    "readFrom": "https://athletics.snc.edu/"
   },
   {
@@ -3012,6 +3255,7 @@
    "site": "athletics.stolaf.edu",
    "men": true,
    "women": true,
+   "sports": 33,
    "readFrom": "https://athletics.stolaf.edu/"
   },
   {
@@ -3022,6 +3266,7 @@
    "site": "gobrockport.com",
    "men": true,
    "women": true,
+   "sports": 30,
    "readFrom": "https://gobrockport.com/"
   },
   {
@@ -3032,6 +3277,7 @@
    "site": "www.rooathletics.com",
    "men": true,
    "women": true,
+   "sports": 28,
    "readFrom": "https://www.rooathletics.com/"
   },
   {
@@ -3042,6 +3288,7 @@
    "site": "fightingtigers.cobleskill.edu",
    "men": true,
    "women": true,
+   "sports": 22,
    "readFrom": "https://fightingtigers.cobleskill.edu/"
   },
   {
@@ -3050,9 +3297,10 @@
    "state": "NY",
    "conference": "State University of New York Athletic Conference",
    "site": "www.cortland.edu/athletics",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.cortland.edu/"
+   "men": true,
+   "women": true,
+   "sports": 31,
+   "readFrom": "https://www.cortland.edu/athletics"
   },
   {
    "orgId": 30225,
@@ -3071,6 +3319,7 @@
    "site": "www.geneseoknights.com",
    "men": true,
    "women": true,
+   "sports": 31,
    "readFrom": "https://www.geneseoknights.com/"
   },
   {
@@ -3081,6 +3330,7 @@
    "site": "morrisvillemustangs.com",
    "men": true,
    "women": true,
+   "sports": 25,
    "readFrom": "https://morrisvillemustangs.com/"
   },
   {
@@ -3091,6 +3341,7 @@
    "site": "www.nphawks.com",
    "men": true,
    "women": true,
+   "sports": 32,
    "readFrom": "https://www.nphawks.com/"
   },
   {
@@ -3101,6 +3352,7 @@
    "site": "www.oldwestburypanthers.com",
    "men": true,
    "women": true,
+   "sports": 26,
    "readFrom": "https://www.oldwestburypanthers.com/"
   },
   {
@@ -3111,6 +3363,7 @@
    "site": "www.oneontaathletics.com",
    "men": true,
    "women": true,
+   "sports": 25,
    "readFrom": "https://www.oneontaathletics.com/"
   },
   {
@@ -3121,6 +3374,7 @@
    "site": "oswegolakers.com",
    "men": true,
    "women": true,
+   "sports": 37,
    "readFrom": "https://oswegolakers.com/"
   },
   {
@@ -3131,6 +3385,7 @@
    "site": "www.potsdambears.com",
    "men": true,
    "women": true,
+   "sports": 26,
    "readFrom": "https://www.potsdambears.com/"
   },
   {
@@ -3141,6 +3396,7 @@
    "site": "www.maritimeathletics.com",
    "men": true,
    "women": true,
+   "sports": 27,
    "readFrom": "https://www.maritimeathletics.com/"
   },
   {
@@ -3151,7 +3407,8 @@
    "site": "wildcats.sunypoly.edu/landing/index",
    "men": true,
    "women": true,
-   "readFrom": "https://wildcats.sunypoly.edu/"
+   "sports": 29,
+   "readFrom": "https://wildcats.sunypoly.edu/landing/index"
   },
   {
    "orgId": 679,
@@ -3161,6 +3418,7 @@
    "site": "www.stevensducks.com",
    "men": true,
    "women": true,
+   "sports": 33,
    "readFrom": "https://www.stevensducks.com/"
   },
   {
@@ -3171,6 +3429,7 @@
    "site": "www.gomustangsports.com",
    "men": true,
    "women": true,
+   "sports": 60,
    "readFrom": "https://www.gomustangsports.com/"
   },
   {
@@ -3181,6 +3440,7 @@
    "site": "www.stocktonathletics.com",
    "men": true,
    "women": true,
+   "sports": 25,
    "readFrom": "https://www.stocktonathletics.com/"
   },
   {
@@ -3189,9 +3449,8 @@
    "state": "MA",
    "conference": "Conference of New England",
    "site": "www.gosuffolkrams.com",
-   "men": false,
-   "women": false,
-   "readFrom": "http://www.gosuffolkrams.com/"
+   "men": null,
+   "women": null
   },
   {
    "orgId": 685,
@@ -3201,6 +3460,7 @@
    "site": "www.gosusqu.com",
    "men": true,
    "women": true,
+   "sports": 43,
    "readFrom": "http://www.gosusqu.com/"
   },
   {
@@ -3211,6 +3471,7 @@
    "site": "swarthmoreathletics.com",
    "men": true,
    "women": true,
+   "sports": 33,
    "readFrom": "https://swarthmoreathletics.com/"
   },
   {
@@ -3221,6 +3482,7 @@
    "site": "www.vixenathletics.com",
    "men": false,
    "women": true,
+   "sports": 17,
    "readFrom": "https://www.vixenathletics.com/"
   },
   {
@@ -3231,6 +3493,7 @@
    "site": "tlubulldogs.com",
    "men": true,
    "women": true,
+   "sports": 21,
    "readFrom": "https://tlubulldogs.com/"
   },
   {
@@ -3239,9 +3502,10 @@
    "state": "NY",
    "conference": "City University of New York Athletic Conference",
    "site": "www.ccnyathletics.com",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.ccnyathletics.com/"
+   "men": true,
+   "women": true,
+   "sports": 28,
+   "readFrom": "https://www.ccnyathletics.com/sitemap.xml"
   },
   {
    "orgId": 712,
@@ -3251,6 +3515,7 @@
    "site": "www.tcnjathletics.com",
    "men": true,
    "women": true,
+   "sports": 23,
    "readFrom": "https://www.tcnjathletics.com/"
   },
   {
@@ -3261,6 +3526,7 @@
    "site": "www.csssaints.com",
    "men": true,
    "women": true,
+   "sports": 33,
    "readFrom": "https://www.csssaints.com/"
   },
   {
@@ -3271,6 +3537,7 @@
    "site": "www.woosterathletics.com",
    "men": true,
    "women": true,
+   "sports": 35,
    "readFrom": "https://www.woosterathletics.com/"
   },
   {
@@ -3281,6 +3548,7 @@
    "site": "www.fredoniabluedevils.com",
    "men": true,
    "women": true,
+   "sports": 32,
    "readFrom": "https://www.fredoniabluedevils.com/"
   },
   {
@@ -3298,9 +3566,10 @@
    "state": "PA",
    "conference": "Presidents' Athletic Conference",
    "site": "www.thielathletics.com",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.thielathletics.com/"
+   "men": true,
+   "women": true,
+   "sports": 42,
+   "readFrom": "https://www.thielathletics.com/sitemap.xml"
   },
   {
    "orgId": 2758,
@@ -3310,6 +3579,7 @@
    "site": "www.thomasathletics.com",
    "men": true,
    "women": true,
+   "sports": 56,
    "readFrom": "https://www.thomasathletics.com/"
   },
   {
@@ -3320,6 +3590,7 @@
    "site": "www.transysports.com",
    "men": true,
    "women": true,
+   "sports": 46,
    "readFrom": "https://www.transysports.com/"
   },
   {
@@ -3330,6 +3601,7 @@
    "site": "www.trinethunder.com",
    "men": true,
    "women": true,
+   "sports": 53,
    "readFrom": "https://www.trinethunder.com/"
   },
   {
@@ -3340,6 +3612,7 @@
    "site": "www.bantamsports.com",
    "men": true,
    "women": true,
+   "sports": 61,
    "readFrom": "https://www.bantamsports.com/"
   },
   {
@@ -3350,6 +3623,7 @@
    "site": "www.trinitytigers.com",
    "men": true,
    "women": true,
+   "sports": 17,
    "readFrom": "https://www.trinitytigers.com/"
   },
   {
@@ -3360,7 +3634,8 @@
    "site": "www.gotuftsjumbos.com/landing/index",
    "men": true,
    "women": true,
-   "readFrom": "https://www.gotuftsjumbos.com/"
+   "sports": 35,
+   "readFrom": "https://www.gotuftsjumbos.com/landing/index"
   },
   {
    "orgId": 722,
@@ -3370,7 +3645,8 @@
    "site": "coastguardathletics.com/index.aspx",
    "men": true,
    "women": true,
-   "readFrom": "https://coastguardathletics.com/"
+   "sports": 34,
+   "readFrom": "https://coastguardathletics.com/index.aspx"
   },
   {
    "orgId": 724,
@@ -3380,6 +3656,7 @@
    "site": "usmmasports.com",
    "men": true,
    "women": true,
+   "sports": 37,
    "readFrom": "https://usmmasports.com/"
   },
   {
@@ -3390,6 +3667,7 @@
    "site": "www.unionathletics.com",
    "men": true,
    "women": true,
+   "sports": 40,
    "readFrom": "https://www.unionathletics.com/"
   },
   {
@@ -3400,6 +3678,7 @@
    "site": "www.goslugs.com",
    "men": true,
    "women": true,
+   "sports": 19,
    "readFrom": "https://www.goslugs.com/"
   },
   {
@@ -3410,7 +3689,8 @@
    "site": "athletics.uchicago.edu/landing/index",
    "men": true,
    "women": true,
-   "readFrom": "https://athletics.uchicago.edu/"
+   "sports": 37,
+   "readFrom": "https://athletics.uchicago.edu/landing/index"
   },
   {
    "orgId": 1044,
@@ -3420,6 +3700,7 @@
    "site": "www.udallasathletics.com",
    "men": true,
    "women": true,
+   "sports": 27,
    "readFrom": "https://www.udallasathletics.com/"
   },
   {
@@ -3428,9 +3709,8 @@
    "state": "IA",
    "conference": "American Rivers Conference",
    "site": "www.dbq.edu/Athletics",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.dbq.edu/"
+   "men": null,
+   "women": null
   },
   {
    "orgId": 272,
@@ -3440,6 +3720,7 @@
    "site": "hartfordhawks.com",
    "men": true,
    "women": true,
+   "sports": 28,
    "readFrom": "https://hartfordhawks.com/"
   },
   {
@@ -3450,6 +3731,7 @@
    "site": "www.leopardathletics.com",
    "men": true,
    "women": true,
+   "sports": 27,
    "readFrom": "https://www.leopardathletics.com/"
   },
   {
@@ -3460,7 +3742,8 @@
    "site": "www.lynchburgsports.com/landing/index",
    "men": true,
    "women": true,
-   "readFrom": "https://www.lynchburgsports.com/"
+   "sports": 25,
+   "readFrom": "https://www.lynchburgsports.com/landing/index"
   },
   {
    "orgId": 30040,
@@ -3470,7 +3753,8 @@
    "site": "owls.umpi.edu/landing/index",
    "men": true,
    "women": true,
-   "readFrom": "https://owls.umpi.edu/"
+   "sports": 15,
+   "readFrom": "https://owls.umpi.edu/landing/index"
   },
   {
    "orgId": 379,
@@ -3480,6 +3764,7 @@
    "site": "www.goUMFbeavers.com",
    "men": true,
    "women": true,
+   "sports": 31,
    "readFrom": "https://www.goumfbeavers.com/"
   },
   {
@@ -3488,9 +3773,10 @@
    "state": "TX",
    "conference": "American Southwest Conference",
    "site": "www.umhb.edu/athletics",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.umhb.edu/"
+   "men": true,
+   "women": true,
+   "sports": 27,
+   "readFrom": "https://www.umhb.edu/athletics"
   },
   {
    "orgId": 390,
@@ -3500,6 +3786,7 @@
    "site": "www.umweagles.com",
    "men": true,
    "women": true,
+   "sports": 23,
    "readFrom": "https://www.umweagles.com/"
   },
   {
@@ -3510,6 +3797,7 @@
    "site": "www.beaconsathletics.com",
    "men": true,
    "women": true,
+   "sports": 41,
    "readFrom": "https://www.beaconsathletics.com/"
   },
   {
@@ -3520,6 +3808,7 @@
    "site": "www.corsairathletics.com",
    "men": true,
    "women": true,
+   "sports": 50,
    "readFrom": "https://www.corsairathletics.com/"
   },
   {
@@ -3530,6 +3819,7 @@
    "site": "www.morriscougars.com",
    "men": true,
    "women": true,
+   "sports": 28,
    "readFrom": "https://www.morriscougars.com/"
   },
   {
@@ -3540,6 +3830,7 @@
    "site": "umsvathletics.com",
    "men": true,
    "women": true,
+   "sports": 22,
    "readFrom": "https://umsvathletics.com/"
   },
   {
@@ -3550,6 +3841,7 @@
    "site": "athletics.mountunion.edu",
    "men": true,
    "women": true,
+   "sports": 46,
    "readFrom": "https://athletics.mountunion.edu/"
   },
   {
@@ -3560,6 +3852,7 @@
    "site": "athletics.une.edu",
    "men": true,
    "women": true,
+   "sports": 38,
    "readFrom": "https://athletics.une.edu/"
   },
   {
@@ -3570,6 +3863,7 @@
    "site": "unweagles.com",
    "men": true,
    "women": true,
+   "sports": 26,
    "readFrom": "https://unweagles.com/"
   },
   {
@@ -3589,6 +3883,7 @@
    "site": "pittgreensburgathletics.com",
    "men": true,
    "women": true,
+   "sports": 24,
    "readFrom": "https://pittgreensburgathletics.com/"
   },
   {
@@ -3599,6 +3894,7 @@
    "site": "www.loggerathletics.com",
    "men": true,
    "women": true,
+   "sports": 24,
    "readFrom": "https://www.loggerathletics.com/"
   },
   {
@@ -3607,9 +3903,10 @@
    "state": "CA",
    "conference": "Southern California Intercollegiate Athletic Conf.",
    "site": "www.goredlands.com",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.goredlands.com/"
+   "men": true,
+   "women": true,
+   "sports": 26,
+   "readFrom": "https://www.goredlands.com/sitemap.xml"
   },
   {
    "orgId": 581,
@@ -3619,7 +3916,8 @@
    "site": "www.rochester.edu/athletics",
    "men": false,
    "women": false,
-   "readFrom": "https://www.rochester.edu/"
+   "sports": 5,
+   "readFrom": "https://www.rochester.edu/athletics"
   },
   {
    "orgId": 8687,
@@ -3638,6 +3936,7 @@
    "site": "athletics.scranton.edu",
    "men": true,
    "women": true,
+   "sports": 27,
    "readFrom": "https://athletics.scranton.edu/"
   },
   {
@@ -3648,6 +3947,7 @@
    "site": "www.southernmainehuskies.com",
    "men": true,
    "women": true,
+   "sports": 62,
    "readFrom": "https://www.southernmainehuskies.com/"
   },
   {
@@ -3658,6 +3958,7 @@
    "site": "www.ustcelts.com",
    "men": true,
    "women": true,
+   "sports": 35,
    "readFrom": "https://www.ustcelts.com/"
   },
   {
@@ -3668,7 +3969,8 @@
    "site": "www.uofoathletics.com/landing/index",
    "men": true,
    "women": true,
-   "readFrom": "https://www.uofoathletics.com/"
+   "sports": 25,
+   "readFrom": "https://www.uofoathletics.com/landing/index"
   },
   {
    "orgId": 652,
@@ -3678,6 +3980,7 @@
    "site": "sewaneetigers.com",
    "men": true,
    "women": true,
+   "sports": 46,
    "readFrom": "https://sewaneetigers.com/"
   },
   {
@@ -3697,6 +4000,7 @@
    "site": "www.blugolds.com",
    "men": true,
    "women": true,
+   "sports": 47,
    "readFrom": "https://www.blugolds.com/"
   },
   {
@@ -3707,6 +4011,7 @@
    "site": "www.uwlathletics.com",
    "men": false,
    "women": true,
+   "sports": 32,
    "readFrom": "https://www.uwlathletics.com/"
   },
   {
@@ -3717,6 +4022,7 @@
    "site": "uwoshkoshtitans.com",
    "men": true,
    "women": true,
+   "sports": 39,
    "readFrom": "https://uwoshkoshtitans.com/"
   },
   {
@@ -3727,6 +4033,7 @@
    "site": "www.letsgopioneers.com",
    "men": true,
    "women": true,
+   "sports": 21,
    "readFrom": "https://www.letsgopioneers.com/"
   },
   {
@@ -3737,6 +4044,7 @@
    "site": "www.uwrfsports.com",
    "men": true,
    "women": true,
+   "sports": 29,
    "readFrom": "https://www.uwrfsports.com/"
   },
   {
@@ -3747,6 +4055,7 @@
    "site": "athletics.uwsp.edu",
    "men": true,
    "women": true,
+   "sports": 35,
    "readFrom": "https://athletics.uwsp.edu/"
   },
   {
@@ -3757,6 +4066,7 @@
    "site": "stoutbluedevils.com",
    "men": true,
    "women": true,
+   "sports": 37,
    "readFrom": "https://stoutbluedevils.com/"
   },
   {
@@ -3767,6 +4077,7 @@
    "site": "www.uwsyellowjackets.com",
    "men": true,
    "women": true,
+   "sports": 35,
    "readFrom": "https://www.uwsyellowjackets.com/"
   },
   {
@@ -3777,6 +4088,7 @@
    "site": "www.uwwsports.com",
    "men": true,
    "women": true,
+   "sports": 25,
    "readFrom": "https://www.uwwsports.com/"
   },
   {
@@ -3787,6 +4099,7 @@
    "site": "www.ursinusathletics.com",
    "men": true,
    "women": true,
+   "sports": 38,
    "readFrom": "https://www.ursinusathletics.com/"
   },
   {
@@ -3797,6 +4110,7 @@
    "site": "www.uticapioneers.com",
    "men": true,
    "women": true,
+   "sports": 39,
    "readFrom": "https://www.uticapioneers.com/"
   },
   {
@@ -3807,6 +4121,7 @@
    "site": "www.vassarathletics.com",
    "men": true,
    "women": true,
+   "sports": 38,
    "readFrom": "https://www.vassarathletics.com/"
   },
   {
@@ -3817,7 +4132,8 @@
    "site": "www.castletonsports.com/landing/index",
    "men": true,
    "women": true,
-   "readFrom": "https://www.castletonsports.com/"
+   "sports": 47,
+   "readFrom": "https://www.castletonsports.com/landing/index"
   },
   {
    "orgId": 30065,
@@ -3827,7 +4143,8 @@
    "site": "www.lyndonhornets.com",
    "men": true,
    "women": true,
-   "readFrom": "http://www.lyndonhornets.com/"
+   "sports": 26,
+   "readFrom": "https://www.lyndonhornets.com/"
   },
   {
    "orgId": 324,
@@ -3835,9 +4152,8 @@
    "state": "VT",
    "conference": "North Atlantic Conference",
    "site": "nvubadgers.com/landing/index",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.nvubadgers.com/"
+   "men": null,
+   "women": null
   },
   {
    "orgId": 747,
@@ -3847,6 +4163,7 @@
    "site": "sports.wabash.edu",
    "men": true,
    "women": false,
+   "sports": 21,
    "readFrom": "https://sports.wabash.edu/"
   },
   {
@@ -3857,7 +4174,8 @@
    "site": "warrenwilsonowls.com/landing/index",
    "men": true,
    "women": true,
-   "readFrom": "https://warrenwilsonowls.com/"
+   "sports": 25,
+   "readFrom": "https://warrenwilsonowls.com/landing/index"
   },
   {
    "orgId": 750,
@@ -3867,6 +4185,7 @@
    "site": "www.go-knights.net",
    "men": true,
    "women": true,
+   "sports": 32,
    "readFrom": "https://www.go-knights.net/"
   },
   {
@@ -3877,6 +4196,7 @@
    "site": "www.gopresidents.com",
    "men": true,
    "women": true,
+   "sports": 37,
    "readFrom": "https://www.gopresidents.com/"
   },
   {
@@ -3887,6 +4207,7 @@
    "site": "generalssports.com",
    "men": true,
    "women": true,
+   "sports": 35,
    "readFrom": "https://generalssports.com/"
   },
   {
@@ -3897,6 +4218,7 @@
    "site": "www.WashingtonCollegeSports.com",
    "men": true,
    "women": true,
+   "sports": 27,
    "readFrom": "https://www.washingtoncollegesports.com/"
   },
   {
@@ -3907,6 +4229,7 @@
    "site": "washubears.com",
    "men": true,
    "women": true,
+   "sports": 35,
    "readFrom": "https://washubears.com/"
   },
   {
@@ -3917,6 +4240,7 @@
    "site": "www.waynesburgsports.com",
    "men": true,
    "women": true,
+   "sports": 29,
    "readFrom": "https://www.waynesburgsports.com/"
   },
   {
@@ -3927,6 +4251,7 @@
    "site": "websterathletics.com",
    "men": true,
    "women": true,
+   "sports": 25,
    "readFrom": "https://websterathletics.com/"
   },
   {
@@ -3937,6 +4262,7 @@
    "site": "www.wellesleyblue.com",
    "men": false,
    "women": true,
+   "sports": 19,
    "readFrom": "https://www.wellesleyblue.com/"
   },
   {
@@ -3954,9 +4280,10 @@
    "state": "CT",
    "conference": "New England Small College Athletic Conference",
    "site": "www.wesleyan.edu/athletics",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.wesleyan.edu/"
+   "men": true,
+   "women": true,
+   "sports": 69,
+   "readFrom": "https://www.wesleyan.edu/athletics"
   },
   {
    "orgId": 770,
@@ -3966,6 +4293,7 @@
    "site": "www.westconnathletics.com",
    "men": true,
    "women": true,
+   "sports": 40,
    "readFrom": "https://www.westconnathletics.com/"
   },
   {
@@ -3974,9 +4302,10 @@
    "state": "MA",
    "conference": "Conference of New England",
    "site": "www.wnegoldenbears.com",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.wnegoldenbears.com/"
+   "men": true,
+   "women": true,
+   "sports": 27,
+   "readFrom": "https://www.wnegoldenbears.com/sitemap.xml"
   },
   {
    "orgId": 777,
@@ -3995,7 +4324,8 @@
    "site": "www.wcbluejays.com/landing/index",
    "men": true,
    "women": true,
-   "readFrom": "https://www.wcbluejays.com/"
+   "sports": 43,
+   "readFrom": "https://www.wcbluejays.com/landing/index"
   },
   {
    "orgId": 1451,
@@ -4003,9 +4333,10 @@
    "state": "PA",
    "conference": "Presidents' Athletic Conference",
    "site": "www.westminster.edu/athletics",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.westminster.edu/"
+   "men": true,
+   "women": true,
+   "sports": 31,
+   "readFrom": "https://www.westminster.edu/athletics"
   },
   {
    "orgId": 778,
@@ -4015,6 +4346,7 @@
    "site": "athletics.wheaton.edu",
    "men": true,
    "women": true,
+   "sports": 34,
    "readFrom": "https://athletics.wheaton.edu/"
   },
   {
@@ -4025,6 +4357,7 @@
    "site": "wheatoncollegelyons.com",
    "men": true,
    "women": true,
+   "sports": 46,
    "readFrom": "https://wheatoncollegelyons.com/"
   },
   {
@@ -4033,9 +4366,8 @@
    "state": "WA",
    "conference": "Northwest Conference",
    "site": "www.whitman.edu/athletics",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.whitman.edu/"
+   "men": null,
+   "women": null
   },
   {
    "orgId": 781,
@@ -4045,6 +4377,7 @@
    "site": "www.wcpoets.com",
    "men": true,
    "women": true,
+   "sports": 35,
    "readFrom": "https://www.wcpoets.com/"
   },
   {
@@ -4055,6 +4388,7 @@
    "site": "www.whitworthpirates.com",
    "men": true,
    "women": true,
+   "sports": 37,
    "readFrom": "https://www.whitworthpirates.com/"
   },
   {
@@ -4065,6 +4399,7 @@
    "site": "www.widenerpride.com",
    "men": true,
    "women": true,
+   "sports": 27,
    "readFrom": "https://www.widenerpride.com/"
   },
   {
@@ -4075,6 +4410,7 @@
    "site": "www.gowilkesu.com",
    "men": true,
    "women": true,
+   "sports": 43,
    "readFrom": "https://www.gowilkesu.com/"
   },
   {
@@ -4094,6 +4430,7 @@
    "site": "www.wpupioneers.com",
    "men": true,
    "women": true,
+   "sports": 30,
    "readFrom": "https://www.wpupioneers.com/"
   },
   {
@@ -4104,6 +4441,7 @@
    "site": "www.gopeacepacers.com",
    "men": true,
    "women": true,
+   "sports": 22,
    "readFrom": "https://www.gopeacepacers.com/"
   },
   {
@@ -4114,6 +4452,7 @@
    "site": "ephsports.williams.edu",
    "men": true,
    "women": true,
+   "sports": 60,
    "readFrom": "https://ephsports.williams.edu/"
   },
   {
@@ -4124,7 +4463,8 @@
    "site": "www.wilmington.edu/athletics",
    "men": false,
    "women": false,
-   "readFrom": "https://www.wilmington.edu/"
+   "sports": 1,
+   "readFrom": "https://www.wilmington.edu/athletics"
   },
   {
    "orgId": 12973,
@@ -4134,6 +4474,7 @@
    "site": "www.wilsonphoenix.com",
    "men": true,
    "women": true,
+   "sports": 21,
    "readFrom": "https://www.wilsonphoenix.com/"
   },
   {
@@ -4144,7 +4485,8 @@
    "site": "www.wlcsports.com/landing/index",
    "men": true,
    "women": true,
-   "readFrom": "https://www.wlcsports.com/"
+   "sports": 36,
+   "readFrom": "https://www.wlcsports.com/landing/index"
   },
   {
    "orgId": 806,
@@ -4152,9 +4494,8 @@
    "state": "OH",
    "conference": "North Coast Athletic Conference",
    "site": "www.wittenbergtigers.com",
-   "men": false,
-   "women": false,
-   "readFrom": "https://www.wittenbergtigers.com/"
+   "men": null,
+   "women": null
   },
   {
    "orgId": 808,
@@ -4164,6 +4505,7 @@
    "site": "athletics.wpi.edu",
    "men": true,
    "women": true,
+   "sports": 21,
    "readFrom": "https://athletics.wpi.edu/"
   },
   {
@@ -4183,6 +4525,7 @@
    "site": "www.yumacs.com",
    "men": true,
    "women": true,
+   "sports": 25,
    "readFrom": "https://www.yumacs.com/"
   },
   {
@@ -4193,6 +4536,7 @@
    "site": "www.yorkathletics.com",
    "men": true,
    "women": true,
+   "sports": 31,
    "readFrom": "https://www.yorkathletics.com/"
   },
   {
@@ -4203,6 +4547,7 @@
    "site": "www.ycpspartans.com",
    "men": true,
    "women": true,
+   "sports": 27,
    "readFrom": "https://www.ycpspartans.com/"
   }
  ]

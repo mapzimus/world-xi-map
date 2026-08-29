@@ -3,7 +3,7 @@
  "note": "Campus coordinates for NCAA programmes. A university has no home venue on Wikidata (P115 is empty for every one checked), so these are campus centroids from P625 and are emitted with precision \"campus\" — approximate, and labelled as such.",
  "campuses": {
   "ncaad1m:university-at-albany-albany": {
-   "name": "University at Albany (Albany)",
+   "name": "University at Albany",
    "coord": [
     -73.82388,
     42.68619
@@ -61,7 +61,7 @@
    "conference": "America East Conference"
   },
   "ncaad1m:new-jersey-institute-of-technology-njit": {
-   "name": "New Jersey Institute of Technology (NJIT)",
+   "name": "New Jersey Institute of Technology",
    "coord": [
     -74.179,
     40.742
@@ -74,7 +74,7 @@
    "conference": "America East Conference"
   },
   "ncaad1m:university-of-massachusetts-lowell-umass-lowell": {
-   "name": "University of Massachusetts Lowell (UMass Lowell)",
+   "name": "University of Massachusetts Lowell",
    "coord": [
     -71.323,
     42.65
@@ -87,7 +87,7 @@
    "conference": "America East Conference"
   },
   "ncaad1m:university-of-maryland-baltimore-county-umbc": {
-   "name": "University of Maryland, Baltimore County (UMBC)",
+   "name": "University of Maryland, Baltimore County",
    "coord": [
     -76.71139,
     39.25556
@@ -113,7 +113,7 @@
    "conference": "America East Conference"
   },
   "ncaad1m:university-of-north-carolina-at-charlotte-charlotte": {
-   "name": "University of North Carolina at Charlotte (Charlotte)",
+   "name": "University of North Carolina at Charlotte",
    "coord": [
     -80.73809,
     35.3055
@@ -132,7 +132,7 @@
    "conference": "American Conference"
   },
   "ncaad1m:florida-atlantic-university-fau": {
-   "name": "Florida Atlantic University (FAU)",
+   "name": "Florida Atlantic University",
    "coord": [
     -80.1017,
     26.3712
@@ -145,7 +145,7 @@
    "conference": "American Conference"
   },
   "ncaad1m:florida-international-university-fiu": {
-   "name": "Florida International University (FIU)",
+   "name": "Florida International University",
    "coord": [
     -80.3732,
     25.7529
@@ -223,7 +223,7 @@
    "conference": "American Conference"
   },
   "ncaad1m:university-of-alabama-at-birmingham-uab": {
-   "name": "University of Alabama at Birmingham (UAB)",
+   "name": "University of Alabama at Birmingham",
    "coord": [
     -86.8075,
     33.5
@@ -416,7 +416,7 @@
    "conference": "Atlantic 10 Conference"
   },
   "ncaad1m:virginia-commonwealth-university-vcu": {
-   "name": "Virginia Commonwealth University (VCU)",
+   "name": "Virginia Commonwealth University",
    "coord": [
     -77.45325,
     37.54662
@@ -442,7 +442,7 @@
    "conference": "Atlantic Coast Conference"
   },
   "ncaad1m:university-of-california-berkeley-california-cal": {
-   "name": "University of California, Berkeley (California/Cal)",
+   "name": "University of California, Berkeley",
    "coord": [
     -122.25833,
     37.87194
@@ -500,7 +500,7 @@
    "conference": "Atlantic Coast Conference"
   },
   "ncaad1m:north-carolina-state-university-nc-state": {
-   "name": "North Carolina State University (NC State)",
+   "name": "North Carolina State University",
    "coord": [
     -78.67056,
     35.78722
@@ -513,7 +513,7 @@
    "conference": "Atlantic Coast Conference"
   },
   "ncaad1m:university-of-north-carolina-at-chapel-hill-north-carolina": {
-   "name": "University of North Carolina at Chapel Hill (North Carolina)",
+   "name": "University of North Carolina at Chapel Hill",
    "coord": [
     -79.04917,
     35.90861
@@ -539,7 +539,7 @@
    "conference": "Atlantic Coast Conference"
   },
   "ncaad1m:university-of-pittsburgh-pitt": {
-   "name": "University of Pittsburgh (Pitt)",
+   "name": "University of Pittsburgh",
    "coord": [
     -79.95327,
     40.44456
@@ -552,7 +552,7 @@
    "conference": "Atlantic Coast Conference"
   },
   "ncaad1m:southern-methodist-university-smu": {
-   "name": "Southern Methodist University (SMU)",
+   "name": "Southern Methodist University",
    "coord": [
     -96.78487,
     32.84411
@@ -610,7 +610,7 @@
    "conference": "Atlantic Coast Conference"
   },
   "ncaad1m:virginia-polytechnic-institute-and-state-university-virginia-tech": {
-   "name": "Virginia Polytechnic Institute and State University (Virginia Tech)",
+   "name": "Virginia Tech",
    "coord": [
     -80.425,
     37.225
@@ -662,7 +662,7 @@
    "conference": "Atlantic Sun Conference"
   },
   "ncaad1m:florida-gulf-coast-university-fgcu": {
-   "name": "Florida Gulf Coast University (FGCU)",
+   "name": "Florida Gulf Coast University",
    "coord": [
     -81.7729,
     26.4625
@@ -714,7 +714,7 @@
    "conference": "Atlantic Sun Conference"
   },
   "ncaad1m:queens-university-of-charlotte-queens-nc": {
-   "name": "Queens University of Charlotte [Queens (NC)]",
+   "name": "Queens University of Charlotte",
    "coord": [
     -80.8323,
     35.1888
@@ -882,7 +882,7 @@
    "conference": "Big East Conference"
   },
   "ncaad1m:university-of-connecticut-uconn": {
-   "name": "University of Connecticut (UConn)",
+   "name": "University of Connecticut",
    "coord": [
     -72.2525,
     41.80722
@@ -991,7 +991,7 @@
    "conference": "Big South Conference"
   },
   "ncaad1m:university-of-north-carolina-at-asheville-unc-asheville": {
-   "name": "University of North Carolina at Asheville (UNC Asheville)",
+   "name": "University of North Carolina at Asheville",
    "coord": [
     -82.56614,
     35.61619
@@ -1004,7 +1004,7 @@
    "conference": "Big South Conference"
   },
   "ncaad1m:university-of-south-carolina-upstate-usc-upstate": {
-   "name": "University of South Carolina Upstate (USC Upstate)",
+   "name": "University of South Carolina Upstate",
    "coord": [
     -81.97056,
     34.9975
@@ -1030,7 +1030,7 @@
    "conference": "Big South Conference"
   },
   "ncaad1m:indiana-university-bloomington-indiana": {
-   "name": "Indiana University Bloomington (Indiana)",
+   "name": "Indiana University Bloomington",
    "coord": [
     -86.52139,
     39.16722
@@ -1043,7 +1043,7 @@
    "conference": "Big Ten Conference"
   },
   "ncaad1m:university-of-maryland-college-park-maryland": {
-   "name": "University of Maryland, College Park (Maryland)",
+   "name": "University of Maryland, College Park",
    "coord": [
     -76.9425,
     38.98806
@@ -1108,7 +1108,7 @@
    "conference": "Big Ten Conference"
   },
   "ncaad1m:pennsylvania-state-university-penn-state": {
-   "name": "Pennsylvania State University (Penn State)",
+   "name": "Pennsylvania State University",
    "coord": [
     -77.86278,
     40.79611
@@ -1121,7 +1121,7 @@
    "conference": "Big Ten Conference"
   },
   "ncaad1m:rutgers-university-new-brunswick-rutgers": {
-   "name": "Rutgers University–New Brunswick (Rutgers)",
+   "name": "Rutgers University–New Brunswick",
    "coord": [
     -74.46371,
     40.51853
@@ -1140,7 +1140,7 @@
    "conference": "Big Ten Conference"
   },
   "ncaad1m:university-of-california-los-angeles-ucla": {
-   "name": "University of California, Los Angeles (UCLA)",
+   "name": "University of California, Los Angeles",
    "coord": [
     -118.44278,
     34.07222
@@ -1166,7 +1166,7 @@
    "conference": "Big Ten Conference"
   },
   "ncaad1m:university-of-wisconsin-madison-wisconsin": {
-   "name": "University of Wisconsin–Madison (Wisconsin)",
+   "name": "University of Wisconsin–Madison",
    "coord": [
     -89.40417,
     43.07528
@@ -1179,7 +1179,7 @@
    "conference": "Big Ten Conference"
   },
   "ncaad1m:california-state-university-bakersfield-bakersfield-cal-state-bakersfield": {
-   "name": "California State University, Bakersfield (Bakersfield/Cal State Bakersfield)",
+   "name": "California State University, Bakersfield",
    "coord": [
     -119.10419,
     35.35042
@@ -1192,7 +1192,7 @@
    "conference": "Big West Conference"
   },
   "ncaad1m:california-state-university-fullerton-cal-state-fullerton": {
-   "name": "California State University, Fullerton (Cal State Fullerton)",
+   "name": "California State University, Fullerton",
    "coord": [
     -117.88528,
     33.88056
@@ -1205,7 +1205,7 @@
    "conference": "Big West Conference"
   },
   "ncaad1m:california-state-university-northridge-cal-state-northridge-csun": {
-   "name": "California State University, Northridge (Cal State Northridge/CSUN)",
+   "name": "California State University, Northridge",
    "coord": [
     -118.52833,
     34.24167
@@ -1218,7 +1218,7 @@
    "conference": "Big West Conference"
   },
   "ncaad1m:california-state-university-sacramento-sacramento-state": {
-   "name": "California State University, Sacramento (Sacramento State)",
+   "name": "California State University, Sacramento",
    "coord": [
     -121.428,
     38.56639
@@ -1231,7 +1231,7 @@
    "conference": "Big West Conference"
   },
   "ncaad1m:university-of-california-irvine-uc-irvine": {
-   "name": "University of California, Irvine (UC Irvine)",
+   "name": "University of California, Irvine",
    "coord": [
     -117.84264,
     33.64535
@@ -1244,7 +1244,7 @@
    "conference": "Big West Conference"
   },
   "ncaad1m:university-of-california-santa-barbara-uc-santa-barbara": {
-   "name": "University of California, Santa Barbara (UC Santa Barbara)",
+   "name": "University of California, Santa Barbara",
    "coord": [
     -119.854,
     34.42
@@ -1289,7 +1289,7 @@
    "conference": "Coastal Athletic Association"
   },
   "ncaad1m:college-of-charleston-charleston": {
-   "name": "College of Charleston (Charleston)",
+   "name": "College of Charleston",
    "coord": [
     -79.93806,
     32.78417
@@ -1392,7 +1392,7 @@
    "conference": "Coastal Athletic Association"
   },
   "ncaad1m:university-of-north-carolina-wilmington-unc-wilmington-uncw": {
-   "name": "University of North Carolina Wilmington (UNC Wilmington/UNCW)",
+   "name": "University of North Carolina Wilmington",
    "coord": [
     -77.87333,
     34.22583
@@ -1405,7 +1405,7 @@
    "conference": "Coastal Athletic Association"
   },
   "ncaad1m:college-of-william-mary-william-mary": {
-   "name": "College of William & Mary (William & Mary)",
+   "name": "College of William & Mary",
    "coord": [
     -76.70833,
     37.27083
@@ -1444,7 +1444,7 @@
    "conference": "Horizon League"
   },
   "ncaad1m:university-of-wisconsin-green-bay-green-bay": {
-   "name": "University of Wisconsin–Green Bay (Green Bay)",
+   "name": "University of Wisconsin–Green Bay",
    "coord": [
     -87.9208,
     44.53
@@ -1457,7 +1457,7 @@
    "conference": "Horizon League"
   },
   "ncaad1m:indiana-university-indianapolis-iu-indy": {
-   "name": "Indiana University Indianapolis (IU Indy)",
+   "name": "Indiana University Indianapolis",
    "coord": [
     -86.17636,
     39.774
@@ -1470,7 +1470,7 @@
    "conference": "Horizon League"
   },
   "ncaad1m:university-of-wisconsin-milwaukee-milwaukee": {
-   "name": "University of Wisconsin–Milwaukee (Milwaukee)",
+   "name": "University of Wisconsin–Milwaukee",
    "coord": [
     -87.88291,
     43.07503
@@ -1483,7 +1483,7 @@
    "conference": "Horizon League"
   },
   "ncaad1m:northern-illinois-university-niu": {
-   "name": "Northern Illinois University (NIU)",
+   "name": "Northern Illinois University",
    "coord": [
     -88.77778,
     41.93389
@@ -1522,7 +1522,7 @@
    "conference": "Horizon League"
   },
   "ncaad1m:purdue-university-fort-wayne-purdue-fort-wayne": {
-   "name": "Purdue University Fort Wayne (Purdue Fort Wayne)",
+   "name": "Purdue University Fort Wayne",
    "coord": [
     -85.10902,
     41.11882
@@ -1645,7 +1645,7 @@
    "conference": "Ivy League"
   },
   "ncaad1m:university-of-pennsylvania-penn": {
-   "name": "University of Pennsylvania (Penn)",
+   "name": "University of Pennsylvania",
    "coord": [
     -75.19361,
     39.95194
@@ -1928,7 +1928,7 @@
    "conference": "Missouri Valley Conference"
   },
   "ncaad1m:university-of-illinois-chicago-uic": {
-   "name": "University of Illinois Chicago (UIC)",
+   "name": "University of Illinois Chicago",
    "coord": [
     -87.64925,
     41.87189
@@ -1954,7 +1954,7 @@
    "conference": "Missouri Valley Conference"
   },
   "ncaad1m:united-states-air-force-academy-air-force": {
-   "name": "United States Air Force Academy (Air Force)",
+   "name": "United States Air Force Academy",
    "coord": [
     -104.89278,
     39.01444
@@ -1999,7 +1999,7 @@
    "conference": "Mountain West Conference"
   },
   "ncaad1m:university-of-california-davis-uc-davis": {
-   "name": "University of California, Davis (UC Davis)",
+   "name": "University of California, Davis",
    "coord": [
     -121.75,
     38.54
@@ -2012,7 +2012,7 @@
    "conference": "Mountain West Conference"
   },
   "ncaad1m:university-of-nevada-las-vegas-unlv": {
-   "name": "University of Nevada, Las Vegas (UNLV)",
+   "name": "University of Nevada, Las Vegas",
    "coord": [
     -115.14376,
     36.10779
@@ -2115,7 +2115,7 @@
    "conference": "NEC"
   },
   "ncaad1m:long-island-university-liu": {
-   "name": "Long Island University (LIU)",
+   "name": "Long Island University",
    "coord": [
     -73.59389,
     40.81889
@@ -2193,7 +2193,7 @@
    "conference": "Ohio Valley Conference"
   },
   "ncaad1m:university-of-the-incarnate-word-uiw": {
-   "name": "University of the Incarnate Word (UIW)",
+   "name": "University of the Incarnate Word",
    "coord": [
     -98.4664,
     29.4669
@@ -2219,7 +2219,7 @@
    "conference": "Ohio Valley Conference"
   },
   "ncaad1m:southern-illinois-university-edwardsville-siu-edwardsville-siue": {
-   "name": "Southern Illinois University Edwardsville (SIU Edwardsville/SIUE)",
+   "name": "Southern Illinois University Edwardsville",
    "coord": [
     -90.01139,
     38.78246
@@ -2251,7 +2251,7 @@
    "conference": "Ohio Valley Conference"
   },
   "ncaad1m:university-of-texas-rio-grande-valley-utrgv": {
-   "name": "University of Texas Rio Grande Valley (UTRGV)",
+   "name": "University of Texas Rio Grande Valley",
    "coord": [
     -98.17416,
     26.30455
@@ -2290,7 +2290,7 @@
    "conference": "Pac-12 Conference"
   },
   "ncaad1m:california-polytechnic-state-university-san-luis-obispo-cal-poly": {
-   "name": "California Polytechnic State University, San Luis Obispo (Cal Poly)",
+   "name": "California Polytechnic State University, San Luis Obispo",
    "coord": [
     -120.65982,
     35.30167
@@ -2341,7 +2341,7 @@
    "conference": "Pac-12 Conference"
   },
   "ncaad1m:university-of-california-riverside-uc-riverside": {
-   "name": "University of California, Riverside (UC Riverside)",
+   "name": "University of California, Riverside",
    "coord": [
     -117.33111,
     33.97556
@@ -2354,7 +2354,7 @@
    "conference": "Pac-12 Conference"
   },
   "ncaad1m:university-of-california-san-diego-uc-san-diego-ucsd": {
-   "name": "University of California, San Diego (UC San Diego/UCSD)",
+   "name": "University of California, San Diego",
    "coord": [
     -117.23611,
     32.87889
@@ -2380,7 +2380,7 @@
    "conference": "Patriot League"
   },
   "ncaad1m:united-states-military-academy-army-army-west-point": {
-   "name": "United States Military Academy (Army/Army West Point)",
+   "name": "United States Military Academy",
    "coord": [
     -73.9575,
     41.3925
@@ -2490,7 +2490,7 @@
    "conference": "Patriot League"
   },
   "ncaad1m:united-states-naval-academy-navy-annapolis": {
-   "name": "United States Naval Academy (Navy/Annapolis)",
+   "name": "United States Naval Academy",
    "coord": [
     -76.48167,
     38.98417
@@ -2509,7 +2509,7 @@
    "conference": "Patriot League"
   },
   "ncaad1m:east-tennessee-state-university-etsu": {
-   "name": "East Tennessee State University (ETSU)",
+   "name": "East Tennessee State University",
    "coord": [
     -82.3692,
     36.3033
@@ -2561,7 +2561,7 @@
    "conference": "Southern Conference"
   },
   "ncaad1m:university-of-north-carolina-at-greensboro-unc-greensboro": {
-   "name": "University of North Carolina at Greensboro (UNC Greensboro)",
+   "name": "University of North Carolina at Greensboro",
    "coord": [
     -79.81289,
     36.07031
@@ -2580,7 +2580,7 @@
    "conference": "Southern Conference"
   },
   "ncaad1m:virginia-military-institute-vmi": {
-   "name": "Virginia Military Institute (VMI)",
+   "name": "Virginia Military Institute",
    "coord": [
     -79.4386,
     37.7903
@@ -2619,7 +2619,7 @@
    "conference": "The Summit League"
   },
   "ncaad1m:university-of-missouri-kansas-city-kansas-city": {
-   "name": "University of Missouri–Kansas City (Kansas City)",
+   "name": "University of Missouri–Kansas City",
    "coord": [
     -94.57558,
     39.03355
@@ -2632,7 +2632,7 @@
    "conference": "The Summit League"
   },
   "ncaad1m:university-of-nebraska-omaha-omaha": {
-   "name": "University of Nebraska Omaha (Omaha)",
+   "name": "University of Nebraska Omaha",
    "coord": [
     -96.0051,
     41.2596
@@ -2671,7 +2671,7 @@
    "conference": "The Summit League"
   },
   "ncaad1m:university-of-massachusetts-amherst-umass": {
-   "name": "University of Massachusetts Amherst (UMass)",
+   "name": "University of Massachusetts Amherst",
    "coord": [
     -72.52778,
     42.38889
@@ -2794,7 +2794,7 @@
    "conference": "Sun Belt Conference"
   },
   "ncaad1m:university-of-central-florida-ucf": {
-   "name": "University of Central Florida (UCF)",
+   "name": "University of Central Florida",
    "coord": [
     -81.1952,
     28.60765
@@ -2962,7 +2962,7 @@
    "conference": "UAC"
   },
   "ncaad1w:air-force": {
-   "name": "Air Force",
+   "name": "United States Air Force Academy",
    "coord": [
     -104.843,
     38.997
@@ -2981,7 +2981,7 @@
    "conference": "Mountain West"
   },
   "ncaad1w:akron": {
-   "name": "Akron",
+   "name": "University of Akron",
    "coord": [
     -81.5115,
     41.0752
@@ -3033,7 +3033,7 @@
    "conference": "SWAC"
   },
   "ncaad1w:albany": {
-   "name": "Albany",
+   "name": "University at Albany",
    "coord": [
     -73.82388,
     42.68619
@@ -3059,7 +3059,7 @@
    "conference": "SWAC"
   },
   "ncaad1w:american": {
-   "name": "American",
+   "name": "American University",
    "coord": [
     -77.08692,
     38.93706
@@ -3161,7 +3161,7 @@
    "conference": "SWAC"
   },
   "ncaad1w:army": {
-   "name": "Army",
+   "name": "United States Military Academy",
    "coord": [
     -73.96417,
     41.3875
@@ -3244,7 +3244,7 @@
    "conference": "Big 12"
   },
   "ncaad1w:bellarmine": {
-   "name": "Bellarmine",
+   "name": "Bellarmine University",
    "coord": [
     -85.703,
     38.2198
@@ -3257,7 +3257,7 @@
    "conference": "ASUN"
   },
   "ncaad1w:belmont": {
-   "name": "Belmont",
+   "name": "Belmont University",
    "coord": [
     -86.79661,
     36.13553
@@ -3270,7 +3270,7 @@
    "conference": "Missouri Valley"
   },
   "ncaad1w:binghamton": {
-   "name": "Binghamton",
+   "name": "Binghamton University",
    "coord": [
     -75.96989,
     42.08925
@@ -3334,7 +3334,7 @@
    "conference": "Patriot"
   },
   "ncaad1w:bowling-green": {
-   "name": "Bowling Green",
+   "name": "Bowling Green State University",
    "coord": [
     -83.64,
     41.38
@@ -3347,7 +3347,7 @@
    "conference": "MAC"
   },
   "ncaad1w:brown": {
-   "name": "Brown",
+   "name": "Brown University",
    "coord": [
     -71.40306,
     41.82611
@@ -3360,7 +3360,7 @@
    "conference": "Ivy League"
   },
   "ncaad1w:bryant": {
-   "name": "Bryant",
+   "name": "Bryant University",
    "coord": [
     -71.53241,
     41.92545
@@ -3373,7 +3373,7 @@
    "conference": "America East"
   },
   "ncaad1w:bucknell": {
-   "name": "Bucknell",
+   "name": "Bucknell University",
    "coord": [
     -76.8836,
     40.9546
@@ -3399,7 +3399,7 @@
    "conference": "MAC"
   },
   "ncaad1w:butler": {
-   "name": "Butler",
+   "name": "Butler University",
    "coord": [
     -86.16583,
     39.84444
@@ -3431,7 +3431,7 @@
    "conference": "Big 12"
   },
   "ncaad1w:cal-poly": {
-   "name": "Cal Poly",
+   "name": "California Polytechnic State University, San Luis Obispo",
    "coord": [
     -120.65982,
     35.30167
@@ -3444,7 +3444,7 @@
    "conference": "Big West"
   },
   "ncaad1w:cal-state-bakersfield": {
-   "name": "Cal State Bakersfield",
+   "name": "California State University, Bakersfield",
    "coord": [
     -119.10419,
     35.35042
@@ -3457,7 +3457,7 @@
    "conference": "Big West"
   },
   "ncaad1w:cal-state-fullerton": {
-   "name": "Cal State Fullerton",
+   "name": "California State University, Fullerton",
    "coord": [
     -117.88528,
     33.88056
@@ -3470,7 +3470,7 @@
    "conference": "Big West"
   },
   "ncaad1w:cal-state-northridge": {
-   "name": "Cal State Northridge",
+   "name": "California State University, Northridge",
    "coord": [
     -118.52833,
     34.24167
@@ -3483,7 +3483,7 @@
    "conference": "Big West"
   },
   "ncaad1w:california": {
-   "name": "California",
+   "name": "University of California, Berkeley",
    "coord": [
     -122.25833,
     37.87194
@@ -3496,7 +3496,7 @@
    "conference": "ACC"
   },
   "ncaad1w:california-baptist": {
-   "name": "California Baptist",
+   "name": "California Baptist University",
    "coord": [
     -117.425,
     33.93
@@ -3509,7 +3509,7 @@
    "conference": "Big West"
   },
   "ncaad1w:campbell": {
-   "name": "Campbell",
+   "name": "Campbell University",
    "coord": [
     -78.73944,
     35.40833
@@ -3522,7 +3522,7 @@
    "conference": "CAA"
   },
   "ncaad1w:canisius": {
-   "name": "Canisius",
+   "name": "Canisius University",
    "coord": [
     -78.85278,
     42.92528
@@ -3535,7 +3535,7 @@
    "conference": "Metro"
   },
   "ncaad1w:central-arkansas": {
-   "name": "Central Arkansas",
+   "name": "University of Central Arkansas",
    "coord": [
     -92.457,
     35.077
@@ -3548,7 +3548,7 @@
    "conference": "UAC"
   },
   "ncaad1w:central-connecticut": {
-   "name": "Central Connecticut",
+   "name": "Central Connecticut State University",
    "coord": [
     -72.765,
     41.693
@@ -3574,7 +3574,7 @@
    "conference": "MAC"
   },
   "ncaad1w:charleston": {
-   "name": "Charleston",
+   "name": "College of Charleston",
    "coord": [
     -79.93806,
     32.78417
@@ -3600,7 +3600,7 @@
    "conference": "Big South"
   },
   "ncaad1w:charlotte": {
-   "name": "Charlotte",
+   "name": "University of North Carolina at Charlotte",
    "coord": [
     -80.73809,
     35.3055
@@ -3632,7 +3632,7 @@
    "conference": "Southern"
   },
   "ncaad1w:chicago-state": {
-   "name": "Chicago State",
+   "name": "Chicago State University",
    "coord": [
     -87.80611,
     41.76472
@@ -3670,7 +3670,7 @@
    "conference": "Big 12"
   },
   "ncaad1w:clemson": {
-   "name": "Clemson",
+   "name": "Clemson University",
    "coord": [
     -82.83889,
     34.68167
@@ -3689,7 +3689,7 @@
    "conference": "ACC"
   },
   "ncaad1w:cleveland-state": {
-   "name": "Cleveland State",
+   "name": "Cleveland State University",
    "coord": [
     -81.6751,
     41.5017
@@ -3702,7 +3702,7 @@
    "conference": "Horizon"
   },
   "ncaad1w:coastal-carolina": {
-   "name": "Coastal Carolina",
+   "name": "Coastal Carolina University",
    "coord": [
     -79.01167,
     33.79472
@@ -3715,7 +3715,7 @@
    "conference": "Sun Belt"
   },
   "ncaad1w:colgate": {
-   "name": "Colgate",
+   "name": "Colgate University",
    "coord": [
     -75.53639,
     42.81944
@@ -3767,7 +3767,7 @@
    "conference": "Pac-12"
   },
   "ncaad1w:columbia": {
-   "name": "Columbia",
+   "name": "Columbia University",
    "coord": [
     -73.96194,
     40.8075
@@ -3780,7 +3780,7 @@
    "conference": "Ivy League"
   },
   "ncaad1w:cornell": {
-   "name": "Cornell",
+   "name": "Cornell University",
    "coord": [
     -76.48389,
     42.44917
@@ -3793,7 +3793,7 @@
    "conference": "Ivy League"
   },
   "ncaad1w:creighton": {
-   "name": "Creighton",
+   "name": "Creighton University",
    "coord": [
     -95.9394,
     41.26474
@@ -3812,7 +3812,7 @@
    "conference": "Big East"
   },
   "ncaad1w:dartmouth": {
-   "name": "Dartmouth",
+   "name": "Dartmouth College",
    "coord": [
     -72.28833,
     43.70333
@@ -3831,7 +3831,7 @@
    "conference": "Ivy League"
   },
   "ncaad1w:davidson": {
-   "name": "Davidson",
+   "name": "Davidson College",
    "coord": [
     -80.8453,
     35.49999
@@ -3844,7 +3844,7 @@
    "conference": "Atlantic 10"
   },
   "ncaad1w:dayton": {
-   "name": "Dayton",
+   "name": "University of Dayton",
    "coord": [
     -84.18,
     39.74056
@@ -3857,7 +3857,7 @@
    "conference": "Atlantic 10"
   },
   "ncaad1w:delaware": {
-   "name": "Delaware",
+   "name": "University of Delaware",
    "coord": [
     -75.75217,
     39.67911
@@ -3883,7 +3883,7 @@
    "conference": "NEC"
   },
   "ncaad1w:denver": {
-   "name": "Denver",
+   "name": "University of Denver",
    "coord": [
     -104.96222,
     39.67833
@@ -3896,7 +3896,7 @@
    "conference": "West Coast"
   },
   "ncaad1w:depaul": {
-   "name": "DePaul",
+   "name": "DePaul University",
    "coord": [
     -87.65354,
     41.92356
@@ -3909,7 +3909,7 @@
    "conference": "Big East"
   },
   "ncaad1w:detroit-mercy": {
-   "name": "Detroit Mercy",
+   "name": "University of Detroit Mercy",
    "coord": [
     -83.13981,
     42.41719
@@ -3922,7 +3922,7 @@
    "conference": "Horizon"
   },
   "ncaad1w:drake": {
-   "name": "Drake",
+   "name": "Drake University",
    "coord": [
     -93.65222,
     41.60111
@@ -3935,7 +3935,7 @@
    "conference": "Missouri Valley"
   },
   "ncaad1w:drexel": {
-   "name": "Drexel",
+   "name": "Drexel University",
    "coord": [
     -75.18869,
     39.95644
@@ -3948,7 +3948,7 @@
    "conference": "CAA"
   },
   "ncaad1w:duke": {
-   "name": "Duke",
+   "name": "Duke University",
    "coord": [
     -78.93889,
     36.00111
@@ -3961,7 +3961,7 @@
    "conference": "ACC"
   },
   "ncaad1w:duquesne": {
-   "name": "Duquesne",
+   "name": "Duquesne University",
    "coord": [
     -79.99,
     40.43556
@@ -3993,7 +3993,7 @@
    "conference": "American"
   },
   "ncaad1w:east-tennessee-state": {
-   "name": "East Tennessee State",
+   "name": "East Tennessee State University",
    "coord": [
     -82.3692,
     36.3033
@@ -4019,7 +4019,7 @@
    "conference": "Southland"
   },
   "ncaad1w:eastern-illinois": {
-   "name": "Eastern Illinois",
+   "name": "Eastern Illinois University",
    "coord": [
     -88.17528,
     39.48444
@@ -4071,7 +4071,7 @@
    "conference": "Big Sky"
   },
   "ncaad1w:elon": {
-   "name": "Elon",
+   "name": "Elon University",
    "coord": [
     -79.50083,
     36.10639
@@ -4084,7 +4084,7 @@
    "conference": "CAA"
   },
   "ncaad1w:evansville": {
-   "name": "Evansville",
+   "name": "University of Evansville",
    "coord": [
     -87.53167,
     37.97139
@@ -4097,7 +4097,7 @@
    "conference": "Missouri Valley"
   },
   "ncaad1w:fairfield": {
-   "name": "Fairfield",
+   "name": "Fairfield University",
    "coord": [
     -73.2903,
     41.1815
@@ -4110,7 +4110,7 @@
    "conference": "Metro"
   },
   "ncaad1w:fairleigh-dickinson": {
-   "name": "Fairleigh Dickinson",
+   "name": "Fairleigh Dickinson University",
    "coord": [
     -74.02928,
     40.89797
@@ -4123,7 +4123,7 @@
    "conference": "NEC"
   },
   "ncaad1w:fiu": {
-   "name": "FIU",
+   "name": "Florida International University",
    "coord": [
     -80.3732,
     25.7529
@@ -4149,7 +4149,7 @@
    "conference": "SEC"
   },
   "ncaad1w:florida-atlantic": {
-   "name": "Florida Atlantic",
+   "name": "Florida Atlantic University",
    "coord": [
     -80.1017,
     26.3712
@@ -4162,7 +4162,7 @@
    "conference": "American"
   },
   "ncaad1w:florida-gulf-coast": {
-   "name": "Florida Gulf Coast",
+   "name": "Florida Gulf Coast University",
    "coord": [
     -81.7729,
     26.4625
@@ -4188,7 +4188,7 @@
    "conference": "ACC"
   },
   "ncaad1w:fordham": {
-   "name": "Fordham",
+   "name": "Fordham University",
    "coord": [
     -73.88278,
     40.86167
@@ -4220,7 +4220,7 @@
    "conference": "Pac-12"
   },
   "ncaad1w:furman": {
-   "name": "Furman",
+   "name": "Furman University",
    "coord": [
     -82.43556,
     34.92583
@@ -4233,7 +4233,7 @@
    "conference": "Southern"
   },
   "ncaad1w:gardner-webb": {
-   "name": "Gardner–Webb",
+   "name": "Gardner–Webb University",
    "coord": [
     -81.6706,
     35.2475
@@ -4246,7 +4246,7 @@
    "conference": "Big South"
   },
   "ncaad1w:george-mason": {
-   "name": "George Mason",
+   "name": "George Mason University",
    "coord": [
     -77.3075,
     38.8308
@@ -4259,7 +4259,7 @@
    "conference": "Atlantic 10"
   },
   "ncaad1w:george-washington": {
-   "name": "George Washington",
+   "name": "George Washington University",
    "coord": [
     -77.05083,
     38.90083
@@ -4272,7 +4272,7 @@
    "conference": "Atlantic 10"
   },
   "ncaad1w:georgetown": {
-   "name": "Georgetown",
+   "name": "Georgetown University",
    "coord": [
     -77.07278,
     38.90722
@@ -4304,7 +4304,7 @@
    "conference": "SEC"
   },
   "ncaad1w:georgia-southern": {
-   "name": "Georgia Southern",
+   "name": "Georgia Southern University",
    "coord": [
     -81.7767,
     32.4194
@@ -4317,7 +4317,7 @@
    "conference": "Sun Belt"
   },
   "ncaad1w:georgia-state": {
-   "name": "Georgia State",
+   "name": "Georgia State University",
    "coord": [
     -84.3861,
     33.7528
@@ -4330,7 +4330,7 @@
    "conference": "Sun Belt"
   },
   "ncaad1w:gonzaga": {
-   "name": "Gonzaga",
+   "name": "Gonzaga University",
    "coord": [
     -117.40235,
     47.66721
@@ -4356,7 +4356,7 @@
    "conference": "SWAC"
   },
   "ncaad1w:grand-canyon": {
-   "name": "Grand Canyon",
+   "name": "Grand Canyon University",
    "coord": [
     -112.13,
     33.5125
@@ -4369,7 +4369,7 @@
    "conference": "Mountain West"
   },
   "ncaad1w:green-bay": {
-   "name": "Green Bay",
+   "name": "University of Wisconsin–Green Bay",
    "coord": [
     -87.9208,
     44.53
@@ -4395,7 +4395,7 @@
    "conference": "CAA"
   },
   "ncaad1w:harvard": {
-   "name": "Harvard",
+   "name": "Harvard University",
    "coord": [
     -71.11694,
     42.37444
@@ -4421,7 +4421,7 @@
    "conference": "Mountain West"
   },
   "ncaad1w:high-point": {
-   "name": "High Point",
+   "name": "High Point University",
    "coord": [
     -79.9955,
     35.9741
@@ -4434,7 +4434,7 @@
    "conference": "Big South"
   },
   "ncaad1w:hofstra": {
-   "name": "Hofstra",
+   "name": "Hofstra University",
    "coord": [
     -73.60046,
     40.71461
@@ -4447,7 +4447,7 @@
    "conference": "CAA"
   },
   "ncaad1w:holy-cross": {
-   "name": "Holy Cross",
+   "name": "College of the Holy Cross",
    "coord": [
     -71.80833,
     42.23917
@@ -4473,7 +4473,7 @@
    "conference": "Big 12"
   },
   "ncaad1w:houston-christian": {
-   "name": "Houston Christian",
+   "name": "Houston Christian University",
    "coord": [
     -95.515,
     29.694
@@ -4486,7 +4486,7 @@
    "conference": "Southland"
   },
   "ncaad1w:howard": {
-   "name": "Howard",
+   "name": "Howard University",
    "coord": [
     -77.0208,
     38.9255
@@ -4563,7 +4563,7 @@
    "conference": "Missouri Valley"
   },
   "ncaad1w:incarnate-word": {
-   "name": "Incarnate Word",
+   "name": "University of the Incarnate Word",
    "coord": [
     -98.4664,
     29.4669
@@ -4576,7 +4576,7 @@
    "conference": "Southland"
   },
   "ncaad1w:indiana": {
-   "name": "Indiana",
+   "name": "Indiana University Bloomington",
    "coord": [
     -86.52139,
     39.16722
@@ -4602,7 +4602,7 @@
    "conference": "Missouri Valley"
   },
   "ncaad1w:iona": {
-   "name": "Iona",
+   "name": "Iona University",
    "coord": [
     -73.78556,
     40.92694
@@ -4653,7 +4653,7 @@
    "conference": "Big 12"
   },
   "ncaad1w:iu-indy": {
-   "name": "IU Indy",
+   "name": "Indiana University Indianapolis",
    "coord": [
     -86.17636,
     39.774
@@ -4679,7 +4679,7 @@
    "conference": "SWAC"
   },
   "ncaad1w:jacksonville": {
-   "name": "Jacksonville",
+   "name": "Jacksonville University",
    "coord": [
     -81.6046,
     30.3532
@@ -4705,7 +4705,7 @@
    "conference": "CUSA"
   },
   "ncaad1w:james-madison": {
-   "name": "James Madison",
+   "name": "James Madison University",
    "coord": [
     -78.87375,
     38.43844
@@ -4731,7 +4731,7 @@
    "conference": "Big 12"
   },
   "ncaad1w:kansas-city": {
-   "name": "Kansas City",
+   "name": "University of Missouri–Kansas City",
    "coord": [
     -94.57558,
     39.03355
@@ -4789,7 +4789,7 @@
    "conference": "MAC"
   },
   "ncaad1w:kentucky": {
-   "name": "Kentucky",
+   "name": "University of Kentucky",
    "coord": [
     -84.50528,
     38.02278
@@ -4808,7 +4808,7 @@
    "conference": "SEC"
   },
   "ncaad1w:la-salle": {
-   "name": "La Salle",
+   "name": "La Salle University",
    "coord": [
     -75.15423,
     40.03755
@@ -4827,7 +4827,7 @@
    "conference": "Atlantic 10"
   },
   "ncaad1w:lafayette": {
-   "name": "Lafayette",
+   "name": "Lafayette College",
    "coord": [
     -75.20806,
     40.69861
@@ -4853,7 +4853,7 @@
    "conference": "Southland"
   },
   "ncaad1w:le-moyne": {
-   "name": "Le Moyne",
+   "name": "Le Moyne College",
    "coord": [
     -76.0864,
     43.0481
@@ -4866,7 +4866,7 @@
    "conference": "NEC"
   },
   "ncaad1w:lehigh": {
-   "name": "Lehigh",
+   "name": "Lehigh University",
    "coord": [
     -75.379,
     40.60717
@@ -4879,7 +4879,7 @@
    "conference": "Patriot"
   },
   "ncaad1w:liberty": {
-   "name": "Liberty",
+   "name": "Liberty University",
    "coord": [
     -79.18018,
     37.35242
@@ -4892,7 +4892,7 @@
    "conference": "CUSA"
   },
   "ncaad1w:lindenwood": {
-   "name": "Lindenwood",
+   "name": "Lindenwood University",
    "coord": [
     -90.5019,
     38.7866
@@ -4905,7 +4905,7 @@
    "conference": "Ohio Valley"
   },
   "ncaad1w:lipscomb": {
-   "name": "Lipscomb",
+   "name": "Lipscomb University",
    "coord": [
     -86.7976,
     36.1058
@@ -4931,7 +4931,7 @@
    "conference": "UAC"
   },
   "ncaad1w:liu": {
-   "name": "LIU",
+   "name": "Long Island University",
    "coord": [
     -73.59389,
     40.81889
@@ -4957,7 +4957,7 @@
    "conference": "Big West"
   },
   "ncaad1w:longwood": {
-   "name": "Longwood",
+   "name": "Longwood University",
    "coord": [
     -78.39419,
     37.30156
@@ -5009,7 +5009,7 @@
    "conference": "Sun Belt"
   },
   "ncaad1w:louisville": {
-   "name": "Louisville",
+   "name": "University of Louisville",
    "coord": [
     -85.76022,
     38.21502
@@ -5022,7 +5022,7 @@
    "conference": "ACC"
   },
   "ncaad1w:loyola-chicago": {
-   "name": "Loyola Chicago",
+   "name": "Loyola University Chicago",
    "coord": [
     -87.62389,
     41.89722
@@ -5035,7 +5035,7 @@
    "conference": "Atlantic 10"
   },
   "ncaad1w:loyola-md": {
-   "name": "Loyola (MD)",
+   "name": "Loyola University Maryland",
    "coord": [
     -76.61917,
     39.34639
@@ -5048,7 +5048,7 @@
    "conference": "Patriot"
   },
   "ncaad1w:loyola-marymount": {
-   "name": "Loyola Marymount",
+   "name": "Loyola Marymount University",
    "coord": [
     -118.418,
     33.97
@@ -5087,7 +5087,7 @@
    "conference": "America East"
   },
   "ncaad1w:manhattan": {
-   "name": "Manhattan",
+   "name": "Manhattan University",
    "coord": [
     -73.90194,
     40.88944
@@ -5100,7 +5100,7 @@
    "conference": "Metro"
   },
   "ncaad1w:marist": {
-   "name": "Marist",
+   "name": "Marist University",
    "coord": [
     -73.9335,
     41.726
@@ -5113,7 +5113,7 @@
    "conference": "Metro"
   },
   "ncaad1w:marquette": {
-   "name": "Marquette",
+   "name": "Marquette University",
    "coord": [
     -87.9325,
     43.03917
@@ -5126,7 +5126,7 @@
    "conference": "Big East"
   },
   "ncaad1w:marshall": {
-   "name": "Marshall",
+   "name": "Marshall University",
    "coord": [
     -82.4205,
     38.4251
@@ -5139,7 +5139,7 @@
    "conference": "Sun Belt"
   },
   "ncaad1w:maryland": {
-   "name": "Maryland",
+   "name": "University of Maryland, College Park",
    "coord": [
     -76.9425,
     38.98806
@@ -5165,7 +5165,7 @@
    "conference": "Southland"
   },
   "ncaad1w:memphis": {
-   "name": "Memphis",
+   "name": "University of Memphis",
    "coord": [
     -89.93722,
     35.11889
@@ -5178,7 +5178,7 @@
    "conference": "American"
   },
   "ncaad1w:mercer": {
-   "name": "Mercer",
+   "name": "Mercer University",
    "coord": [
     -83.64861,
     32.82917
@@ -5191,7 +5191,7 @@
    "conference": "Southern"
   },
   "ncaad1w:mercyhurst": {
-   "name": "Mercyhurst",
+   "name": "Mercyhurst University",
    "coord": [
     -80.0537,
     42.1052
@@ -5204,7 +5204,7 @@
    "conference": "NEC"
   },
   "ncaad1w:merrimack": {
-   "name": "Merrimack",
+   "name": "Merrimack College",
    "coord": [
     -71.12257,
     42.66771
@@ -5249,7 +5249,7 @@
    "conference": "MAC"
   },
   "ncaad1w:michigan": {
-   "name": "Michigan",
+   "name": "University of Michigan",
    "coord": [
     -83.73806,
     42.27694
@@ -5262,7 +5262,7 @@
    "conference": "Big Ten"
   },
   "ncaad1w:michigan-state": {
-   "name": "Michigan State",
+   "name": "Michigan State University",
    "coord": [
     -84.48472,
     42.72806
@@ -5294,7 +5294,7 @@
    "conference": "CUSA"
   },
   "ncaad1w:milwaukee": {
-   "name": "Milwaukee",
+   "name": "University of Wisconsin–Milwaukee",
    "coord": [
     -87.88291,
     43.07503
@@ -5346,7 +5346,7 @@
    "conference": "SEC"
   },
   "ncaad1w:missouri-state": {
-   "name": "Missouri State",
+   "name": "Missouri State University",
    "coord": [
     -93.28079,
     37.19971
@@ -5359,7 +5359,7 @@
    "conference": "CUSA"
   },
   "ncaad1w:monmouth": {
-   "name": "Monmouth",
+   "name": "Monmouth University",
    "coord": [
     -74.006,
     40.28
@@ -5398,7 +5398,7 @@
    "conference": "Ohio Valley"
   },
   "ncaad1w:mount-st-mary-s": {
-   "name": "Mount St. Mary's",
+   "name": "Mount St. Mary's University",
    "coord": [
     -77.353,
     39.682
@@ -5424,7 +5424,7 @@
    "conference": "Missouri Valley"
   },
   "ncaad1w:navy": {
-   "name": "Navy",
+   "name": "United States Naval Academy",
    "coord": [
     -76.507,
     38.985
@@ -5443,7 +5443,7 @@
    "conference": "Patriot"
   },
   "ncaad1w:nc-state": {
-   "name": "NC State",
+   "name": "North Carolina State University",
    "coord": [
     -78.67056,
     35.78722
@@ -5488,7 +5488,7 @@
    "conference": "Mountain West"
   },
   "ncaad1w:new-hampshire": {
-   "name": "New Hampshire",
+   "name": "University of New Hampshire",
    "coord": [
     -70.93222,
     43.13639
@@ -5501,7 +5501,7 @@
    "conference": "America East"
   },
   "ncaad1w:new-haven": {
-   "name": "New Haven",
+   "name": "University of New Haven",
    "coord": [
     -72.9622,
     41.2919
@@ -5540,7 +5540,7 @@
    "conference": "CUSA"
   },
   "ncaad1w:niagara": {
-   "name": "Niagara",
+   "name": "Niagara University",
    "coord": [
     -79.0378,
     43.1379
@@ -5565,7 +5565,7 @@
    "conference": "Southland"
   },
   "ncaad1w:njit": {
-   "name": "NJIT",
+   "name": "New Jersey Institute of Technology",
    "coord": [
     -74.179,
     40.742
@@ -5591,7 +5591,7 @@
    "conference": "UAC"
   },
   "ncaad1w:north-carolina": {
-   "name": "North Carolina",
+   "name": "University of North Carolina at Chapel Hill",
    "coord": [
     -79.04917,
     35.90861
@@ -5636,7 +5636,7 @@
    "conference": "Summit"
   },
   "ncaad1w:north-florida": {
-   "name": "North Florida",
+   "name": "University of North Florida",
    "coord": [
     -81.5097,
     30.2619
@@ -5662,7 +5662,7 @@
    "conference": "American"
   },
   "ncaad1w:northeastern": {
-   "name": "Northeastern",
+   "name": "Northeastern University",
    "coord": [
     -71.11389,
     42.33694
@@ -5707,7 +5707,7 @@
    "conference": "Big Sky"
   },
   "ncaad1w:northern-illinois": {
-   "name": "Northern Illinois",
+   "name": "Northern Illinois University",
    "coord": [
     -88.77778,
     41.93389
@@ -5733,7 +5733,7 @@
    "conference": "Missouri Valley"
   },
   "ncaad1w:northern-kentucky": {
-   "name": "Northern Kentucky",
+   "name": "Northern Kentucky University",
    "coord": [
     -84.46528,
     39.03222
@@ -5746,7 +5746,7 @@
    "conference": "Horizon"
   },
   "ncaad1w:northwestern": {
-   "name": "Northwestern",
+   "name": "Northwestern University",
    "coord": [
     -87.67527,
     42.05646
@@ -5772,7 +5772,7 @@
    "conference": "Southland"
   },
   "ncaad1w:notre-dame": {
-   "name": "Notre Dame",
+   "name": "University of Notre Dame",
    "coord": [
     -86.23889,
     41.7
@@ -5785,7 +5785,7 @@
    "conference": "ACC"
   },
   "ncaad1w:oakland": {
-   "name": "Oakland",
+   "name": "Oakland University",
    "coord": [
     -83.21578,
     42.67266
@@ -5811,7 +5811,7 @@
    "conference": "MAC"
   },
   "ncaad1w:ohio-state": {
-   "name": "Ohio State",
+   "name": "Ohio State University",
    "coord": [
     -83.01972,
     40.00167
@@ -5862,7 +5862,7 @@
    "conference": "Big 12"
   },
   "ncaad1w:old-dominion": {
-   "name": "Old Dominion",
+   "name": "Old Dominion University",
    "coord": [
     -76.30522,
     36.88654
@@ -5888,7 +5888,7 @@
    "conference": "SEC"
   },
   "ncaad1w:omaha": {
-   "name": "Omaha",
+   "name": "University of Nebraska Omaha",
    "coord": [
     -96.0051,
     41.2596
@@ -5901,7 +5901,7 @@
    "conference": "Summit"
   },
   "ncaad1w:oral-roberts": {
-   "name": "Oral Roberts",
+   "name": "Oral Roberts University",
    "coord": [
     -95.95245,
     36.05056
@@ -5927,7 +5927,7 @@
    "conference": "Big Ten"
   },
   "ncaad1w:oregon-state": {
-   "name": "Oregon State",
+   "name": "Oregon State University",
    "coord": [
     -123.27889,
     44.56583
@@ -5940,7 +5940,7 @@
    "conference": "Pac-12"
   },
   "ncaad1w:pacific": {
-   "name": "Pacific",
+   "name": "University of the Pacific",
    "coord": [
     -121.31444,
     37.97722
@@ -5953,7 +5953,7 @@
    "conference": "West Coast"
   },
   "ncaad1w:penn": {
-   "name": "Penn",
+   "name": "University of Pennsylvania",
    "coord": [
     -75.19361,
     39.95194
@@ -5966,7 +5966,7 @@
    "conference": "Ivy League"
   },
   "ncaad1w:penn-state": {
-   "name": "Penn State",
+   "name": "Pennsylvania State University",
    "coord": [
     -77.86278,
     40.79611
@@ -5992,7 +5992,7 @@
    "conference": "West Coast"
   },
   "ncaad1w:pittsburgh": {
-   "name": "Pittsburgh",
+   "name": "University of Pittsburgh",
    "coord": [
     -79.95327,
     40.44456
@@ -6005,7 +6005,7 @@
    "conference": "ACC"
   },
   "ncaad1w:portland": {
-   "name": "Portland",
+   "name": "University of Portland",
    "coord": [
     -122.72722,
     45.5725
@@ -6044,7 +6044,7 @@
    "conference": "SWAC"
   },
   "ncaad1w:presbyterian": {
-   "name": "Presbyterian",
+   "name": "Presbyterian College",
    "coord": [
     -81.87,
     34.46444
@@ -6057,7 +6057,7 @@
    "conference": "Big South"
   },
   "ncaad1w:princeton": {
-   "name": "Princeton",
+   "name": "Princeton University",
    "coord": [
     -74.65611,
     40.34528
@@ -6070,7 +6070,7 @@
    "conference": "Ivy League"
   },
   "ncaad1w:providence": {
-   "name": "Providence",
+   "name": "Providence College",
    "coord": [
     -71.435,
     41.84389
@@ -6096,7 +6096,7 @@
    "conference": "Big Ten"
   },
   "ncaad1w:purdue-fort-wayne": {
-   "name": "Purdue Fort Wayne",
+   "name": "Purdue University Fort Wayne",
    "coord": [
     -85.10902,
     41.11882
@@ -6109,7 +6109,7 @@
    "conference": "Horizon"
   },
   "ncaad1w:queens": {
-   "name": "Queens",
+   "name": "Queens University of Charlotte",
    "coord": [
     -80.8323,
     35.1888
@@ -6122,7 +6122,7 @@
    "conference": "ASUN"
   },
   "ncaad1w:quinnipiac": {
-   "name": "Quinnipiac",
+   "name": "Quinnipiac University",
    "coord": [
     -72.8945,
     41.42011
@@ -6135,7 +6135,7 @@
    "conference": "Metro"
   },
   "ncaad1w:radford": {
-   "name": "Radford",
+   "name": "Radford University",
    "coord": [
     -80.55759,
     37.1387
@@ -6148,7 +6148,7 @@
    "conference": "Big South"
   },
   "ncaad1w:rhode-island": {
-   "name": "Rhode Island",
+   "name": "University of Rhode Island",
    "coord": [
     -71.5258,
     41.4807
@@ -6193,7 +6193,7 @@
    "conference": "Atlantic 10"
   },
   "ncaad1w:rider": {
-   "name": "Rider",
+   "name": "Rider University",
    "coord": [
     -74.738,
     40.28
@@ -6206,7 +6206,7 @@
    "conference": "Metro"
   },
   "ncaad1w:robert-morris": {
-   "name": "Robert Morris",
+   "name": "Robert Morris University",
    "coord": [
     -80.2107,
     40.5206
@@ -6219,7 +6219,7 @@
    "conference": "Horizon"
   },
   "ncaad1w:rutgers": {
-   "name": "Rutgers",
+   "name": "Rutgers University–New Brunswick",
    "coord": [
     -74.46371,
     40.51853
@@ -6238,7 +6238,7 @@
    "conference": "Big Ten"
   },
   "ncaad1w:sacramento-state": {
-   "name": "Sacramento State",
+   "name": "California State University, Sacramento",
    "coord": [
     -121.428,
     38.56639
@@ -6251,7 +6251,7 @@
    "conference": "Big West"
   },
   "ncaad1w:sacred-heart": {
-   "name": "Sacred Heart",
+   "name": "Sacred Heart University",
    "coord": [
     -73.2419,
     41.2214
@@ -6264,7 +6264,7 @@
    "conference": "Metro"
   },
   "ncaad1w:st-bonaventure": {
-   "name": "St. Bonaventure",
+   "name": "St. Bonaventure University",
    "coord": [
     -78.4813,
     42.0781
@@ -6277,7 +6277,7 @@
    "conference": "Atlantic 10"
   },
   "ncaad1w:st-john-s": {
-   "name": "St. John's",
+   "name": "St. John's University",
    "coord": [
     -73.79556,
     40.72194
@@ -6290,7 +6290,7 @@
    "conference": "Big East"
   },
   "ncaad1w:saint-joseph-s": {
-   "name": "Saint Joseph's",
+   "name": "Saint Joseph's University",
    "coord": [
     -75.23889,
     39.99528
@@ -6303,7 +6303,7 @@
    "conference": "Atlantic 10"
   },
   "ncaad1w:saint-louis": {
-   "name": "Saint Louis",
+   "name": "Saint Louis University",
    "coord": [
     -90.23039,
     38.6346
@@ -6322,7 +6322,7 @@
    "conference": "Atlantic 10"
   },
   "ncaad1w:saint-mary-s": {
-   "name": "Saint Mary's",
+   "name": "Saint Mary's College of California",
    "coord": [
     -122.10917,
     37.84139
@@ -6335,7 +6335,7 @@
    "conference": "West Coast"
   },
   "ncaad1w:saint-peter-s": {
-   "name": "Saint Peter's",
+   "name": "Saint Peter's University",
    "coord": [
     -74.07104,
     40.72703
@@ -6348,7 +6348,7 @@
    "conference": "Metro"
   },
   "ncaad1w:st-thomas": {
-   "name": "St. Thomas",
+   "name": "University of St. Thomas",
    "coord": [
     -93.19342,
     44.94026
@@ -6387,7 +6387,7 @@
    "conference": "Southern"
   },
   "ncaad1w:san-diego": {
-   "name": "San Diego",
+   "name": "University of San Diego",
    "coord": [
     -117.1837,
     32.7731
@@ -6406,7 +6406,7 @@
    "conference": "West Coast"
   },
   "ncaad1w:san-diego-state": {
-   "name": "San Diego State",
+   "name": "San Diego State University",
    "coord": [
     -117.07222,
     32.77528
@@ -6419,7 +6419,7 @@
    "conference": "Pac-12"
   },
   "ncaad1w:san-francisco": {
-   "name": "San Francisco",
+   "name": "University of San Francisco",
    "coord": [
     -122.45194,
     37.77944
@@ -6432,7 +6432,7 @@
    "conference": "West Coast"
   },
   "ncaad1w:san-jose-state": {
-   "name": "San Jose State",
+   "name": "San Jose State University",
    "coord": [
     -121.88111,
     37.33556
@@ -6445,7 +6445,7 @@
    "conference": "Mountain West"
   },
   "ncaad1w:santa-clara": {
-   "name": "Santa Clara",
+   "name": "Santa Clara University",
    "coord": [
     -121.93806,
     37.34917
@@ -6458,7 +6458,7 @@
    "conference": "West Coast"
   },
   "ncaad1w:seattle": {
-   "name": "Seattle",
+   "name": "Seattle University",
    "coord": [
     -122.319,
     47.61007
@@ -6471,7 +6471,7 @@
    "conference": "West Coast"
   },
   "ncaad1w:seton-hall": {
-   "name": "Seton Hall",
+   "name": "Seton Hall University",
    "coord": [
     -74.24663,
     40.74314
@@ -6484,7 +6484,7 @@
    "conference": "Big East"
   },
   "ncaad1w:siena": {
-   "name": "Siena",
+   "name": "Siena University",
    "coord": [
     -73.7536,
     42.7183
@@ -6496,7 +6496,7 @@
    "conference": "Metro"
   },
   "ncaad1w:siu-edwardsville": {
-   "name": "SIU Edwardsville",
+   "name": "Southern Illinois University Edwardsville",
    "coord": [
     -90.01139,
     38.78246
@@ -6515,7 +6515,7 @@
    "conference": "Ohio Valley"
   },
   "ncaad1w:smu": {
-   "name": "SMU",
+   "name": "Southern Methodist University",
    "coord": [
     -96.78487,
     32.84411
@@ -6541,7 +6541,7 @@
    "conference": "Sun Belt"
   },
   "ncaad1w:south-carolina": {
-   "name": "South Carolina",
+   "name": "University of South Carolina",
    "coord": [
     -81.025,
     33.9877
@@ -6599,7 +6599,7 @@
    "conference": "Summit"
   },
   "ncaad1w:south-florida": {
-   "name": "South Florida",
+   "name": "University of South Florida",
    "coord": [
     -82.41,
     28.06
@@ -6664,7 +6664,7 @@
    "conference": "Missouri Valley"
   },
   "ncaad1w:southern-indiana": {
-   "name": "Southern Indiana",
+   "name": "University of Southern Indiana",
    "coord": [
     -87.6775,
     37.9625
@@ -6709,7 +6709,7 @@
    "conference": "Big Sky"
   },
   "ncaad1w:stanford": {
-   "name": "Stanford",
+   "name": "Stanford University",
    "coord": [
     -122.17,
     37.4275
@@ -6735,7 +6735,7 @@
    "conference": "Southland"
   },
   "ncaad1w:stetson": {
-   "name": "Stetson",
+   "name": "Stetson University",
    "coord": [
     -81.30264,
     29.03497
@@ -6748,7 +6748,7 @@
    "conference": "ASUN"
   },
   "ncaad1w:stonehill": {
-   "name": "Stonehill",
+   "name": "Stonehill College",
    "coord": [
     -71.0767,
     42.0595
@@ -6761,7 +6761,7 @@
    "conference": "NEC"
   },
   "ncaad1w:stony-brook": {
-   "name": "Stony Brook",
+   "name": "Stony Brook University",
    "coord": [
     -73.12417,
     40.91889
@@ -6780,7 +6780,7 @@
    "conference": "CAA"
   },
   "ncaad1w:syracuse": {
-   "name": "Syracuse",
+   "name": "Syracuse University",
    "coord": [
     -76.134,
     43.03764
@@ -6824,7 +6824,7 @@
    "conference": "Big 12"
   },
   "ncaad1w:temple": {
-   "name": "Temple",
+   "name": "Temple University",
    "coord": [
     -75.15444,
     39.98139
@@ -7005,7 +7005,7 @@
    "conference": "Sun Belt"
   },
   "ncaad1w:tulsa": {
-   "name": "Tulsa",
+   "name": "University of Tulsa",
    "coord": [
     -95.94389,
     36.14861
@@ -7024,7 +7024,7 @@
    "conference": "American"
   },
   "ncaad1w:uab": {
-   "name": "UAB",
+   "name": "University of Alabama at Birmingham",
    "coord": [
     -86.8075,
     33.5
@@ -7037,7 +7037,7 @@
    "conference": "American"
   },
   "ncaad1w:uc-davis": {
-   "name": "UC Davis",
+   "name": "University of California, Davis",
    "coord": [
     -121.75,
     38.54
@@ -7050,7 +7050,7 @@
    "conference": "Mountain West"
   },
   "ncaad1w:uc-irvine": {
-   "name": "UC Irvine",
+   "name": "University of California, Irvine",
    "coord": [
     -117.84264,
     33.64535
@@ -7063,7 +7063,7 @@
    "conference": "Big West"
   },
   "ncaad1w:uc-riverside": {
-   "name": "UC Riverside",
+   "name": "University of California, Riverside",
    "coord": [
     -117.33111,
     33.97556
@@ -7076,7 +7076,7 @@
    "conference": "Big West"
   },
   "ncaad1w:uc-san-diego": {
-   "name": "UC San Diego",
+   "name": "University of California, San Diego",
    "coord": [
     -117.23611,
     32.87889
@@ -7089,7 +7089,7 @@
    "conference": "Big West"
   },
   "ncaad1w:uc-santa-barbara": {
-   "name": "UC Santa Barbara",
+   "name": "University of California, Santa Barbara",
    "coord": [
     -119.854,
     34.42
@@ -7108,7 +7108,7 @@
    "conference": "Big West"
   },
   "ncaad1w:ucf": {
-   "name": "UCF",
+   "name": "University of Central Florida",
    "coord": [
     -81.1952,
     28.60765
@@ -7127,7 +7127,7 @@
    "conference": "Big 12"
   },
   "ncaad1w:ucla": {
-   "name": "UCLA",
+   "name": "University of California, Los Angeles",
    "coord": [
     -118.44278,
     34.07222
@@ -7140,7 +7140,7 @@
    "conference": "Big Ten"
   },
   "ncaad1w:uconn": {
-   "name": "UConn",
+   "name": "University of Connecticut",
    "coord": [
     -72.2525,
     41.80722
@@ -7153,7 +7153,7 @@
    "conference": "Big East"
   },
   "ncaad1w:uic": {
-   "name": "UIC",
+   "name": "University of Illinois Chicago",
    "coord": [
     -87.64925,
     41.87189
@@ -7166,7 +7166,7 @@
    "conference": "Missouri Valley"
   },
   "ncaad1w:umass": {
-   "name": "UMass",
+   "name": "University of Massachusetts Amherst",
    "coord": [
     -72.52778,
     42.38889
@@ -7179,7 +7179,7 @@
    "conference": "MAC"
   },
   "ncaad1w:umass-lowell": {
-   "name": "UMass Lowell",
+   "name": "University of Massachusetts Lowell",
    "coord": [
     -71.323,
     42.65
@@ -7192,7 +7192,7 @@
    "conference": "America East"
   },
   "ncaad1w:umbc": {
-   "name": "UMBC",
+   "name": "University of Maryland, Baltimore County",
    "coord": [
     -76.71139,
     39.25556
@@ -7205,7 +7205,7 @@
    "conference": "America East"
   },
   "ncaad1w:unc-asheville": {
-   "name": "UNC Asheville",
+   "name": "University of North Carolina at Asheville",
    "coord": [
     -82.56614,
     35.61619
@@ -7218,7 +7218,7 @@
    "conference": "Big South"
   },
   "ncaad1w:unc-greensboro": {
-   "name": "UNC Greensboro",
+   "name": "University of North Carolina at Greensboro",
    "coord": [
     -79.81289,
     36.07031
@@ -7237,7 +7237,7 @@
    "conference": "Southern"
   },
   "ncaad1w:unc-wilmington": {
-   "name": "UNC Wilmington",
+   "name": "University of North Carolina Wilmington",
    "coord": [
     -77.87333,
     34.22583
@@ -7250,7 +7250,7 @@
    "conference": "CAA"
   },
   "ncaad1w:unlv": {
-   "name": "UNLV",
+   "name": "University of Nevada, Las Vegas",
    "coord": [
     -115.14376,
     36.10779
@@ -7276,7 +7276,7 @@
    "conference": "Big Ten"
   },
   "ncaad1w:usc-upstate": {
-   "name": "USC Upstate",
+   "name": "University of South Carolina Upstate",
    "coord": [
     -81.97056,
     34.9975
@@ -7328,7 +7328,7 @@
    "conference": "Pac-12"
   },
   "ncaad1w:utah-tech": {
-   "name": "Utah Tech",
+   "name": "Utah Tech University",
    "coord": [
     -113.578,
     37.0953
@@ -7341,7 +7341,7 @@
    "conference": "Big Sky"
   },
   "ncaad1w:utah-valley": {
-   "name": "Utah Valley",
+   "name": "Utah Valley University",
    "coord": [
     -111.71389,
     40.27778
@@ -7367,7 +7367,7 @@
    "conference": "Mountain West"
   },
   "ncaad1w:ut-rio-grande-valley": {
-   "name": "UT Rio Grande Valley",
+   "name": "University of Texas Rio Grande Valley",
    "coord": [
     -98.17416,
     26.30455
@@ -7431,7 +7431,7 @@
    "conference": "SEC"
   },
   "ncaad1w:vcu": {
-   "name": "VCU",
+   "name": "Virginia Commonwealth University",
    "coord": [
     -77.45325,
     37.54662
@@ -7444,7 +7444,7 @@
    "conference": "Atlantic 10"
   },
   "ncaad1w:vermont": {
-   "name": "Vermont",
+   "name": "University of Vermont",
    "coord": [
     -73.19361,
     44.4775
@@ -7457,7 +7457,7 @@
    "conference": "America East"
   },
   "ncaad1w:villanova": {
-   "name": "Villanova",
+   "name": "Villanova University",
    "coord": [
     -75.33755,
     40.03771
@@ -7470,7 +7470,7 @@
    "conference": "Big East"
   },
   "ncaad1w:virginia": {
-   "name": "Virginia",
+   "name": "University of Virginia",
    "coord": [
     -78.51246,
     38.04678
@@ -7502,7 +7502,7 @@
    "conference": "ACC"
   },
   "ncaad1w:vmi": {
-   "name": "VMI",
+   "name": "Virginia Military Institute",
    "coord": [
     -79.4386,
     37.7903
@@ -7528,7 +7528,7 @@
    "conference": "NEC"
   },
   "ncaad1w:wake-forest": {
-   "name": "Wake Forest",
+   "name": "Wake Forest University",
    "coord": [
     -80.277,
     36.135
@@ -7541,7 +7541,7 @@
    "conference": "ACC"
   },
   "ncaad1w:washington": {
-   "name": "Washington",
+   "name": "University of Washington",
    "coord": [
     -122.30806,
     47.65417
@@ -7586,7 +7586,7 @@
    "conference": "Big Sky"
   },
   "ncaad1w:west-florida": {
-   "name": "West Florida",
+   "name": "University of West Florida",
    "coord": [
     -87.2181,
     30.5495
@@ -7612,7 +7612,7 @@
    "conference": "UAC"
   },
   "ncaad1w:west-virginia": {
-   "name": "West Virginia",
+   "name": "West Virginia University",
    "coord": [
     -79.95453,
     39.63582
@@ -7638,7 +7638,7 @@
    "conference": "Southern"
   },
   "ncaad1w:western-illinois": {
-   "name": "Western Illinois",
+   "name": "Western Illinois University",
    "coord": [
     -90.6877,
     40.4704
@@ -7664,7 +7664,7 @@
    "conference": "CUSA"
   },
   "ncaad1w:western-michigan": {
-   "name": "Western Michigan",
+   "name": "Western Michigan University",
    "coord": [
     -85.61522,
     42.28318
@@ -7677,7 +7677,7 @@
    "conference": "MAC"
   },
   "ncaad1w:william-mary": {
-   "name": "William & Mary",
+   "name": "College of William & Mary",
    "coord": [
     -76.70833,
     37.27083
@@ -7690,7 +7690,7 @@
    "conference": "CAA"
   },
   "ncaad1w:winthrop": {
-   "name": "Winthrop",
+   "name": "Winthrop University",
    "coord": [
     -81.0313,
     34.9408
@@ -7703,7 +7703,7 @@
    "conference": "Big South"
   },
   "ncaad1w:wisconsin": {
-   "name": "Wisconsin",
+   "name": "University of Wisconsin–Madison",
    "coord": [
     -89.40417,
     43.07528
@@ -7716,7 +7716,7 @@
    "conference": "Big Ten"
   },
   "ncaad1w:wofford": {
-   "name": "Wofford",
+   "name": "Wofford College",
    "coord": [
     -81.935,
     34.959
@@ -7729,7 +7729,7 @@
    "conference": "Southern"
   },
   "ncaad1w:wright-state": {
-   "name": "Wright State",
+   "name": "Wright State University",
    "coord": [
     -84.06476,
     39.77982
@@ -7755,7 +7755,7 @@
    "conference": "Mountain West"
   },
   "ncaad1w:xavier": {
-   "name": "Xavier",
+   "name": "Xavier University",
    "coord": [
     -84.4737,
     39.14965
@@ -7768,7 +7768,7 @@
    "conference": "Big East"
   },
   "ncaad1w:yale": {
-   "name": "Yale",
+   "name": "Yale University",
    "coord": [
     -72.92667,
     41.31111
@@ -7988,7 +7988,7 @@
    "conference": "Central Atlantic Collegiate Conference"
   },
   "ncaad2m:california-state-polytechnic-university-humboldt-cal-poly-humboldt": {
-   "name": "California State Polytechnic University, Humboldt (Cal Poly Humboldt)",
+   "name": "California State Polytechnic University, Humboldt",
    "coord": [
     -124.07856,
     40.87578
@@ -8001,7 +8001,7 @@
    "conference": "California Collegiate Athletic Association"
   },
   "ncaad2m:california-state-polytechnic-university-pomona-cal-poly-pomona": {
-   "name": "California State Polytechnic University, Pomona (Cal Poly Pomona)",
+   "name": "California State Polytechnic University, Pomona",
    "coord": [
     -117.82167,
     34.05639
@@ -8014,7 +8014,7 @@
    "conference": "California Collegiate Athletic Association"
   },
   "ncaad2m:california-state-university-chico-chico-state": {
-   "name": "California State University, Chico (Chico State)",
+   "name": "California State University, Chico",
    "coord": [
     -121.8475,
     39.73
@@ -8118,7 +8118,7 @@
    "conference": "California Collegiate Athletic Association"
   },
   "ncaad2m:university-of-california-merced-uc-merced": {
-   "name": "University of California, Merced (UC Merced)",
+   "name": "University of California, Merced",
    "coord": [
     -120.4235,
     37.366
@@ -8318,7 +8318,7 @@
    "conference": "Rocky Mountain Athletic Conference"
   },
   "ncaad2m:university-of-colorado-colorado-springs-uccs": {
-   "name": "University of Colorado Colorado Springs (UCCS)",
+   "name": "University of Colorado Colorado Springs",
    "coord": [
     -104.79948,
     38.89221
@@ -9002,7 +9002,7 @@
    "conference": "Great Lakes Valley Conference"
   },
   "ncaad2m:lincoln-university": {
-   "name": "Lincoln University",
+   "name": "Lincoln University (Missouri)",
    "coord": [
     -92.16947,
     38.56507
@@ -9423,7 +9423,7 @@
    "conference": "Sunshine State Conference"
   },
   "ncaad2m:pennsylvania-western-university-california-pennwest-california": {
-   "name": "Pennsylvania Western University, California (PennWest California)",
+   "name": "Pennsylvania Western University – California",
    "coord": [
     -79.89917,
     40.04912
@@ -10019,7 +10019,7 @@
    "conference": "Lone Star Conference"
   },
   "ncaad2m:thomas-jefferson-university-jefferson": {
-   "name": "Thomas Jefferson University (Jefferson)",
+   "name": "Thomas Jefferson University",
    "coord": [
     -75.1925,
     40.0225
@@ -10084,7 +10084,7 @@
    "conference": "Great Lakes Valley Conference"
   },
   "ncaad2m:tusculum-college": {
-   "name": "Tusculum College",
+   "name": "Tusculum University",
    "coord": [
     -82.76139,
     36.17361
@@ -10350,7 +10350,7 @@
    "conference": "South Atlantic Conference"
   },
   "ncaad2m:university-of-wisconsin-parkside-parkside": {
-   "name": "University of Wisconsin–Parkside (Parkside)",
+   "name": "University of Wisconsin–Parkside",
    "coord": [
     -87.85677,
     42.64507
@@ -10645,7 +10645,7 @@
    "conference": "Central Atlantic Collegiate Conference"
   },
   "ncaad2w:university-of-california-merced-uc-merced": {
-   "name": "University of California, Merced (UC Merced)",
+   "name": "University of California, Merced",
    "coord": [
     -120.4235,
     37.366
@@ -10658,7 +10658,7 @@
    "conference": "California Collegiate Athletic Association"
   },
   "ncaad2w:california-state-polytechnic-university-humboldt-cal-poly-humboldt": {
-   "name": "California State Polytechnic University, Humboldt (Cal Poly Humboldt)",
+   "name": "California State Polytechnic University, Humboldt",
    "coord": [
     -124.07856,
     40.87578
@@ -10671,7 +10671,7 @@
    "conference": "California Collegiate Athletic Association"
   },
   "ncaad2w:california-state-polytechnic-university-pomona-cal-poly-pomona": {
-   "name": "California State Polytechnic University, Pomona (Cal Poly Pomona)",
+   "name": "California State Polytechnic University, Pomona",
    "coord": [
     -117.82167,
     34.05639
@@ -10684,7 +10684,7 @@
    "conference": "California Collegiate Athletic Association"
   },
   "ncaad2w:california-state-university-chico-chico-state": {
-   "name": "California State University, Chico (Chico State)",
+   "name": "California State University, Chico",
    "coord": [
     -121.8475,
     39.73
@@ -10762,7 +10762,7 @@
    "conference": "California Collegiate Athletic Association"
   },
   "ncaad2w:california-state-university-san-marcos": {
-   "name": "California State University San Marcos",
+   "name": "California State University, San Marcos",
    "coord": [
     -117.15944,
     33.12833
@@ -11737,7 +11737,7 @@
    "conference": "Northern Sun Intercollegiate Conference"
   },
   "ncaad2w:thomas-jefferson-university-jefferson": {
-   "name": "Thomas Jefferson University (Jefferson)",
+   "name": "Thomas Jefferson University",
    "coord": [
     -75.1925,
     40.0225
@@ -12544,7 +12544,7 @@
    "conference": "Sunshine State Conference"
   },
   "ncaad2w:pennsylvania-western-university-california-pennwest-california": {
-   "name": "Pennsylvania Western University – California (PennWest California)",
+   "name": "Pennsylvania Western University – California",
    "coord": [
     -79.89917,
     40.04912
@@ -12563,7 +12563,7 @@
    "conference": "Pennsylvania State Athletic Conference"
   },
   "ncaad2w:pennsylvania-western-university-clarion-pennwest-clarion": {
-   "name": "Pennsylvania Western University – Clarion (PennWest Clarion)",
+   "name": "Pennsylvania Western University – Clarion",
    "coord": [
     -79.378,
     41.209
@@ -12576,7 +12576,7 @@
    "conference": "Pennsylvania State Athletic Conference"
   },
   "ncaad2w:pennsylvania-western-university-edinboro-pennwest-edinboro": {
-   "name": "Pennsylvania Western University – Edinboro (PennWest Edinboro)",
+   "name": "Pennsylvania Western University – Edinboro",
    "coord": [
     -80.122,
     41.87
@@ -13306,7 +13306,7 @@
    "conference": "Gulf South Conference"
   },
   "ncaad2w:truman-state-university-truman": {
-   "name": "Truman State University (Truman)",
+   "name": "Truman State University",
    "coord": [
     -92.5824,
     40.1892
@@ -13859,7 +13859,7 @@
    "conference": "Minnesota Intercollegiate Athletic Conference"
   },
   "ncaad3m:augustana-college-illinois": {
-   "name": "Augustana College (Illinois)",
+   "name": "Augustana College",
    "coord": [
     -90.5504,
     41.5023
@@ -13941,6 +13941,20 @@
    "logo": "Baldwin wallace univ brownlogo.png",
    "conference": "Ohio Athletic Conference"
   },
+  "ncaad3m:bard-college": {
+   "name": "Bard College",
+   "coord": [
+    -73.91,
+    42.02028
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Bard College",
+   "institution": "Q49109",
+   "state": "NY",
+   "logo": "Bard College Logo.png",
+   "conference": "Liberty League"
+  },
   "ncaad3m:baruch-college": {
    "name": "Baruch College",
    "coord": [
@@ -13997,8 +14011,22 @@
    "logo": "Belhaven University Main Logo.png",
    "conference": "Collegiate Conference of the South"
   },
+  "ncaad3m:beloit-college": {
+   "name": "Beloit College",
+   "coord": [
+    -89.03038,
+    42.50481
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Beloit College",
+   "institution": "Q2904557",
+   "state": "WI",
+   "logo": "Beloit Logo.png",
+   "conference": "Midwest Conference"
+  },
   "ncaad3m:benedictine-university-illinois": {
-   "name": "Benedictine University (Illinois)",
+   "name": "Benedictine University",
    "coord": [
     -88.0958,
     41.7772
@@ -14052,7 +14080,7 @@
    "conference": "Upper Midwest Athletic Conference"
   },
   "ncaad3m:bethel-university-minnesota": {
-   "name": "Bethel University (Minnesota)",
+   "name": "Bethel University",
    "coord": [
     -93.16147,
     45.05703
@@ -14064,6 +14092,20 @@
    "state": "MN",
    "logo": "Bethel univ minn logo.png",
    "conference": "Minnesota Intercollegiate Athletic Conference"
+  },
+  "ncaad3m:bowdoin-college": {
+   "name": "Bowdoin College",
+   "coord": [
+    -69.96278,
+    43.90861
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Bowdoin College",
+   "institution": "Q895401",
+   "state": "ME",
+   "logo": "Bowdoin college blacklogo.png",
+   "conference": "New England Small College Athletic Conference"
   },
   "ncaad3m:brandeis-university": {
    "name": "Brandeis University",
@@ -14092,6 +14134,20 @@
    "state": "NC",
    "logo": "Brevard college simplelogo.png",
    "conference": "USA South Athletic Conference"
+  },
+  "ncaad3m:bridgewater-college-virginia": {
+   "name": "Bridgewater College",
+   "coord": [
+    -78.96944,
+    38.37936
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Bridgewater College",
+   "institution": "Q4966838",
+   "state": "VA",
+   "logo": "Bridgewater college logo.png",
+   "conference": "Old Dominion Athletic Conf."
   },
   "ncaad3m:brooklyn-college": {
    "name": "Brooklyn College",
@@ -14189,8 +14245,22 @@
    "logo": "Calvin univ full logo.png",
    "conference": "Michigan Intercollegiate Athletic Association"
   },
+  "ncaad3m:capital-university": {
+   "name": "Capital University",
+   "coord": [
+    -82.9381,
+    39.9548
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Capital University",
+   "institution": "Q5035685",
+   "state": "OH",
+   "logo": "Capital univ logo motto.png",
+   "conference": "Ohio Athletic Conference"
+  },
   "ncaad3m:carroll-university-wisconsin": {
-   "name": "Carroll University (Wisconsin)",
+   "name": "Carroll University",
    "coord": [
     -88.22778,
     43.00389
@@ -14245,7 +14315,7 @@
    "conference": "Landmark Conference"
   },
   "ncaad3m:centenary-university-new-jersey": {
-   "name": "Centenary University (New Jersey)",
+   "name": "Centenary University",
    "coord": [
     -74.8325,
     40.84917
@@ -14256,6 +14326,20 @@
    "institution": "Q5059073",
    "state": "NJ",
    "conference": "Atlantic East Conference"
+  },
+  "ncaad3m:central-college-iowa": {
+   "name": "Central College",
+   "coord": [
+    -92.9186,
+    41.4002
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Central College (Iowa)",
+   "institution": "Q5060595",
+   "state": "IA",
+   "logo": "Central Logo (registered TM).png",
+   "conference": "American Rivers Conference"
   },
   "ncaad3m:centre-college": {
    "name": "Centre College",
@@ -14327,7 +14411,7 @@
    "conference": "Southern California Intercollegiate Athletic Conf."
   },
   "ncaad3m:clark-university-massachusetts": {
-   "name": "Clark University (Massachusetts)",
+   "name": "Clark University",
    "coord": [
     -71.82317,
     42.25098
@@ -14395,6 +14479,20 @@
    "state": "NH",
    "logo": "Colby sawyer logo motto.png",
    "conference": "Great Northeast Athletic Conference"
+  },
+  "ncaad3m:colorado-college": {
+   "name": "Colorado College",
+   "coord": [
+    -104.825,
+    38.84861
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Colorado College",
+   "institution": "Q1111261",
+   "state": "CO",
+   "logo": "Colorado College logo.svg",
+   "conference": "Southern Collegiate Athletic Conference"
   },
   "ncaad3m:concordia-university-chicago": {
    "name": "Concordia University Chicago",
@@ -14479,7 +14577,7 @@
    "conference": "Collegiate Conference of the South"
   },
   "ncaad3m:crown-college-minnesota": {
-   "name": "Crown College (Minnesota)",
+   "name": "Crown College",
    "coord": [
     -93.7423,
     44.8851
@@ -14563,7 +14661,7 @@
    "conference": "Centennial Conference"
   },
   "ncaad3m:dominican-university-illinois": {
-   "name": "Dominican University (Illinois)",
+   "name": "Dominican University",
    "coord": [
     -87.8225,
     41.9022
@@ -14631,6 +14729,20 @@
    "state": "CT",
    "conference": "Little East Conference"
   },
+  "ncaad3m:eastern-mennonite-university": {
+   "name": "Eastern Mennonite University",
+   "coord": [
+    -78.8795,
+    38.471
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Eastern Mennonite University",
+   "institution": "Q1278210",
+   "state": "VA",
+   "logo": "Emu virginia logo.png",
+   "conference": "Old Dominion Athletic Conf."
+  },
   "ncaad3m:eastern-university": {
    "name": "Eastern University",
    "coord": [
@@ -14685,6 +14797,20 @@
    "state": "IL",
    "conference": "College Conference of Illinois & Wisconsin"
   },
+  "ncaad3m:elmira-college": {
+   "name": "Elmira College",
+   "coord": [
+    -76.816,
+    42.0966
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Elmira College",
+   "institution": "Q3051594",
+   "state": "NY",
+   "logo": "Elmira College logo.svg",
+   "conference": "Empire 8"
+  },
   "ncaad3m:emerson-college": {
    "name": "Emerson College",
    "coord": [
@@ -14700,7 +14826,7 @@
    "conference": "New England Women's and Men's Athletic Conference"
   },
   "ncaad3m:emmanuel-college-massachusetts": {
-   "name": "Emmanuel College (Massachusetts)",
+   "name": "Emmanuel College",
    "coord": [
     -71.1032,
     42.3409
@@ -14729,11 +14855,11 @@
   "ncaad3m:fairleigh-dickinson-university-florham": {
    "name": "Fairleigh Dickinson University, Florham",
    "coord": [
-    -74.02928,
-    40.89797
+    -74.42952,
+    40.77385
    ],
    "precision": "campus",
-   "source": "wikidata",
+   "source": "census",
    "article": "Fairleigh Dickinson University",
    "institution": "Q1393301",
    "state": "NJ",
@@ -14767,6 +14893,20 @@
    "state": "VA",
    "logo": "Ferrum college logo.png",
    "conference": "Conference Carolinas"
+  },
+  "ncaad3m:franciscan-university-of-steubenville": {
+   "name": "Franciscan University of Steubenville",
+   "coord": [
+    -80.6205,
+    40.3773
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Franciscan University of Steubenville",
+   "institution": "Q5483039",
+   "state": "OH",
+   "logo": "Franciscan univ motto logo.png",
+   "conference": "Presidents' Athletic Conference"
   },
   "ncaad3m:franklin-marshall-college": {
    "name": "Franklin & Marshall College",
@@ -14877,6 +15017,20 @@
    "logo": "Greensboro college nc logo.png",
    "conference": "USA South Athletic Conference"
   },
+  "ncaad3m:greenville-university": {
+   "name": "Greenville University",
+   "coord": [
+    -89.40528,
+    38.89389
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Greenville University",
+   "institution": "Q5604671",
+   "state": "IL",
+   "logo": "Greenville univ textlogo.png",
+   "conference": "St. Louis Intercollegiate Athletic Conference"
+  },
   "ncaad3m:grinnell-college": {
    "name": "Grinnell College",
    "coord": [
@@ -14904,6 +15058,34 @@
    "logo": "Grove city college penn logo.png",
    "conference": "Presidents' Athletic Conference"
   },
+  "ncaad3m:guilford-college": {
+   "name": "Guilford College",
+   "coord": [
+    -79.88278,
+    36.09444
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Guilford College",
+   "institution": "Q5615915",
+   "state": "NC",
+   "logo": "Guilford college logo.png",
+   "conference": "Old Dominion Athletic Conf."
+  },
+  "ncaad3m:gustavus-adolphus-college": {
+   "name": "Gustavus Adolphus College",
+   "coord": [
+    -93.9717,
+    44.3236
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Gustavus Adolphus College",
+   "institution": "Q5621541",
+   "state": "MN",
+   "logo": "Gustavus adolphus college minn logo.png",
+   "conference": "Minnesota Intercollegiate Athletic Conference"
+  },
   "ncaad3m:gwynedd-mercy-university": {
    "name": "Gwynedd Mercy University",
    "coord": [
@@ -14916,6 +15098,20 @@
    "institution": "Q5623834",
    "state": "PA",
    "conference": "Atlantic East Conference"
+  },
+  "ncaad3m:hamilton-college": {
+   "name": "Hamilton College",
+   "coord": [
+    -75.40611,
+    43.05194
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Hamilton College",
+   "institution": "Q3113011",
+   "state": "NY",
+   "logo": "Hamilton College logo.svg",
+   "conference": "New England Small College Athletic Conference"
   },
   "ncaad3m:hamline-university": {
    "name": "Hamline University",
@@ -15153,6 +15349,20 @@
    "logo": "Illinois college bluelogo.png",
    "conference": "Midwest Conference"
   },
+  "ncaad3m:illinois-institute-of-technology": {
+   "name": "Illinois Institute of Technology",
+   "coord": [
+    -87.6275,
+    41.835
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Illinois Institute of Technology",
+   "institution": "Q659706",
+   "state": "IL",
+   "logo": "Illinois tech logo.png",
+   "conference": "Northern Athletics Collegiate Conference"
+  },
   "ncaad3m:illinois-wesleyan-university": {
    "name": "Illinois Wesleyan University",
    "coord": [
@@ -15237,7 +15447,7 @@
    "conference": "Centennial Conference"
   },
   "ncaad3m:johnson-wales-university-providence": {
-   "name": "Johnson & Wales University (Providence)",
+   "name": "Johnson & Wales University",
    "coord": [
     -71.42491,
     41.82515
@@ -15292,6 +15502,20 @@
    "logo": "Kean univ textlogo.png",
    "conference": "New Jersey Athletic Conference"
   },
+  "ncaad3m:keene-state-college": {
+   "name": "Keene State College",
+   "coord": [
+    -72.27861,
+    42.92778
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Keene State College",
+   "institution": "Q6382897",
+   "state": "NH",
+   "logo": "Keenestate college logo.png",
+   "conference": "Little East Conference"
+  },
   "ncaad3m:kenyon-college": {
    "name": "Kenyon College",
    "coord": [
@@ -15319,6 +15543,33 @@
    "state": "NY",
    "logo": "Keuka college textlogo.png",
    "conference": "Empire 8"
+  },
+  "ncaad3m:keystone-college": {
+   "name": "Keystone College",
+   "coord": [
+    -75.775,
+    41.559
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Keystone College",
+   "institution": "Q6398457",
+   "state": "PA",
+   "conference": "United East Conference"
+  },
+  "ncaad3m:king-s-college-pennsylvania": {
+   "name": "King's College",
+   "coord": [
+    -75.8775,
+    41.24806
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "King's College (Pennsylvania)",
+   "institution": "Q6410887",
+   "state": "PA",
+   "logo": "Kings college penn textlogo.png",
+   "conference": "Middle Atlantic Conference Freedom"
   },
   "ncaad3m:knox-college": {
    "name": "Knox College",
@@ -15511,6 +15762,20 @@
    "logo": "Lyon college textlogo.png",
    "conference": "St. Louis Intercollegiate Athletic Conference"
   },
+  "ncaad3m:macalester-college": {
+   "name": "Macalester College",
+   "coord": [
+    -93.16861,
+    44.93944
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Macalester College",
+   "institution": "Q1141571",
+   "state": "MN",
+   "logo": "Macalester College Logo.png",
+   "conference": "Minnesota Intercollegiate Athletic Conference"
+  },
   "ncaad3m:maine-maritime-academy": {
    "name": "Maine Maritime Academy",
    "coord": [
@@ -15566,7 +15831,7 @@
    "conference": "Independent"
   },
   "ncaad3m:marian-university-wisconsin": {
-   "name": "Marian University (Wisconsin)",
+   "name": "Marian University",
    "coord": [
     -88.4317,
     43.7778
@@ -15622,7 +15887,7 @@
    "conference": "USA South Athletic Conference"
   },
   "ncaad3m:marymount-university-virginia": {
-   "name": "Marymount University (Virginia)",
+   "name": "Marymount University",
    "coord": [
     -77.129,
     38.905
@@ -15636,7 +15901,7 @@
    "conference": "Atlantic East Conference"
   },
   "ncaad3m:maryville-college-tennessee": {
-   "name": "Maryville College (Tennessee)",
+   "name": "Maryville College",
    "coord": [
     -83.9635,
     35.7516
@@ -15648,6 +15913,20 @@
    "state": "TN",
    "logo": "Maryville college textlogo.png",
    "conference": "Southern Athletic Association"
+  },
+  "ncaad3m:marywood-university": {
+   "name": "Marywood University",
+   "coord": [
+    -75.6342,
+    41.4337
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Marywood University",
+   "institution": "Q6781819",
+   "state": "PA",
+   "logo": "Marywood University logo.png",
+   "conference": "Middle Atlantic Conference Freedom"
   },
   "ncaad3m:massachusetts-institute-of-technology": {
    "name": "Massachusetts Institute of Technology",
@@ -15663,6 +15942,20 @@
    "logo": "MIT 2023 red logo.svg",
    "conference": "New England Women's and Men's Athletic Conference"
   },
+  "ncaad3m:mcdaniel-college": {
+   "name": "McDaniel College",
+   "coord": [
+    -77.00194,
+    39.58472
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "McDaniel College",
+   "institution": "Q6800835",
+   "state": "MD",
+   "logo": "Mcdaniel college logo.png",
+   "conference": "Centennial Conference"
+  },
   "ncaad3m:mcmurry-university": {
    "name": "McMurry University",
    "coord": [
@@ -15676,6 +15969,19 @@
    "state": "TX",
    "logo": "McMurry University logo.png",
    "conference": "American Southwest Conference"
+  },
+  "ncaad3m:medgar-evers-college": {
+   "name": "Medgar Evers College",
+   "coord": [
+    -73.95665,
+    40.66631
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Medgar Evers College",
+   "institution": "Q6805332",
+   "state": "NY",
+   "conference": "City University of New York Athletic Conference"
   },
   "ncaad3m:messiah-university": {
    "name": "Messiah University",
@@ -15704,6 +16010,20 @@
    "state": "NC",
    "logo": "Methodist University png logo.png",
    "conference": "USA South Athletic Conference"
+  },
+  "ncaad3m:middlebury-college": {
+   "name": "Middlebury College",
+   "coord": [
+    -73.17722,
+    44.00889
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Middlebury College",
+   "institution": "Q1357891",
+   "state": "VT",
+   "logo": "MiddleburySeal220.gif",
+   "conference": "New England Small College Athletic Conference"
   },
   "ncaad3m:millikin-university": {
    "name": "Millikin University",
@@ -15762,7 +16082,7 @@
    "conference": "St. Louis Intercollegiate Athletic Conference"
   },
   "ncaad3m:monmouth-college-illinois": {
-   "name": "Monmouth College (Illinois)",
+   "name": "Monmouth College",
    "coord": [
     -90.63722,
     40.91444
@@ -15802,6 +16122,19 @@
    "logo": "Mount aloysius college logo.png",
    "conference": "Allegheny Mountain Collegiate Conference"
   },
+  "ncaad3m:mount-saint-mary-college-new-york": {
+   "name": "Mount Saint Mary College",
+   "coord": [
+    -74.0131,
+    41.5117
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Mount Saint Mary College (New York)",
+   "institution": "Q6923424",
+   "state": "NY",
+   "conference": "Skyline Conference"
+  },
   "ncaad3m:mount-st-joseph-university": {
    "name": "Mount St. Joseph University",
    "coord": [
@@ -15814,6 +16147,20 @@
    "institution": "Q5146779",
    "state": "OH",
    "conference": "Heartland Collegiate Athletic Conference"
+  },
+  "ncaad3m:muhlenberg-college": {
+   "name": "Muhlenberg College",
+   "coord": [
+    -75.5097,
+    40.5977
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Muhlenberg College",
+   "institution": "Q1951942",
+   "state": "PA",
+   "logo": "Muhlenberg college full logo.png",
+   "conference": "Centennial Conference"
   },
   "ncaad3m:nazareth-university": {
    "name": "Nazareth University",
@@ -15842,6 +16189,34 @@
    "state": "NE",
    "logo": "Nwu textlogo.png",
    "conference": "American Rivers Conference"
+  },
+  "ncaad3m:neumann-university": {
+   "name": "Neumann University",
+   "coord": [
+    -75.4403,
+    39.8756
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Neumann University",
+   "institution": "Q7001944",
+   "state": "PA",
+   "logo": "Neumann univ logo.png",
+   "conference": "Middle Atlantic Conference Commonwealth"
+  },
+  "ncaad3m:new-england-college": {
+   "name": "New England College",
+   "coord": [
+    -71.8222,
+    43.1761
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "New England College",
+   "institution": "Q14705363",
+   "state": "NH",
+   "logo": "Newengland colelge full logo.png",
+   "conference": "Great Northeast Athletic Conference"
   },
   "ncaad3m:new-york-university": {
    "name": "New York University",
@@ -15910,6 +16285,20 @@
    "state": "MN",
    "logo": "North central univ blue textlogo.png",
    "conference": "Upper Midwest Athletic Conference"
+  },
+  "ncaad3m:north-park-university": {
+   "name": "North Park University",
+   "coord": [
+    -87.7098,
+    41.9752
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "North Park University",
+   "institution": "Q3551466",
+   "state": "IL",
+   "logo": "North park univ textlogo.png",
+   "conference": "College Conference of Illinois & Wisconsin"
   },
   "ncaad3m:norwich-university": {
    "name": "Norwich University",
@@ -16024,7 +16413,7 @@
    "conference": "Northwest Conference"
   },
   "ncaad3m:pacific-university-oregon": {
-   "name": "Pacific University (Oregon)",
+   "name": "Pacific University",
    "coord": [
     -123.10806,
     45.52111
@@ -16175,6 +16564,20 @@
    "state": "IL",
    "logo": "Principia college logo.png",
    "conference": "St. Louis Intercollegiate Athletic Conference"
+  },
+  "ncaad3m:purchase-college-state-university-of-new-york": {
+   "name": "Purchase College, State University of New York",
+   "coord": [
+    -73.70213,
+    41.04729
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Purchase College",
+   "institution": "Q4359408",
+   "state": "NY",
+   "logo": "Purchase college purplelogo.png",
+   "conference": "Skyline Conference"
   },
   "ncaad3m:ramapo-college": {
    "name": "Ramapo College",
@@ -16340,6 +16743,20 @@
    "state": "RI",
    "conference": "Conference of New England"
   },
+  "ncaad3m:rose-hulman-institute-of-technology": {
+   "name": "Rose-Hulman Institute of Technology",
+   "coord": [
+    -87.32417,
+    39.4825
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Rose–Hulman Institute of Technology",
+   "institution": "Q2166712",
+   "state": "IN",
+   "logo": "Rose-Hulman logo 2016.png",
+   "conference": "Heartland Collegiate Athletic Conference"
+  },
   "ncaad3m:rowan-university": {
    "name": "Rowan University",
    "coord": [
@@ -16408,7 +16825,7 @@
    "conference": "Presidents' Athletic Conference"
   },
   "ncaad3m:saint-john-s-university-minnesota": {
-   "name": "Saint John's University (Minnesota)",
+   "name": "Saint John's University",
    "coord": [
     -94.39,
     45.581
@@ -16422,7 +16839,7 @@
    "conference": "Minnesota Intercollegiate Athletic Conference"
   },
   "ncaad3m:saint-joseph-s-college-maine": {
-   "name": "Saint Joseph's College (Maine)",
+   "name": "Saint Joseph's College",
    "coord": [
     -70.4821,
     43.8255
@@ -16548,7 +16965,7 @@
    "conference": "USA South Athletic Conference"
   },
   "ncaad3m:southwestern-university-texas": {
-   "name": "Southwestern University (Texas)",
+   "name": "Southwestern University",
    "coord": [
     -97.6648,
     30.636
@@ -16590,7 +17007,7 @@
    "conference": "Empire 8"
   },
   "ncaad3m:st-joseph-s-university-ny-brooklyn": {
-   "name": "St. Joseph's University NY (Brooklyn)",
+   "name": "St. Joseph's University NY",
    "coord": [
     -73.96806,
     40.69083
@@ -16714,6 +17131,20 @@
    "logo": "SUNY Cobleskill wordmark.svg",
    "conference": "State University of New York Athletic Conference"
   },
+  "ncaad3m:state-university-of-new-york-at-cortland": {
+   "name": "State University of New York at Cortland",
+   "coord": [
+    -76.1894,
+    42.597
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "State University of New York at Cortland",
+   "institution": "Q7603623",
+   "state": "NY",
+   "logo": "SUNY Cortland Logo.svg",
+   "conference": "State University of New York Athletic Conference"
+  },
   "ncaad3m:state-university-of-new-york-at-geneseo": {
    "name": "State University of New York at Geneseo",
    "coord": [
@@ -16731,13 +17162,13 @@
   "ncaad3m:state-university-of-new-york-at-morrisville": {
    "name": "State University of New York at Morrisville",
    "coord": [
-    -74.08389,
-    41.74361
+    -77.81955,
+    42.79567
    ],
    "precision": "campus",
    "source": "wikipedia",
-   "article": "State University of New York at New Paltz",
-   "institution": "Q7603625",
+   "article": "State University of New York at Geneseo",
+   "institution": "Q6149540",
    "state": "NY",
    "conference": "State University of New York Athletic Conference"
   },
@@ -16922,6 +17353,20 @@
    "logo": "Texas lutheran tlu mark.png",
    "conference": "Southern Collegiate Athletic Conference"
   },
+  "ncaad3m:the-city-college-of-new-york": {
+   "name": "The City College of New York",
+   "coord": [
+    -73.95,
+    40.8194
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "City College of New York",
+   "institution": "Q1093910",
+   "state": "NY",
+   "logo": "CCNY logo flush left.svg",
+   "conference": "City University of New York Athletic Conference"
+  },
   "ncaad3m:the-college-of-new-jersey": {
    "name": "The College of New Jersey",
    "coord": [
@@ -16978,6 +17423,20 @@
    "logo": "Fredonia univ black textlogo.png",
    "conference": "State University of New York Athletic Conference"
   },
+  "ncaad3m:thiel-college": {
+   "name": "Thiel College",
+   "coord": [
+    -80.383,
+    41.413
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Thiel College",
+   "institution": "Q7783983",
+   "state": "PA",
+   "logo": "Thiel College Wordmark (Oct. '18).png",
+   "conference": "Presidents' Athletic Conference"
+  },
   "ncaad3m:thomas-college": {
    "name": "Thomas College",
    "coord": [
@@ -17021,7 +17480,7 @@
    "conference": "Michigan Intercollegiate Athletic Association"
   },
   "ncaad3m:trinity-college-connecticut": {
-   "name": "Trinity College (Connecticut)",
+   "name": "Trinity College",
    "coord": [
     -72.69001,
     41.7474
@@ -17035,7 +17494,7 @@
    "conference": "New England Small College Athletic Conference"
   },
   "ncaad3m:trinity-university-texas": {
-   "name": "Trinity University (Texas)",
+   "name": "Trinity University",
    "coord": [
     -98.48204,
     29.46379
@@ -17091,7 +17550,7 @@
    "conference": "Skyline Conference"
   },
   "ncaad3m:union-college-new-york": {
-   "name": "Union College (New York)",
+   "name": "Union College",
    "coord": [
     -73.93,
     42.81722
@@ -17215,6 +17674,20 @@
    "state": "ME",
    "logo": "Umf maine farmington.png",
    "conference": "North Atlantic Conference"
+  },
+  "ncaad3m:university-of-mary-hardin-baylor": {
+   "name": "University of Mary Hardin-Baylor",
+   "coord": [
+    -97.4641,
+    31.0665
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "University of Mary Hardin–Baylor",
+   "institution": "Q7895673",
+   "state": "TX",
+   "logo": "Umhb mary hardin logo.png",
+   "conference": "American Southwest Conference"
   },
   "ncaad3m:university-of-mary-washington": {
    "name": "University of Mary Washington",
@@ -17354,6 +17827,20 @@
    "logo": "Puget sound textlogo.png",
    "conference": "Northwest Conference"
   },
+  "ncaad3m:university-of-redlands": {
+   "name": "University of Redlands",
+   "coord": [
+    -117.16539,
+    34.06474
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "University of Redlands",
+   "institution": "Q1270831",
+   "state": "CA",
+   "logo": "University of Redlands logo.svg",
+   "conference": "Southern California Intercollegiate Athletic Conf."
+  },
   "ncaad3m:university-of-scranton": {
    "name": "University of Scranton",
    "coord": [
@@ -17396,7 +17883,7 @@
    "conference": "Southern Collegiate Athletic Conference"
   },
   "ncaad3m:university-of-the-ozarks-arkansas": {
-   "name": "University of the Ozarks (Arkansas)",
+   "name": "University of the Ozarks",
    "coord": [
     -93.4672,
     35.4773
@@ -17675,7 +18162,7 @@
    "conference": "Old Dominion Athletic Conf."
   },
   "ncaad3m:washington-college-maryland": {
-   "name": "Washington College (Maryland)",
+   "name": "Washington College",
    "coord": [
     -76.06917,
     39.21806
@@ -17730,6 +18217,20 @@
    "logo": "Webster University Logo.svg",
    "conference": "St. Louis Intercollegiate Athletic Conference"
   },
+  "ncaad3m:wesleyan-university-connecticut": {
+   "name": "Wesleyan University",
+   "coord": [
+    -72.65584,
+    41.55562
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Wesleyan University",
+   "institution": "Q49167",
+   "state": "CT",
+   "logo": "Wesleyan University logo.svg",
+   "conference": "New England Small College Athletic Conference"
+  },
   "ncaad3m:western-connecticut-state-university": {
    "name": "Western Connecticut State University",
    "coord": [
@@ -17744,6 +18245,19 @@
    "logo": "Western Connecticut State University logo.svg",
    "conference": "Little East Conference"
   },
+  "ncaad3m:western-new-england-university": {
+   "name": "Western New England University",
+   "coord": [
+    -72.5197,
+    42.1155
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Western New England University",
+   "institution": "Q7988102",
+   "state": "MA",
+   "conference": "Conference of New England"
+  },
   "ncaad3m:westminster-college-missouri": {
    "name": "Westminster College (Missouri)",
    "coord": [
@@ -17757,6 +18271,19 @@
    "state": "MO",
    "logo": "Westminster college miss textlogo.svg",
    "conference": "St. Louis Intercollegiate Athletic Conference"
+  },
+  "ncaad3m:westminster-college-pennsylvania": {
+   "name": "Westminster College (Pennsylvania)",
+   "coord": [
+    -80.3277,
+    41.1194
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Westminster College (Pennsylvania)",
+   "institution": "Q7989148",
+   "state": "PA",
+   "conference": "Presidents' Athletic Conference"
   },
   "ncaad3m:wheaton-college-illinois": {
    "name": "Wheaton College (Illinois)",
@@ -18132,7 +18659,7 @@
    "conference": "Minnesota Intercollegiate Athletic Conference"
   },
   "ncaad3w:augustana-college-illinois": {
-   "name": "Augustana College (Illinois)",
+   "name": "Augustana College",
    "coord": [
     -90.5504,
     41.5023
@@ -18214,6 +18741,20 @@
    "logo": "Baldwin wallace univ brownlogo.png",
    "conference": "Ohio Athletic Conference"
   },
+  "ncaad3w:bard-college": {
+   "name": "Bard College",
+   "coord": [
+    -73.91,
+    42.02028
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Bard College",
+   "institution": "Q49109",
+   "state": "NY",
+   "logo": "Bard College Logo.png",
+   "conference": "Liberty League"
+  },
   "ncaad3w:bates-college": {
    "name": "Bates College",
    "coord": [
@@ -18256,8 +18797,22 @@
    "logo": "Belhaven University Main Logo.png",
    "conference": "Collegiate Conference of the South"
   },
+  "ncaad3w:beloit-college": {
+   "name": "Beloit College",
+   "coord": [
+    -89.03038,
+    42.50481
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Beloit College",
+   "institution": "Q2904557",
+   "state": "WI",
+   "logo": "Beloit Logo.png",
+   "conference": "Midwest Conference"
+  },
   "ncaad3w:benedictine-university-illinois": {
-   "name": "Benedictine University (Illinois)",
+   "name": "Benedictine University",
    "coord": [
     -88.0958,
     41.7772
@@ -18311,7 +18866,7 @@
    "conference": "Upper Midwest Athletic Conference"
   },
   "ncaad3w:bethel-university-minnesota": {
-   "name": "Bethel University (Minnesota)",
+   "name": "Bethel University",
    "coord": [
     -93.16147,
     45.05703
@@ -18323,6 +18878,20 @@
    "state": "MN",
    "logo": "Bethel univ minn logo.png",
    "conference": "Minnesota Intercollegiate Athletic Conference"
+  },
+  "ncaad3w:bowdoin-college": {
+   "name": "Bowdoin College",
+   "coord": [
+    -69.96278,
+    43.90861
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Bowdoin College",
+   "institution": "Q895401",
+   "state": "ME",
+   "logo": "Bowdoin college blacklogo.png",
+   "conference": "New England Small College Athletic Conference"
   },
   "ncaad3w:brandeis-university": {
    "name": "Brandeis University",
@@ -18351,6 +18920,20 @@
    "state": "NC",
    "logo": "Brevard college simplelogo.png",
    "conference": "USA South Athletic Conference"
+  },
+  "ncaad3w:bridgewater-college-virginia": {
+   "name": "Bridgewater College",
+   "coord": [
+    -78.96944,
+    38.37936
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Bridgewater College",
+   "institution": "Q4966838",
+   "state": "VA",
+   "logo": "Bridgewater college logo.png",
+   "conference": "Old Dominion Athletic Conf."
   },
   "ncaad3w:brooklyn-college": {
    "name": "Brooklyn College",
@@ -18448,8 +19031,22 @@
    "logo": "Calvin univ full logo.png",
    "conference": "Michigan Intercollegiate Athletic Association"
   },
+  "ncaad3w:capital-university": {
+   "name": "Capital University",
+   "coord": [
+    -82.9381,
+    39.9548
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Capital University",
+   "institution": "Q5035685",
+   "state": "OH",
+   "logo": "Capital univ logo motto.png",
+   "conference": "Ohio Athletic Conference"
+  },
   "ncaad3w:carroll-university-wisconsin": {
-   "name": "Carroll University (Wisconsin)",
+   "name": "Carroll University",
    "coord": [
     -88.22778,
     43.00389
@@ -18518,7 +19115,7 @@
    "conference": "United East Conference"
   },
   "ncaad3w:centenary-university-new-jersey": {
-   "name": "Centenary University (New Jersey)",
+   "name": "Centenary University",
    "coord": [
     -74.8325,
     40.84917
@@ -18529,6 +19126,20 @@
    "institution": "Q5059073",
    "state": "NJ",
    "conference": "Atlantic East Conference"
+  },
+  "ncaad3w:central-college-iowa": {
+   "name": "Central College",
+   "coord": [
+    -92.9186,
+    41.4002
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Central College (Iowa)",
+   "institution": "Q5060595",
+   "state": "IA",
+   "logo": "Central Logo (registered TM).png",
+   "conference": "American Rivers Conference"
   },
   "ncaad3w:centre-college": {
    "name": "Centre College",
@@ -18600,7 +19211,7 @@
    "conference": "Southern California Intercollegiate Athletic Conf."
   },
   "ncaad3w:clark-university-massachusetts": {
-   "name": "Clark University (Massachusetts)",
+   "name": "Clark University",
    "coord": [
     -71.82317,
     42.25098
@@ -18682,6 +19293,20 @@
    "state": "MN",
    "logo": "St benedict and st john univ logo.png",
    "conference": "Minnesota Intercollegiate Athletic Conference"
+  },
+  "ncaad3w:colorado-college": {
+   "name": "Colorado College",
+   "coord": [
+    -104.825,
+    38.84861
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Colorado College",
+   "institution": "Q1111261",
+   "state": "CO",
+   "logo": "Colorado College logo.svg",
+   "conference": "Southern Collegiate Athletic Conference"
   },
   "ncaad3w:concordia-university-chicago": {
    "name": "Concordia University Chicago",
@@ -18766,7 +19391,7 @@
    "conference": "Collegiate Conference of the South"
   },
   "ncaad3w:crown-college-minnesota": {
-   "name": "Crown College (Minnesota)",
+   "name": "Crown College",
    "coord": [
     -93.7423,
     44.8851
@@ -18850,7 +19475,7 @@
    "conference": "Centennial Conference"
   },
   "ncaad3w:dominican-university-illinois": {
-   "name": "Dominican University (Illinois)",
+   "name": "Dominican University",
    "coord": [
     -87.8225,
     41.9022
@@ -18918,6 +19543,20 @@
    "state": "CT",
    "conference": "Little East Conference"
   },
+  "ncaad3w:eastern-mennonite-university": {
+   "name": "Eastern Mennonite University",
+   "coord": [
+    -78.8795,
+    38.471
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Eastern Mennonite University",
+   "institution": "Q1278210",
+   "state": "VA",
+   "logo": "Emu virginia logo.png",
+   "conference": "Old Dominion Athletic Conf."
+  },
   "ncaad3w:eastern-university": {
    "name": "Eastern University",
    "coord": [
@@ -18972,6 +19611,20 @@
    "state": "IL",
    "conference": "College Conference of Illinois & Wisconsin"
   },
+  "ncaad3w:elmira-college": {
+   "name": "Elmira College",
+   "coord": [
+    -76.816,
+    42.0966
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Elmira College",
+   "institution": "Q3051594",
+   "state": "NY",
+   "logo": "Elmira College logo.svg",
+   "conference": "Empire 8"
+  },
   "ncaad3w:emerson-college": {
    "name": "Emerson College",
    "coord": [
@@ -18987,7 +19640,7 @@
    "conference": "New England Women's and Men's Athletic Conference"
   },
   "ncaad3w:emmanuel-college-massachusetts": {
-   "name": "Emmanuel College (Massachusetts)",
+   "name": "Emmanuel College",
    "coord": [
     -71.1032,
     42.3409
@@ -19016,11 +19669,11 @@
   "ncaad3w:fairleigh-dickinson-university-florham": {
    "name": "Fairleigh Dickinson University, Florham",
    "coord": [
-    -74.02928,
-    40.89797
+    -74.42952,
+    40.77385
    ],
    "precision": "campus",
-   "source": "wikidata",
+   "source": "census",
    "article": "Fairleigh Dickinson University",
    "institution": "Q1393301",
    "state": "NJ",
@@ -19054,6 +19707,20 @@
    "state": "VA",
    "logo": "Ferrum college logo.png",
    "conference": "Conference Carolinas"
+  },
+  "ncaad3w:franciscan-university-of-steubenville": {
+   "name": "Franciscan University of Steubenville",
+   "coord": [
+    -80.6205,
+    40.3773
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Franciscan University of Steubenville",
+   "institution": "Q5483039",
+   "state": "OH",
+   "logo": "Franciscan univ motto logo.png",
+   "conference": "Presidents' Athletic Conference"
   },
   "ncaad3w:franklin-marshall-college": {
    "name": "Franklin & Marshall College",
@@ -19150,6 +19817,20 @@
    "logo": "Greensboro college nc logo.png",
    "conference": "USA South Athletic Conference"
   },
+  "ncaad3w:greenville-university": {
+   "name": "Greenville University",
+   "coord": [
+    -89.40528,
+    38.89389
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Greenville University",
+   "institution": "Q5604671",
+   "state": "IL",
+   "logo": "Greenville univ textlogo.png",
+   "conference": "St. Louis Intercollegiate Athletic Conference"
+  },
   "ncaad3w:grinnell-college": {
    "name": "Grinnell College",
    "coord": [
@@ -19177,6 +19858,34 @@
    "logo": "Grove city college penn logo.png",
    "conference": "Presidents' Athletic Conference"
   },
+  "ncaad3w:guilford-college": {
+   "name": "Guilford College",
+   "coord": [
+    -79.88278,
+    36.09444
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Guilford College",
+   "institution": "Q5615915",
+   "state": "NC",
+   "logo": "Guilford college logo.png",
+   "conference": "Old Dominion Athletic Conf."
+  },
+  "ncaad3w:gustavus-adolphus-college": {
+   "name": "Gustavus Adolphus College",
+   "coord": [
+    -93.9717,
+    44.3236
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Gustavus Adolphus College",
+   "institution": "Q5621541",
+   "state": "MN",
+   "logo": "Gustavus adolphus college minn logo.png",
+   "conference": "Minnesota Intercollegiate Athletic Conference"
+  },
   "ncaad3w:gwynedd-mercy-university": {
    "name": "Gwynedd Mercy University",
    "coord": [
@@ -19189,6 +19898,20 @@
    "institution": "Q5623834",
    "state": "PA",
    "conference": "Atlantic East Conference"
+  },
+  "ncaad3w:hamilton-college": {
+   "name": "Hamilton College",
+   "coord": [
+    -75.40611,
+    43.05194
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Hamilton College",
+   "institution": "Q3113011",
+   "state": "NY",
+   "logo": "Hamilton College logo.svg",
+   "conference": "New England Small College Athletic Conference"
   },
   "ncaad3w:hamline-university": {
    "name": "Hamline University",
@@ -19411,6 +20134,20 @@
    "logo": "Illinois college bluelogo.png",
    "conference": "Midwest Conference"
   },
+  "ncaad3w:illinois-institute-of-technology": {
+   "name": "Illinois Institute of Technology",
+   "coord": [
+    -87.6275,
+    41.835
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Illinois Institute of Technology",
+   "institution": "Q659706",
+   "state": "IL",
+   "logo": "Illinois tech logo.png",
+   "conference": "Northern Athletics Collegiate Conference"
+  },
   "ncaad3w:illinois-wesleyan-university": {
    "name": "Illinois Wesleyan University",
    "coord": [
@@ -19495,7 +20232,7 @@
    "conference": "Centennial Conference"
   },
   "ncaad3w:johnson-wales-university-providence": {
-   "name": "Johnson & Wales University (Providence)",
+   "name": "Johnson & Wales University",
    "coord": [
     -71.42491,
     41.82515
@@ -19550,6 +20287,20 @@
    "logo": "Kean univ textlogo.png",
    "conference": "New Jersey Athletic Conference"
   },
+  "ncaad3w:keene-state-college": {
+   "name": "Keene State College",
+   "coord": [
+    -72.27861,
+    42.92778
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Keene State College",
+   "institution": "Q6382897",
+   "state": "NH",
+   "logo": "Keenestate college logo.png",
+   "conference": "Little East Conference"
+  },
   "ncaad3w:kenyon-college": {
    "name": "Kenyon College",
    "coord": [
@@ -19577,6 +20328,33 @@
    "state": "NY",
    "logo": "Keuka college textlogo.png",
    "conference": "Empire 8"
+  },
+  "ncaad3w:keystone-college": {
+   "name": "Keystone College",
+   "coord": [
+    -75.775,
+    41.559
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Keystone College",
+   "institution": "Q6398457",
+   "state": "PA",
+   "conference": "United East Conference"
+  },
+  "ncaad3w:king-s-college-pennsylvania": {
+   "name": "King's College",
+   "coord": [
+    -75.8775,
+    41.24806
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "King's College (Pennsylvania)",
+   "institution": "Q6410887",
+   "state": "PA",
+   "logo": "Kings college penn textlogo.png",
+   "conference": "Middle Atlantic Conference Freedom"
   },
   "ncaad3w:knox-college": {
    "name": "Knox College",
@@ -19769,6 +20547,20 @@
    "logo": "Lyon college textlogo.png",
    "conference": "St. Louis Intercollegiate Athletic Conference"
   },
+  "ncaad3w:macalester-college": {
+   "name": "Macalester College",
+   "coord": [
+    -93.16861,
+    44.93944
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Macalester College",
+   "institution": "Q1141571",
+   "state": "MN",
+   "logo": "Macalester College Logo.png",
+   "conference": "Minnesota Intercollegiate Athletic Conference"
+  },
   "ncaad3w:maine-maritime-academy": {
    "name": "Maine Maritime Academy",
    "coord": [
@@ -19824,7 +20616,7 @@
    "conference": "Independent"
   },
   "ncaad3w:marian-university-wisconsin": {
-   "name": "Marian University (Wisconsin)",
+   "name": "Marian University",
    "coord": [
     -88.4317,
     43.7778
@@ -19880,7 +20672,7 @@
    "conference": "USA South Athletic Conference"
   },
   "ncaad3w:marymount-university-virginia": {
-   "name": "Marymount University (Virginia)",
+   "name": "Marymount University",
    "coord": [
     -77.129,
     38.905
@@ -19894,7 +20686,7 @@
    "conference": "Atlantic East Conference"
   },
   "ncaad3w:maryville-college-tennessee": {
-   "name": "Maryville College (Tennessee)",
+   "name": "Maryville College",
    "coord": [
     -83.9635,
     35.7516
@@ -19906,6 +20698,20 @@
    "state": "TN",
    "logo": "Maryville college textlogo.png",
    "conference": "Southern Athletic Association"
+  },
+  "ncaad3w:marywood-university": {
+   "name": "Marywood University",
+   "coord": [
+    -75.6342,
+    41.4337
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Marywood University",
+   "institution": "Q6781819",
+   "state": "PA",
+   "logo": "Marywood University logo.png",
+   "conference": "Middle Atlantic Conference Freedom"
   },
   "ncaad3w:massachusetts-institute-of-technology": {
    "name": "Massachusetts Institute of Technology",
@@ -19921,6 +20727,20 @@
    "logo": "MIT 2023 red logo.svg",
    "conference": "New England Women's and Men's Athletic Conference"
   },
+  "ncaad3w:mcdaniel-college": {
+   "name": "McDaniel College",
+   "coord": [
+    -77.00194,
+    39.58472
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "McDaniel College",
+   "institution": "Q6800835",
+   "state": "MD",
+   "logo": "Mcdaniel college logo.png",
+   "conference": "Centennial Conference"
+  },
   "ncaad3w:mcmurry-university": {
    "name": "McMurry University",
    "coord": [
@@ -19934,6 +20754,19 @@
    "state": "TX",
    "logo": "McMurry University logo.png",
    "conference": "American Southwest Conference"
+  },
+  "ncaad3w:medgar-evers-college": {
+   "name": "Medgar Evers College",
+   "coord": [
+    -73.95665,
+    40.66631
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Medgar Evers College",
+   "institution": "Q6805332",
+   "state": "NY",
+   "conference": "City University of New York Athletic Conference"
   },
   "ncaad3w:meredith-college": {
    "name": "Meredith College",
@@ -19976,6 +20809,20 @@
    "state": "NC",
    "logo": "Methodist University png logo.png",
    "conference": "USA South Athletic Conference"
+  },
+  "ncaad3w:middlebury-college": {
+   "name": "Middlebury College",
+   "coord": [
+    -73.17722,
+    44.00889
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Middlebury College",
+   "institution": "Q1357891",
+   "state": "VT",
+   "logo": "MiddleburySeal220.gif",
+   "conference": "New England Small College Athletic Conference"
   },
   "ncaad3w:millikin-university": {
    "name": "Millikin University",
@@ -20034,7 +20881,7 @@
    "conference": "St. Louis Intercollegiate Athletic Conference"
   },
   "ncaad3w:monmouth-college-illinois": {
-   "name": "Monmouth College (Illinois)",
+   "name": "Monmouth College",
    "coord": [
     -90.63722,
     40.91444
@@ -20074,6 +20921,19 @@
    "logo": "Mount aloysius college logo.png",
    "conference": "Allegheny Mountain Collegiate Conference"
   },
+  "ncaad3w:mount-saint-mary-college-new-york": {
+   "name": "Mount Saint Mary College",
+   "coord": [
+    -74.0131,
+    41.5117
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Mount Saint Mary College (New York)",
+   "institution": "Q6923424",
+   "state": "NY",
+   "conference": "Skyline Conference"
+  },
   "ncaad3w:mount-st-joseph-university": {
    "name": "Mount St. Joseph University",
    "coord": [
@@ -20086,6 +20946,20 @@
    "institution": "Q5146779",
    "state": "OH",
    "conference": "Heartland Collegiate Athletic Conference"
+  },
+  "ncaad3w:muhlenberg-college": {
+   "name": "Muhlenberg College",
+   "coord": [
+    -75.5097,
+    40.5977
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Muhlenberg College",
+   "institution": "Q1951942",
+   "state": "PA",
+   "logo": "Muhlenberg college full logo.png",
+   "conference": "Centennial Conference"
   },
   "ncaad3w:nazareth-university": {
    "name": "Nazareth University",
@@ -20114,6 +20988,34 @@
    "state": "NE",
    "logo": "Nwu textlogo.png",
    "conference": "American Rivers Conference"
+  },
+  "ncaad3w:neumann-university": {
+   "name": "Neumann University",
+   "coord": [
+    -75.4403,
+    39.8756
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Neumann University",
+   "institution": "Q7001944",
+   "state": "PA",
+   "logo": "Neumann univ logo.png",
+   "conference": "Middle Atlantic Conference Commonwealth"
+  },
+  "ncaad3w:new-england-college": {
+   "name": "New England College",
+   "coord": [
+    -71.8222,
+    43.1761
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "New England College",
+   "institution": "Q14705363",
+   "state": "NH",
+   "logo": "Newengland colelge full logo.png",
+   "conference": "Great Northeast Athletic Conference"
   },
   "ncaad3w:new-york-university": {
    "name": "New York University",
@@ -20182,6 +21084,20 @@
    "state": "MN",
    "logo": "North central univ blue textlogo.png",
    "conference": "Upper Midwest Athletic Conference"
+  },
+  "ncaad3w:north-park-university": {
+   "name": "North Park University",
+   "coord": [
+    -87.7098,
+    41.9752
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "North Park University",
+   "institution": "Q3551466",
+   "state": "IL",
+   "logo": "North park univ textlogo.png",
+   "conference": "College Conference of Illinois & Wisconsin"
   },
   "ncaad3w:norwich-university": {
    "name": "Norwich University",
@@ -20296,7 +21212,7 @@
    "conference": "Northwest Conference"
   },
   "ncaad3w:pacific-university-oregon": {
-   "name": "Pacific University (Oregon)",
+   "name": "Pacific University",
    "coord": [
     -123.10806,
     45.52111
@@ -20447,6 +21363,20 @@
    "state": "IL",
    "logo": "Principia college logo.png",
    "conference": "St. Louis Intercollegiate Athletic Conference"
+  },
+  "ncaad3w:purchase-college-state-university-of-new-york": {
+   "name": "Purchase College, State University of New York",
+   "coord": [
+    -73.70213,
+    41.04729
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Purchase College",
+   "institution": "Q4359408",
+   "state": "NY",
+   "logo": "Purchase college purplelogo.png",
+   "conference": "Skyline Conference"
   },
   "ncaad3w:ramapo-college": {
    "name": "Ramapo College",
@@ -20612,6 +21542,20 @@
    "state": "RI",
    "conference": "Conference of New England"
   },
+  "ncaad3w:rose-hulman-institute-of-technology": {
+   "name": "Rose-Hulman Institute of Technology",
+   "coord": [
+    -87.32417,
+    39.4825
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Rose–Hulman Institute of Technology",
+   "institution": "Q2166712",
+   "state": "IN",
+   "logo": "Rose-Hulman logo 2016.png",
+   "conference": "Heartland Collegiate Athletic Conference"
+  },
   "ncaad3w:rowan-university": {
    "name": "Rowan University",
    "coord": [
@@ -20680,7 +21624,7 @@
    "conference": "Presidents' Athletic Conference"
   },
   "ncaad3w:saint-joseph-s-college-maine": {
-   "name": "Saint Joseph's College (Maine)",
+   "name": "Saint Joseph's College",
    "coord": [
     -70.4821,
     43.8255
@@ -20694,7 +21638,7 @@
    "conference": "Great Northeast Athletic Conference"
   },
   "ncaad3w:saint-mary-s-college-indiana": {
-   "name": "Saint Mary's College (Indiana)",
+   "name": "Saint Mary's College",
    "coord": [
     -86.25703,
     41.70674
@@ -20734,6 +21678,20 @@
    "state": "PA",
    "logo": "St vincent college textlogo.png",
    "conference": "Presidents' Athletic Conference"
+  },
+  "ncaad3w:salem-college-north-carolina": {
+   "name": "Salem College",
+   "coord": [
+    -80.24,
+    36.0875
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Salem College",
+   "institution": "Q7404072",
+   "state": "NC",
+   "logo": "Salem college textlogo.png",
+   "conference": "USA South Athletic Conference"
   },
   "ncaad3w:salisbury-university": {
    "name": "Salisbury University",
@@ -20848,7 +21806,7 @@
    "conference": "USA South Athletic Conference"
   },
   "ncaad3w:southwestern-university-texas": {
-   "name": "Southwestern University (Texas)",
+   "name": "Southwestern University",
    "coord": [
     -97.6648,
     30.636
@@ -20904,7 +21862,7 @@
    "conference": "Empire 8"
   },
   "ncaad3w:st-joseph-s-university-ny-brooklyn": {
-   "name": "St. Joseph's University NY (Brooklyn)",
+   "name": "St. Joseph's University NY",
    "coord": [
     -73.96806,
     40.69083
@@ -21028,6 +21986,20 @@
    "logo": "SUNY Cobleskill wordmark.svg",
    "conference": "State University of New York Athletic Conference"
   },
+  "ncaad3w:state-university-of-new-york-at-cortland": {
+   "name": "State University of New York at Cortland",
+   "coord": [
+    -76.1894,
+    42.597
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "State University of New York at Cortland",
+   "institution": "Q7603623",
+   "state": "NY",
+   "logo": "SUNY Cortland Logo.svg",
+   "conference": "State University of New York Athletic Conference"
+  },
   "ncaad3w:state-university-of-new-york-at-geneseo": {
    "name": "State University of New York at Geneseo",
    "coord": [
@@ -21045,13 +22017,13 @@
   "ncaad3w:state-university-of-new-york-at-morrisville": {
    "name": "State University of New York at Morrisville",
    "coord": [
-    -74.08389,
-    41.74361
+    -77.81955,
+    42.79567
    ],
    "precision": "campus",
    "source": "wikipedia",
-   "article": "State University of New York at New Paltz",
-   "institution": "Q7603625",
+   "article": "State University of New York at Geneseo",
+   "institution": "Q6149540",
    "state": "NY",
    "conference": "State University of New York Athletic Conference"
   },
@@ -21250,6 +22222,20 @@
    "logo": "Texas lutheran tlu mark.png",
    "conference": "Southern Collegiate Athletic Conference"
   },
+  "ncaad3w:the-city-college-of-new-york": {
+   "name": "The City College of New York",
+   "coord": [
+    -73.95,
+    40.8194
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "City College of New York",
+   "institution": "Q1093910",
+   "state": "NY",
+   "logo": "CCNY logo flush left.svg",
+   "conference": "City University of New York Athletic Conference"
+  },
   "ncaad3w:the-college-of-new-jersey": {
    "name": "The College of New Jersey",
    "coord": [
@@ -21306,6 +22292,20 @@
    "logo": "Fredonia univ black textlogo.png",
    "conference": "State University of New York Athletic Conference"
   },
+  "ncaad3w:thiel-college": {
+   "name": "Thiel College",
+   "coord": [
+    -80.383,
+    41.413
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Thiel College",
+   "institution": "Q7783983",
+   "state": "PA",
+   "logo": "Thiel College Wordmark (Oct. '18).png",
+   "conference": "Presidents' Athletic Conference"
+  },
   "ncaad3w:thomas-college": {
    "name": "Thomas College",
    "coord": [
@@ -21349,7 +22349,7 @@
    "conference": "Michigan Intercollegiate Athletic Association"
   },
   "ncaad3w:trinity-college-connecticut": {
-   "name": "Trinity College (Connecticut)",
+   "name": "Trinity College",
    "coord": [
     -72.69001,
     41.7474
@@ -21363,7 +22363,7 @@
    "conference": "New England Small College Athletic Conference"
   },
   "ncaad3w:trinity-university-texas": {
-   "name": "Trinity University (Texas)",
+   "name": "Trinity University",
    "coord": [
     -98.48204,
     29.46379
@@ -21419,7 +22419,7 @@
    "conference": "Skyline Conference"
   },
   "ncaad3w:union-college-new-york": {
-   "name": "Union College (New York)",
+   "name": "Union College",
    "coord": [
     -73.93,
     42.81722
@@ -21543,6 +22543,20 @@
    "state": "ME",
    "logo": "Umf maine farmington.png",
    "conference": "North Atlantic Conference"
+  },
+  "ncaad3w:university-of-mary-hardin-baylor": {
+   "name": "University of Mary Hardin-Baylor",
+   "coord": [
+    -97.4641,
+    31.0665
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "University of Mary Hardin–Baylor",
+   "institution": "Q7895673",
+   "state": "TX",
+   "logo": "Umhb mary hardin logo.png",
+   "conference": "American Southwest Conference"
   },
   "ncaad3w:university-of-mary-washington": {
    "name": "University of Mary Washington",
@@ -21682,6 +22696,20 @@
    "logo": "Puget sound textlogo.png",
    "conference": "Northwest Conference"
   },
+  "ncaad3w:university-of-redlands": {
+   "name": "University of Redlands",
+   "coord": [
+    -117.16539,
+    34.06474
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "University of Redlands",
+   "institution": "Q1270831",
+   "state": "CA",
+   "logo": "University of Redlands logo.svg",
+   "conference": "Southern California Intercollegiate Athletic Conf."
+  },
   "ncaad3w:university-of-scranton": {
    "name": "University of Scranton",
    "coord": [
@@ -21724,7 +22752,7 @@
    "conference": "Southern Collegiate Athletic Conference"
   },
   "ncaad3w:university-of-the-ozarks-arkansas": {
-   "name": "University of the Ozarks (Arkansas)",
+   "name": "University of the Ozarks",
    "coord": [
     -93.4672,
     35.4773
@@ -22003,7 +23031,7 @@
    "conference": "Old Dominion Athletic Conf."
   },
   "ncaad3w:washington-college-maryland": {
-   "name": "Washington College (Maryland)",
+   "name": "Washington College",
    "coord": [
     -76.06917,
     39.21806
@@ -22072,6 +23100,20 @@
    "logo": "Formal Logo of Wellesley College, Wellesley, MA, USA.svg",
    "conference": "New England Women's and Men's Athletic Conference"
   },
+  "ncaad3w:wesleyan-university-connecticut": {
+   "name": "Wesleyan University",
+   "coord": [
+    -72.65584,
+    41.55562
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Wesleyan University",
+   "institution": "Q49167",
+   "state": "CT",
+   "logo": "Wesleyan University logo.svg",
+   "conference": "New England Small College Athletic Conference"
+  },
   "ncaad3w:western-connecticut-state-university": {
    "name": "Western Connecticut State University",
    "coord": [
@@ -22086,6 +23128,19 @@
    "logo": "Western Connecticut State University logo.svg",
    "conference": "Little East Conference"
   },
+  "ncaad3w:western-new-england-university": {
+   "name": "Western New England University",
+   "coord": [
+    -72.5197,
+    42.1155
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Western New England University",
+   "institution": "Q7988102",
+   "state": "MA",
+   "conference": "Conference of New England"
+  },
   "ncaad3w:westminster-college-missouri": {
    "name": "Westminster College (Missouri)",
    "coord": [
@@ -22099,6 +23154,19 @@
    "state": "MO",
    "logo": "Westminster college miss textlogo.svg",
    "conference": "St. Louis Intercollegiate Athletic Conference"
+  },
+  "ncaad3w:westminster-college-pennsylvania": {
+   "name": "Westminster College (Pennsylvania)",
+   "coord": [
+    -80.3277,
+    41.1194
+   ],
+   "precision": "campus",
+   "source": "wikidata",
+   "article": "Westminster College (Pennsylvania)",
+   "institution": "Q7989148",
+   "state": "PA",
+   "conference": "Presidents' Athletic Conference"
   },
   "ncaad3w:wheaton-college-illinois": {
    "name": "Wheaton College (Illinois)",
