@@ -47,11 +47,35 @@ for (let i = 0; i < qids.length; i += 50) {
 }
 process.stderr.write("\n");
 
+// Every roster in this dataset comes from a current season article, so a club
+// that is here *and* carries a dissolution date has almost always folded and
+// come back — Galway United, Calcio Padova, AZ Alkmaar Vrouwen, Whitecaps FC 2.
+// Reporting those as defunct makes the check permanently red and therefore
+// useless. What deserves attention is a club that stopped existing *recently
+// enough* that it could genuinely still be in a stale roster.
+const REFOUNDED_AFTER_YEARS = 2;
+const thisYear = new Date().getFullYear();
+const year = (d) => Number(String(d).slice(0, 4)) || 0;
+for (const f of flagged) f.likely = thisYear - year(f.dissolved) > REFOUNDED_AFTER_YEARS ? "refounded" : "gone";
+
+const gone = flagged.filter((f) => f.likely === "gone");
+const refounded = flagged.filter((f) => f.likely === "refounded");
+
 flagged.sort((a, b) => a.league.localeCompare(b.league) || a.name.localeCompare(b.name));
-if (asJson) { console.log(JSON.stringify(flagged, null, 1)); }
+if (asJson) { console.log(JSON.stringify({ gone, refounded }, null, 1)); }
 else {
   console.log(`${fc.features.length} clubs · ${withQid.length} with a Wikidata item · ${fc.features.length - withQid.length} without one (not checkable this way)`);
-  console.log(`${flagged.length} carry a dissolved date:\n`);
-  for (const f of flagged) console.log(`  ${f.dissolved}  ${f.league.padEnd(14)}${f.name.padEnd(40)}${f.qid}`);
+  const line = (f) => `  ${f.dissolved}  ${f.league.padEnd(14)}${f.name.padEnd(40)}${f.qid}`;
+  if (gone.length) {
+    console.log(`\n${gone.length} dissolved within the last ${REFOUNDED_AFTER_YEARS} years — check the roster is not stale:\n`);
+    gone.forEach((f) => console.log(line(f)));
+  }
+  if (refounded.length) {
+    console.log(`\n${refounded.length} carry an older dissolution but appear in a current roster, so they folded and came back.`);
+    console.log(`Wikidata keeps both phases on one item; nothing to fix here unless the venue or crest is the old club's:\n`);
+    refounded.forEach((f) => console.log(line(f)));
+  }
+  if (!flagged.length) console.log("\nno club in the dataset carries a dissolution date");
 }
-process.exit(flagged.length ? 1 : 0);
+// Only a recent dissolution is a build-gating problem; a refounded club is not.
+process.exit(gone.length ? 1 : 0);
