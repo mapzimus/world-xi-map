@@ -1,127 +1,55 @@
 {
- "usl2:charlotte-independence-ii": {
-  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/3/31/Charlotte_Independence_SC_lgo.png/250px-Charlotte_Independence_SC_lgo.png",
-  "how": "enwiki infobox (Charlotte Independence Soccer Club) (name+country verified)"
- },
- "usl2:sc-united-bantams": {
-  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/1/17/Logo_for_SC_United_Bantams_%28PDL_franchise%29.jpg/250px-Logo_for_SC_United_Bantams_%28PDL_franchise%29.jpg",
-  "how": "enwiki infobox (SC United FC) (name+country verified)"
- },
- "usl2:dothan-united-dragons": {
-  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a6/Dothan_United_logo.png/250px-Dothan_United_logo.png",
-  "how": "enwiki infobox (Dothan United Soccer Club) (name+country verified)"
- },
- "usl2:mississippi-brilla": {
-  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/7/71/Mississippi_Brilla_FC_logo.png/250px-Mississippi_Brilla_FC_logo.png",
-  "how": "enwiki infobox (Mississippi Brilla FC) (name+country verified)"
- },
- "usl2:hill-country-lobos": {
-  "url": "https://upload.wikimedia.org/wikipedia/en/1/17/Hill_County_Lobos_logo.png",
-  "how": "enwiki infobox (Hill Country Lobos) (name+country verified)"
- },
- "usl2:flatirons-fc": {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flatirons%20FC%20logo.png?width=128",
-  "how": "wikidata P154 (name+country verified)"
- },
- "wleague:long-island-rough-riders-women": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/LI_rough_riders_wordmark.png/250px-LI_rough_riders_wordmark.png",
-  "how": "enwiki infobox (Long Island Rough Riders (women)) (name+country verified)"
- },
- "wleague:hartford-athletic": {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hartford%20Athletic%20wordmark%20stacked%20blue.png?width=128",
-  "how": "wikidata P154 (name+country verified)"
- },
- "wleague:flower-city-1872": {
-  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a2/Flower_City_1872.png/250px-Flower_City_1872.png",
-  "how": "enwiki infobox (Flower City 1872) (name+country verified)"
- },
- "wleague:dayton-dutch-lions-fc": {
-  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/e/e6/Dayton_Dutch_Lions_FC_logo.svg/250px-Dayton_Dutch_Lions_FC_logo.svg.png",
-  "how": "enwiki infobox (Dayton Dutch Lions) (name+country verified)"
- },
- "wleague:fc-miami-city": {
-  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/3/33/FC_Miami_City_logo.png/250px-FC_Miami_City_logo.png",
-  "how": "enwiki infobox (FC Miami City) (name+country verified)"
- },
- "wleague:south-georgia-tormenta-fc": {
-  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/5/5c/Tormenta_FC_logo.svg/250px-Tormenta_FC_logo.svg.png",
-  "how": "enwiki infobox (Tormenta FC) (name+country verified)"
- },
- "wleague:port-city-fc": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Port_City_FC_2025_logo.png/250px-Port_City_FC_2025_logo.png",
-  "how": "enwiki infobox (Port City FC) (name+country verified)"
- },
- "Q130279081": {
-  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a1/Lexington_Sporting_Club_logo.svg/250px-Lexington_Sporting_Club_logo.svg.png",
-  "how": "same crest as the men's side, Lexington SC (uslc)"
- },
- "wleague:ac-connecticut-women": {
-  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/7/7a/AC_Connecticut_logo.svg/250px-AC_Connecticut_logo.svg.png",
-  "how": "same crest as the men's side, AC Connecticut (usl2)"
- },
  "Q107389162": {
   "url": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b2/FC_Buffalo_logo.png/250px-FC_Buffalo_logo.png",
   "how": "same crest as the men's side, FC Buffalo (usl2)"
- },
- "wleague:cleveland-force-sc-women": {
-  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/9/96/Cleveland_Force_SC_logo.png/250px-Cleveland_Force_SC_logo.png",
-  "how": "same crest as the men's side, Cleveland Force SC (usl2)"
- },
- "wleague:birmingham-legion-wfc": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Logo_of_Birmingham_Legion_FC.svg/250px-Logo_of_Birmingham_Legion_FC.svg.png",
-  "how": "same crest as the men's side, Birmingham Legion FC (uslc)"
- },
- "wleague:miami-ac-women": {
-  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/7/76/Miami_FC_logo.svg/250px-Miami_FC_logo.svg.png",
-  "how": "same crest as the men's side, Miami FC (uslc)"
- },
- "wleague:charlotte-eagles-women": {
-  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/1/1f/Charlotte_Eagles_new_logo.png/250px-Charlotte_Eagles_new_logo.png",
-  "how": "same crest as the men's side, Charlotte Eagles (usl2)"
- },
- "wleague:capo-fc": {
-  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b4/Capo_FC_Logo.png/250px-Capo_FC_Logo.png",
-  "how": "same crest as the men's side, Capo FC (usl2)"
- },
- "Q4816984": {
-  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f9/Atletico_Madrid_Logo_2024.svg/250px-Atletico_Madrid_Logo_2024.svg.png",
-  "how": "same crest as the men's side, Atlético Madrid (laliga)"
- },
- "Q1309485": {
-  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/7/7e/Eintracht_Frankfurt_crest.svg/250px-Eintracht_Frankfurt_crest.svg.png",
-  "how": "same crest as the men's side, Eintracht Frankfurt (bundesliga)"
- },
- "Q117100922": {
-  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/2/2c/Genoa_CFC_crest.svg/250px-Genoa_CFC_crest.svg.png",
-  "how": "same crest as the men's side, Genoa CFC (seriea)"
- },
- "Q15632679": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Adelaide_United_FC.svg/250px-Adelaide_United_FC.svg.png",
-  "how": "same crest as the men's side, Adelaide United Football Club (aleaguem)"
  },
  "Q108770815": {
   "url": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d5/Newcastle_United_Jets_Logo.svg/250px-Newcastle_United_Jets_Logo.svg.png",
   "how": "same crest as the men's side, Newcastle Jets FC (aleaguem)"
  },
- "Q7170853": {
-  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/8/87/Perth_Glory_FC_logo.svg/250px-Perth_Glory_FC_logo.svg.png",
-  "how": "same crest as the men's side, Perth Glory FC (aleaguem)"
- },
- "Q7988367": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Western_Sydney_Wanderers_FC.svg/250px-Western_Sydney_Wanderers_FC.svg.png",
-  "how": "same crest as the men's side, Western Sydney Wanderers FC (aleaguem)"
- },
  "Q113317996": {
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Western_United_FC_logo.svg/250px-Western_United_FC_logo.svg.png",
   "how": "same crest as the men's side, Western United FC (aleaguem)"
  },
- "Q412433": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Logo_AFC_Ajax_%281928-1991%2C_2025-%29.png/250px-Logo_AFC_Ajax_%281928-1991%2C_2025-%29.png",
-  "how": "same crest as the men's side, AFC Ajax (eredivisie)"
+ "Q117100738": {
+  "url": "https://cdn1.sportngin.com/attachments/team/cffb-169565741/ACHoustonSur__1_.png",
+  "how": "USL league page, listed as \"AC Houston Sur\" (exact)"
+ },
+ "Q117100922": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/2/2c/Genoa_CFC_crest.svg/250px-Genoa_CFC_crest.svg.png",
+  "how": "same crest as the men's side, Genoa CFC (seriea)"
+ },
+ "Q120776074": {
+  "url": "https://cdn1.sportngin.com/attachments/document/3211-3170800/lubbock__1_.png?_gl=1*1b9rrn0*_ga*MTMyMjkzNzQzNS4xNzY2MDc1NzMz*_ga_PQ25JN9PJ8*czE3NjkwMjU3MDkkbzQkZzEkdDE3NjkwMjYyNjgkajUxJGwwJGgw#_ga=2.127207693.1822424661.1768941287-1322937435.1766075733",
+  "how": "USL league page, listed as \"Lubbock Matadors SC\" (exact)"
  },
  "Q125535825": {
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Logo_NAC_Breda.svg/250px-Logo_NAC_Breda.svg.png",
   "how": "same crest as the men's side, NAC Breda (eredivisie)"
+ },
+ "Q125977289": {
+  "url": "https://cdn1.sportngin.com/attachments/document/7b4d-2614318/NCC_gradient_logo__1_.png#_ga=2.192093805.635562635.1676299604-1730706179.1676299604",
+  "how": "USL league page, listed as \"NC Courage U23\" (fuzzy 0.50)"
+ },
+ "Q130279081": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a1/Lexington_Sporting_Club_logo.svg/250px-Lexington_Sporting_Club_logo.svg.png",
+  "how": "same crest as the men's side, Lexington SC (uslc)"
+ },
+ "Q1309485": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/7/7e/Eintracht_Frankfurt_crest.svg/250px-Eintracht_Frankfurt_crest.svg.png",
+  "how": "same crest as the men's side, Eintracht Frankfurt (bundesliga)"
+ },
+ "Q135196550": {
+  "url": [
+   "https://static.wixstatic.com/media/fe77cc_5970d3b8a7704ce6ae10d9c9396933e4%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/fe77cc_5970d3b8a7704ce6ae10d9c9396933e4%7Emv2.png",
+   "https://static.wixstatic.com/media/fe77cc_5970d3b8a7704ce6ae10d9c9396933e4%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/fe77cc_5970d3b8a7704ce6ae10d9c9396933e4%7Emv2.png",
+   "https://static.wixstatic.com/media/fe77cc_5970d3b8a7704ce6ae10d9c9396933e4%7Emv2.png/v1/fill/w_32%2Ch_32%2Clg_1%2Cusm_0.66_1.00_0.01/fe77cc_5970d3b8a7704ce6ae10d9c9396933e4%7Emv2.png"
+  ],
+  "how": "club's own site, ternanawomen.com"
+ },
+ "Q15632679": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Adelaide_United_FC.svg/250px-Adelaide_United_FC.svg.png",
+  "how": "same crest as the men's side, Adelaide United Football Club (aleaguem)"
  },
  "Q2091765": {
   "url": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f3/PEC_Zwolle_logo.svg/250px-PEC_Zwolle_logo.svg.png",
@@ -135,373 +63,611 @@
   "url": "https://upload.wikimedia.org/wikipedia/en/thumb/8/81/AIK_Fotboll_%28shield%29.svg/250px-AIK_Fotboll_%28shield%29.svg.png",
   "how": "same crest as the men's side, AIK Fotboll (allsvenskan)"
  },
- "usl2:connecticut-rush": {
-  "url": "https://cdn1.sportngin.com/attachments/document/5b22-3502062/i5sqV-9E_400x400-1__1_.png?_gl=1*61zybi*_ga*MTMyMjkzNzQzNS4xNzY2MDc1NzMz*_ga_PQ25JN9PJ8*czE3NjkwMDkxNjAkbzMkZzEkdDE3NjkwMDk0MjgkajEzJGwwJGgw#_ga=2.167649726.1822424661.1768941287-1322937435.1766075733",
-  "how": "USL league page, listed as \"Connecticut Rush\" (exact)"
+ "Q412433": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Logo_AFC_Ajax_%281928-1991%2C_2025-%29.png/250px-Logo_AFC_Ajax_%281928-1991%2C_2025-%29.png",
+  "how": "same crest as the men's side, AFC Ajax (eredivisie)"
  },
- "usl2:delaware-fc": {
-  "url": "https://cdn1.sportngin.com/attachments/document/aef7-3304092/DEFC_Circle__1_.png?_gl=1*16illnp*_ga*MTg3ODc5OTk4NS4xNzI3OTgzOTQ5*_ga_PQ25JN9PJ8*MTczOTIxNjUxMy4xMTMuMS4xNzM5MjE2OTM5LjAuMC4w#_ga=2.140896118.554039035.1739198647-1878799985.1727983949",
-  "how": "USL league page, listed as \"Delaware FC\" (exact)"
- },
- "usl2:eagle-fc": {
-  "url": "https://cdn3.sportngin.com/attachments/document/e4ed-3450053/Eagle_FC_logo_no_dots__1_.png?_gl=1*1kzuamh*_ga*MTMyMjkzNzQzNS4xNzY2MDc1NzMz*_ga_PQ25JN9PJ8*czE3Njk0NjIyMTYkbzE2JGcxJHQxNzY5NDYyMjkwJGo0OCRsMCRoMA..#_ga=2.267012558.1323255172.1769439632-1322937435.1766075733",
-  "how": "USL league page, listed as \"Eagle FC\" (exact)"
- },
- "usl2:pennsylvania-classics-ac": {
-  "url": "https://cdn2.sportngin.com/attachments/document/f535-3493088/image__19___1_.png?_gl=1*1qowk1a*_ga*MTMyMjkzNzQzNS4xNzY2MDc1NzMz*_ga_PQ25JN9PJ8*czE3NjkwMDkxNjAkbzMkZzEkdDE3NjkwMTA4MzckajYwJGwwJGgw#_ga=2.100526494.1822424661.1768941287-1322937435.1766075733",
-  "how": "USL league page, listed as \"Pennsylvania Classics\" (exact)"
- },
- "usl2:hudson-valley-hammers": {
-  "url": "https://cdn1.sportngin.com/attachments/team/f6bb-169712645/Hudson_Valley_Hammers_New_2020_Design_-_Navy-Columbia.png",
-  "how": "USL league page, listed as \"Hudson Valley Hammers\" (exact)"
- },
- "usl2:ironbound-sc": {
-  "url": "https://cdn1.sportngin.com/attachments/document/638c-2884844/isc-logo.png",
-  "how": "USL league page, listed as \"Ironbound SC\" (exact)"
- },
- "usl2:staten-island-asc": {
-  "url": "https://cdn1.sportngin.com/attachments/document/fadb-3130595/SIASC_PRIMARY-CREST_1.png",
-  "how": "USL league page, listed as \"Staten Island ASC\" (exact)"
- },
- "usl2:bethesda-sc": {
-  "url": "https://cdn1.sportngin.com/attachments/document/507c-3474650/Untitled_design__71_.png?_gl=1*1jlsfv1*_ga*MTMyMjkzNzQzNS4xNzY2MDc1NzMz*_ga_PQ25JN9PJ8*czE3NjkwMDkxNjAkbzMkZzEkdDE3NjkwMTE5NDAkajQ3JGwwJGgw#_ga=2.76006805.1822424661.1768941287-1322937435.1766075733",
-  "how": "USL league page, listed as \"Bethesda SC\" (exact)"
- },
- "usl2:charlottesville-blues-fc": {
-  "url": "https://cdn1.sportngin.com/attachments/document/83f7-3094674/CharlottesvilleBluesFC600x600.png",
-  "how": "USL league page, listed as \"Charlottesville Blues FC\" (exact)"
- },
- "usl2:patuxent-football-athletics": {
-  "url": "https://cdn1.sportngin.com/attachments/team/eab5-169566436/Patuxent.png",
-  "how": "USL league page, listed as \"Patuxent Football  Athletics\" (exact)"
- },
- "usl2:virginia-marauders-fc": {
-  "url": "https://cdn1.sportngin.com/attachments/document/f6a1-3130532/Virginia_Marauders_Alt_look.png",
-  "how": "USL league page, listed as \"Virginia Marauders FC\" (exact)"
- },
- "usl2:erie-sports-center-fc": {
-  "url": "https://cdn1.sportngin.com/attachments/document/7c9a-3342098/00ef537a-fd74-4269-b821-bafa8922c05b__1_.png?_gl=1*30z7tv*_ga*MTg3ODc5OTk4NS4xNzI3OTgzOTQ5*_ga_PQ25JN9PJ8*MTczODY5MzYwNy4xMDMuMS4xNzM4NzA0ODE5LjAuMC4w#_ga=2.210391637.1397175550.1738594471-1878799985.1727983949",
-  "how": "USL league page, listed as \"Erie Sports Center\" (exact)"
- },
- "usl2:louisville-city-fc-u-23": {
-  "url": "https://cdn1.sportngin.com/attachments/document/772b-2893493/LouCity_square.png#_ga=2.256356104.2084068662.1677614705-361798310.1677614703",
-  "how": "USL league page, listed as \"Louisville City FC\" (fuzzy 1.00)"
- },
- "usl2:northern-indiana-fc": {
-  "url": "https://cdn1.sportngin.com/attachments/document/ed9d-3332792/Northern_Indiana_FC__1___1_.png?_gl=1*1utlm5n*_ga*MTg3ODc5OTk4NS4xNzI3OTgzOTQ5*_ga_PQ25JN9PJ8*MTczODY5MzYwNy4xMDMuMS4xNzM4NzAzMjAwLjAuMC4w#_ga=2.251359814.1397175550.1738594471-1878799985.1727983949",
-  "how": "USL league page, listed as \"Northern Indiana FC\" (exact)"
- },
- "usl2:lansing-city-football": {
-  "url": "https://cdn1.sportngin.com/attachments/team/5902-169566224/Lansing_CIty_Football.png",
-  "how": "USL league page, listed as \"Lansing City Football\" (exact)"
- },
- "usl2:union-fc-macomb": {
-  "url": "https://cdn1.sportngin.com/attachments/document/238a-3126437/UFCM200x200.png",
-  "how": "USL league page, listed as \"Union FC Macomb\" (exact)"
- },
- "usl2:chicago-dutch-lions-fc": {
-  "url": "https://cdn1.sportngin.com/attachments/document/b04b-3521715/Chicago_Dutch_Lions_FC.png?_gl=1*1e7vybl*_ga*MTMyMjkzNzQzNS4xNzY2MDc1NzMz*_ga_PQ25JN9PJ8*czE3Njk1MjQ4OTUkbzE4JGcxJHQxNzY5NTI3MTg5JGozOCRsMCRoMA..#_ga=2.23676282.1323255172.1769439632-1322937435.1766075733",
-  "how": "USL league page, listed as \"Chicago Dutch Lions FC\" (exact)"
- },
- "usl2:river-light-fc": {
-  "url": "https://cdn1.sportngin.com/attachments/document/f280-3112814/RiverLight200x200.png",
-  "how": "USL league page, listed as \"River Light FC\" (exact)"
- },
- "usl2:rkc-third-coast": {
-  "url": "https://cdn1.sportngin.com/attachments/document/0f1e-3182212/RKC.png",
-  "how": "USL league page, listed as \"RKC Third Coast\" (exact)"
- },
- "usl2:st-croix-legends": {
-  "url": "https://cdn1.sportngin.com/attachments/team/bd2f-179936732/Legends-Logo-Final.png",
-  "how": "USL league page, listed as \"St. Croix Legends\" (exact)"
- },
- "usl2:sueno-fc": {
-  "url": "https://cdn1.sportngin.com/attachments/document/61e5-3129455/sueno_fc.png",
-  "how": "USL league page, listed as \"Sueño FC\" (exact)"
- },
- "usl2:springfield-fc": {
-  "url": "https://cdn1.sportngin.com/attachments/document/3e71-3306748/cropped-Transparent-1.png?_gl=1*1fb2n43*_ga*MTg3ODc5OTk4NS4xNzI3OTgzOTQ5*_ga_PQ25JN9PJ8*MTczODY5MzYwNy4xMDMuMS4xNzM4Njk2NTcwLjAuMC4w#_ga=2.215121495.1397175550.1738594471-1878799985.1727983949",
-  "how": "USL league page, listed as \"Springfield FC\" (exact)"
- },
- "usl2:birmingham-legion-2": {
-  "url": "https://cdn1.sportngin.com/attachments/document/66c8-3166484/BHM2_Primary_Logo.png",
-  "how": "USL league page, listed as \"Birmingham Legion FC 2\" (exact)"
- },
- "usl2:columbus-united-fc": {
-  "url": "https://cdn1.sportngin.com/attachments/document/6a68-3348302/Columbus_United_crest__1_.png?_gl=1*7vklgd*_ga*MTg3ODc5OTk4NS4xNzI3OTgzOTQ5*_ga_PQ25JN9PJ8*MTczOTI5MzUwMy4xMTUuMS4xNzM5Mjk0OTIxLjAuMC4w#_ga=2.213968979.554039035.1739198647-1878799985.1727983949",
-  "how": "USL league page, listed as \"Columbus United\" (exact)"
- },
- "usl2:ssa-swarm-fc": {
-  "url": "https://cdn2.sportngin.com/attachments/document/e3e5-3516161/Swarm_FC-FinalLogo-Red__1_.png",
-  "how": "USL league page, listed as \"Swarm FC\" (fuzzy 0.50)"
- },
- "usl2:brooke-house-fc": {
-  "url": "https://cdn1.sportngin.com/attachments/document/5930-3134634/BHFC_Crest_RGB_FullColor.png",
-  "how": "USL league page, listed as \"Brooke House FC\" (exact)"
- },
- "usl2:inter-gainesville-kf": {
-  "url": "https://cdn1.sportngin.com/attachments/document/c1fe-3129460/InterGainesville.png",
-  "how": "USL league page, listed as \"Inter Gainesville KF\" (exact)"
- },
- "usl2:nona-fc": {
-  "url": "https://cdn1.sportngin.com/attachments/team/dfa0-169566385/NONA_FC_APPROVED.png",
-  "how": "USL league page, listed as \"Nona FC\" (exact)"
- },
- "usl2:shark-coast-fc": {
-  "url": "https://cdn1.sportngin.com/attachments/document/ad0e-3513934/Untitled_design_-_2026-01-12T093219.834.png?_gl=1*12977zu*_ga*MTMyMjkzNzQzNS4xNzY2MDc1NzMz*_ga_PQ25JN9PJ8*czE3NjkwMDkxNjAkbzMkZzEkdDE3NjkwMTMzOTIkajYwJGwwJGgw#_ga=2.130353295.1822424661.1768941287-1322937435.1766075733",
-  "how": "USL league page, listed as \"Shark Coast FC\" (exact)"
- },
- "usl2:lakeland-united-fc": {
-  "url": "https://cdn1.sportngin.com/attachments/document/1fb1-3530132/LakelandUnited_1_1.png?_gl=1*2jxzwt*_ga*MTMyMjkzNzQzNS4xNzY2MDc1NzMz*_ga_PQ25JN9PJ8*czE3NzA5MDcyMTYkbzQ5JGcxJHQxNzcwOTA4NzMzJGo2MCRsMCRoMA..#_ga=2.72804439.57204529.1770752182-1322937435.1766075733",
-  "how": "USL league page, listed as \"Lakeland United FC\" (exact)"
- },
- "usl2:miami-ac": {
-  "url": "https://cdn1.sportngin.com/attachments/document/766f-2891817/FC_Miami_City_logo__3_.png?_gl=1*o0lva7*_ga*Njc2MzkwNTc2LjE3Mjk3MTMwNjQ.*_ga_PQ25JN9PJ8*MTczOTIyNDc2NS40My4xLjE3MzkyMjYxMDUuMC4wLjA.#_ga=2.140944498.1942675025.1739214450-676390576.1729713064",
-  "how": "USL league page, listed as \"FC Miami City\" (exact)"
- },
- "usl2:hattiesburg-fc": {
-  "url": "https://cdn1.sportngin.com/attachments/document/cdc7-3121396/hattiesburglogo200x200.png",
-  "how": "USL league page, listed as \"Hattiesburg FC\" (exact)"
- },
- "usl2:jackson-boom": {
-  "url": "https://cdn1.sportngin.com/attachments/document/bab2-3470649/jacksonboom200x200.png?_gl=1*15qnzh8*_ga*MTMyMjkzNzQzNS4xNzY2MDc1NzMz*_ga_PQ25JN9PJ8*czE3NjkwMDkxNjAkbzMkZzEkdDE3NjkwMTQwNjckajYwJGwwJGgw#_ga=2.62710188.1822424661.1768941287-1322937435.1766075733",
-  "how": "USL league page, listed as \"Jackson Boom\" (exact)"
- },
- "usl2:memphis-fc": {
-  "url": "https://cdn2.sportngin.com/attachments/document/9010-3463370/MFC_Final_Logo_Hi_Res200x200.png?_gl=1*1oc1t01*_ga*MTMyMjkzNzQzNS4xNzY2MDc1NzMz*_ga_PQ25JN9PJ8*czE3NjkwMDkxNjAkbzMkZzEkdDE3NjkwMTQyMzYkajI3JGwwJGgw#_ga=2.66904238.1822424661.1768941287-1322937435.1766075733",
-  "how": "USL league page, listed as \"Memphis FC\" (exact)"
- },
- "usl2:red-river-raiders-fc": {
-  "url": "https://cdn2.sportngin.com/attachments/document/f94a-3521671/Red_River_Raiders__1_.png?_gl=1*1eaao98*_ga*MTMyMjkzNzQzNS4xNzY2MDc1NzMz*_ga_PQ25JN9PJ8*czE3Njk1MjA5NTMkbzE3JGcxJHQxNzY5NTIxNTg2JGo1NiRsMCRoMA..#_ga=2.257460299.1323255172.1769439632-1322937435.1766075733",
-  "how": "USL league page, listed as \"Red River FC\" (fuzzy 0.67)"
- },
- "Q117100738": {
-  "url": "https://cdn1.sportngin.com/attachments/team/cffb-169565741/ACHoustonSur__1_.png",
-  "how": "USL league page, listed as \"AC Houston Sur\" (exact)"
- },
- "usl2:lonestar-sc": {
-  "url": "https://cdn3.sportngin.com/attachments/document/fc92-3577083/Lonestar-Logo-2026__1_.png?_gl=1*13mb164*_ga*MTE4MTk5NjM3LjE3NzkyMjAwMTM.*_ga_PQ25JN9PJ8*czE3NzkzNzY2NTMkbzgkZzEkdDE3NzkzNzg2MTMkajIyJGwwJGgw#_ga=2.3385721.892784166.1779220018-118199637.1779220013",
-  "how": "USL league page, listed as \"Lonestar SC\" (exact)"
- },
- "Q120776074": {
-  "url": "https://cdn1.sportngin.com/attachments/document/3211-3170800/lubbock__1_.png?_gl=1*1b9rrn0*_ga*MTMyMjkzNzQzNS4xNzY2MDc1NzMz*_ga_PQ25JN9PJ8*czE3NjkwMjU3MDkkbzQkZzEkdDE3NjkwMjYyNjgkajUxJGwwJGgw#_ga=2.127207693.1822424661.1768941287-1322937435.1766075733",
-  "how": "USL league page, listed as \"Lubbock Matadors SC\" (exact)"
- },
- "usl2:mckinney-chupacabras-fc": {
-  "url": "https://cdn1.sportngin.com/attachments/document/727c-3313701/CHUPACABRAS_FC_LOGO__1_.png?_gl=1*19t6jo3*_ga*MTg3ODc5OTk4NS4xNzI3OTgzOTQ5*_ga_PQ25JN9PJ8*MTczODY5MzYwNy4xMDMuMS4xNzM4NzAwNzM0LjAuMC4w#_ga=2.41636450.1397175550.1738594471-1878799985.1727983949",
-  "how": "USL league page, listed as \"McKinney Chupacabras FC\" (exact)"
- },
- "usl2:albion-sc-colorado": {
-  "url": "https://cdn1.sportngin.com/attachments/document/5762-3137904/MicrosoftTeams-image__6_.png",
-  "how": "USL league page, listed as \"ALBION SC Colorado\" (exact)"
- },
- "usl2:atletico-union": {
-  "url": "https://cdn1.sportngin.com/attachments/document/56e3-3520329/Untitled_design_-_2026-01-23T151359.098.png?_gl=1*14t5g9m*_ga*MTMyMjkzNzQzNS4xNzY2MDc1NzMz*_ga_PQ25JN9PJ8*czE3Njk0NTI0MTQkbzE0JGcxJHQxNzY5NDUyNTkwJGo0NSRsMCRoMA..#_ga=2.89686747.1323255172.1769439632-1322937435.1766075733",
-  "how": "USL league page, listed as \"Atlético Unión\" (exact)"
- },
- "usl2:colorado-storm": {
-  "url": "https://cdn3.sportngin.com/attachments/document/8e7f-3582811/image001__1___3_.png?_gl=1*1x85e4l*_ga*MTE4MTk5NjM3LjE3NzkyMjAwMTM.*_ga_PQ25JN9PJ8*czE3ODA1ODEwNDAkbzQwJGcxJHQxNzgwNTgxMTExJGo1NCRsMCRoMA..#_ga=2.154541240.1494771035.1780319983-118199637.1779220013",
-  "how": "USL league page, listed as \"Colorado Storm\" (exact)"
- },
- "usl2:bigfoot-fc": {
-  "url": "https://cdn1.sportngin.com/attachments/document/64b7-3309223/Image__9___1_.jpg?_gl=1*1odqigk*_ga*MTg3ODc5OTk4NS4xNzI3OTgzOTQ5*_ga_PQ25JN9PJ8*MTczOTIwNTY0MS4xMTEuMS4xNzM5MjA2NzI4LjAuMC4w#_ga=2.255396044.554039035.1739198647-1878799985.1727983949",
-  "how": "USL league page, listed as \"Bigfoot FC\" (exact)"
- },
- "usl2:fc-olympia": {
-  "url": "https://cdn1.sportngin.com/attachments/document/fa6d-3132411/FCOlympia_logo_GREEN_LARGE_transparent__1_.png?_gl=1*gyuusl*_ga*MTg3ODc5OTk4NS4xNzI3OTgzOTQ5*_ga_PQ25JN9PJ8*MTczOTIwNTY0MS4xMTEuMS4xNzM5MjA2NDMyLjAuMC4w#_ga=2.176023014.554039035.1739198647-1878799985.1727983949",
-  "how": "USL league page, listed as \"FC Olympia\" (exact)"
- },
- "usl2:almaden-fc": {
-  "url": "https://cdn2.sportngin.com/attachments/document/8546-3530122/Almaden_FC_Full_.PNG?_gl=1*de773k*_ga*MTMyMjkzNzQzNS4xNzY2MDc1NzMz*_ga_PQ25JN9PJ8*czE3NzA5MDcyMTYkbzQ5JGcxJHQxNzcwOTA3NDE5JGo1NCRsMCRoMA..#_ga=2.160481657.57204529.1770752182-1322937435.1766075733",
-  "how": "USL league page, listed as \"Almaden FC\" (exact)"
- },
- "usl2:marin-fc-legends": {
-  "url": "https://cdn1.sportngin.com/attachments/document/c106-2565703/Marin_Legend_-_USE_THIS.png",
-  "how": "USL league page, listed as \"Marin FC\" (fuzzy 0.50)"
- },
- "usl2:san-juan-sc": {
-  "url": "https://cdn1.sportngin.com/attachments/document/b2e0-3332775/SJ_-_Alt._Circular_Logo_Design__WT_Backdrop__1__3___1_.png?_gl=1*rb98qb*_ga*MTg3ODc5OTk4NS4xNzI3OTgzOTQ5*_ga_PQ25JN9PJ8*MTczODY5MzYwNy4xMDMuMS4xNzM4NzAyMTUwLjAuMC4w#_ga=2.215046487.1397175550.1738594471-1878799985.1727983949",
-  "how": "USL league page, listed as \"San Juan SC\" (exact)"
- },
- "usl2:city-sc": {
-  "url": "https://cdn1.sportngin.com/attachments/document/cb32-3312384/logo_large__1_.png?_gl=1*15i9zvf*_ga*MTg3ODc5OTk4NS4xNzI3OTgzOTQ5*_ga_PQ25JN9PJ8*MTczODY5MzYwNy4xMDMuMS4xNzM4Njk5NDk0LjAuMC4w#_ga=2.12269300.1397175550.1738594471-1878799985.1727983949",
-  "how": "USL league page, listed as \"City SC\" (exact)"
- },
- "usl2:stars-fc": {
-  "url": "https://cdn1.sportngin.com/attachments/document/0a22-3297675/StarsFc_Badge__1_.png?_gl=1*qy2bqh*_ga*MTg3ODc5OTk4NS4xNzI3OTgzOTQ5*_ga_PQ25JN9PJ8*MTczODY4NDAwMS4xMDIuMS4xNzM4Njg4MTUxLjAuMC4w#_ga=2.8994165.1397175550.1738594471-1878799985.1727983949",
-  "how": "USL league page, listed as \"Stars FC\" (exact)"
- },
- "wleague:charlottesville-blues-fc": {
-  "url": "https://cdn1.sportngin.com/attachments/document/83f7-3094674/CharlottesvilleBluesFC600x600.png",
-  "how": "USL league page, listed as \"Charlottesville Blues FC\" (exact)"
- },
- "wleague:virginia-atlantic-fc": {
-  "url": "https://cdn1.sportngin.com/attachments/document/6d08-3576249/Untitled__200_x_200_px___34_.png?_gl=1*17i8m4j*_ga*MTY5NDY4ODE4Ni4xNzc5MTk1NzEw*_ga_PQ25JN9PJ8*czE3NzkyMTc1MTkkbzMkZzEkdDE3NzkyMTgxNTckajE5JGwwJGgw#_ga=2.2106992.1968209774.1779203928-1694688186.1779195710",
-  "how": "USL league page, listed as \"Virginia Atlantic FC\" (exact)"
- },
- "wleague:virginia-development-academy": {
-  "url": "https://cdn1.sportngin.com/attachments/document/23c8-3490853/Untitled_design__82_.png?_gl=1*13ebg8e*_ga*Njc2MzkwNTc2LjE3Mjk3MTMwNjQ.*_ga_PQ25JN9PJ8*czE3NjI5NjM4NTYkbzI0MiRnMSR0MTc2Mjk2Mzk5NiRqNjAkbDAkaDA.#_ga=2.108451205.625611052.1762788455-676390576.1729713064",
-  "how": "USL league page, listed as \"Virginia Development Academy\" (exact)"
+ "Q4816984": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f9/Atletico_Madrid_Logo_2024.svg/250px-Atletico_Madrid_Logo_2024.svg.png",
+  "how": "same crest as the men's side, Atlético Madrid (laliga)"
  },
  "Q65122716": {
   "url": "https://cdn1.sportngin.com/attachments/document/ab1e-1852568/cedar_stars_rush_200x200.png#_ga=2.29311796.904808532.1676296659-1549243841.1676296642",
   "how": "USL league page, listed as \"Cedar Stars\" (exact)"
  },
- "wleague:paisley-athletic-fc": {
-  "url": "https://cdn1.sportngin.com/attachments/document/2454-2857440/MicrosoftTeams-image__18_.png#_ga=2.159527930.635562635.1676299604-1730706179.1676299604",
-  "how": "USL league page, listed as \"Paisley Athletic FC\" (exact)"
- },
- "wleague:eagle-fc-women": {
-  "url": "https://cdn1.sportngin.com/attachments/document/b1a0-2607697/Eagle_FC.png#_ga=2.197456104.635562635.1676299604-1730706179.1676299604",
-  "how": "USL league page, listed as \"Eagle FC\" (exact)"
- },
- "wleague:patuxent-football-athletics-women": {
-  "url": "https://cdn1.sportngin.com/attachments/document/cc9a-2582890/Patuxent.png#_ga=2.58607522.904808532.1676296659-1549243841.1676296642",
-  "how": "USL league page, listed as \"Patuxent Football Athletics\" (exact)"
- },
- "wleague:hudson-valley-crusaders": {
-  "url": "https://cdn1.sportngin.com/attachments/document/0cc5-3319705/HVC_Soccer_Logo_color_update__1_.png?_gl=1*zjjjms*_ga*Njc2MzkwNTc2LjE3Mjk3MTMwNjQ.*_ga_PQ25JN9PJ8*MTczOTIyNDc2NS40My4xLjE3MzkyMjU1NjkuMC4wLjA.#_ga=2.169216737.1942675025.1739214450-676390576.1729713064",
-  "how": "USL league page, listed as \"Hudson Valley Crusaders\" (exact)"
- },
- "wleague:erie-sport-center": {
-  "url": "https://cdn1.sportngin.com/attachments/document/7c9a-3342098/00ef537a-fd74-4269-b821-bafa8922c05b__1_.png?_gl=1*2ka7wf*_ga*MTg3ODc5OTk4NS4xNzI3OTgzOTQ5*_ga_PQ25JN9PJ8*MTczOTIxNjUxMy4xMTMuMS4xNzM5MjI0ODk4LjAuMC4w#_ga=2.242205766.554039035.1739198647-1878799985.1727983949",
-  "how": "USL league page, listed as \"Erie Sports Center\" (fuzzy 0.50)"
- },
- "wleague:union-fc-macomb": {
-  "url": "https://cdn1.sportngin.com/attachments/document/f4f4-3319696/Union_FC_Macomb_1__1_.png?_gl=1*1magyhw*_ga*Njc2MzkwNTc2LjE3Mjk3MTMwNjQ.*_ga_PQ25JN9PJ8*MTczOTIyNDc2NS40My4xLjE3MzkyMjUyNDcuMC4wLjA.#_ga=2.140929138.1942675025.1739214450-676390576.1729713064",
-  "how": "USL league page, listed as \"Union FC Macomb\" (exact)"
- },
- "wleague:river-light-fc-women": {
-  "url": "https://cdn1.sportngin.com/attachments/document/b47b-3112707/RiverLight600x600.png",
-  "how": "USL league page, listed as \"River Light FC\" (exact)"
- },
- "wleague:rkc-third-coast-women": {
-  "url": "https://cdn1.sportngin.com/attachments/document/0f1e-3182212/RKC.png",
-  "how": "USL league page, listed as \"RKC Third Coast\" (exact)"
- },
- "wleague:challenge-sc-women": {
-  "url": "https://cdn1.sportngin.com/attachments/document/a8e7-3070057/logo__1___1_.png",
-  "how": "USL league page, listed as \"Challenge SC\" (exact)"
- },
- "wleague:lonestar-san-antonio": {
-  "url": "https://cdn1.sportngin.com/attachments/document/cddf-3577269/LonestarSanAntonioLogo2026.png?_gl=1*1mly5nr*_ga*MTE4MTk5NjM3LjE3NzkyMjAwMTM.*_ga_PQ25JN9PJ8*czE3NzkzOTMyOTMkbzEyJGcxJHQxNzc5MzkzMzIxJGozMiRsMCRoMA..#_ga=2.104041801.892784166.1779220018-118199637.1779220013",
-  "how": "USL league page, listed as \"Lonestar SC San Antonio\" (exact)"
- },
- "wleague:brevard-sc-riptide": {
-  "url": "https://cdn3.sportngin.com/attachments/document/dbbd-3511644/18002989343690959_ultraclean_transparent.png",
-  "how": "USL league page, listed as \"Brevard SC Riptide\" (exact)"
- },
- "wleague:brooke-house-fc": {
-  "url": "https://cdn1.sportngin.com/attachments/document/5930-3134634/BHFC_Crest_RGB_FullColor.png",
-  "how": "USL league page, listed as \"Brooke House FC\" (exact)"
- },
- "Q125977289": {
-  "url": "https://cdn1.sportngin.com/attachments/document/7b4d-2614318/NCC_gradient_logo__1_.png#_ga=2.192093805.635562635.1676299604-1730706179.1676299604",
-  "how": "USL league page, listed as \"NC Courage U23\" (fuzzy 0.50)"
- },
- "wleague:north-carolina-fusion-u23-women": {
-  "url": "https://cdn1.sportngin.com/attachments/document/62d3-1850087/NCTF_Fusion-18.png#_ga=2.53422112.904808532.1676296659-1549243841.1676296642",
-  "how": "USL league page, listed as \"North Carolina Fusion\" (fuzzy 0.60)"
- },
- "wleague:south-carolina-united-bantams-women": {
-  "url": "https://cdn3.sportngin.com/attachments/document/2d9e-3569131/SC_Bantams_Full__1_.png?_gl=1*83fw*_ga*MTg1NjcxODEwMy4xNzc1NzM5NjM1*_ga_PQ25JN9PJ8*czE3NzgwNzI0NzYkbzE4JGcxJHQxNzc4MDcyNTI5JGo3JGwwJGgw#_ga=2.75888723.757891300.1777900577-1856718103.1775739635",
-  "how": "USL league page, listed as \"South Carolina United\" (fuzzy 0.60)"
- },
- "wleague:albion-sc-colorado": {
-  "url": "https://cdn1.sportngin.com/attachments/document/5762-3137904/MicrosoftTeams-image__6_.png",
-  "how": "USL league page, listed as \"Albion SC Colorado\" (exact)"
- },
- "wleague:colorado-storm": {
-  "url": "https://cdn3.sportngin.com/attachments/document/8e7f-3582811/image001__1___3_.png?_gl=1*1x85e4l*_ga*MTE4MTk5NjM3LjE3NzkyMjAwMTM.*_ga_PQ25JN9PJ8*czE3ODA1ODEwNDAkbzQwJGcxJHQxNzgwNTgxMTExJGo1NCRsMCRoMA..#_ga=2.154541240.1494771035.1780319983-118199637.1779220013",
-  "how": "USL league page, listed as \"Colorado Storm\" (exact)"
- },
- "wleague:flatirons-rush": {
-  "url": "https://cdn1.sportngin.com/attachments/document/cbf0-3091081/Flatirions600x600.png?",
-  "how": "USL league page, listed as \"Flatirons FC\" (fuzzy 0.50)"
- },
- "wleague:marin-fc-siren": {
-  "url": "https://cdn1.sportngin.com/attachments/document/9549-2835937/MicrosoftTeams-image__5__1_300x300.png#_ga=2.175301666.1629799778.1676298061-1103324600.1676298059",
-  "how": "USL league page, listed as \"Marin FC\" (fuzzy 0.50)"
- },
- "wleague:monterey-bay-sirens": {
-  "url": "https://cdn1.sportngin.com/attachments/document/e9f4-3550316/Untitled__200_x_200_px_.png?_gl=1*1q6d4n0*_ga*MTczOTQ3MDkwMy4xNzczMTUwOTUy*_ga_PQ25JN9PJ8*czE3NzQ1NTEwMzMkbzE4JGcxJHQxNzc0NTUzMDY1JGo0NiRsMCRoMA..#_ga=2.157602554.1574800593.1774537093-1739470903.1773150952",
-  "how": "USL league page, listed as \"Monterey Bay Sirens\" (exact)"
- },
- "wleague:pleasanton-rage": {
-  "url": "https://cdn1.sportngin.com/attachments/document/ff43-2835952/MicrosoftTeams-image__6__300x300.png#_ga=2.158473469.635562635.1676299604-1730706179.1676299604",
-  "how": "USL league page, listed as \"Pleasanton RAGE\" (exact)"
- },
- "wleague:san-juan-sc": {
-  "url": "https://cdn1.sportngin.com/attachments/document/b2e0-3332775/SJ_-_Alt._Circular_Logo_Design__WT_Backdrop__1__3___1_.png?_gl=1*qknc0z*_ga*MTg3ODc5OTk4NS4xNzI3OTgzOTQ5*_ga_PQ25JN9PJ8*MTczOTI0NzcwNy4xMTQuMS4xNzM5MjQ3NzQyLjAuMC4w#_ga=2.242213702.554039035.1739198647-1878799985.1727983949",
-  "how": "USL league page, listed as \"San Juan SC\" (exact)"
- },
- "wleague:stockton-cargo-sc": {
-  "url": "https://cdn1.sportngin.com/attachments/document/e7f0-2758627/MicrosoftTeams-image__172_.png#_ga=2.149605558.1629799778.1676298061-1103324600.1676298059",
-  "how": "USL league page, listed as \"Stockton Cargo SC\" (exact)"
- },
- "wleague:bigfoot-fc": {
-  "url": "https://cdn3.sportngin.com/attachments/document/e328-3522469/Untitled_design_-_2026-01-28T115836.825.png?_gl=1*lu7wn0*_ga*OTQzMzE5MDMxLjE3Njg5NDI3MzE.*_ga_PQ25JN9PJ8*czE3Njk2MTkxNTYkbzE2JGcxJHQxNzY5NjE5NTU2JGoyNiRsMCRoMA..#_ga=2.70318928.139762092.1769447010-943319031.1768942731",
-  "how": "USL league page, listed as \"Bigfoot FC\" (exact)"
- },
- "wleague:fc-olympia-women": {
-  "url": "https://cdn1.sportngin.com/attachments/document/fa6d-3132411/FCOlympia_logo_GREEN_LARGE_transparent__1_.png",
-  "how": "USL league page, listed as \"FC Olympia\" (exact)"
+ "Q7170853": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/8/87/Perth_Glory_FC_logo.svg/250px-Perth_Glory_FC_logo.svg.png",
+  "how": "same crest as the men's side, Perth Glory FC (aleaguem)"
  },
  "Q74113436": {
   "url": "https://cdn3.sportngin.com/attachments/document/c6db-3545794/Untitled_design_-_2026-03-17T095709.935.png?_gl=1*zuva3p*_ga*MTczOTQ3MDkwMy4xNzczMTUwOTUy*_ga_PQ25JN9PJ8*czE3NzM3NTU5MzEkbzEzJGcxJHQxNzczNzU2NDA1JGozMSRsMCRoMA..#_ga=2.129617736.5345642.1773687246-1739470903.1773150952",
   "how": "USL league page, listed as \"SoCal Reds FC\" (exact)"
  },
- "wleague:southern-california-dutch-lions-fc": {
-  "url": "https://cdn1.sportngin.com/attachments/document/1a0a-3332760/SouthernCalifornia_DLFC_RGB_logo__1_.png?_gl=1*r8mbfu*_ga*Njc2MzkwNTc2LjE3Mjk3MTMwNjQ.*_ga_PQ25JN9PJ8*MTczOTI0Nzc0OS40NC4xLjE3MzkyNDg4NjYuMC4wLjA.#_ga=2.199208943.1942675025.1739214450-676390576.1729713064",
-  "how": "USL league page, listed as \"Southern California Dutch Lions FC\" (exact)"
+ "Q7988367": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Western_Sydney_Wanderers_FC.svg/250px-Western_Sydney_Wanderers_FC.svg.png",
+  "how": "same crest as the men's side, Western Sydney Wanderers FC (aleaguem)"
  },
- "usl2:hill-city-fc": {
-  "url": [
-   "https://images.squarespace-cdn.com/content/v1/67eb0c0f2356601b6c06795a/7b6edaf5-5a47-45d4-ac6e-f0ae8dad010d/LYH_HILL_CITY.png?format=1500w",
-   "http://static1.squarespace.com/static/67eb0c0f2356601b6c06795a/t/68b0b61467d61b2f1b84b00a/1756411412372/LYH_HILL_CITY.png?format=1500w",
-   "https://images.squarespace-cdn.com/content/v1/67eb0c0f2356601b6c06795a/7b6edaf5-5a47-45d4-ac6e-f0ae8dad010d/favicon.ico?format=100w"
-  ],
-  "how": "club's own site, hillcityfc.com"
+ "ncaad1m:gonzaga-university": {
+  "url": "https://gozags.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
  },
- "usl2:brevard-sc": {
-  "url": [
-   "https://explorebrevard.com/wp-content/uploads/cropped-favicon-180x180.png",
-   "https://explorebrevard.com/wp-content/themes/mm-king-brevard/assets/images/Brevard_logo_white.svg",
-   "https://explorebrevard.com/wp-content/uploads/find-yourself-in-brevard-nc-social-1200-630.jpg",
-   "https://explorebrevard.com/wp-content/uploads/2024/05/logo_patch.png",
-   "https://explorebrevard.com/wp-content/themes/mm-king-brevard/assets/images/logo-simple.svg",
-   "https://explorebrevard.com/wp-content/uploads/cropped-favicon-32x32.png",
-   "https://explorebrevard.com/wp-content/uploads/cropped-favicon-192x192.png"
-  ],
-  "how": "club's own site, brevard.com"
+ "ncaad1m:mount-st-mary-s-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/mountathletics.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
  },
- "npsl:southern-indiana-guardians-fc": {
-  "url": [
-   "https://sigfc.com/wp-content/uploads/2023/11/cropped-C_Transparent-2-2-180x180.png",
-   "https://sigfc.com/wp-content/uploads/2023/11/NPSL_Logo_color-1-788x1024.png",
-   "https://sigfc.com/wp-content/uploads/2023/11/cropped-C_Transparent-2-2-32x32.png",
-   "https://sigfc.com/wp-content/uploads/2023/11/cropped-C_Transparent-2-2-192x192.png"
-  ],
-  "how": "club's own site, southernindianaguardiansfc.com"
+ "ncaad1w:niagara": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/niagara.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
  },
- "npsl:wisconsin-conquerors-fc": {
-  "url": [
-   "https://static.wixstatic.com/media/f2a91a_429c7e1dde2549faa5aa9c68a3614142%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/f2a91a_429c7e1dde2549faa5aa9c68a3614142%7Emv2.png",
-   "https://static.wixstatic.com/media/f2a91a_87779ff0ab4b41159f4afc0c6c3f43a9%7Emv2.png/v1/fit/w_2500,h_1330,al_c/f2a91a_87779ff0ab4b41159f4afc0c6c3f43a9%7Emv2.png",
-   "https://static.wixstatic.com/media/f2a91a_429c7e1dde2549faa5aa9c68a3614142%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/f2a91a_429c7e1dde2549faa5aa9c68a3614142%7Emv2.png",
-   "https://static.wixstatic.com/media/f2a91a_429c7e1dde2549faa5aa9c68a3614142%7Emv2.png/v1/fill/w_32%2Ch_32%2Clg_1%2Cusm_0.66_1.00_0.01/f2a91a_429c7e1dde2549faa5aa9c68a3614142%7Emv2.png"
-  ],
-  "how": "club's own site, wisconsinconquerors.org"
+ "ncaad1w:siena": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/sienasaints.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
  },
- "npsl:sun-city-fc": {
+ "ncaad1w:tarleton-state": {
+  "url": "https://tarletonsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad2m:caldwell-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/caldwell.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad2m:converse-university": {
+  "url": "https://govalkyries.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad2m:lake-erie-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/lakeerie.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad2m:lees-mcrae-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/lmcbobcats.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad2m:post-university": {
+  "url": "https://posteagles.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad2m:purdue-university-northwest": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/pnwathletics.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad2m:roberts-wesleyan-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/athletics.roberts.edu/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad2m:rollins-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/rollinssports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad2m:spring-hill-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/shc.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad2m:university-of-south-carolina-aiken": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/usca.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad2w:adelphi-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/adelphi.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad2w:allen-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/auyellowjackets.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad2w:american-international-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/aic.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad2w:caldwell-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/caldwell.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad2w:converse-university": {
+  "url": "https://govalkyries.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad2w:edward-waters-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/edwardwaterdsfla.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad2w:lake-erie-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/lakeerie.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad2w:lees-mcrae-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/lmcbobcats.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad2w:post-university": {
+  "url": "https://posteagles.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad2w:purdue-university-northwest": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/pnwathletics.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad2w:roberts-wesleyan-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/athletics.roberts.edu/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad2w:rollins-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/rollinssports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad2w:spring-hill-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/shc.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad2w:st-edward-s-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/stedwards.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad2w:thomas-jefferson-university-jefferson": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/jeffersonrams.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad2w:thomas-more-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/thomasmoresaints.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad2w:tiffin-university": {
+  "url": "https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/tiffinuohio.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad2w:walsh-university": {
+  "url": "https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/walshoh.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:alvernia-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/athletics.alvernia.edu/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:babson-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/babs.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:benedictine-university-illinois": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/athletics.ben.edu/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:bethany-lutheran-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/blc.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:brooklyn-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/brooklyncollegeathletics.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:buffalo-state-state-university-of-new-york": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/buffalostateathletics.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:catholic-university": {
+  "url": "https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/cath.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:centenary-university-new-jersey": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/centenarycollege.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:claremont-mckenna-harvey-mudd-scripps-colleges": {
+  "url": "https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/claremontmuddscrippsc.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:connecticut-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/camelathletics.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:covenant-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/athletics.covenant.edu/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:eastern-connecticut-state-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/gowarriorathletics.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:eastern-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/eastern.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:elmhurst-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/elmhurstbluejays.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:emory-university": {
+  "url": "https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/emoryu.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:franklin-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/franklingrizzlies.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:gettysburg-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/gettysburgsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:gordon-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/gordon.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:grinnell-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/grinnell.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:gwynedd-mercy-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/gmcgriffins.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:heidelberg-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/bergathletics.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:howard-payne-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/hpusports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:immaculata-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/gomightymacs.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:knox-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/knox.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:lakeland-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/lakeland.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:lehman-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/lehmanathletics.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:letourneau-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/letu.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:manchester-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/muspartans.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:maranatha-baptist-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/mbusabercats.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:montclair-state-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/montclair.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:mount-st-joseph-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/msjsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:nichols-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/nicholsathletics.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:north-central-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/northcentralcardinals.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:pratt-institute": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/prattinst.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:randolph-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/randolphwildcats.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:randolph-macon-college": {
+  "url": "https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/ranmac.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:ripon-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ripon.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:roger-williams-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/rwuhawks.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:rutgers-the-state-univ-of-new-jersey-camden": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/camdenrutgers.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:rutgers-the-state-univ-of-new-jersey-newark": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/rutgersnewarkathletics.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:saint-francis-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/francis.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:st-joseph-s-university-new-york-l-i": {
+  "url": "https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/stjosephli.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:state-university-of-new-york-at-morrisville": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/morrisvillestateathletics.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:stockton-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/stockton.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:university-of-mount-saint-vincent": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/cmsvathletics.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:university-of-new-england": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/athletics.une.edu/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:university-of-st-thomas-texas": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ustcelts.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:university-of-wisconsin-whitewater": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/uwwsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:wheaton-college-massachusetts": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/whem.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:williams-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ephsports.williams.edu/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:wilson-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/wilson.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3m:york-college-new-york": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/yorkathletics.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:alvernia-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/athletics.alvernia.edu/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:babson-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/babs.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:benedictine-university-illinois": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/athletics.ben.edu/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:bethany-lutheran-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/blc.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:brooklyn-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/brooklyncollegeathletics.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:buffalo-state-state-university-of-new-york": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/buffalostateathletics.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:catholic-university": {
+  "url": "https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/cath.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:centenary-university-new-jersey": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/centenarycollege.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:claremont-mckenna-harvey-mudd-scripps-colleges": {
+  "url": "https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/claremontmuddscrippsc.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:connecticut-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/camelathletics.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:covenant-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/athletics.covenant.edu/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:eastern-connecticut-state-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/gowarriorathletics.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:eastern-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/eastern.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:elmhurst-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/elmhurstbluejays.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:emory-university": {
+  "url": "https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/emoryu.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:franklin-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/franklingrizzlies.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:gettysburg-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/gettysburgsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:gordon-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/gordon.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:grinnell-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/grinnell.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:gwynedd-mercy-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/gmcgriffins.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:heidelberg-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/bergathletics.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:hollins-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/hollinssports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:howard-payne-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/hpusports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:immaculata-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/gomightymacs.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:knox-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/knox.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:lakeland-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/lakeland.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:lehman-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/lehmanathletics.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:letourneau-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/letu.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:manchester-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/muspartans.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:maranatha-baptist-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/mbusabercats.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:montclair-state-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/montclair.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:mount-st-joseph-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/msjsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:nichols-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/nicholsathletics.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:north-central-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/northcentralcardinals.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:pratt-institute": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/prattinst.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:randolph-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/randolphwildcats.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:randolph-macon-college": {
+  "url": "https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/ranmac.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:ripon-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ripon.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:roger-williams-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/rwuhawks.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:rutgers-the-state-univ-of-new-jersey-camden": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/camdenrutgers.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:rutgers-the-state-univ-of-new-jersey-newark": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/rutgersnewarkathletics.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:saint-francis-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/francis.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:st-joseph-s-university-new-york-l-i": {
+  "url": "https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/stjosephli.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:state-university-of-new-york-at-morrisville": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/morrisvillestateathletics.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:stockton-university": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/stockton.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:university-of-mount-saint-vincent": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/cmsvathletics.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:university-of-new-england": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/athletics.une.edu/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:university-of-st-thomas-texas": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ustcelts.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:university-of-wisconsin-whitewater": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/uwwsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:wheaton-college-massachusetts": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/whem.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:williams-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/ephsports.williams.edu/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:wilson-college": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/wilson.sidearmsports.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "ncaad3w:york-college-new-york": {
+  "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/yorkathletics.com/images/logos/site/site.png",
+  "how": "athletics site: og:image or apple-touch-icon"
+ },
+ "npsl:865-alliance": {
   "url": [
-   "https://www.suncityfc.org/wp-content/uploads/2025/01/cropped-logon300-180x180.png",
-   "https://www.suncityfc.org/wp-content/uploads/2025/01/logon300.png",
-   "https://www.suncityfc.org/wp-content/uploads/2025/01/cropped-logon300-150x150.png",
-   "https://www.suncityfc.org/wp-content/uploads/2025/01/cropped-logon300-32x32.png",
-   "https://www.suncityfc.org/wp-content/uploads/2025/01/cropped-logon300-192x192.png"
+   "https://images.squarespace-cdn.com/content/v1/6398bbc14fc3e8469e7cd006/b8c5a639-1c99-4261-b300-6db20e37bb61/PRIMARY.jpg?format=1500w",
+   "https://images.squarespace-cdn.com/content/v1/6398bbc14fc3e8469e7cd006/112eb9ea-ea7e-4b0f-97f4-e982ca4cabc3/2+great+shields+1+great+club%21+1280x720.png",
+   "https://images.squarespace-cdn.com/content/v1/6398bbc14fc3e8469e7cd006/d308a474-f9b5-4389-be71-47816e685f7d/SB_logo_CMYK.jpeg",
+   "https://images.squarespace-cdn.com/content/v1/6398bbc14fc3e8469e7cd006/1683038795490-90NWCUQBPMX1XTCIZG6V/Retina-NPG-Logo.jpg",
+   "https://images.squarespace-cdn.com/content/v1/6398bbc14fc3e8469e7cd006/26e99880-5608-4d32-a893-0b7b93661980/Logo.1905302228400.png",
+   "http://static1.squarespace.com/static/6398bbc14fc3e8469e7cd006/t/63b4826b71d67542a3546901/1672774251371/PRIMARY.jpg?format=1500w"
   ],
-  "how": "club's own site, suncityfc.org"
+  "how": "club's own site, 865alliance.com"
+ },
+ "npsl:ac-newport": {
+  "url": [
+   "https://irp.cdn-website.com/068ce5a0/dms3rep/multi/ac-newport-logo.png",
+   "https://irp.cdn-website.com/068ce5a0/dms3rep/multi/opt/ac-newport-logo-144w.png",
+   "https://irp.cdn-website.com/068ce5a0/dms3rep/multi/opt/ac-newport-logo-1920w.png",
+   "https://irp.cdn-website.com/068ce5a0/dms3rep/multi/opt/ac-newport-logo-228w.png",
+   "https://irp.cdn-website.com/068ce5a0/dms3rep/multi/opt/imgi_47_BVM_Logo_2023_Navy_Horizontal-2048x721-1920w.png",
+   "https://irp.cdn-website.com/068ce5a0/site_favicon_16_1784707722651.ico"
+  ],
+  "how": "club's own site, acnewport.com"
+ },
+ "npsl:alexandria-reds": {
+  "url": [
+   "https://images.squarespace-cdn.com/content/v1/65e5e50f96e508034ac5b427/29a956c7-e42b-45b2-be0f-e81adf2a68af/REDS-4.png?format=1500w",
+   "http://static1.squarespace.com/static/65e5e50f96e508034ac5b427/t/65f1bde8c6d0c51fe01910dd/1710341608314/REDS-4.png?format=1500w",
+   "https://images.squarespace-cdn.com/content/v1/65e5e50f96e508034ac5b427/2c17b3a9-ac99-4306-a718-7efb95909eac/favicon.ico?format=100w"
+  ],
+  "how": "club's own site, alexandriareds.org"
  },
  "npsl:ambassadors-fc-ohio": {
   "url": [
@@ -515,32 +681,39 @@
   ],
   "how": "club's own site, ambassadorsfcohio.org"
  },
- "npsl:jackson-lions-fc": {
+ "npsl:bristol-rhythm-afc": {
   "url": [
-   "https://cdn.prod.website-files.com/646fba9bb9cc5114a5bbd1a4/64763f7eca1076615f92c63a_lions%20logo%20(full%20color)%20.png",
-   "https://cdn.prod.website-files.com/646fba9bb9cc5114a5bbd1a4/64763f7effc83553a33dee0c_lions%20logo%20(transparent)%20copy.png",
-   "https://cdn.prod.website-files.com/647f8d38ce5c07118bce9bcb/6914d3c21e0a7d8ea6772ea8_cosmos%20logo%202.png",
-   "https://cdn.prod.website-files.com/647f8d38ce5c07118bce9bcb/6914aa1cdbf76d35c55f23c6_salt%20logo.jpeg",
-   "https://cdn.prod.website-files.com/647f8d38ce5c07118bce9bcb/68017b63b0a5eb209e50a6dd_ft_Frame-1-White-on-Blue_logo.webp",
-   "https://cdn.prod.website-files.com/647f8d38ce5c07118bce9bcb/68017a9fe4251961e0f9590e_cornerstone%20logo.jpg",
-   "https://cdn.prod.website-files.com/647f8d38ce5c07118bce9bcb/64fc629bad4bc0f51d74975d_red%20moon%20pizza%20logo.png"
+   "https://images.squarespace-cdn.com/content/v1/64b83486357307776f49bf68/8b428de0-dfd2-42a6-bca3-e802423c8d1a/BristolAFC_Rhythm_SolidBG.png?format=1500w",
+   "http://static1.squarespace.com/static/64b83486357307776f49bf68/t/64d2570e049b066ee3a22051/1691506446851/BristolAFC_Rhythm_SolidBG.png?format=1500w",
+   "https://images.squarespace-cdn.com/content/v1/64b83486357307776f49bf68/a78e5f6c-42a6-4997-9de3-bc86c26925c3/NPSL_Logo_NPSLcom.png",
+   "https://images.squarespace-cdn.com/content/v1/64b83486357307776f49bf68/df543c56-9c10-421f-87f3-861c93562fcc/favicon.ico?format=100w"
   ],
-  "how": "club's own site, jacksonlions.com"
+  "how": "club's own site, bristolrhythmafc.com"
  },
- "npsl:west-chester-predators": {
+ "npsl:burlington-united-fc": {
   "url": [
-   "https://westchesterpredators.com/wp-content/uploads/2020/06/WSlogo.png",
-   "https://westchesterpredators.com/wp-content/uploads/2020/06/WSlogo-150x150.png"
+   "https://img1.wsimg.com/isteam/ip/2ab42bd1-48dd-44f9-9781-91c2d07818d5/favicon/8883c9c1-074a-49fe-b85a-5709f92bf603/5a7c97e3-ca1f-4246-8c16-c4323402c4dd.png/:/rs=w:57,h:57,m",
+   "https://img1.wsimg.com/isteam/ip/2ab42bd1-48dd-44f9-9781-91c2d07818d5/favicon/8883c9c1-074a-49fe-b85a-5709f92bf603/5a7c97e3-ca1f-4246-8c16-c4323402c4dd.png/:/rs=w:60,h:60,m",
+   "https://img1.wsimg.com/isteam/ip/2ab42bd1-48dd-44f9-9781-91c2d07818d5/favicon/8883c9c1-074a-49fe-b85a-5709f92bf603/5a7c97e3-ca1f-4246-8c16-c4323402c4dd.png/:/rs=w:72,h:72,m",
+   "https://img1.wsimg.com/isteam/ip/2ab42bd1-48dd-44f9-9781-91c2d07818d5/favicon/8883c9c1-074a-49fe-b85a-5709f92bf603/5a7c97e3-ca1f-4246-8c16-c4323402c4dd.png/:/rs=w:114,h:114,m",
+   "https://img1.wsimg.com/isteam/ip/2ab42bd1-48dd-44f9-9781-91c2d07818d5/favicon/8883c9c1-074a-49fe-b85a-5709f92bf603/5a7c97e3-ca1f-4246-8c16-c4323402c4dd.png/:/rs=w:120,h:120,m",
+   "https://img1.wsimg.com/isteam/ip/2ab42bd1-48dd-44f9-9781-91c2d07818d5/favicon/8883c9c1-074a-49fe-b85a-5709f92bf603/5a7c97e3-ca1f-4246-8c16-c4323402c4dd.png/:/rs=w:144,h:144,m",
+   "https://img1.wsimg.com/isteam/ip/2ab42bd1-48dd-44f9-9781-91c2d07818d5/favicon/8883c9c1-074a-49fe-b85a-5709f92bf603/5a7c97e3-ca1f-4246-8c16-c4323402c4dd.png/:/rs=w:152,h:152,m",
+   "https://img1.wsimg.com/isteam/ip/2ab42bd1-48dd-44f9-9781-91c2d07818d5/favicon/8883c9c1-074a-49fe-b85a-5709f92bf603/5a7c97e3-ca1f-4246-8c16-c4323402c4dd.png/:/rs=w:180,h:180,m",
+   "https://img1.wsimg.com/isteam/ip/2ab42bd1-48dd-44f9-9781-91c2d07818d5/FullLogo_Transparent.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25",
+   "https://img1.wsimg.com/isteam/ip/2ab42bd1-48dd-44f9-9781-91c2d07818d5/BUFC%20u13%20summer%201.jpg"
   ],
-  "how": "club's own site, westchesterpredators.com"
+  "how": "club's own site, burlingtonunitedfc.com"
  },
- "npsl:alexandria-reds": {
+ "npsl:charlottetowne-hops-fc": {
   "url": [
-   "https://images.squarespace-cdn.com/content/v1/65e5e50f96e508034ac5b427/29a956c7-e42b-45b2-be0f-e81adf2a68af/REDS-4.png?format=1500w",
-   "http://static1.squarespace.com/static/65e5e50f96e508034ac5b427/t/65f1bde8c6d0c51fe01910dd/1710341608314/REDS-4.png?format=1500w",
-   "https://images.squarespace-cdn.com/content/v1/65e5e50f96e508034ac5b427/2c17b3a9-ac99-4306-a718-7efb95909eac/favicon.ico?format=100w"
+   "https://images.squarespace-cdn.com/content/v1/63bf11b2d8a1687a18c4866e/3398fed6-d534-4887-95a5-e09e4db844c9/Hops+Logo.png?format=1500w",
+   "https://images.squarespace-cdn.com/content/v1/63bf11b2d8a1687a18c4866e/179fec86-e37c-44de-83b1-2583839ae0f1/Hops+Logo.png?format=1500w",
+   "https://images.squarespace-cdn.com/content/v1/63bf11b2d8a1687a18c4866e/8c0259ea-ef74-461b-99c5-d96fb4b95d00/Up+the+Hops+-+4.png",
+   "http://static1.squarespace.com/static/63bf11b2d8a1687a18c4866e/t/6a208cd6f2f64d69b394149b/1780518102952/P6070747.jpg?format=1500w",
+   "https://images.squarespace-cdn.com/content/v1/63bf11b2d8a1687a18c4866e/12c945ea-3eb8-478f-a265-20855dff3b6b/favicon.ico?format=100w"
   ],
-  "how": "club's own site, alexandriareds.org"
+  "how": "club's own site, charlottetownehopsfc.com"
  },
  "npsl:district-elite-fc": {
   "url": [
@@ -577,14 +750,17 @@
   ],
   "how": "club's own site, hubcitysoccer.com"
  },
- "npsl:ristozi-fc": {
+ "npsl:jackson-lions-fc": {
   "url": [
-   "https://images.squarespace-cdn.com/content/v1/66dc4cfdc2e4e03153a41a97/f4fb9748-7c7e-4558-813a-9ae60a75fd9e/Ristozi_Fc_Crest_Full_Color.png",
-   "http://static1.squarespace.com/static/66dc4cfdc2e4e03153a41a97/t/66e0a141c6ae8d4c2e4f3a66/1725997377902/Ristozi_FC_Crest_Dark_Blue_BG%404x.png?format=1500w",
-   "https://images.squarespace-cdn.com/content/v1/66dc4cfdc2e4e03153a41a97/c19ab05f-3b18-4b54-9f8b-f73096ac9cc2/Untitled+design+%286%29+%281%29+%281%29.png?format=1500w",
-   "https://images.squarespace-cdn.com/content/v1/66dc4cfdc2e4e03153a41a97/8ad4ed48-c70d-41a9-b045-ea240bf44f23/favicon.ico?format=100w"
+   "https://cdn.prod.website-files.com/646fba9bb9cc5114a5bbd1a4/64763f7eca1076615f92c63a_lions%20logo%20(full%20color)%20.png",
+   "https://cdn.prod.website-files.com/646fba9bb9cc5114a5bbd1a4/64763f7effc83553a33dee0c_lions%20logo%20(transparent)%20copy.png",
+   "https://cdn.prod.website-files.com/647f8d38ce5c07118bce9bcb/6914d3c21e0a7d8ea6772ea8_cosmos%20logo%202.png",
+   "https://cdn.prod.website-files.com/647f8d38ce5c07118bce9bcb/6914aa1cdbf76d35c55f23c6_salt%20logo.jpeg",
+   "https://cdn.prod.website-files.com/647f8d38ce5c07118bce9bcb/68017b63b0a5eb209e50a6dd_ft_Frame-1-White-on-Blue_logo.webp",
+   "https://cdn.prod.website-files.com/647f8d38ce5c07118bce9bcb/68017a9fe4251961e0f9590e_cornerstone%20logo.jpg",
+   "https://cdn.prod.website-files.com/647f8d38ce5c07118bce9bcb/64fc629bad4bc0f51d74975d_red%20moon%20pizza%20logo.png"
   ],
-  "how": "club's own site, ristozifc.com"
+  "how": "club's own site, jacksonlions.com"
  },
  "npsl:joy-athletic-club": {
   "url": [
@@ -593,16 +769,14 @@
   ],
   "how": "club's own site, joyathleticclub.com"
  },
- "npsl:ac-newport": {
+ "npsl:mint-hill-fc": {
   "url": [
-   "https://irp.cdn-website.com/068ce5a0/dms3rep/multi/ac-newport-logo.png",
-   "https://irp.cdn-website.com/068ce5a0/dms3rep/multi/opt/ac-newport-logo-144w.png",
-   "https://irp.cdn-website.com/068ce5a0/dms3rep/multi/opt/ac-newport-logo-1920w.png",
-   "https://irp.cdn-website.com/068ce5a0/dms3rep/multi/opt/ac-newport-logo-228w.png",
-   "https://irp.cdn-website.com/068ce5a0/dms3rep/multi/opt/imgi_47_BVM_Logo_2023_Navy_Horizontal-2048x721-1920w.png",
-   "https://irp.cdn-website.com/068ce5a0/site_favicon_16_1784707722651.ico"
+   "https://static.wixstatic.com/media/47dbc9_b6b04b0edf5145ada14ae25e3775ed78%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/47dbc9_b6b04b0edf5145ada14ae25e3775ed78%7Emv2.png",
+   "https://static.wixstatic.com/media/47dbc9_5a82640a99c24a458067509565b149cf~mv2.png",
+   "https://static.wixstatic.com/media/47dbc9_b6b04b0edf5145ada14ae25e3775ed78%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/47dbc9_b6b04b0edf5145ada14ae25e3775ed78%7Emv2.png",
+   "https://static.wixstatic.com/media/47dbc9_b6b04b0edf5145ada14ae25e3775ed78%7Emv2.png/v1/fill/w_32%2Ch_32%2Clg_1%2Cusm_0.66_1.00_0.01/47dbc9_b6b04b0edf5145ada14ae25e3775ed78%7Emv2.png"
   ],
-  "how": "club's own site, acnewport.com"
+  "how": "club's own site, minthillfc.com"
  },
  "npsl:new-york-shockers": {
   "url": [
@@ -631,59 +805,433 @@
   ],
   "how": "club's own site, osnersfc.com"
  },
- "npsl:865-alliance": {
+ "npsl:ristozi-fc": {
   "url": [
-   "https://images.squarespace-cdn.com/content/v1/6398bbc14fc3e8469e7cd006/b8c5a639-1c99-4261-b300-6db20e37bb61/PRIMARY.jpg?format=1500w",
-   "https://images.squarespace-cdn.com/content/v1/6398bbc14fc3e8469e7cd006/112eb9ea-ea7e-4b0f-97f4-e982ca4cabc3/2+great+shields+1+great+club%21+1280x720.png",
-   "https://images.squarespace-cdn.com/content/v1/6398bbc14fc3e8469e7cd006/d308a474-f9b5-4389-be71-47816e685f7d/SB_logo_CMYK.jpeg",
-   "https://images.squarespace-cdn.com/content/v1/6398bbc14fc3e8469e7cd006/1683038795490-90NWCUQBPMX1XTCIZG6V/Retina-NPG-Logo.jpg",
-   "https://images.squarespace-cdn.com/content/v1/6398bbc14fc3e8469e7cd006/26e99880-5608-4d32-a893-0b7b93661980/Logo.1905302228400.png",
-   "http://static1.squarespace.com/static/6398bbc14fc3e8469e7cd006/t/63b4826b71d67542a3546901/1672774251371/PRIMARY.jpg?format=1500w"
+   "https://images.squarespace-cdn.com/content/v1/66dc4cfdc2e4e03153a41a97/f4fb9748-7c7e-4558-813a-9ae60a75fd9e/Ristozi_Fc_Crest_Full_Color.png",
+   "http://static1.squarespace.com/static/66dc4cfdc2e4e03153a41a97/t/66e0a141c6ae8d4c2e4f3a66/1725997377902/Ristozi_FC_Crest_Dark_Blue_BG%404x.png?format=1500w",
+   "https://images.squarespace-cdn.com/content/v1/66dc4cfdc2e4e03153a41a97/c19ab05f-3b18-4b54-9f8b-f73096ac9cc2/Untitled+design+%286%29+%281%29+%281%29.png?format=1500w",
+   "https://images.squarespace-cdn.com/content/v1/66dc4cfdc2e4e03153a41a97/8ad4ed48-c70d-41a9-b045-ea240bf44f23/favicon.ico?format=100w"
   ],
-  "how": "club's own site, 865alliance.com"
+  "how": "club's own site, ristozifc.com"
  },
- "npsl:bristol-rhythm-afc": {
+ "npsl:southern-indiana-guardians-fc": {
   "url": [
-   "https://images.squarespace-cdn.com/content/v1/64b83486357307776f49bf68/8b428de0-dfd2-42a6-bca3-e802423c8d1a/BristolAFC_Rhythm_SolidBG.png?format=1500w",
-   "http://static1.squarespace.com/static/64b83486357307776f49bf68/t/64d2570e049b066ee3a22051/1691506446851/BristolAFC_Rhythm_SolidBG.png?format=1500w",
-   "https://images.squarespace-cdn.com/content/v1/64b83486357307776f49bf68/a78e5f6c-42a6-4997-9de3-bc86c26925c3/NPSL_Logo_NPSLcom.png",
-   "https://images.squarespace-cdn.com/content/v1/64b83486357307776f49bf68/df543c56-9c10-421f-87f3-861c93562fcc/favicon.ico?format=100w"
+   "https://sigfc.com/wp-content/uploads/2023/11/cropped-C_Transparent-2-2-180x180.png",
+   "https://sigfc.com/wp-content/uploads/2023/11/NPSL_Logo_color-1-788x1024.png",
+   "https://sigfc.com/wp-content/uploads/2023/11/cropped-C_Transparent-2-2-32x32.png",
+   "https://sigfc.com/wp-content/uploads/2023/11/cropped-C_Transparent-2-2-192x192.png"
   ],
-  "how": "club's own site, bristolrhythmafc.com"
+  "how": "club's own site, southernindianaguardiansfc.com"
  },
- "npsl:burlington-united-fc": {
+ "npsl:sun-city-fc": {
   "url": [
-   "https://img1.wsimg.com/isteam/ip/2ab42bd1-48dd-44f9-9781-91c2d07818d5/favicon/8883c9c1-074a-49fe-b85a-5709f92bf603/5a7c97e3-ca1f-4246-8c16-c4323402c4dd.png/:/rs=w:57,h:57,m",
-   "https://img1.wsimg.com/isteam/ip/2ab42bd1-48dd-44f9-9781-91c2d07818d5/favicon/8883c9c1-074a-49fe-b85a-5709f92bf603/5a7c97e3-ca1f-4246-8c16-c4323402c4dd.png/:/rs=w:60,h:60,m",
-   "https://img1.wsimg.com/isteam/ip/2ab42bd1-48dd-44f9-9781-91c2d07818d5/favicon/8883c9c1-074a-49fe-b85a-5709f92bf603/5a7c97e3-ca1f-4246-8c16-c4323402c4dd.png/:/rs=w:72,h:72,m",
-   "https://img1.wsimg.com/isteam/ip/2ab42bd1-48dd-44f9-9781-91c2d07818d5/favicon/8883c9c1-074a-49fe-b85a-5709f92bf603/5a7c97e3-ca1f-4246-8c16-c4323402c4dd.png/:/rs=w:114,h:114,m",
-   "https://img1.wsimg.com/isteam/ip/2ab42bd1-48dd-44f9-9781-91c2d07818d5/favicon/8883c9c1-074a-49fe-b85a-5709f92bf603/5a7c97e3-ca1f-4246-8c16-c4323402c4dd.png/:/rs=w:120,h:120,m",
-   "https://img1.wsimg.com/isteam/ip/2ab42bd1-48dd-44f9-9781-91c2d07818d5/favicon/8883c9c1-074a-49fe-b85a-5709f92bf603/5a7c97e3-ca1f-4246-8c16-c4323402c4dd.png/:/rs=w:144,h:144,m",
-   "https://img1.wsimg.com/isteam/ip/2ab42bd1-48dd-44f9-9781-91c2d07818d5/favicon/8883c9c1-074a-49fe-b85a-5709f92bf603/5a7c97e3-ca1f-4246-8c16-c4323402c4dd.png/:/rs=w:152,h:152,m",
-   "https://img1.wsimg.com/isteam/ip/2ab42bd1-48dd-44f9-9781-91c2d07818d5/favicon/8883c9c1-074a-49fe-b85a-5709f92bf603/5a7c97e3-ca1f-4246-8c16-c4323402c4dd.png/:/rs=w:180,h:180,m",
-   "https://img1.wsimg.com/isteam/ip/2ab42bd1-48dd-44f9-9781-91c2d07818d5/FullLogo_Transparent.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25",
-   "https://img1.wsimg.com/isteam/ip/2ab42bd1-48dd-44f9-9781-91c2d07818d5/BUFC%20u13%20summer%201.jpg"
+   "https://www.suncityfc.org/wp-content/uploads/2025/01/cropped-logon300-180x180.png",
+   "https://www.suncityfc.org/wp-content/uploads/2025/01/logon300.png",
+   "https://www.suncityfc.org/wp-content/uploads/2025/01/cropped-logon300-150x150.png",
+   "https://www.suncityfc.org/wp-content/uploads/2025/01/cropped-logon300-32x32.png",
+   "https://www.suncityfc.org/wp-content/uploads/2025/01/cropped-logon300-192x192.png"
   ],
-  "how": "club's own site, burlingtonunitedfc.com"
+  "how": "club's own site, suncityfc.org"
  },
- "npsl:charlottetowne-hops-fc": {
+ "npsl:west-chester-predators": {
   "url": [
-   "https://images.squarespace-cdn.com/content/v1/63bf11b2d8a1687a18c4866e/3398fed6-d534-4887-95a5-e09e4db844c9/Hops+Logo.png?format=1500w",
-   "https://images.squarespace-cdn.com/content/v1/63bf11b2d8a1687a18c4866e/179fec86-e37c-44de-83b1-2583839ae0f1/Hops+Logo.png?format=1500w",
-   "https://images.squarespace-cdn.com/content/v1/63bf11b2d8a1687a18c4866e/8c0259ea-ef74-461b-99c5-d96fb4b95d00/Up+the+Hops+-+4.png",
-   "http://static1.squarespace.com/static/63bf11b2d8a1687a18c4866e/t/6a208cd6f2f64d69b394149b/1780518102952/P6070747.jpg?format=1500w",
-   "https://images.squarespace-cdn.com/content/v1/63bf11b2d8a1687a18c4866e/12c945ea-3eb8-478f-a265-20855dff3b6b/favicon.ico?format=100w"
+   "https://westchesterpredators.com/wp-content/uploads/2020/06/WSlogo.png",
+   "https://westchesterpredators.com/wp-content/uploads/2020/06/WSlogo-150x150.png"
   ],
-  "how": "club's own site, charlottetownehopsfc.com"
+  "how": "club's own site, westchesterpredators.com"
  },
- "npsl:mint-hill-fc": {
+ "npsl:wisconsin-conquerors-fc": {
   "url": [
-   "https://static.wixstatic.com/media/47dbc9_b6b04b0edf5145ada14ae25e3775ed78%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/47dbc9_b6b04b0edf5145ada14ae25e3775ed78%7Emv2.png",
-   "https://static.wixstatic.com/media/47dbc9_5a82640a99c24a458067509565b149cf~mv2.png",
-   "https://static.wixstatic.com/media/47dbc9_b6b04b0edf5145ada14ae25e3775ed78%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/47dbc9_b6b04b0edf5145ada14ae25e3775ed78%7Emv2.png",
-   "https://static.wixstatic.com/media/47dbc9_b6b04b0edf5145ada14ae25e3775ed78%7Emv2.png/v1/fill/w_32%2Ch_32%2Clg_1%2Cusm_0.66_1.00_0.01/47dbc9_b6b04b0edf5145ada14ae25e3775ed78%7Emv2.png"
+   "https://static.wixstatic.com/media/f2a91a_429c7e1dde2549faa5aa9c68a3614142%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/f2a91a_429c7e1dde2549faa5aa9c68a3614142%7Emv2.png",
+   "https://static.wixstatic.com/media/f2a91a_87779ff0ab4b41159f4afc0c6c3f43a9%7Emv2.png/v1/fit/w_2500,h_1330,al_c/f2a91a_87779ff0ab4b41159f4afc0c6c3f43a9%7Emv2.png",
+   "https://static.wixstatic.com/media/f2a91a_429c7e1dde2549faa5aa9c68a3614142%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/f2a91a_429c7e1dde2549faa5aa9c68a3614142%7Emv2.png",
+   "https://static.wixstatic.com/media/f2a91a_429c7e1dde2549faa5aa9c68a3614142%7Emv2.png/v1/fill/w_32%2Ch_32%2Clg_1%2Cusm_0.66_1.00_0.01/f2a91a_429c7e1dde2549faa5aa9c68a3614142%7Emv2.png"
   ],
-  "how": "club's own site, minthillfc.com"
+  "how": "club's own site, wisconsinconquerors.org"
+ },
+ "usl2:albion-sc-colorado": {
+  "url": "https://cdn1.sportngin.com/attachments/document/5762-3137904/MicrosoftTeams-image__6_.png",
+  "how": "USL league page, listed as \"ALBION SC Colorado\" (exact)"
+ },
+ "usl2:almaden-fc": {
+  "url": "https://cdn2.sportngin.com/attachments/document/8546-3530122/Almaden_FC_Full_.PNG?_gl=1*de773k*_ga*MTMyMjkzNzQzNS4xNzY2MDc1NzMz*_ga_PQ25JN9PJ8*czE3NzA5MDcyMTYkbzQ5JGcxJHQxNzcwOTA3NDE5JGo1NCRsMCRoMA..#_ga=2.160481657.57204529.1770752182-1322937435.1766075733",
+  "how": "USL league page, listed as \"Almaden FC\" (exact)"
+ },
+ "usl2:atletico-union": {
+  "url": "https://cdn1.sportngin.com/attachments/document/56e3-3520329/Untitled_design_-_2026-01-23T151359.098.png?_gl=1*14t5g9m*_ga*MTMyMjkzNzQzNS4xNzY2MDc1NzMz*_ga_PQ25JN9PJ8*czE3Njk0NTI0MTQkbzE0JGcxJHQxNzY5NDUyNTkwJGo0NSRsMCRoMA..#_ga=2.89686747.1323255172.1769439632-1322937435.1766075733",
+  "how": "USL league page, listed as \"Atlético Unión\" (exact)"
+ },
+ "usl2:bethesda-sc": {
+  "url": "https://cdn1.sportngin.com/attachments/document/507c-3474650/Untitled_design__71_.png?_gl=1*1jlsfv1*_ga*MTMyMjkzNzQzNS4xNzY2MDc1NzMz*_ga_PQ25JN9PJ8*czE3NjkwMDkxNjAkbzMkZzEkdDE3NjkwMTE5NDAkajQ3JGwwJGgw#_ga=2.76006805.1822424661.1768941287-1322937435.1766075733",
+  "how": "USL league page, listed as \"Bethesda SC\" (exact)"
+ },
+ "usl2:bigfoot-fc": {
+  "url": "https://cdn1.sportngin.com/attachments/document/64b7-3309223/Image__9___1_.jpg?_gl=1*1odqigk*_ga*MTg3ODc5OTk4NS4xNzI3OTgzOTQ5*_ga_PQ25JN9PJ8*MTczOTIwNTY0MS4xMTEuMS4xNzM5MjA2NzI4LjAuMC4w#_ga=2.255396044.554039035.1739198647-1878799985.1727983949",
+  "how": "USL league page, listed as \"Bigfoot FC\" (exact)"
+ },
+ "usl2:birmingham-legion-2": {
+  "url": "https://cdn1.sportngin.com/attachments/document/66c8-3166484/BHM2_Primary_Logo.png",
+  "how": "USL league page, listed as \"Birmingham Legion FC 2\" (exact)"
+ },
+ "usl2:brevard-sc": {
+  "url": [
+   "https://explorebrevard.com/wp-content/uploads/cropped-favicon-180x180.png",
+   "https://explorebrevard.com/wp-content/themes/mm-king-brevard/assets/images/Brevard_logo_white.svg",
+   "https://explorebrevard.com/wp-content/uploads/find-yourself-in-brevard-nc-social-1200-630.jpg",
+   "https://explorebrevard.com/wp-content/uploads/2024/05/logo_patch.png",
+   "https://explorebrevard.com/wp-content/themes/mm-king-brevard/assets/images/logo-simple.svg",
+   "https://explorebrevard.com/wp-content/uploads/cropped-favicon-32x32.png",
+   "https://explorebrevard.com/wp-content/uploads/cropped-favicon-192x192.png"
+  ],
+  "how": "club's own site, brevard.com"
+ },
+ "usl2:brooke-house-fc": {
+  "url": "https://cdn1.sportngin.com/attachments/document/5930-3134634/BHFC_Crest_RGB_FullColor.png",
+  "how": "USL league page, listed as \"Brooke House FC\" (exact)"
+ },
+ "usl2:charlotte-independence-ii": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/3/31/Charlotte_Independence_SC_lgo.png/250px-Charlotte_Independence_SC_lgo.png",
+  "how": "enwiki infobox (Charlotte Independence Soccer Club) (name+country verified)"
+ },
+ "usl2:charlottesville-blues-fc": {
+  "url": "https://cdn1.sportngin.com/attachments/document/83f7-3094674/CharlottesvilleBluesFC600x600.png",
+  "how": "USL league page, listed as \"Charlottesville Blues FC\" (exact)"
+ },
+ "usl2:chicago-dutch-lions-fc": {
+  "url": "https://cdn1.sportngin.com/attachments/document/b04b-3521715/Chicago_Dutch_Lions_FC.png?_gl=1*1e7vybl*_ga*MTMyMjkzNzQzNS4xNzY2MDc1NzMz*_ga_PQ25JN9PJ8*czE3Njk1MjQ4OTUkbzE4JGcxJHQxNzY5NTI3MTg5JGozOCRsMCRoMA..#_ga=2.23676282.1323255172.1769439632-1322937435.1766075733",
+  "how": "USL league page, listed as \"Chicago Dutch Lions FC\" (exact)"
+ },
+ "usl2:city-sc": {
+  "url": "https://cdn1.sportngin.com/attachments/document/cb32-3312384/logo_large__1_.png?_gl=1*15i9zvf*_ga*MTg3ODc5OTk4NS4xNzI3OTgzOTQ5*_ga_PQ25JN9PJ8*MTczODY5MzYwNy4xMDMuMS4xNzM4Njk5NDk0LjAuMC4w#_ga=2.12269300.1397175550.1738594471-1878799985.1727983949",
+  "how": "USL league page, listed as \"City SC\" (exact)"
+ },
+ "usl2:colorado-storm": {
+  "url": "https://cdn3.sportngin.com/attachments/document/8e7f-3582811/image001__1___3_.png?_gl=1*1x85e4l*_ga*MTE4MTk5NjM3LjE3NzkyMjAwMTM.*_ga_PQ25JN9PJ8*czE3ODA1ODEwNDAkbzQwJGcxJHQxNzgwNTgxMTExJGo1NCRsMCRoMA..#_ga=2.154541240.1494771035.1780319983-118199637.1779220013",
+  "how": "USL league page, listed as \"Colorado Storm\" (exact)"
+ },
+ "usl2:columbus-united-fc": {
+  "url": "https://cdn1.sportngin.com/attachments/document/6a68-3348302/Columbus_United_crest__1_.png?_gl=1*7vklgd*_ga*MTg3ODc5OTk4NS4xNzI3OTgzOTQ5*_ga_PQ25JN9PJ8*MTczOTI5MzUwMy4xMTUuMS4xNzM5Mjk0OTIxLjAuMC4w#_ga=2.213968979.554039035.1739198647-1878799985.1727983949",
+  "how": "USL league page, listed as \"Columbus United\" (exact)"
+ },
+ "usl2:connecticut-rush": {
+  "url": "https://cdn1.sportngin.com/attachments/document/5b22-3502062/i5sqV-9E_400x400-1__1_.png?_gl=1*61zybi*_ga*MTMyMjkzNzQzNS4xNzY2MDc1NzMz*_ga_PQ25JN9PJ8*czE3NjkwMDkxNjAkbzMkZzEkdDE3NjkwMDk0MjgkajEzJGwwJGgw#_ga=2.167649726.1822424661.1768941287-1322937435.1766075733",
+  "how": "USL league page, listed as \"Connecticut Rush\" (exact)"
+ },
+ "usl2:delaware-fc": {
+  "url": "https://cdn1.sportngin.com/attachments/document/aef7-3304092/DEFC_Circle__1_.png?_gl=1*16illnp*_ga*MTg3ODc5OTk4NS4xNzI3OTgzOTQ5*_ga_PQ25JN9PJ8*MTczOTIxNjUxMy4xMTMuMS4xNzM5MjE2OTM5LjAuMC4w#_ga=2.140896118.554039035.1739198647-1878799985.1727983949",
+  "how": "USL league page, listed as \"Delaware FC\" (exact)"
+ },
+ "usl2:dothan-united-dragons": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a6/Dothan_United_logo.png/250px-Dothan_United_logo.png",
+  "how": "enwiki infobox (Dothan United Soccer Club) (name+country verified)"
+ },
+ "usl2:eagle-fc": {
+  "url": "https://cdn3.sportngin.com/attachments/document/e4ed-3450053/Eagle_FC_logo_no_dots__1_.png?_gl=1*1kzuamh*_ga*MTMyMjkzNzQzNS4xNzY2MDc1NzMz*_ga_PQ25JN9PJ8*czE3Njk0NjIyMTYkbzE2JGcxJHQxNzY5NDYyMjkwJGo0OCRsMCRoMA..#_ga=2.267012558.1323255172.1769439632-1322937435.1766075733",
+  "how": "USL league page, listed as \"Eagle FC\" (exact)"
+ },
+ "usl2:erie-sports-center-fc": {
+  "url": "https://cdn1.sportngin.com/attachments/document/7c9a-3342098/00ef537a-fd74-4269-b821-bafa8922c05b__1_.png?_gl=1*30z7tv*_ga*MTg3ODc5OTk4NS4xNzI3OTgzOTQ5*_ga_PQ25JN9PJ8*MTczODY5MzYwNy4xMDMuMS4xNzM4NzA0ODE5LjAuMC4w#_ga=2.210391637.1397175550.1738594471-1878799985.1727983949",
+  "how": "USL league page, listed as \"Erie Sports Center\" (exact)"
+ },
+ "usl2:fc-olympia": {
+  "url": "https://cdn1.sportngin.com/attachments/document/fa6d-3132411/FCOlympia_logo_GREEN_LARGE_transparent__1_.png?_gl=1*gyuusl*_ga*MTg3ODc5OTk4NS4xNzI3OTgzOTQ5*_ga_PQ25JN9PJ8*MTczOTIwNTY0MS4xMTEuMS4xNzM5MjA2NDMyLjAuMC4w#_ga=2.176023014.554039035.1739198647-1878799985.1727983949",
+  "how": "USL league page, listed as \"FC Olympia\" (exact)"
+ },
+ "usl2:flatirons-fc": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flatirons%20FC%20logo.png?width=128",
+  "how": "wikidata P154 (name+country verified)"
+ },
+ "usl2:hattiesburg-fc": {
+  "url": "https://cdn1.sportngin.com/attachments/document/cdc7-3121396/hattiesburglogo200x200.png",
+  "how": "USL league page, listed as \"Hattiesburg FC\" (exact)"
+ },
+ "usl2:hill-city-fc": {
+  "url": [
+   "https://images.squarespace-cdn.com/content/v1/67eb0c0f2356601b6c06795a/7b6edaf5-5a47-45d4-ac6e-f0ae8dad010d/LYH_HILL_CITY.png?format=1500w",
+   "http://static1.squarespace.com/static/67eb0c0f2356601b6c06795a/t/68b0b61467d61b2f1b84b00a/1756411412372/LYH_HILL_CITY.png?format=1500w",
+   "https://images.squarespace-cdn.com/content/v1/67eb0c0f2356601b6c06795a/7b6edaf5-5a47-45d4-ac6e-f0ae8dad010d/favicon.ico?format=100w"
+  ],
+  "how": "club's own site, hillcityfc.com"
+ },
+ "usl2:hill-country-lobos": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/1/17/Hill_County_Lobos_logo.png",
+  "how": "enwiki infobox (Hill Country Lobos) (name+country verified)"
+ },
+ "usl2:hudson-valley-hammers": {
+  "url": "https://cdn1.sportngin.com/attachments/team/f6bb-169712645/Hudson_Valley_Hammers_New_2020_Design_-_Navy-Columbia.png",
+  "how": "USL league page, listed as \"Hudson Valley Hammers\" (exact)"
+ },
+ "usl2:inter-gainesville-kf": {
+  "url": "https://cdn1.sportngin.com/attachments/document/c1fe-3129460/InterGainesville.png",
+  "how": "USL league page, listed as \"Inter Gainesville KF\" (exact)"
+ },
+ "usl2:ironbound-sc": {
+  "url": "https://cdn1.sportngin.com/attachments/document/638c-2884844/isc-logo.png",
+  "how": "USL league page, listed as \"Ironbound SC\" (exact)"
+ },
+ "usl2:jackson-boom": {
+  "url": "https://cdn1.sportngin.com/attachments/document/bab2-3470649/jacksonboom200x200.png?_gl=1*15qnzh8*_ga*MTMyMjkzNzQzNS4xNzY2MDc1NzMz*_ga_PQ25JN9PJ8*czE3NjkwMDkxNjAkbzMkZzEkdDE3NjkwMTQwNjckajYwJGwwJGgw#_ga=2.62710188.1822424661.1768941287-1322937435.1766075733",
+  "how": "USL league page, listed as \"Jackson Boom\" (exact)"
+ },
+ "usl2:lakeland-united-fc": {
+  "url": "https://cdn1.sportngin.com/attachments/document/1fb1-3530132/LakelandUnited_1_1.png?_gl=1*2jxzwt*_ga*MTMyMjkzNzQzNS4xNzY2MDc1NzMz*_ga_PQ25JN9PJ8*czE3NzA5MDcyMTYkbzQ5JGcxJHQxNzcwOTA4NzMzJGo2MCRsMCRoMA..#_ga=2.72804439.57204529.1770752182-1322937435.1766075733",
+  "how": "USL league page, listed as \"Lakeland United FC\" (exact)"
+ },
+ "usl2:lansing-city-football": {
+  "url": "https://cdn1.sportngin.com/attachments/team/5902-169566224/Lansing_CIty_Football.png",
+  "how": "USL league page, listed as \"Lansing City Football\" (exact)"
+ },
+ "usl2:lonestar-sc": {
+  "url": "https://cdn3.sportngin.com/attachments/document/fc92-3577083/Lonestar-Logo-2026__1_.png?_gl=1*13mb164*_ga*MTE4MTk5NjM3LjE3NzkyMjAwMTM.*_ga_PQ25JN9PJ8*czE3NzkzNzY2NTMkbzgkZzEkdDE3NzkzNzg2MTMkajIyJGwwJGgw#_ga=2.3385721.892784166.1779220018-118199637.1779220013",
+  "how": "USL league page, listed as \"Lonestar SC\" (exact)"
+ },
+ "usl2:louisville-city-fc-u-23": {
+  "url": "https://cdn1.sportngin.com/attachments/document/772b-2893493/LouCity_square.png#_ga=2.256356104.2084068662.1677614705-361798310.1677614703",
+  "how": "USL league page, listed as \"Louisville City FC\" (fuzzy 1.00)"
+ },
+ "usl2:marin-fc-legends": {
+  "url": "https://cdn1.sportngin.com/attachments/document/c106-2565703/Marin_Legend_-_USE_THIS.png",
+  "how": "USL league page, listed as \"Marin FC\" (fuzzy 0.50)"
+ },
+ "usl2:mckinney-chupacabras-fc": {
+  "url": "https://cdn1.sportngin.com/attachments/document/727c-3313701/CHUPACABRAS_FC_LOGO__1_.png?_gl=1*19t6jo3*_ga*MTg3ODc5OTk4NS4xNzI3OTgzOTQ5*_ga_PQ25JN9PJ8*MTczODY5MzYwNy4xMDMuMS4xNzM4NzAwNzM0LjAuMC4w#_ga=2.41636450.1397175550.1738594471-1878799985.1727983949",
+  "how": "USL league page, listed as \"McKinney Chupacabras FC\" (exact)"
+ },
+ "usl2:memphis-fc": {
+  "url": "https://cdn2.sportngin.com/attachments/document/9010-3463370/MFC_Final_Logo_Hi_Res200x200.png?_gl=1*1oc1t01*_ga*MTMyMjkzNzQzNS4xNzY2MDc1NzMz*_ga_PQ25JN9PJ8*czE3NjkwMDkxNjAkbzMkZzEkdDE3NjkwMTQyMzYkajI3JGwwJGgw#_ga=2.66904238.1822424661.1768941287-1322937435.1766075733",
+  "how": "USL league page, listed as \"Memphis FC\" (exact)"
+ },
+ "usl2:miami-ac": {
+  "url": "https://cdn1.sportngin.com/attachments/document/766f-2891817/FC_Miami_City_logo__3_.png?_gl=1*o0lva7*_ga*Njc2MzkwNTc2LjE3Mjk3MTMwNjQ.*_ga_PQ25JN9PJ8*MTczOTIyNDc2NS40My4xLjE3MzkyMjYxMDUuMC4wLjA.#_ga=2.140944498.1942675025.1739214450-676390576.1729713064",
+  "how": "USL league page, listed as \"FC Miami City\" (exact)"
+ },
+ "usl2:mississippi-brilla": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/7/71/Mississippi_Brilla_FC_logo.png/250px-Mississippi_Brilla_FC_logo.png",
+  "how": "enwiki infobox (Mississippi Brilla FC) (name+country verified)"
+ },
+ "usl2:nona-fc": {
+  "url": "https://cdn1.sportngin.com/attachments/team/dfa0-169566385/NONA_FC_APPROVED.png",
+  "how": "USL league page, listed as \"Nona FC\" (exact)"
+ },
+ "usl2:northern-indiana-fc": {
+  "url": "https://cdn1.sportngin.com/attachments/document/ed9d-3332792/Northern_Indiana_FC__1___1_.png?_gl=1*1utlm5n*_ga*MTg3ODc5OTk4NS4xNzI3OTgzOTQ5*_ga_PQ25JN9PJ8*MTczODY5MzYwNy4xMDMuMS4xNzM4NzAzMjAwLjAuMC4w#_ga=2.251359814.1397175550.1738594471-1878799985.1727983949",
+  "how": "USL league page, listed as \"Northern Indiana FC\" (exact)"
+ },
+ "usl2:patuxent-football-athletics": {
+  "url": "https://cdn1.sportngin.com/attachments/team/eab5-169566436/Patuxent.png",
+  "how": "USL league page, listed as \"Patuxent Football  Athletics\" (exact)"
+ },
+ "usl2:pennsylvania-classics-ac": {
+  "url": "https://cdn2.sportngin.com/attachments/document/f535-3493088/image__19___1_.png?_gl=1*1qowk1a*_ga*MTMyMjkzNzQzNS4xNzY2MDc1NzMz*_ga_PQ25JN9PJ8*czE3NjkwMDkxNjAkbzMkZzEkdDE3NjkwMTA4MzckajYwJGwwJGgw#_ga=2.100526494.1822424661.1768941287-1322937435.1766075733",
+  "how": "USL league page, listed as \"Pennsylvania Classics\" (exact)"
+ },
+ "usl2:red-river-raiders-fc": {
+  "url": "https://cdn2.sportngin.com/attachments/document/f94a-3521671/Red_River_Raiders__1_.png?_gl=1*1eaao98*_ga*MTMyMjkzNzQzNS4xNzY2MDc1NzMz*_ga_PQ25JN9PJ8*czE3Njk1MjA5NTMkbzE3JGcxJHQxNzY5NTIxNTg2JGo1NiRsMCRoMA..#_ga=2.257460299.1323255172.1769439632-1322937435.1766075733",
+  "how": "USL league page, listed as \"Red River FC\" (fuzzy 0.67)"
+ },
+ "usl2:river-light-fc": {
+  "url": "https://cdn1.sportngin.com/attachments/document/f280-3112814/RiverLight200x200.png",
+  "how": "USL league page, listed as \"River Light FC\" (exact)"
+ },
+ "usl2:rkc-third-coast": {
+  "url": "https://cdn1.sportngin.com/attachments/document/0f1e-3182212/RKC.png",
+  "how": "USL league page, listed as \"RKC Third Coast\" (exact)"
+ },
+ "usl2:san-juan-sc": {
+  "url": "https://cdn1.sportngin.com/attachments/document/b2e0-3332775/SJ_-_Alt._Circular_Logo_Design__WT_Backdrop__1__3___1_.png?_gl=1*rb98qb*_ga*MTg3ODc5OTk4NS4xNzI3OTgzOTQ5*_ga_PQ25JN9PJ8*MTczODY5MzYwNy4xMDMuMS4xNzM4NzAyMTUwLjAuMC4w#_ga=2.215046487.1397175550.1738594471-1878799985.1727983949",
+  "how": "USL league page, listed as \"San Juan SC\" (exact)"
+ },
+ "usl2:sc-united-bantams": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/1/17/Logo_for_SC_United_Bantams_%28PDL_franchise%29.jpg/250px-Logo_for_SC_United_Bantams_%28PDL_franchise%29.jpg",
+  "how": "enwiki infobox (SC United FC) (name+country verified)"
+ },
+ "usl2:shark-coast-fc": {
+  "url": "https://cdn1.sportngin.com/attachments/document/ad0e-3513934/Untitled_design_-_2026-01-12T093219.834.png?_gl=1*12977zu*_ga*MTMyMjkzNzQzNS4xNzY2MDc1NzMz*_ga_PQ25JN9PJ8*czE3NjkwMDkxNjAkbzMkZzEkdDE3NjkwMTMzOTIkajYwJGwwJGgw#_ga=2.130353295.1822424661.1768941287-1322937435.1766075733",
+  "how": "USL league page, listed as \"Shark Coast FC\" (exact)"
+ },
+ "usl2:springfield-fc": {
+  "url": "https://cdn1.sportngin.com/attachments/document/3e71-3306748/cropped-Transparent-1.png?_gl=1*1fb2n43*_ga*MTg3ODc5OTk4NS4xNzI3OTgzOTQ5*_ga_PQ25JN9PJ8*MTczODY5MzYwNy4xMDMuMS4xNzM4Njk2NTcwLjAuMC4w#_ga=2.215121495.1397175550.1738594471-1878799985.1727983949",
+  "how": "USL league page, listed as \"Springfield FC\" (exact)"
+ },
+ "usl2:ssa-swarm-fc": {
+  "url": "https://cdn2.sportngin.com/attachments/document/e3e5-3516161/Swarm_FC-FinalLogo-Red__1_.png",
+  "how": "USL league page, listed as \"Swarm FC\" (fuzzy 0.50)"
+ },
+ "usl2:st-croix-legends": {
+  "url": "https://cdn1.sportngin.com/attachments/team/bd2f-179936732/Legends-Logo-Final.png",
+  "how": "USL league page, listed as \"St. Croix Legends\" (exact)"
+ },
+ "usl2:stars-fc": {
+  "url": "https://cdn1.sportngin.com/attachments/document/0a22-3297675/StarsFc_Badge__1_.png?_gl=1*qy2bqh*_ga*MTg3ODc5OTk4NS4xNzI3OTgzOTQ5*_ga_PQ25JN9PJ8*MTczODY4NDAwMS4xMDIuMS4xNzM4Njg4MTUxLjAuMC4w#_ga=2.8994165.1397175550.1738594471-1878799985.1727983949",
+  "how": "USL league page, listed as \"Stars FC\" (exact)"
+ },
+ "usl2:staten-island-asc": {
+  "url": "https://cdn1.sportngin.com/attachments/document/fadb-3130595/SIASC_PRIMARY-CREST_1.png",
+  "how": "USL league page, listed as \"Staten Island ASC\" (exact)"
+ },
+ "usl2:sueno-fc": {
+  "url": "https://cdn1.sportngin.com/attachments/document/61e5-3129455/sueno_fc.png",
+  "how": "USL league page, listed as \"Sueño FC\" (exact)"
+ },
+ "usl2:union-fc-macomb": {
+  "url": "https://cdn1.sportngin.com/attachments/document/238a-3126437/UFCM200x200.png",
+  "how": "USL league page, listed as \"Union FC Macomb\" (exact)"
+ },
+ "usl2:virginia-marauders-fc": {
+  "url": "https://cdn1.sportngin.com/attachments/document/f6a1-3130532/Virginia_Marauders_Alt_look.png",
+  "how": "USL league page, listed as \"Virginia Marauders FC\" (exact)"
+ },
+ "wleague:ac-connecticut-women": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/7/7a/AC_Connecticut_logo.svg/250px-AC_Connecticut_logo.svg.png",
+  "how": "same crest as the men's side, AC Connecticut (usl2)"
+ },
+ "wleague:albion-sc-colorado": {
+  "url": "https://cdn1.sportngin.com/attachments/document/5762-3137904/MicrosoftTeams-image__6_.png",
+  "how": "USL league page, listed as \"Albion SC Colorado\" (exact)"
+ },
+ "wleague:bigfoot-fc": {
+  "url": "https://cdn3.sportngin.com/attachments/document/e328-3522469/Untitled_design_-_2026-01-28T115836.825.png?_gl=1*lu7wn0*_ga*OTQzMzE5MDMxLjE3Njg5NDI3MzE.*_ga_PQ25JN9PJ8*czE3Njk2MTkxNTYkbzE2JGcxJHQxNzY5NjE5NTU2JGoyNiRsMCRoMA..#_ga=2.70318928.139762092.1769447010-943319031.1768942731",
+  "how": "USL league page, listed as \"Bigfoot FC\" (exact)"
+ },
+ "wleague:birmingham-legion-wfc": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Logo_of_Birmingham_Legion_FC.svg/250px-Logo_of_Birmingham_Legion_FC.svg.png",
+  "how": "same crest as the men's side, Birmingham Legion FC (uslc)"
+ },
+ "wleague:brevard-sc-riptide": {
+  "url": "https://cdn3.sportngin.com/attachments/document/dbbd-3511644/18002989343690959_ultraclean_transparent.png",
+  "how": "USL league page, listed as \"Brevard SC Riptide\" (exact)"
+ },
+ "wleague:brooke-house-fc": {
+  "url": "https://cdn1.sportngin.com/attachments/document/5930-3134634/BHFC_Crest_RGB_FullColor.png",
+  "how": "USL league page, listed as \"Brooke House FC\" (exact)"
+ },
+ "wleague:capo-fc": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b4/Capo_FC_Logo.png/250px-Capo_FC_Logo.png",
+  "how": "same crest as the men's side, Capo FC (usl2)"
+ },
+ "wleague:challenge-sc-women": {
+  "url": "https://cdn1.sportngin.com/attachments/document/a8e7-3070057/logo__1___1_.png",
+  "how": "USL league page, listed as \"Challenge SC\" (exact)"
+ },
+ "wleague:charlotte-eagles-women": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/1/1f/Charlotte_Eagles_new_logo.png/250px-Charlotte_Eagles_new_logo.png",
+  "how": "same crest as the men's side, Charlotte Eagles (usl2)"
+ },
+ "wleague:charlottesville-blues-fc": {
+  "url": "https://cdn1.sportngin.com/attachments/document/83f7-3094674/CharlottesvilleBluesFC600x600.png",
+  "how": "USL league page, listed as \"Charlottesville Blues FC\" (exact)"
+ },
+ "wleague:cleveland-force-sc-women": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/9/96/Cleveland_Force_SC_logo.png/250px-Cleveland_Force_SC_logo.png",
+  "how": "same crest as the men's side, Cleveland Force SC (usl2)"
+ },
+ "wleague:colorado-storm": {
+  "url": "https://cdn3.sportngin.com/attachments/document/8e7f-3582811/image001__1___3_.png?_gl=1*1x85e4l*_ga*MTE4MTk5NjM3LjE3NzkyMjAwMTM.*_ga_PQ25JN9PJ8*czE3ODA1ODEwNDAkbzQwJGcxJHQxNzgwNTgxMTExJGo1NCRsMCRoMA..#_ga=2.154541240.1494771035.1780319983-118199637.1779220013",
+  "how": "USL league page, listed as \"Colorado Storm\" (exact)"
+ },
+ "wleague:dayton-dutch-lions-fc": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/e/e6/Dayton_Dutch_Lions_FC_logo.svg/250px-Dayton_Dutch_Lions_FC_logo.svg.png",
+  "how": "enwiki infobox (Dayton Dutch Lions) (name+country verified)"
+ },
+ "wleague:eagle-fc-women": {
+  "url": "https://cdn1.sportngin.com/attachments/document/b1a0-2607697/Eagle_FC.png#_ga=2.197456104.635562635.1676299604-1730706179.1676299604",
+  "how": "USL league page, listed as \"Eagle FC\" (exact)"
+ },
+ "wleague:erie-sport-center": {
+  "url": "https://cdn1.sportngin.com/attachments/document/7c9a-3342098/00ef537a-fd74-4269-b821-bafa8922c05b__1_.png?_gl=1*2ka7wf*_ga*MTg3ODc5OTk4NS4xNzI3OTgzOTQ5*_ga_PQ25JN9PJ8*MTczOTIxNjUxMy4xMTMuMS4xNzM5MjI0ODk4LjAuMC4w#_ga=2.242205766.554039035.1739198647-1878799985.1727983949",
+  "how": "USL league page, listed as \"Erie Sports Center\" (fuzzy 0.50)"
+ },
+ "wleague:fc-miami-city": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/3/33/FC_Miami_City_logo.png/250px-FC_Miami_City_logo.png",
+  "how": "enwiki infobox (FC Miami City) (name+country verified)"
+ },
+ "wleague:fc-olympia-women": {
+  "url": "https://cdn1.sportngin.com/attachments/document/fa6d-3132411/FCOlympia_logo_GREEN_LARGE_transparent__1_.png",
+  "how": "USL league page, listed as \"FC Olympia\" (exact)"
+ },
+ "wleague:flatirons-rush": {
+  "url": "https://cdn1.sportngin.com/attachments/document/cbf0-3091081/Flatirions600x600.png?",
+  "how": "USL league page, listed as \"Flatirons FC\" (fuzzy 0.50)"
+ },
+ "wleague:flower-city-1872": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a2/Flower_City_1872.png/250px-Flower_City_1872.png",
+  "how": "enwiki infobox (Flower City 1872) (name+country verified)"
+ },
+ "wleague:hartford-athletic": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hartford%20Athletic%20wordmark%20stacked%20blue.png?width=128",
+  "how": "wikidata P154 (name+country verified)"
+ },
+ "wleague:hudson-valley-crusaders": {
+  "url": "https://cdn1.sportngin.com/attachments/document/0cc5-3319705/HVC_Soccer_Logo_color_update__1_.png?_gl=1*zjjjms*_ga*Njc2MzkwNTc2LjE3Mjk3MTMwNjQ.*_ga_PQ25JN9PJ8*MTczOTIyNDc2NS40My4xLjE3MzkyMjU1NjkuMC4wLjA.#_ga=2.169216737.1942675025.1739214450-676390576.1729713064",
+  "how": "USL league page, listed as \"Hudson Valley Crusaders\" (exact)"
+ },
+ "wleague:lonestar-san-antonio": {
+  "url": "https://cdn1.sportngin.com/attachments/document/cddf-3577269/LonestarSanAntonioLogo2026.png?_gl=1*1mly5nr*_ga*MTE4MTk5NjM3LjE3NzkyMjAwMTM.*_ga_PQ25JN9PJ8*czE3NzkzOTMyOTMkbzEyJGcxJHQxNzc5MzkzMzIxJGozMiRsMCRoMA..#_ga=2.104041801.892784166.1779220018-118199637.1779220013",
+  "how": "USL league page, listed as \"Lonestar SC San Antonio\" (exact)"
+ },
+ "wleague:long-island-rough-riders-women": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/LI_rough_riders_wordmark.png/250px-LI_rough_riders_wordmark.png",
+  "how": "enwiki infobox (Long Island Rough Riders (women)) (name+country verified)"
+ },
+ "wleague:marin-fc-siren": {
+  "url": "https://cdn1.sportngin.com/attachments/document/9549-2835937/MicrosoftTeams-image__5__1_300x300.png#_ga=2.175301666.1629799778.1676298061-1103324600.1676298059",
+  "how": "USL league page, listed as \"Marin FC\" (fuzzy 0.50)"
+ },
+ "wleague:miami-ac-women": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/7/76/Miami_FC_logo.svg/250px-Miami_FC_logo.svg.png",
+  "how": "same crest as the men's side, Miami FC (uslc)"
+ },
+ "wleague:monterey-bay-sirens": {
+  "url": "https://cdn1.sportngin.com/attachments/document/e9f4-3550316/Untitled__200_x_200_px_.png?_gl=1*1q6d4n0*_ga*MTczOTQ3MDkwMy4xNzczMTUwOTUy*_ga_PQ25JN9PJ8*czE3NzQ1NTEwMzMkbzE4JGcxJHQxNzc0NTUzMDY1JGo0NiRsMCRoMA..#_ga=2.157602554.1574800593.1774537093-1739470903.1773150952",
+  "how": "USL league page, listed as \"Monterey Bay Sirens\" (exact)"
+ },
+ "wleague:north-carolina-fusion-u23-women": {
+  "url": "https://cdn1.sportngin.com/attachments/document/62d3-1850087/NCTF_Fusion-18.png#_ga=2.53422112.904808532.1676296659-1549243841.1676296642",
+  "how": "USL league page, listed as \"North Carolina Fusion\" (fuzzy 0.60)"
+ },
+ "wleague:paisley-athletic-fc": {
+  "url": "https://cdn1.sportngin.com/attachments/document/2454-2857440/MicrosoftTeams-image__18_.png#_ga=2.159527930.635562635.1676299604-1730706179.1676299604",
+  "how": "USL league page, listed as \"Paisley Athletic FC\" (exact)"
+ },
+ "wleague:patuxent-football-athletics-women": {
+  "url": "https://cdn1.sportngin.com/attachments/document/cc9a-2582890/Patuxent.png#_ga=2.58607522.904808532.1676296659-1549243841.1676296642",
+  "how": "USL league page, listed as \"Patuxent Football Athletics\" (exact)"
+ },
+ "wleague:pleasanton-rage": {
+  "url": "https://cdn1.sportngin.com/attachments/document/ff43-2835952/MicrosoftTeams-image__6__300x300.png#_ga=2.158473469.635562635.1676299604-1730706179.1676299604",
+  "how": "USL league page, listed as \"Pleasanton RAGE\" (exact)"
+ },
+ "wleague:port-city-fc": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Port_City_FC_2025_logo.png/250px-Port_City_FC_2025_logo.png",
+  "how": "enwiki infobox (Port City FC) (name+country verified)"
+ },
+ "wleague:river-light-fc-women": {
+  "url": "https://cdn1.sportngin.com/attachments/document/b47b-3112707/RiverLight600x600.png",
+  "how": "USL league page, listed as \"River Light FC\" (exact)"
+ },
+ "wleague:rkc-third-coast-women": {
+  "url": "https://cdn1.sportngin.com/attachments/document/0f1e-3182212/RKC.png",
+  "how": "USL league page, listed as \"RKC Third Coast\" (exact)"
+ },
+ "wleague:san-juan-sc": {
+  "url": "https://cdn1.sportngin.com/attachments/document/b2e0-3332775/SJ_-_Alt._Circular_Logo_Design__WT_Backdrop__1__3___1_.png?_gl=1*qknc0z*_ga*MTg3ODc5OTk4NS4xNzI3OTgzOTQ5*_ga_PQ25JN9PJ8*MTczOTI0NzcwNy4xMTQuMS4xNzM5MjQ3NzQyLjAuMC4w#_ga=2.242213702.554039035.1739198647-1878799985.1727983949",
+  "how": "USL league page, listed as \"San Juan SC\" (exact)"
+ },
+ "wleague:south-carolina-united-bantams-women": {
+  "url": "https://cdn3.sportngin.com/attachments/document/2d9e-3569131/SC_Bantams_Full__1_.png?_gl=1*83fw*_ga*MTg1NjcxODEwMy4xNzc1NzM5NjM1*_ga_PQ25JN9PJ8*czE3NzgwNzI0NzYkbzE4JGcxJHQxNzc4MDcyNTI5JGo3JGwwJGgw#_ga=2.75888723.757891300.1777900577-1856718103.1775739635",
+  "how": "USL league page, listed as \"South Carolina United\" (fuzzy 0.60)"
+ },
+ "wleague:south-georgia-tormenta-fc": {
+  "url": "https://upload.wikimedia.org/wikipedia/en/thumb/5/5c/Tormenta_FC_logo.svg/250px-Tormenta_FC_logo.svg.png",
+  "how": "enwiki infobox (Tormenta FC) (name+country verified)"
+ },
+ "wleague:southern-california-dutch-lions-fc": {
+  "url": "https://cdn1.sportngin.com/attachments/document/1a0a-3332760/SouthernCalifornia_DLFC_RGB_logo__1_.png?_gl=1*r8mbfu*_ga*Njc2MzkwNTc2LjE3Mjk3MTMwNjQ.*_ga_PQ25JN9PJ8*MTczOTI0Nzc0OS40NC4xLjE3MzkyNDg4NjYuMC4wLjA.#_ga=2.199208943.1942675025.1739214450-676390576.1729713064",
+  "how": "USL league page, listed as \"Southern California Dutch Lions FC\" (exact)"
+ },
+ "wleague:stockton-cargo-sc": {
+  "url": "https://cdn1.sportngin.com/attachments/document/e7f0-2758627/MicrosoftTeams-image__172_.png#_ga=2.149605558.1629799778.1676298061-1103324600.1676298059",
+  "how": "USL league page, listed as \"Stockton Cargo SC\" (exact)"
  },
  "wleague:tlh-reckoning": {
   "url": [
@@ -697,12 +1245,16 @@
   ],
   "how": "club's own site, tlhreckoning.com"
  },
- "Q135196550": {
-  "url": [
-   "https://static.wixstatic.com/media/fe77cc_5970d3b8a7704ce6ae10d9c9396933e4%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/fe77cc_5970d3b8a7704ce6ae10d9c9396933e4%7Emv2.png",
-   "https://static.wixstatic.com/media/fe77cc_5970d3b8a7704ce6ae10d9c9396933e4%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/fe77cc_5970d3b8a7704ce6ae10d9c9396933e4%7Emv2.png",
-   "https://static.wixstatic.com/media/fe77cc_5970d3b8a7704ce6ae10d9c9396933e4%7Emv2.png/v1/fill/w_32%2Ch_32%2Clg_1%2Cusm_0.66_1.00_0.01/fe77cc_5970d3b8a7704ce6ae10d9c9396933e4%7Emv2.png"
-  ],
-  "how": "club's own site, ternanawomen.com"
+ "wleague:union-fc-macomb": {
+  "url": "https://cdn1.sportngin.com/attachments/document/f4f4-3319696/Union_FC_Macomb_1__1_.png?_gl=1*1magyhw*_ga*Njc2MzkwNTc2LjE3Mjk3MTMwNjQ.*_ga_PQ25JN9PJ8*MTczOTIyNDc2NS40My4xLjE3MzkyMjUyNDcuMC4wLjA.#_ga=2.140929138.1942675025.1739214450-676390576.1729713064",
+  "how": "USL league page, listed as \"Union FC Macomb\" (exact)"
+ },
+ "wleague:virginia-atlantic-fc": {
+  "url": "https://cdn1.sportngin.com/attachments/document/6d08-3576249/Untitled__200_x_200_px___34_.png?_gl=1*17i8m4j*_ga*MTY5NDY4ODE4Ni4xNzc5MTk1NzEw*_ga_PQ25JN9PJ8*czE3NzkyMTc1MTkkbzMkZzEkdDE3NzkyMTgxNTckajE5JGwwJGgw#_ga=2.2106992.1968209774.1779203928-1694688186.1779195710",
+  "how": "USL league page, listed as \"Virginia Atlantic FC\" (exact)"
+ },
+ "wleague:virginia-development-academy": {
+  "url": "https://cdn1.sportngin.com/attachments/document/23c8-3490853/Untitled_design__82_.png?_gl=1*13ebg8e*_ga*Njc2MzkwNTc2LjE3Mjk3MTMwNjQ.*_ga_PQ25JN9PJ8*czE3NjI5NjM4NTYkbzI0MiRnMSR0MTc2Mjk2Mzk5NiRqNjAkbDAkaDA.#_ga=2.108451205.625611052.1762788455-676390576.1729713064",
+  "how": "USL league page, listed as \"Virginia Development Academy\" (exact)"
  }
 }
