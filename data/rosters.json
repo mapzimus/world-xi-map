@@ -8950,5 +8950,5078 @@
    "venue": "Agustín Tovar",
    "city": "Barinas"
   }
+ ],
+ "ncaad1m": [
+  {
+   "name": "American University",
+   "id": "ncaad1m:american-university",
+   "city": "Washington, D.C."
+  },
+  {
+   "name": "Bellarmine University",
+   "id": "ncaad1m:bellarmine-university",
+   "city": "Louisville, Kentucky"
+  },
+  {
+   "name": "Belmont University",
+   "id": "ncaad1m:belmont-university",
+   "city": "Nashville, Tennessee"
+  },
+  {
+   "name": "Binghamton University",
+   "id": "ncaad1m:binghamton-university",
+   "city": "Binghamton, New York"
+  },
+  {
+   "name": "Boston College",
+   "id": "ncaad1m:boston-college",
+   "city": "Newton, Massachusetts"
+  },
+  {
+   "name": "Boston University",
+   "id": "ncaad1m:boston-university",
+   "city": "Boston, Massachusetts"
+  },
+  {
+   "name": "Bowling Green State University",
+   "id": "ncaad1m:bowling-green-state-university",
+   "city": "Bowling Green, Ohio"
+  },
+  {
+   "name": "Bradley University",
+   "id": "ncaad1m:bradley-university",
+   "city": "Peoria, Illinois"
+  },
+  {
+   "name": "Brown University",
+   "id": "ncaad1m:brown-university",
+   "city": "Providence, Rhode Island"
+  },
+  {
+   "name": "Bryant University",
+   "id": "ncaad1m:bryant-university",
+   "city": "Smithfield, Rhode Island"
+  },
+  {
+   "name": "Bucknell University",
+   "id": "ncaad1m:bucknell-university",
+   "city": "Lewisburg, Pennsylvania"
+  },
+  {
+   "name": "Butler University",
+   "id": "ncaad1m:butler-university",
+   "city": "Indianapolis, Indiana"
+  },
+  {
+   "name": "California Baptist University",
+   "id": "ncaad1m:california-baptist-university",
+   "city": "Riverside, California"
+  },
+  {
+   "name": "California Polytechnic State University, San Luis Obispo (Cal Poly)",
+   "id": "ncaad1m:california-polytechnic-state-university-san-luis-obispo-cal-poly",
+   "city": "San Luis Obispo, California"
+  },
+  {
+   "name": "California State University, Bakersfield (Bakersfield/Cal State Bakersfield)",
+   "id": "ncaad1m:california-state-university-bakersfield-bakersfield-cal-state-bakersfield",
+   "city": "Bakersfield, California"
+  },
+  {
+   "name": "California State University, Fullerton (Cal State Fullerton)",
+   "id": "ncaad1m:california-state-university-fullerton-cal-state-fullerton",
+   "city": "Fullerton, California"
+  },
+  {
+   "name": "California State University, Northridge (Cal State Northridge/CSUN)",
+   "id": "ncaad1m:california-state-university-northridge-cal-state-northridge-csun",
+   "city": "Northridge, Los Angeles, California"
+  },
+  {
+   "name": "California State University, Sacramento (Sacramento State)",
+   "id": "ncaad1m:california-state-university-sacramento-sacramento-state",
+   "city": "Sacramento, California"
+  },
+  {
+   "name": "Campbell University",
+   "id": "ncaad1m:campbell-university",
+   "city": "Buies Creek, North Carolina"
+  },
+  {
+   "name": "Canisius University",
+   "id": "ncaad1m:canisius-university",
+   "city": "Buffalo, New York"
+  },
+  {
+   "name": "Central Connecticut State University",
+   "id": "ncaad1m:central-connecticut-state-university",
+   "city": "New Britain, Connecticut"
+  },
+  {
+   "name": "Chicago State University",
+   "id": "ncaad1m:chicago-state-university",
+   "city": "Chicago, Illinois"
+  },
+  {
+   "name": "Clemson University",
+   "id": "ncaad1m:clemson-university",
+   "city": "Clemson, South Carolina"
+  },
+  {
+   "name": "Cleveland State University",
+   "id": "ncaad1m:cleveland-state-university",
+   "city": "Cleveland, Ohio"
+  },
+  {
+   "name": "Coastal Carolina University",
+   "id": "ncaad1m:coastal-carolina-university",
+   "city": "Conway, South Carolina"
+  },
+  {
+   "name": "Colgate University",
+   "id": "ncaad1m:colgate-university",
+   "city": "Hamilton, New York"
+  },
+  {
+   "name": "College of Charleston (Charleston)",
+   "id": "ncaad1m:college-of-charleston-charleston",
+   "city": "Charleston, South Carolina"
+  },
+  {
+   "name": "College of the Holy Cross",
+   "id": "ncaad1m:college-of-the-holy-cross",
+   "city": "Worcester, Massachusetts"
+  },
+  {
+   "name": "College of William & Mary (William & Mary)",
+   "id": "ncaad1m:college-of-william-mary-william-mary",
+   "city": "Williamsburg, Virginia"
+  },
+  {
+   "name": "Columbia University",
+   "id": "ncaad1m:columbia-university",
+   "city": "New York City, New York"
+  },
+  {
+   "name": "Cornell University",
+   "id": "ncaad1m:cornell-university",
+   "city": "Ithaca, New York"
+  },
+  {
+   "name": "Creighton University",
+   "id": "ncaad1m:creighton-university",
+   "city": "Omaha, Nebraska"
+  },
+  {
+   "name": "Dartmouth College",
+   "id": "ncaad1m:dartmouth-college",
+   "city": "Hanover, New Hampshire"
+  },
+  {
+   "name": "Davidson College",
+   "id": "ncaad1m:davidson-college",
+   "city": "Davidson, North Carolina"
+  },
+  {
+   "name": "DePaul University",
+   "id": "ncaad1m:depaul-university",
+   "city": "Chicago, Illinois"
+  },
+  {
+   "name": "Drake University",
+   "id": "ncaad1m:drake-university",
+   "city": "Des Moines, Iowa"
+  },
+  {
+   "name": "Drexel University",
+   "id": "ncaad1m:drexel-university",
+   "city": "Philadelphia, Pennsylvania"
+  },
+  {
+   "name": "Duke University",
+   "id": "ncaad1m:duke-university",
+   "city": "Durham, North Carolina"
+  },
+  {
+   "name": "Duquesne University",
+   "id": "ncaad1m:duquesne-university",
+   "city": "Pittsburgh, Pennsylvania"
+  },
+  {
+   "name": "East Tennessee State University (ETSU)",
+   "id": "ncaad1m:east-tennessee-state-university-etsu",
+   "city": "Johnson City, Tennessee"
+  },
+  {
+   "name": "Eastern Illinois University",
+   "id": "ncaad1m:eastern-illinois-university",
+   "city": "Charleston, Illinois"
+  },
+  {
+   "name": "Elon University",
+   "id": "ncaad1m:elon-university",
+   "city": "Elon, North Carolina"
+  },
+  {
+   "name": "Fairfield University",
+   "id": "ncaad1m:fairfield-university",
+   "city": "Fairfield, Connecticut"
+  },
+  {
+   "name": "Fairleigh Dickinson University",
+   "id": "ncaad1m:fairleigh-dickinson-university",
+   "city": "Madison & Florham Park, New Jersey"
+  },
+  {
+   "name": "Florida Atlantic University (FAU)",
+   "id": "ncaad1m:florida-atlantic-university-fau",
+   "city": "Boca Raton, Florida"
+  },
+  {
+   "name": "Florida Gulf Coast University (FGCU)",
+   "id": "ncaad1m:florida-gulf-coast-university-fgcu",
+   "city": "Fort Myers, Florida"
+  },
+  {
+   "name": "Florida International University (FIU)",
+   "id": "ncaad1m:florida-international-university-fiu",
+   "city": "Miami, Florida"
+  },
+  {
+   "name": "Fordham University",
+   "id": "ncaad1m:fordham-university",
+   "city": "The Bronx, New York City, New York"
+  },
+  {
+   "name": "Furman University",
+   "id": "ncaad1m:furman-university",
+   "city": "Greenville, South Carolina"
+  },
+  {
+   "name": "Gardner–Webb University",
+   "id": "ncaad1m:gardner-webb-university",
+   "city": "Boiling Springs, North Carolina"
+  },
+  {
+   "name": "George Mason University",
+   "id": "ncaad1m:george-mason-university",
+   "city": "Fairfax, Virginia"
+  },
+  {
+   "name": "George Washington University",
+   "id": "ncaad1m:george-washington-university",
+   "city": "Washington, D.C."
+  },
+  {
+   "name": "Georgetown University",
+   "id": "ncaad1m:georgetown-university",
+   "city": "Washington, D.C."
+  },
+  {
+   "name": "Georgia Southern University",
+   "id": "ncaad1m:georgia-southern-university",
+   "city": "Statesboro, Georgia"
+  },
+  {
+   "name": "Georgia State University",
+   "id": "ncaad1m:georgia-state-university",
+   "city": "Atlanta, Georgia"
+  },
+  {
+   "name": "Gonzaga University",
+   "id": "ncaad1m:gonzaga-university",
+   "city": "Spokane, Washington"
+  },
+  {
+   "name": "Grand Canyon University",
+   "id": "ncaad1m:grand-canyon-university",
+   "city": "Phoenix, Arizona"
+  },
+  {
+   "name": "Harvard University",
+   "id": "ncaad1m:harvard-university",
+   "city": "Boston, Massachusetts"
+  },
+  {
+   "name": "High Point University",
+   "id": "ncaad1m:high-point-university",
+   "city": "High Point, North Carolina"
+  },
+  {
+   "name": "Hofstra University",
+   "id": "ncaad1m:hofstra-university",
+   "city": "Hempstead, New York"
+  },
+  {
+   "name": "Houston Christian University",
+   "id": "ncaad1m:houston-christian-university",
+   "city": "Houston, Texas"
+  },
+  {
+   "name": "Howard University",
+   "id": "ncaad1m:howard-university",
+   "city": "Washington, D.C."
+  },
+  {
+   "name": "Indiana University Bloomington (Indiana)",
+   "id": "ncaad1m:indiana-university-bloomington-indiana",
+   "city": "Bloomington, Indiana"
+  },
+  {
+   "name": "Indiana University Indianapolis (IU Indy)",
+   "id": "ncaad1m:indiana-university-indianapolis-iu-indy",
+   "city": "Indianapolis, Indiana"
+  },
+  {
+   "name": "Iona University",
+   "id": "ncaad1m:iona-university",
+   "city": "New Rochelle, New York"
+  },
+  {
+   "name": "Jacksonville University",
+   "id": "ncaad1m:jacksonville-university",
+   "city": "Jacksonville, Florida"
+  },
+  {
+   "name": "James Madison University",
+   "id": "ncaad1m:james-madison-university",
+   "city": "Harrisonburg, Virginia"
+  },
+  {
+   "name": "La Salle University",
+   "id": "ncaad1m:la-salle-university",
+   "city": "Philadelphia, Pennsylvania"
+  },
+  {
+   "name": "Lafayette College",
+   "id": "ncaad1m:lafayette-college",
+   "city": "Easton, Pennsylvania"
+  },
+  {
+   "name": "Le Moyne College",
+   "id": "ncaad1m:le-moyne-college",
+   "city": "Syracuse, New York"
+  },
+  {
+   "name": "Lehigh University",
+   "id": "ncaad1m:lehigh-university",
+   "city": "Bethlehem, Pennsylvania"
+  },
+  {
+   "name": "Liberty University",
+   "id": "ncaad1m:liberty-university",
+   "city": "Lynchburg, Virginia"
+  },
+  {
+   "name": "Lindenwood University",
+   "id": "ncaad1m:lindenwood-university",
+   "city": "St. Charles, Missouri"
+  },
+  {
+   "name": "Lipscomb University",
+   "id": "ncaad1m:lipscomb-university",
+   "city": "Nashville, Tennessee"
+  },
+  {
+   "name": "Long Island University (LIU)",
+   "id": "ncaad1m:long-island-university-liu",
+   "city": "Brookville, New York"
+  },
+  {
+   "name": "Longwood University",
+   "id": "ncaad1m:longwood-university",
+   "city": "Farmville, Virginia"
+  },
+  {
+   "name": "Loyola Marymount University",
+   "id": "ncaad1m:loyola-marymount-university",
+   "city": "Los Angeles, California"
+  },
+  {
+   "name": "Loyola University Chicago",
+   "id": "ncaad1m:loyola-university-chicago",
+   "city": "Chicago, Illinois"
+  },
+  {
+   "name": "Loyola University Maryland",
+   "id": "ncaad1m:loyola-university-maryland",
+   "city": "Baltimore, Maryland"
+  },
+  {
+   "name": "Manhattan University",
+   "id": "ncaad1m:manhattan-university",
+   "city": "The Bronx, New York City, New York"
+  },
+  {
+   "name": "Marist University",
+   "id": "ncaad1m:marist-university",
+   "city": "Poughkeepsie, New York"
+  },
+  {
+   "name": "Marquette University",
+   "id": "ncaad1m:marquette-university",
+   "city": "Milwaukee, Wisconsin"
+  },
+  {
+   "name": "Marshall University",
+   "id": "ncaad1m:marshall-university",
+   "city": "Huntington, West Virginia"
+  },
+  {
+   "name": "Mercer University",
+   "id": "ncaad1m:mercer-university",
+   "city": "Macon, Georgia"
+  },
+  {
+   "name": "Mercyhurst University",
+   "id": "ncaad1m:mercyhurst-university",
+   "city": "Erie, Pennsylvania"
+  },
+  {
+   "name": "Merrimack College",
+   "id": "ncaad1m:merrimack-college",
+   "city": "North Andover, Massachusetts"
+  },
+  {
+   "name": "Michigan State University",
+   "id": "ncaad1m:michigan-state-university",
+   "city": "East Lansing, Michigan"
+  },
+  {
+   "name": "Missouri State University",
+   "id": "ncaad1m:missouri-state-university",
+   "city": "Springfield, Missouri"
+  },
+  {
+   "name": "Monmouth University",
+   "id": "ncaad1m:monmouth-university",
+   "city": "West Long Branch, New Jersey"
+  },
+  {
+   "name": "Mount St. Mary's University",
+   "id": "ncaad1m:mount-st-mary-s-university",
+   "city": "Emmitsburg, Maryland"
+  },
+  {
+   "name": "New Jersey Institute of Technology (NJIT)",
+   "id": "ncaad1m:new-jersey-institute-of-technology-njit",
+   "city": "Newark, New Jersey"
+  },
+  {
+   "name": "Niagara University",
+   "id": "ncaad1m:niagara-university",
+   "city": "Niagara University, New York"
+  },
+  {
+   "name": "North Carolina State University (NC State)",
+   "id": "ncaad1m:north-carolina-state-university-nc-state",
+   "city": "Raleigh, North Carolina"
+  },
+  {
+   "name": "Northeastern University",
+   "id": "ncaad1m:northeastern-university",
+   "city": "Boston, Massachusetts"
+  },
+  {
+   "name": "Northern Illinois University (NIU)",
+   "id": "ncaad1m:northern-illinois-university-niu",
+   "city": "DeKalb, Illinois"
+  },
+  {
+   "name": "Northern Kentucky University",
+   "id": "ncaad1m:northern-kentucky-university",
+   "city": "Highland Heights, Kentucky"
+  },
+  {
+   "name": "Northwestern University",
+   "id": "ncaad1m:northwestern-university",
+   "city": "Evanston, Illinois"
+  },
+  {
+   "name": "Oakland University",
+   "id": "ncaad1m:oakland-university",
+   "city": "Rochester, Michigan"
+  },
+  {
+   "name": "Ohio State University",
+   "id": "ncaad1m:ohio-state-university",
+   "city": "Columbus, Ohio"
+  },
+  {
+   "name": "Old Dominion University",
+   "id": "ncaad1m:old-dominion-university",
+   "city": "Norfolk, Virginia"
+  },
+  {
+   "name": "Oral Roberts University",
+   "id": "ncaad1m:oral-roberts-university",
+   "city": "Tulsa, Oklahoma"
+  },
+  {
+   "name": "Oregon State University",
+   "id": "ncaad1m:oregon-state-university",
+   "city": "Corvallis, Oregon"
+  },
+  {
+   "name": "Pennsylvania State University (Penn State)",
+   "id": "ncaad1m:pennsylvania-state-university-penn-state",
+   "city": "University Park, Pennsylvania"
+  },
+  {
+   "name": "Presbyterian College",
+   "id": "ncaad1m:presbyterian-college",
+   "city": "Clinton, South Carolina"
+  },
+  {
+   "name": "Princeton University",
+   "id": "ncaad1m:princeton-university",
+   "city": "Princeton, New Jersey"
+  },
+  {
+   "name": "Providence College",
+   "id": "ncaad1m:providence-college",
+   "city": "Providence, Rhode Island"
+  },
+  {
+   "name": "Purdue University Fort Wayne (Purdue Fort Wayne)",
+   "id": "ncaad1m:purdue-university-fort-wayne-purdue-fort-wayne",
+   "city": "Fort Wayne, Indiana"
+  },
+  {
+   "name": "Queens University of Charlotte [Queens (NC)]",
+   "id": "ncaad1m:queens-university-of-charlotte-queens-nc",
+   "city": "Charlotte, North Carolina"
+  },
+  {
+   "name": "Quinnipiac University",
+   "id": "ncaad1m:quinnipiac-university",
+   "city": "Hamden, Connecticut"
+  },
+  {
+   "name": "Radford University",
+   "id": "ncaad1m:radford-university",
+   "city": "Radford, Virginia"
+  },
+  {
+   "name": "Rider University",
+   "id": "ncaad1m:rider-university",
+   "city": "Lawrenceville, New Jersey"
+  },
+  {
+   "name": "Robert Morris University",
+   "id": "ncaad1m:robert-morris-university",
+   "city": "Moon Township, Pennsylvania"
+  },
+  {
+   "name": "Rutgers University–New Brunswick (Rutgers)",
+   "id": "ncaad1m:rutgers-university-new-brunswick-rutgers",
+   "city": "Piscataway, New Jersey"
+  },
+  {
+   "name": "Sacred Heart University",
+   "id": "ncaad1m:sacred-heart-university",
+   "city": "Fairfield, Connecticut"
+  },
+  {
+   "name": "Saint Joseph's University",
+   "id": "ncaad1m:saint-joseph-s-university",
+   "city": "Philadelphia, Pennsylvania"
+  },
+  {
+   "name": "Saint Louis University",
+   "id": "ncaad1m:saint-louis-university",
+   "city": "St. Louis, Missouri"
+  },
+  {
+   "name": "Saint Mary's College of California",
+   "id": "ncaad1m:saint-mary-s-college-of-california",
+   "city": "Moraga, California"
+  },
+  {
+   "name": "Saint Peter's University",
+   "id": "ncaad1m:saint-peter-s-university",
+   "city": "Jersey City, New Jersey"
+  },
+  {
+   "name": "San Diego State University",
+   "id": "ncaad1m:san-diego-state-university",
+   "city": "San Diego, California"
+  },
+  {
+   "name": "San Jose State University",
+   "id": "ncaad1m:san-jose-state-university",
+   "city": "San Jose, California"
+  },
+  {
+   "name": "Santa Clara University",
+   "id": "ncaad1m:santa-clara-university",
+   "city": "Santa Clara, California"
+  },
+  {
+   "name": "Seattle University",
+   "id": "ncaad1m:seattle-university",
+   "city": "Seattle, Washington"
+  },
+  {
+   "name": "Seton Hall University",
+   "id": "ncaad1m:seton-hall-university",
+   "city": "South Orange, New Jersey"
+  },
+  {
+   "name": "Siena University",
+   "id": "ncaad1m:siena-university",
+   "city": "Loudonville, New York"
+  },
+  {
+   "name": "Southern Illinois University Edwardsville (SIU Edwardsville/SIUE)",
+   "id": "ncaad1m:southern-illinois-university-edwardsville-siu-edwardsville-siue",
+   "city": "Edwardsville, Illinois"
+  },
+  {
+   "name": "Southern Methodist University (SMU)",
+   "id": "ncaad1m:southern-methodist-university-smu",
+   "city": "Dallas, Texas"
+  },
+  {
+   "name": "St. Bonaventure University",
+   "id": "ncaad1m:st-bonaventure-university",
+   "city": "St. Bonaventure, New York"
+  },
+  {
+   "name": "St. John's University",
+   "id": "ncaad1m:st-john-s-university",
+   "city": "Queens, New York City, New York"
+  },
+  {
+   "name": "Stanford University",
+   "id": "ncaad1m:stanford-university",
+   "city": "Stanford, California"
+  },
+  {
+   "name": "Stetson University",
+   "id": "ncaad1m:stetson-university",
+   "city": "DeLand, Florida"
+  },
+  {
+   "name": "Stonehill College",
+   "id": "ncaad1m:stonehill-college",
+   "city": "Easton, Massachusetts"
+  },
+  {
+   "name": "Stony Brook University",
+   "id": "ncaad1m:stony-brook-university",
+   "city": "Stony Brook, New York"
+  },
+  {
+   "name": "Syracuse University",
+   "id": "ncaad1m:syracuse-university",
+   "city": "Syracuse, New York"
+  },
+  {
+   "name": "Temple University",
+   "id": "ncaad1m:temple-university",
+   "city": "Philadelphia, Pennsylvania"
+  },
+  {
+   "name": "United States Air Force Academy (Air Force)",
+   "id": "ncaad1m:united-states-air-force-academy-air-force",
+   "city": "USAF Academy, Colorado"
+  },
+  {
+   "name": "United States Military Academy (Army/Army West Point)",
+   "id": "ncaad1m:united-states-military-academy-army-army-west-point",
+   "city": "West Point, New York"
+  },
+  {
+   "name": "United States Naval Academy (Navy/Annapolis)",
+   "id": "ncaad1m:united-states-naval-academy-navy-annapolis",
+   "city": "Annapolis, Maryland"
+  },
+  {
+   "name": "University at Albany (Albany)",
+   "id": "ncaad1m:university-at-albany-albany",
+   "city": "Albany, New York"
+  },
+  {
+   "name": "University of Akron",
+   "id": "ncaad1m:university-of-akron",
+   "city": "Akron, Ohio"
+  },
+  {
+   "name": "University of Alabama at Birmingham (UAB)",
+   "id": "ncaad1m:university-of-alabama-at-birmingham-uab",
+   "city": "Birmingham, Alabama"
+  },
+  {
+   "name": "University of California, Berkeley (California/Cal)",
+   "id": "ncaad1m:university-of-california-berkeley-california-cal",
+   "city": "Berkeley, California"
+  },
+  {
+   "name": "University of California, Davis (UC Davis)",
+   "id": "ncaad1m:university-of-california-davis-uc-davis",
+   "city": "Davis, California"
+  },
+  {
+   "name": "University of California, Irvine (UC Irvine)",
+   "id": "ncaad1m:university-of-california-irvine-uc-irvine",
+   "city": "Irvine, California"
+  },
+  {
+   "name": "University of California, Los Angeles (UCLA)",
+   "id": "ncaad1m:university-of-california-los-angeles-ucla",
+   "city": "Los Angeles, California"
+  },
+  {
+   "name": "University of California, Riverside (UC Riverside)",
+   "id": "ncaad1m:university-of-california-riverside-uc-riverside",
+   "city": "Riverside, California"
+  },
+  {
+   "name": "University of California, San Diego (UC San Diego/UCSD)",
+   "id": "ncaad1m:university-of-california-san-diego-uc-san-diego-ucsd",
+   "city": "La Jolla, San Diego, California"
+  },
+  {
+   "name": "University of California, Santa Barbara (UC Santa Barbara)",
+   "id": "ncaad1m:university-of-california-santa-barbara-uc-santa-barbara",
+   "city": "Santa Barbara, California"
+  },
+  {
+   "name": "University of Central Arkansas",
+   "id": "ncaad1m:university-of-central-arkansas",
+   "city": "Conway, Arkansas"
+  },
+  {
+   "name": "University of Central Florida (UCF)",
+   "id": "ncaad1m:university-of-central-florida-ucf",
+   "city": "Orlando, Florida"
+  },
+  {
+   "name": "University of Connecticut (UConn)",
+   "id": "ncaad1m:university-of-connecticut-uconn",
+   "city": "Storrs, Connecticut"
+  },
+  {
+   "name": "University of Dayton",
+   "id": "ncaad1m:university-of-dayton",
+   "city": "Dayton, Ohio"
+  },
+  {
+   "name": "University of Delaware",
+   "id": "ncaad1m:university-of-delaware",
+   "city": "Newark, Delaware"
+  },
+  {
+   "name": "University of Denver",
+   "id": "ncaad1m:university-of-denver",
+   "city": "Denver, Colorado"
+  },
+  {
+   "name": "University of Detroit Mercy",
+   "id": "ncaad1m:university-of-detroit-mercy",
+   "city": "Detroit, Michigan"
+  },
+  {
+   "name": "University of Evansville",
+   "id": "ncaad1m:university-of-evansville",
+   "city": "Evansville, Indiana"
+  },
+  {
+   "name": "University of Illinois Chicago (UIC)",
+   "id": "ncaad1m:university-of-illinois-chicago-uic",
+   "city": "Chicago, Illinois"
+  },
+  {
+   "name": "University of Kentucky",
+   "id": "ncaad1m:university-of-kentucky",
+   "city": "Lexington, Kentucky"
+  },
+  {
+   "name": "University of Louisville",
+   "id": "ncaad1m:university-of-louisville",
+   "city": "Louisville, Kentucky"
+  },
+  {
+   "name": "University of Maryland, Baltimore County (UMBC)",
+   "id": "ncaad1m:university-of-maryland-baltimore-county-umbc",
+   "city": "Catonsville, Maryland"
+  },
+  {
+   "name": "University of Maryland, College Park (Maryland)",
+   "id": "ncaad1m:university-of-maryland-college-park-maryland",
+   "city": "College Park, Maryland"
+  },
+  {
+   "name": "University of Massachusetts Amherst (UMass)",
+   "id": "ncaad1m:university-of-massachusetts-amherst-umass",
+   "city": "Amherst, Massachusetts"
+  },
+  {
+   "name": "University of Massachusetts Lowell (UMass Lowell)",
+   "id": "ncaad1m:university-of-massachusetts-lowell-umass-lowell",
+   "city": "Lowell, Massachusetts"
+  },
+  {
+   "name": "University of Memphis",
+   "id": "ncaad1m:university-of-memphis",
+   "city": "Memphis, Tennessee"
+  },
+  {
+   "name": "University of Michigan",
+   "id": "ncaad1m:university-of-michigan",
+   "city": "Ann Arbor, Michigan"
+  },
+  {
+   "name": "University of Missouri–Kansas City (Kansas City)",
+   "id": "ncaad1m:university-of-missouri-kansas-city-kansas-city",
+   "city": "Kansas City, Missouri"
+  },
+  {
+   "name": "University of Nebraska Omaha (Omaha)",
+   "id": "ncaad1m:university-of-nebraska-omaha-omaha",
+   "city": "Omaha, Nebraska"
+  },
+  {
+   "name": "University of Nevada, Las Vegas (UNLV)",
+   "id": "ncaad1m:university-of-nevada-las-vegas-unlv",
+   "city": "Las Vegas, Nevada"
+  },
+  {
+   "name": "University of New Hampshire",
+   "id": "ncaad1m:university-of-new-hampshire",
+   "city": "Durham, New Hampshire"
+  },
+  {
+   "name": "University of New Haven",
+   "id": "ncaad1m:university-of-new-haven",
+   "city": "West Haven, Connecticut"
+  },
+  {
+   "name": "University of North Carolina at Asheville (UNC Asheville)",
+   "id": "ncaad1m:university-of-north-carolina-at-asheville-unc-asheville",
+   "city": "Asheville, North Carolina"
+  },
+  {
+   "name": "University of North Carolina at Chapel Hill (North Carolina)",
+   "id": "ncaad1m:university-of-north-carolina-at-chapel-hill-north-carolina",
+   "city": "Chapel Hill, North Carolina"
+  },
+  {
+   "name": "University of North Carolina at Charlotte (Charlotte)",
+   "id": "ncaad1m:university-of-north-carolina-at-charlotte-charlotte",
+   "city": "Charlotte, North Carolina"
+  },
+  {
+   "name": "University of North Carolina at Greensboro (UNC Greensboro)",
+   "id": "ncaad1m:university-of-north-carolina-at-greensboro-unc-greensboro",
+   "city": "Greensboro, North Carolina"
+  },
+  {
+   "name": "University of North Carolina Wilmington (UNC Wilmington/UNCW)",
+   "id": "ncaad1m:university-of-north-carolina-wilmington-unc-wilmington-uncw",
+   "city": "Wilmington, North Carolina"
+  },
+  {
+   "name": "University of North Florida",
+   "id": "ncaad1m:university-of-north-florida",
+   "city": "Jacksonville, Florida"
+  },
+  {
+   "name": "University of Notre Dame",
+   "id": "ncaad1m:university-of-notre-dame",
+   "city": "Notre Dame, Indiana"
+  },
+  {
+   "name": "University of Pennsylvania (Penn)",
+   "id": "ncaad1m:university-of-pennsylvania-penn",
+   "city": "Philadelphia, Pennsylvania"
+  },
+  {
+   "name": "University of Pittsburgh (Pitt)",
+   "id": "ncaad1m:university-of-pittsburgh-pitt",
+   "city": "Pittsburgh, Pennsylvania"
+  },
+  {
+   "name": "University of Portland",
+   "id": "ncaad1m:university-of-portland",
+   "city": "Portland, Oregon"
+  },
+  {
+   "name": "University of Rhode Island",
+   "id": "ncaad1m:university-of-rhode-island",
+   "city": "Kingston, Rhode Island"
+  },
+  {
+   "name": "University of San Diego",
+   "id": "ncaad1m:university-of-san-diego",
+   "city": "San Diego, California"
+  },
+  {
+   "name": "University of San Francisco",
+   "id": "ncaad1m:university-of-san-francisco",
+   "city": "San Francisco, California"
+  },
+  {
+   "name": "University of South Carolina",
+   "id": "ncaad1m:university-of-south-carolina",
+   "city": "Columbia, South Carolina"
+  },
+  {
+   "name": "University of South Carolina Upstate (USC Upstate)",
+   "id": "ncaad1m:university-of-south-carolina-upstate-usc-upstate",
+   "city": "Spartanburg, South Carolina"
+  },
+  {
+   "name": "University of South Florida",
+   "id": "ncaad1m:university-of-south-florida",
+   "city": "Tampa, Florida"
+  },
+  {
+   "name": "University of Southern Indiana",
+   "id": "ncaad1m:university-of-southern-indiana",
+   "city": "Evansville, Indiana"
+  },
+  {
+   "name": "University of St. Thomas",
+   "id": "ncaad1m:university-of-st-thomas",
+   "city": "Saint Paul, Minnesota"
+  },
+  {
+   "name": "University of Texas Rio Grande Valley (UTRGV)",
+   "id": "ncaad1m:university-of-texas-rio-grande-valley-utrgv",
+   "city": "Edinburg, Texas"
+  },
+  {
+   "name": "University of the Incarnate Word (UIW)",
+   "id": "ncaad1m:university-of-the-incarnate-word-uiw",
+   "city": "San Antonio & Alamo Heights, Texas"
+  },
+  {
+   "name": "University of the Pacific",
+   "id": "ncaad1m:university-of-the-pacific",
+   "city": "Stockton, California"
+  },
+  {
+   "name": "University of Tulsa",
+   "id": "ncaad1m:university-of-tulsa",
+   "city": "Tulsa, Oklahoma"
+  },
+  {
+   "name": "University of Vermont",
+   "id": "ncaad1m:university-of-vermont",
+   "city": "Burlington, Vermont"
+  },
+  {
+   "name": "University of Virginia",
+   "id": "ncaad1m:university-of-virginia",
+   "city": "Charlottesville, Virginia"
+  },
+  {
+   "name": "University of Washington",
+   "id": "ncaad1m:university-of-washington",
+   "city": "Seattle, Washington"
+  },
+  {
+   "name": "University of West Florida",
+   "id": "ncaad1m:university-of-west-florida",
+   "city": "Pensacola, Florida"
+  },
+  {
+   "name": "University of Wisconsin–Green Bay (Green Bay)",
+   "id": "ncaad1m:university-of-wisconsin-green-bay-green-bay",
+   "city": "Green Bay, Wisconsin"
+  },
+  {
+   "name": "University of Wisconsin–Madison (Wisconsin)",
+   "id": "ncaad1m:university-of-wisconsin-madison-wisconsin",
+   "city": "Madison, Wisconsin"
+  },
+  {
+   "name": "University of Wisconsin–Milwaukee (Milwaukee)",
+   "id": "ncaad1m:university-of-wisconsin-milwaukee-milwaukee",
+   "city": "Milwaukee, Wisconsin"
+  },
+  {
+   "name": "Utah Tech University",
+   "id": "ncaad1m:utah-tech-university",
+   "city": "St. George, Utah"
+  },
+  {
+   "name": "Utah Valley University",
+   "id": "ncaad1m:utah-valley-university",
+   "city": "Orem, Utah"
+  },
+  {
+   "name": "Villanova University",
+   "id": "ncaad1m:villanova-university",
+   "city": "Villanova, Pennsylvania"
+  },
+  {
+   "name": "Virginia Commonwealth University (VCU)",
+   "id": "ncaad1m:virginia-commonwealth-university-vcu",
+   "city": "Richmond, Virginia"
+  },
+  {
+   "name": "Virginia Military Institute (VMI)",
+   "id": "ncaad1m:virginia-military-institute-vmi",
+   "city": "Lexington, Virginia"
+  },
+  {
+   "name": "Virginia Polytechnic Institute and State University (Virginia Tech)",
+   "id": "ncaad1m:virginia-polytechnic-institute-and-state-university-virginia-tech",
+   "city": "Blacksburg, Virginia"
+  },
+  {
+   "name": "Wake Forest University",
+   "id": "ncaad1m:wake-forest-university",
+   "city": "Winston-Salem, North Carolina"
+  },
+  {
+   "name": "West Virginia University",
+   "id": "ncaad1m:west-virginia-university",
+   "city": "Morgantown, West Virginia"
+  },
+  {
+   "name": "Western Illinois University",
+   "id": "ncaad1m:western-illinois-university",
+   "city": "Macomb, Illinois"
+  },
+  {
+   "name": "Western Michigan University",
+   "id": "ncaad1m:western-michigan-university",
+   "city": "Kalamazoo, Michigan"
+  },
+  {
+   "name": "Winthrop University",
+   "id": "ncaad1m:winthrop-university",
+   "city": "Rock Hill, South Carolina"
+  },
+  {
+   "name": "Wofford College",
+   "id": "ncaad1m:wofford-college",
+   "city": "Spartanburg, South Carolina"
+  },
+  {
+   "name": "Wright State University",
+   "id": "ncaad1m:wright-state-university",
+   "city": "Dayton, Ohio"
+  },
+  {
+   "name": "Xavier University",
+   "id": "ncaad1m:xavier-university",
+   "city": "Cincinnati, Ohio"
+  },
+  {
+   "name": "Yale University",
+   "id": "ncaad1m:yale-university",
+   "city": "New Haven, Connecticut"
+  }
+ ],
+ "ncaad1w": [
+  {
+   "name": "Abilene Christian",
+   "id": "ncaad1w:abilene-christian",
+   "city": "Abilene, Texas"
+  },
+  {
+   "name": "Air Force",
+   "id": "ncaad1w:air-force",
+   "city": "USAF Academy, Colorado"
+  },
+  {
+   "name": "Akron",
+   "id": "ncaad1w:akron",
+   "city": "Akron, Ohio"
+  },
+  {
+   "name": "Alabama",
+   "id": "ncaad1w:alabama",
+   "city": "Tuscaloosa, Alabama"
+  },
+  {
+   "name": "Alabama A&M",
+   "id": "ncaad1w:alabama-a-m",
+   "city": "Normal, Alabama"
+  },
+  {
+   "name": "Alabama State",
+   "id": "ncaad1w:alabama-state",
+   "city": "Montgomery, Alabama"
+  },
+  {
+   "name": "Albany",
+   "id": "ncaad1w:albany",
+   "city": "Albany, New York"
+  },
+  {
+   "name": "Alcorn State",
+   "id": "ncaad1w:alcorn-state",
+   "city": "Lorman, Mississippi"
+  },
+  {
+   "name": "American",
+   "id": "ncaad1w:american",
+   "city": "Washington, District of Columbia"
+  },
+  {
+   "name": "Appalachian State",
+   "id": "ncaad1w:appalachian-state",
+   "city": "Boone, North Carolina"
+  },
+  {
+   "name": "Arizona",
+   "id": "ncaad1w:arizona",
+   "city": "Tucson, Arizona"
+  },
+  {
+   "name": "Arizona State",
+   "id": "ncaad1w:arizona-state",
+   "city": "Tempe, Arizona"
+  },
+  {
+   "name": "Arkansas",
+   "id": "ncaad1w:arkansas",
+   "city": "Fayetteville, Arkansas"
+  },
+  {
+   "name": "Arkansas State",
+   "id": "ncaad1w:arkansas-state",
+   "city": "Jonesboro, Arkansas"
+  },
+  {
+   "name": "Arkansas–Pine Bluff",
+   "id": "ncaad1w:arkansas-pine-bluff",
+   "city": "Pine Bluff, Arkansas"
+  },
+  {
+   "name": "Army",
+   "id": "ncaad1w:army",
+   "city": "West Point, New York"
+  },
+  {
+   "name": "Auburn",
+   "id": "ncaad1w:auburn",
+   "city": "Auburn, Alabama"
+  },
+  {
+   "name": "Austin Peay",
+   "id": "ncaad1w:austin-peay",
+   "city": "Clarksville, Tennessee"
+  },
+  {
+   "name": "Ball State",
+   "id": "ncaad1w:ball-state",
+   "city": "Muncie, Indiana"
+  },
+  {
+   "name": "Baylor",
+   "id": "ncaad1w:baylor",
+   "city": "Waco, Texas"
+  },
+  {
+   "name": "Bellarmine",
+   "id": "ncaad1w:bellarmine",
+   "city": "Louisville, Kentucky"
+  },
+  {
+   "name": "Belmont",
+   "id": "ncaad1w:belmont",
+   "city": "Nashville, Tennessee"
+  },
+  {
+   "name": "Binghamton",
+   "id": "ncaad1w:binghamton",
+   "city": "Binghamton, New York"
+  },
+  {
+   "name": "Boise State",
+   "id": "ncaad1w:boise-state",
+   "city": "Boise, Idaho"
+  },
+  {
+   "name": "Boston College",
+   "id": "ncaad1w:boston-college",
+   "city": "Newton, Massachusetts"
+  },
+  {
+   "name": "Boston University",
+   "id": "ncaad1w:boston-university",
+   "city": "Boston, Massachusetts"
+  },
+  {
+   "name": "Bowling Green",
+   "id": "ncaad1w:bowling-green",
+   "city": "Bowling Green, Ohio"
+  },
+  {
+   "name": "Brown",
+   "id": "ncaad1w:brown",
+   "city": "Providence, Rhode Island"
+  },
+  {
+   "name": "Bryant",
+   "id": "ncaad1w:bryant",
+   "city": "Smithfield, Rhode Island"
+  },
+  {
+   "name": "Bucknell",
+   "id": "ncaad1w:bucknell",
+   "city": "Lewisburg, Pennsylvania"
+  },
+  {
+   "name": "Buffalo",
+   "id": "ncaad1w:buffalo",
+   "city": "Buffalo, New York"
+  },
+  {
+   "name": "Butler",
+   "id": "ncaad1w:butler",
+   "city": "Indianapolis, Indiana"
+  },
+  {
+   "name": "BYU",
+   "id": "ncaad1w:byu",
+   "city": "Provo, Utah"
+  },
+  {
+   "name": "Cal Poly",
+   "id": "ncaad1w:cal-poly",
+   "city": "San Luis Obispo, California"
+  },
+  {
+   "name": "Cal State Bakersfield",
+   "id": "ncaad1w:cal-state-bakersfield",
+   "city": "Bakersfield, California"
+  },
+  {
+   "name": "Cal State Fullerton",
+   "id": "ncaad1w:cal-state-fullerton",
+   "city": "Fullerton, California"
+  },
+  {
+   "name": "Cal State Northridge",
+   "id": "ncaad1w:cal-state-northridge",
+   "city": "Northridge (Los Angeles), California"
+  },
+  {
+   "name": "California",
+   "id": "ncaad1w:california",
+   "city": "Berkeley, California"
+  },
+  {
+   "name": "California Baptist",
+   "id": "ncaad1w:california-baptist",
+   "city": "Riverside, California"
+  },
+  {
+   "name": "Campbell",
+   "id": "ncaad1w:campbell",
+   "city": "Buies Creek, North Carolina"
+  },
+  {
+   "name": "Canisius",
+   "id": "ncaad1w:canisius",
+   "city": "Buffalo, New York"
+  },
+  {
+   "name": "Central Arkansas",
+   "id": "ncaad1w:central-arkansas",
+   "city": "Conway, Arkansas"
+  },
+  {
+   "name": "Central Connecticut",
+   "id": "ncaad1w:central-connecticut",
+   "city": "New Britain, Connecticut"
+  },
+  {
+   "name": "Central Michigan",
+   "id": "ncaad1w:central-michigan",
+   "city": "Mount Pleasant, Michigan"
+  },
+  {
+   "name": "Charleston",
+   "id": "ncaad1w:charleston",
+   "city": "Charleston, South Carolina"
+  },
+  {
+   "name": "Charleston Southern",
+   "id": "ncaad1w:charleston-southern",
+   "city": "North Charleston, South Carolina"
+  },
+  {
+   "name": "Charlotte",
+   "id": "ncaad1w:charlotte",
+   "city": "Charlotte, North Carolina"
+  },
+  {
+   "name": "Chattanooga",
+   "id": "ncaad1w:chattanooga",
+   "city": "Chattanooga, Tennessee"
+  },
+  {
+   "name": "Chicago State",
+   "id": "ncaad1w:chicago-state",
+   "city": "Chicago, Illinois"
+  },
+  {
+   "name": "Cincinnati",
+   "id": "ncaad1w:cincinnati",
+   "city": "Cincinnati, Ohio"
+  },
+  {
+   "name": "Clemson",
+   "id": "ncaad1w:clemson",
+   "city": "Clemson, South Carolina"
+  },
+  {
+   "name": "Cleveland State",
+   "id": "ncaad1w:cleveland-state",
+   "city": "Cleveland, Ohio"
+  },
+  {
+   "name": "Coastal Carolina",
+   "id": "ncaad1w:coastal-carolina",
+   "city": "Conway, South Carolina"
+  },
+  {
+   "name": "Colgate",
+   "id": "ncaad1w:colgate",
+   "city": "Hamilton, New York"
+  },
+  {
+   "name": "Colorado",
+   "id": "ncaad1w:colorado",
+   "city": "Boulder, Colorado"
+  },
+  {
+   "name": "Colorado College",
+   "id": "ncaad1w:colorado-college",
+   "city": "Colorado Springs, Colorado"
+  },
+  {
+   "name": "Colorado State",
+   "id": "ncaad1w:colorado-state",
+   "city": "Fort Collins, Colorado"
+  },
+  {
+   "name": "Columbia",
+   "id": "ncaad1w:columbia",
+   "city": "New York (New York City), New York"
+  },
+  {
+   "name": "Cornell",
+   "id": "ncaad1w:cornell",
+   "city": "Ithaca, New York"
+  },
+  {
+   "name": "Creighton",
+   "id": "ncaad1w:creighton",
+   "city": "Omaha, Nebraska"
+  },
+  {
+   "name": "Dartmouth",
+   "id": "ncaad1w:dartmouth",
+   "city": "Hanover, New Hampshire"
+  },
+  {
+   "name": "Davidson",
+   "id": "ncaad1w:davidson",
+   "city": "Davidson, North Carolina"
+  },
+  {
+   "name": "Dayton",
+   "id": "ncaad1w:dayton",
+   "city": "Dayton, Ohio"
+  },
+  {
+   "name": "Delaware",
+   "id": "ncaad1w:delaware",
+   "city": "Newark, Delaware"
+  },
+  {
+   "name": "Delaware State",
+   "id": "ncaad1w:delaware-state",
+   "city": "Dover, Delaware"
+  },
+  {
+   "name": "Denver",
+   "id": "ncaad1w:denver",
+   "city": "Denver, Colorado"
+  },
+  {
+   "name": "DePaul",
+   "id": "ncaad1w:depaul",
+   "city": "Chicago, Illinois"
+  },
+  {
+   "name": "Detroit Mercy",
+   "id": "ncaad1w:detroit-mercy",
+   "city": "Detroit, Michigan"
+  },
+  {
+   "name": "Drake",
+   "id": "ncaad1w:drake",
+   "city": "Des Moines, Iowa"
+  },
+  {
+   "name": "Drexel",
+   "id": "ncaad1w:drexel",
+   "city": "Philadelphia, Pennsylvania"
+  },
+  {
+   "name": "Duke",
+   "id": "ncaad1w:duke",
+   "city": "Durham, North Carolina"
+  },
+  {
+   "name": "Duquesne",
+   "id": "ncaad1w:duquesne",
+   "city": "Pittsburgh, Pennsylvania"
+  },
+  {
+   "name": "East Carolina",
+   "id": "ncaad1w:east-carolina",
+   "city": "Greenville, North Carolina"
+  },
+  {
+   "name": "East Tennessee State",
+   "id": "ncaad1w:east-tennessee-state",
+   "city": "Johnson City, Tennessee"
+  },
+  {
+   "name": "East Texas A&M",
+   "id": "ncaad1w:east-texas-a-m",
+   "city": "Commerce, Texas"
+  },
+  {
+   "name": "Eastern Illinois",
+   "id": "ncaad1w:eastern-illinois",
+   "city": "Charleston, Illinois"
+  },
+  {
+   "name": "Eastern Kentucky",
+   "id": "ncaad1w:eastern-kentucky",
+   "city": "Richmond, Kentucky"
+  },
+  {
+   "name": "Eastern Michigan",
+   "id": "ncaad1w:eastern-michigan",
+   "city": "Ypsilanti, Michigan"
+  },
+  {
+   "name": "Eastern Washington",
+   "id": "ncaad1w:eastern-washington",
+   "city": "Cheney, Washington"
+  },
+  {
+   "name": "Elon",
+   "id": "ncaad1w:elon",
+   "city": "Elon, North Carolina"
+  },
+  {
+   "name": "Evansville",
+   "id": "ncaad1w:evansville",
+   "city": "Evansville, Indiana"
+  },
+  {
+   "name": "Fairfield",
+   "id": "ncaad1w:fairfield",
+   "city": "Fairfield, Connecticut"
+  },
+  {
+   "name": "Fairleigh Dickinson",
+   "id": "ncaad1w:fairleigh-dickinson",
+   "city": "Madison, New Jersey"
+  },
+  {
+   "name": "FIU",
+   "id": "ncaad1w:fiu",
+   "city": "Miami, Florida"
+  },
+  {
+   "name": "Florida",
+   "id": "ncaad1w:florida",
+   "city": "Gainesville, Florida"
+  },
+  {
+   "name": "Florida Atlantic",
+   "id": "ncaad1w:florida-atlantic",
+   "city": "Boca Raton, Florida"
+  },
+  {
+   "name": "Florida Gulf Coast",
+   "id": "ncaad1w:florida-gulf-coast",
+   "city": "Fort Myers, Florida"
+  },
+  {
+   "name": "Florida State",
+   "id": "ncaad1w:florida-state",
+   "city": "Tallahassee, Florida"
+  },
+  {
+   "name": "Fordham",
+   "id": "ncaad1w:fordham",
+   "city": "Bronx (New York City), New York"
+  },
+  {
+   "name": "Fresno State",
+   "id": "ncaad1w:fresno-state",
+   "city": "Fresno, California"
+  },
+  {
+   "name": "Furman",
+   "id": "ncaad1w:furman",
+   "city": "Greenville, South Carolina"
+  },
+  {
+   "name": "Gardner–Webb",
+   "id": "ncaad1w:gardner-webb",
+   "city": "Boilings Springs, North Carolina"
+  },
+  {
+   "name": "George Mason",
+   "id": "ncaad1w:george-mason",
+   "city": "Fairfax, Virginia"
+  },
+  {
+   "name": "George Washington",
+   "id": "ncaad1w:george-washington",
+   "city": "Washington, District of Columbia"
+  },
+  {
+   "name": "Georgetown",
+   "id": "ncaad1w:georgetown",
+   "city": "Washington, District of Columbia"
+  },
+  {
+   "name": "Georgia",
+   "id": "ncaad1w:georgia",
+   "city": "Athens, Georgia"
+  },
+  {
+   "name": "Georgia Southern",
+   "id": "ncaad1w:georgia-southern",
+   "city": "Statesboro, Georgia"
+  },
+  {
+   "name": "Georgia State",
+   "id": "ncaad1w:georgia-state",
+   "city": "Atlanta, Georgia"
+  },
+  {
+   "name": "Gonzaga",
+   "id": "ncaad1w:gonzaga",
+   "city": "Spokane, Washington"
+  },
+  {
+   "name": "Grambling State",
+   "id": "ncaad1w:grambling-state",
+   "city": "Grambling, Louisiana"
+  },
+  {
+   "name": "Grand Canyon",
+   "id": "ncaad1w:grand-canyon",
+   "city": "Phoenix, Arizona"
+  },
+  {
+   "name": "Green Bay",
+   "id": "ncaad1w:green-bay",
+   "city": "Green Bay, Wisconsin"
+  },
+  {
+   "name": "Hampton",
+   "id": "ncaad1w:hampton",
+   "city": "Hampton, Virginia"
+  },
+  {
+   "name": "Harvard",
+   "id": "ncaad1w:harvard",
+   "city": "Boston, Massachusetts"
+  },
+  {
+   "name": "Hawaii",
+   "id": "ncaad1w:hawaii",
+   "city": "Honolulu, Hawaii"
+  },
+  {
+   "name": "High Point",
+   "id": "ncaad1w:high-point",
+   "city": "High Point, North Carolina"
+  },
+  {
+   "name": "Hofstra",
+   "id": "ncaad1w:hofstra",
+   "city": "Hempstead, New York"
+  },
+  {
+   "name": "Holy Cross",
+   "id": "ncaad1w:holy-cross",
+   "city": "Worcester, Massachusetts"
+  },
+  {
+   "name": "Houston",
+   "id": "ncaad1w:houston",
+   "city": "Houston, Texas"
+  },
+  {
+   "name": "Houston Christian",
+   "id": "ncaad1w:houston-christian",
+   "city": "Houston, Texas"
+  },
+  {
+   "name": "Howard",
+   "id": "ncaad1w:howard",
+   "city": "Washington, District of Columbia"
+  },
+  {
+   "name": "Idaho",
+   "id": "ncaad1w:idaho",
+   "city": "Moscow, Idaho"
+  },
+  {
+   "name": "Idaho State",
+   "id": "ncaad1w:idaho-state",
+   "city": "Pocatello, Idaho"
+  },
+  {
+   "name": "Illinois",
+   "id": "ncaad1w:illinois",
+   "city": "Champaign, Illinois"
+  },
+  {
+   "name": "Illinois State",
+   "id": "ncaad1w:illinois-state",
+   "city": "Normal, Illinois"
+  },
+  {
+   "name": "Incarnate Word",
+   "id": "ncaad1w:incarnate-word",
+   "city": "San Antonio, Texas"
+  },
+  {
+   "name": "Indiana",
+   "id": "ncaad1w:indiana",
+   "city": "Bloomington, Indiana"
+  },
+  {
+   "name": "Indiana State",
+   "id": "ncaad1w:indiana-state",
+   "city": "Terre Haute, Indiana"
+  },
+  {
+   "name": "Iona",
+   "id": "ncaad1w:iona",
+   "city": "New Rochelle, New York"
+  },
+  {
+   "name": "Iowa",
+   "id": "ncaad1w:iowa",
+   "city": "Iowa City, Iowa"
+  },
+  {
+   "name": "Iowa State",
+   "id": "ncaad1w:iowa-state",
+   "city": "Ames, Iowa"
+  },
+  {
+   "name": "IU Indy",
+   "id": "ncaad1w:iu-indy",
+   "city": "Indianapolis, Indiana"
+  },
+  {
+   "name": "Jackson State",
+   "id": "ncaad1w:jackson-state",
+   "city": "Jackson, Mississippi"
+  },
+  {
+   "name": "Jacksonville",
+   "id": "ncaad1w:jacksonville",
+   "city": "Jacksonville, Florida"
+  },
+  {
+   "name": "Jacksonville State",
+   "id": "ncaad1w:jacksonville-state",
+   "city": "Jacksonville, Alabama"
+  },
+  {
+   "name": "James Madison",
+   "id": "ncaad1w:james-madison",
+   "city": "Harrisonburg, Virginia"
+  },
+  {
+   "name": "Kansas",
+   "id": "ncaad1w:kansas",
+   "city": "Lawrence, Kansas"
+  },
+  {
+   "name": "Kansas City",
+   "id": "ncaad1w:kansas-city",
+   "city": "Kansas City, Missouri"
+  },
+  {
+   "name": "Kansas State",
+   "id": "ncaad1w:kansas-state",
+   "city": "Manhattan, Kansas"
+  },
+  {
+   "name": "Kennesaw State",
+   "id": "ncaad1w:kennesaw-state",
+   "city": "Kennesaw, Georgia"
+  },
+  {
+   "name": "Kent State",
+   "id": "ncaad1w:kent-state",
+   "city": "Kent, Ohio"
+  },
+  {
+   "name": "Kentucky",
+   "id": "ncaad1w:kentucky",
+   "city": "Lexington, Kentucky"
+  },
+  {
+   "name": "La Salle",
+   "id": "ncaad1w:la-salle",
+   "city": "Philadelphia, Pennsylvania"
+  },
+  {
+   "name": "Lafayette",
+   "id": "ncaad1w:lafayette",
+   "city": "Easton, Pennsylvania"
+  },
+  {
+   "name": "Lamar",
+   "id": "ncaad1w:lamar",
+   "city": "Beaumont, Texas"
+  },
+  {
+   "name": "Le Moyne",
+   "id": "ncaad1w:le-moyne",
+   "city": "Syracuse, New York"
+  },
+  {
+   "name": "Lehigh",
+   "id": "ncaad1w:lehigh",
+   "city": "Bethlehem, Pennsylvania"
+  },
+  {
+   "name": "Liberty",
+   "id": "ncaad1w:liberty",
+   "city": "Lynchburg, Virginia"
+  },
+  {
+   "name": "Lindenwood",
+   "id": "ncaad1w:lindenwood",
+   "city": "St. Charles, Missouri"
+  },
+  {
+   "name": "Lipscomb",
+   "id": "ncaad1w:lipscomb",
+   "city": "Nashville, Tennessee"
+  },
+  {
+   "name": "Little Rock",
+   "id": "ncaad1w:little-rock",
+   "city": "Little Rock, Arkansas"
+  },
+  {
+   "name": "LIU",
+   "id": "ncaad1w:liu",
+   "city": "Brookville, New York"
+  },
+  {
+   "name": "Long Beach State",
+   "id": "ncaad1w:long-beach-state",
+   "city": "Long Beach, California"
+  },
+  {
+   "name": "Longwood",
+   "id": "ncaad1w:longwood",
+   "city": "Farmville, Virginia"
+  },
+  {
+   "name": "Louisiana",
+   "id": "ncaad1w:louisiana",
+   "city": "Lafayette, Louisiana"
+  },
+  {
+   "name": "Louisiana Tech",
+   "id": "ncaad1w:louisiana-tech",
+   "city": "Ruston, Louisiana"
+  },
+  {
+   "name": "Louisiana–Monroe",
+   "id": "ncaad1w:louisiana-monroe",
+   "city": "Monroe, Louisiana"
+  },
+  {
+   "name": "Louisville",
+   "id": "ncaad1w:louisville",
+   "city": "Louisville, Kentucky"
+  },
+  {
+   "name": "Loyola (MD)",
+   "id": "ncaad1w:loyola-md",
+   "city": "Baltimore, Maryland"
+  },
+  {
+   "name": "Loyola Chicago",
+   "id": "ncaad1w:loyola-chicago",
+   "city": "Chicago, Illinois"
+  },
+  {
+   "name": "Loyola Marymount",
+   "id": "ncaad1w:loyola-marymount",
+   "city": "Los Angeles, California"
+  },
+  {
+   "name": "LSU",
+   "id": "ncaad1w:lsu",
+   "city": "Baton Rouge, Louisiana"
+  },
+  {
+   "name": "Maine",
+   "id": "ncaad1w:maine",
+   "city": "Orono, Maine"
+  },
+  {
+   "name": "Manhattan",
+   "id": "ncaad1w:manhattan",
+   "city": "Riverdale (Bronx, New York City), New York"
+  },
+  {
+   "name": "Marist",
+   "id": "ncaad1w:marist",
+   "city": "Poughkeepsie, New York"
+  },
+  {
+   "name": "Marquette",
+   "id": "ncaad1w:marquette",
+   "city": "Milwaukee, Wisconsin"
+  },
+  {
+   "name": "Marshall",
+   "id": "ncaad1w:marshall",
+   "city": "Huntington, West Virginia"
+  },
+  {
+   "name": "Maryland",
+   "id": "ncaad1w:maryland",
+   "city": "College Park, Maryland"
+  },
+  {
+   "name": "McNeese",
+   "id": "ncaad1w:mcneese",
+   "city": "Lake Charles, Louisiana"
+  },
+  {
+   "name": "Memphis",
+   "id": "ncaad1w:memphis",
+   "city": "Memphis, Tennessee"
+  },
+  {
+   "name": "Mercer",
+   "id": "ncaad1w:mercer",
+   "city": "Macon, Georgia"
+  },
+  {
+   "name": "Mercyhurst",
+   "id": "ncaad1w:mercyhurst",
+   "city": "Erie, Pennsylvania"
+  },
+  {
+   "name": "Merrimack",
+   "id": "ncaad1w:merrimack",
+   "city": "North Andover, Massachusetts"
+  },
+  {
+   "name": "Miami (FL)",
+   "id": "ncaad1w:miami-fl",
+   "city": "Coral Gables, Florida"
+  },
+  {
+   "name": "Miami (OH)",
+   "id": "ncaad1w:miami-oh",
+   "city": "Oxford, Ohio"
+  },
+  {
+   "name": "Michigan",
+   "id": "ncaad1w:michigan",
+   "city": "Ann Arbor, Michigan"
+  },
+  {
+   "name": "Michigan State",
+   "id": "ncaad1w:michigan-state",
+   "city": "East Lansing, Michigan"
+  },
+  {
+   "name": "Middle Tennessee",
+   "id": "ncaad1w:middle-tennessee",
+   "city": "Murfreesboro, Tennessee"
+  },
+  {
+   "name": "Milwaukee",
+   "id": "ncaad1w:milwaukee",
+   "city": "Milwaukee, Wisconsin"
+  },
+  {
+   "name": "Minnesota",
+   "id": "ncaad1w:minnesota",
+   "city": "Falcon Heights, Minnesota"
+  },
+  {
+   "name": "Mississippi State",
+   "id": "ncaad1w:mississippi-state",
+   "city": "Mississippi State, Mississippi"
+  },
+  {
+   "name": "Missouri",
+   "id": "ncaad1w:missouri",
+   "city": "Columbia, Missouri"
+  },
+  {
+   "name": "Missouri State",
+   "id": "ncaad1w:missouri-state",
+   "city": "Springfield, Missouri"
+  },
+  {
+   "name": "Monmouth",
+   "id": "ncaad1w:monmouth",
+   "city": "West Long Branch, New Jersey"
+  },
+  {
+   "name": "Montana",
+   "id": "ncaad1w:montana",
+   "city": "Missoula, Montana"
+  },
+  {
+   "name": "Morehead State",
+   "id": "ncaad1w:morehead-state",
+   "city": "Morehead, Kentucky"
+  },
+  {
+   "name": "Mount St. Mary's",
+   "id": "ncaad1w:mount-st-mary-s",
+   "city": "Emmitsburg, Maryland"
+  },
+  {
+   "name": "Murray State",
+   "id": "ncaad1w:murray-state",
+   "city": "Murray, Kentucky"
+  },
+  {
+   "name": "Navy",
+   "id": "ncaad1w:navy",
+   "city": "Annapolis, Maryland"
+  },
+  {
+   "name": "NC State",
+   "id": "ncaad1w:nc-state",
+   "city": "Raleigh, North Carolina"
+  },
+  {
+   "name": "Nebraska",
+   "id": "ncaad1w:nebraska",
+   "city": "Lincoln, Nebraska"
+  },
+  {
+   "name": "Nevada",
+   "id": "ncaad1w:nevada",
+   "city": "Reno, Nevada"
+  },
+  {
+   "name": "New Hampshire",
+   "id": "ncaad1w:new-hampshire",
+   "city": "Durham, New Hampshire"
+  },
+  {
+   "name": "New Haven",
+   "id": "ncaad1w:new-haven",
+   "city": "West Haven, Connecticut"
+  },
+  {
+   "name": "New Mexico",
+   "id": "ncaad1w:new-mexico",
+   "city": "Albuquerque, New Mexico"
+  },
+  {
+   "name": "New Mexico State",
+   "id": "ncaad1w:new-mexico-state",
+   "city": "Las Cruces, New Mexico"
+  },
+  {
+   "name": "Niagara",
+   "id": "ncaad1w:niagara",
+   "city": "Niagara University, New York"
+  },
+  {
+   "name": "Nicholls",
+   "id": "ncaad1w:nicholls",
+   "city": "Thibodaux, Louisiana"
+  },
+  {
+   "name": "NJIT",
+   "id": "ncaad1w:njit",
+   "city": "Newark, New Jersey"
+  },
+  {
+   "name": "North Alabama",
+   "id": "ncaad1w:north-alabama",
+   "city": "Florence, Alabama"
+  },
+  {
+   "name": "North Carolina",
+   "id": "ncaad1w:north-carolina",
+   "city": "Chapel Hill, North Carolina"
+  },
+  {
+   "name": "North Dakota",
+   "id": "ncaad1w:north-dakota",
+   "city": "Grand Forks, North Dakota"
+  },
+  {
+   "name": "North Dakota State",
+   "id": "ncaad1w:north-dakota-state",
+   "city": "Fargo, North Dakota"
+  },
+  {
+   "name": "North Florida",
+   "id": "ncaad1w:north-florida",
+   "city": "Jacksonville, Florida"
+  },
+  {
+   "name": "North Texas",
+   "id": "ncaad1w:north-texas",
+   "city": "Denton, Texas"
+  },
+  {
+   "name": "Northeastern",
+   "id": "ncaad1w:northeastern",
+   "city": "Boston, Massachusetts"
+  },
+  {
+   "name": "Northern Arizona",
+   "id": "ncaad1w:northern-arizona",
+   "city": "Flagstaff, Arizona"
+  },
+  {
+   "name": "Northern Colorado",
+   "id": "ncaad1w:northern-colorado",
+   "city": "Greeley, Colorado"
+  },
+  {
+   "name": "Northern Illinois",
+   "id": "ncaad1w:northern-illinois",
+   "city": "DeKalb, Illinois"
+  },
+  {
+   "name": "Northern Iowa",
+   "id": "ncaad1w:northern-iowa",
+   "city": "Cedar Falls, Iowa"
+  },
+  {
+   "name": "Northern Kentucky",
+   "id": "ncaad1w:northern-kentucky",
+   "city": "Highland Heights, Kentucky"
+  },
+  {
+   "name": "Northwestern",
+   "id": "ncaad1w:northwestern",
+   "city": "Evanston, Illinois"
+  },
+  {
+   "name": "Northwestern State",
+   "id": "ncaad1w:northwestern-state",
+   "city": "Natchitoches, Louisiana"
+  },
+  {
+   "name": "Notre Dame",
+   "id": "ncaad1w:notre-dame",
+   "city": "Notre Dame, Indiana"
+  },
+  {
+   "name": "Oakland",
+   "id": "ncaad1w:oakland",
+   "city": "Rochester, Michigan"
+  },
+  {
+   "name": "Ohio",
+   "id": "ncaad1w:ohio",
+   "city": "Athens, Ohio"
+  },
+  {
+   "name": "Ohio State",
+   "id": "ncaad1w:ohio-state",
+   "city": "Columbus, Ohio"
+  },
+  {
+   "name": "Oklahoma",
+   "id": "ncaad1w:oklahoma",
+   "city": "Norman, Oklahoma"
+  },
+  {
+   "name": "Oklahoma State",
+   "id": "ncaad1w:oklahoma-state",
+   "city": "Stillwater, Oklahoma"
+  },
+  {
+   "name": "Old Dominion",
+   "id": "ncaad1w:old-dominion",
+   "city": "Norfolk, Virginia"
+  },
+  {
+   "name": "Ole Miss",
+   "id": "ncaad1w:ole-miss",
+   "city": "University, Mississippi"
+  },
+  {
+   "name": "Omaha",
+   "id": "ncaad1w:omaha",
+   "city": "Omaha, Nebraska"
+  },
+  {
+   "name": "Oral Roberts",
+   "id": "ncaad1w:oral-roberts",
+   "city": "Tulsa, Oklahoma"
+  },
+  {
+   "name": "Oregon",
+   "id": "ncaad1w:oregon",
+   "city": "Eugene, Oregon"
+  },
+  {
+   "name": "Oregon State",
+   "id": "ncaad1w:oregon-state",
+   "city": "Corvallis, Oregon"
+  },
+  {
+   "name": "Pacific",
+   "id": "ncaad1w:pacific",
+   "city": "Stockton, California"
+  },
+  {
+   "name": "Penn",
+   "id": "ncaad1w:penn",
+   "city": "Philadelphia, Pennsylvania"
+  },
+  {
+   "name": "Penn State",
+   "id": "ncaad1w:penn-state",
+   "city": "University Park, Pennsylvania"
+  },
+  {
+   "name": "Pepperdine",
+   "id": "ncaad1w:pepperdine",
+   "city": "Malibu, California"
+  },
+  {
+   "name": "Pittsburgh",
+   "id": "ncaad1w:pittsburgh",
+   "city": "Pittsburgh, Pennsylvania"
+  },
+  {
+   "name": "Portland",
+   "id": "ncaad1w:portland",
+   "city": "Portland, Oregon"
+  },
+  {
+   "name": "Portland State",
+   "id": "ncaad1w:portland-state",
+   "city": "Portland, Oregon"
+  },
+  {
+   "name": "Prairie View A&M",
+   "id": "ncaad1w:prairie-view-a-m",
+   "city": "Prairie View, Texas"
+  },
+  {
+   "name": "Presbyterian",
+   "id": "ncaad1w:presbyterian",
+   "city": "Clinton, South Carolina"
+  },
+  {
+   "name": "Princeton",
+   "id": "ncaad1w:princeton",
+   "city": "Princeton, New Jersey"
+  },
+  {
+   "name": "Providence",
+   "id": "ncaad1w:providence",
+   "city": "Providence, Rhode Island"
+  },
+  {
+   "name": "Purdue",
+   "id": "ncaad1w:purdue",
+   "city": "West Lafayette, Indiana"
+  },
+  {
+   "name": "Purdue Fort Wayne",
+   "id": "ncaad1w:purdue-fort-wayne",
+   "city": "Fort Wayne, Indiana"
+  },
+  {
+   "name": "Queens",
+   "id": "ncaad1w:queens",
+   "city": "Charlotte, North Carolina"
+  },
+  {
+   "name": "Quinnipiac",
+   "id": "ncaad1w:quinnipiac",
+   "city": "Hamden, Connecticut"
+  },
+  {
+   "name": "Radford",
+   "id": "ncaad1w:radford",
+   "city": "Radford, Virginia"
+  },
+  {
+   "name": "Rhode Island",
+   "id": "ncaad1w:rhode-island",
+   "city": "Kingston, Rhode Island"
+  },
+  {
+   "name": "Rice",
+   "id": "ncaad1w:rice",
+   "city": "Houston, Texas"
+  },
+  {
+   "name": "Richmond",
+   "id": "ncaad1w:richmond",
+   "city": "Richmond, Virginia"
+  },
+  {
+   "name": "Rider",
+   "id": "ncaad1w:rider",
+   "city": "Lawrenceville, New Jersey"
+  },
+  {
+   "name": "Robert Morris",
+   "id": "ncaad1w:robert-morris",
+   "city": "Moon Township, Pennsylvania"
+  },
+  {
+   "name": "Rutgers",
+   "id": "ncaad1w:rutgers",
+   "city": "Piscataway, New Jersey"
+  },
+  {
+   "name": "Sacramento State",
+   "id": "ncaad1w:sacramento-state",
+   "city": "Sacramento, California"
+  },
+  {
+   "name": "Sacred Heart",
+   "id": "ncaad1w:sacred-heart",
+   "city": "Fairfield, Connecticut"
+  },
+  {
+   "name": "Saint Joseph's",
+   "id": "ncaad1w:saint-joseph-s",
+   "city": "Philadelphia, Pennsylvania"
+  },
+  {
+   "name": "Saint Louis",
+   "id": "ncaad1w:saint-louis",
+   "city": "St. Louis, Missouri"
+  },
+  {
+   "name": "Saint Mary's",
+   "id": "ncaad1w:saint-mary-s",
+   "city": "Moraga, California"
+  },
+  {
+   "name": "Saint Peter's",
+   "id": "ncaad1w:saint-peter-s",
+   "city": "Jersey City, New Jersey"
+  },
+  {
+   "name": "Sam Houston",
+   "id": "ncaad1w:sam-houston",
+   "city": "Huntsville, Texas"
+  },
+  {
+   "name": "Samford",
+   "id": "ncaad1w:samford",
+   "city": "Homewood, Alabama"
+  },
+  {
+   "name": "San Diego",
+   "id": "ncaad1w:san-diego",
+   "city": "San Diego, California"
+  },
+  {
+   "name": "San Diego State",
+   "id": "ncaad1w:san-diego-state",
+   "city": "San Diego, California"
+  },
+  {
+   "name": "San Francisco",
+   "id": "ncaad1w:san-francisco",
+   "city": "San Francisco, California"
+  },
+  {
+   "name": "San Jose State",
+   "id": "ncaad1w:san-jose-state",
+   "city": "San Jose, California"
+  },
+  {
+   "name": "Santa Clara",
+   "id": "ncaad1w:santa-clara",
+   "city": "Santa Clara, California"
+  },
+  {
+   "name": "Seattle",
+   "id": "ncaad1w:seattle",
+   "city": "Seattle, Washington"
+  },
+  {
+   "name": "Seton Hall",
+   "id": "ncaad1w:seton-hall",
+   "city": "South Orange, New Jersey"
+  },
+  {
+   "name": "Siena",
+   "id": "ncaad1w:siena",
+   "city": "Loudonville, New York"
+  },
+  {
+   "name": "SIU Edwardsville",
+   "id": "ncaad1w:siu-edwardsville",
+   "city": "Edwardsville, Illinois"
+  },
+  {
+   "name": "SMU",
+   "id": "ncaad1w:smu",
+   "city": "Dallas, Texas"
+  },
+  {
+   "name": "South Alabama",
+   "id": "ncaad1w:south-alabama",
+   "city": "Mobile, Alabama"
+  },
+  {
+   "name": "South Carolina",
+   "id": "ncaad1w:south-carolina",
+   "city": "Columbia, South Carolina"
+  },
+  {
+   "name": "South Carolina State",
+   "id": "ncaad1w:south-carolina-state",
+   "city": "Orangeburg, South Carolina"
+  },
+  {
+   "name": "South Dakota",
+   "id": "ncaad1w:south-dakota",
+   "city": "Vermillion, South Dakota"
+  },
+  {
+   "name": "South Dakota State",
+   "id": "ncaad1w:south-dakota-state",
+   "city": "Brookings, South Dakota"
+  },
+  {
+   "name": "South Florida",
+   "id": "ncaad1w:south-florida",
+   "city": "Tampa, Florida"
+  },
+  {
+   "name": "Southeast Missouri State",
+   "id": "ncaad1w:southeast-missouri-state",
+   "city": "Cape Girardeau, Missouri"
+  },
+  {
+   "name": "Southeastern Louisiana",
+   "id": "ncaad1w:southeastern-louisiana",
+   "city": "Hammond, Louisiana"
+  },
+  {
+   "name": "Southern",
+   "id": "ncaad1w:southern",
+   "city": "Baton Rouge, Louisiana"
+  },
+  {
+   "name": "Southern Illinois",
+   "id": "ncaad1w:southern-illinois",
+   "city": "Carbondale, Illinois"
+  },
+  {
+   "name": "Southern Indiana",
+   "id": "ncaad1w:southern-indiana",
+   "city": "Evansville, Indiana"
+  },
+  {
+   "name": "Southern Miss",
+   "id": "ncaad1w:southern-miss",
+   "city": "Hattiesburg, Mississippi"
+  },
+  {
+   "name": "Southern Utah",
+   "id": "ncaad1w:southern-utah",
+   "city": "Cedar City, Utah"
+  },
+  {
+   "name": "St. Bonaventure",
+   "id": "ncaad1w:st-bonaventure",
+   "city": "St. Bonaventure, New York"
+  },
+  {
+   "name": "St. John's",
+   "id": "ncaad1w:st-john-s",
+   "city": "Jamaica, New York"
+  },
+  {
+   "name": "St. Thomas",
+   "id": "ncaad1w:st-thomas",
+   "city": "Saint Paul, Minnesota"
+  },
+  {
+   "name": "Stanford",
+   "id": "ncaad1w:stanford",
+   "city": "Stanford, California"
+  },
+  {
+   "name": "Stephen F. Austin",
+   "id": "ncaad1w:stephen-f-austin",
+   "city": "Nacogdoches, Texas"
+  },
+  {
+   "name": "Stetson",
+   "id": "ncaad1w:stetson",
+   "city": "DeLand, Florida"
+  },
+  {
+   "name": "Stonehill",
+   "id": "ncaad1w:stonehill",
+   "city": "Easton, Massachusetts"
+  },
+  {
+   "name": "Stony Brook",
+   "id": "ncaad1w:stony-brook",
+   "city": "Stony Brook, New York"
+  },
+  {
+   "name": "Syracuse",
+   "id": "ncaad1w:syracuse",
+   "city": "Syracuse, New York"
+  },
+  {
+   "name": "Tarleton State",
+   "id": "ncaad1w:tarleton-state",
+   "city": "Stephenville, Texas"
+  },
+  {
+   "name": "TCU",
+   "id": "ncaad1w:tcu",
+   "city": "Fort Worth, Texas"
+  },
+  {
+   "name": "Temple",
+   "id": "ncaad1w:temple",
+   "city": "Philadelphia, Pennsylvania"
+  },
+  {
+   "name": "Tennessee",
+   "id": "ncaad1w:tennessee",
+   "city": "Knoxville, Tennessee"
+  },
+  {
+   "name": "Tennessee Tech",
+   "id": "ncaad1w:tennessee-tech",
+   "city": "Cookeville, Tennessee"
+  },
+  {
+   "name": "Texas",
+   "id": "ncaad1w:texas",
+   "city": "Austin, Texas"
+  },
+  {
+   "name": "Texas A&M",
+   "id": "ncaad1w:texas-a-m",
+   "city": "College Station, Texas"
+  },
+  {
+   "name": "Texas A&M–Corpus Christi",
+   "id": "ncaad1w:texas-a-m-corpus-christi",
+   "city": "Corpus Christi, Texas"
+  },
+  {
+   "name": "Texas Southern",
+   "id": "ncaad1w:texas-southern",
+   "city": "Houston, Texas"
+  },
+  {
+   "name": "Texas State",
+   "id": "ncaad1w:texas-state",
+   "city": "San Marcos, Texas"
+  },
+  {
+   "name": "Texas Tech",
+   "id": "ncaad1w:texas-tech",
+   "city": "Lubbock, Texas"
+  },
+  {
+   "name": "The Citadel",
+   "id": "ncaad1w:the-citadel",
+   "city": "Charleston, South Carolina"
+  },
+  {
+   "name": "Toledo",
+   "id": "ncaad1w:toledo",
+   "city": "Toledo, Ohio"
+  },
+  {
+   "name": "Towson",
+   "id": "ncaad1w:towson",
+   "city": "Towson, Maryland"
+  },
+  {
+   "name": "Troy",
+   "id": "ncaad1w:troy",
+   "city": "Troy, Alabama"
+  },
+  {
+   "name": "Tulsa",
+   "id": "ncaad1w:tulsa",
+   "city": "Tulsa, Oklahoma"
+  },
+  {
+   "name": "UAB",
+   "id": "ncaad1w:uab",
+   "city": "Birmingham, Alabama"
+  },
+  {
+   "name": "UC Davis",
+   "id": "ncaad1w:uc-davis",
+   "city": "Davis, California"
+  },
+  {
+   "name": "UC Irvine",
+   "id": "ncaad1w:uc-irvine",
+   "city": "Irvine, California"
+  },
+  {
+   "name": "UC Riverside",
+   "id": "ncaad1w:uc-riverside",
+   "city": "Riverside, California"
+  },
+  {
+   "name": "UC San Diego",
+   "id": "ncaad1w:uc-san-diego",
+   "city": "La Jolla (San Diego), California"
+  },
+  {
+   "name": "UC Santa Barbara",
+   "id": "ncaad1w:uc-santa-barbara",
+   "city": "Santa Barbara, California"
+  },
+  {
+   "name": "UCF",
+   "id": "ncaad1w:ucf",
+   "city": "Orlando, Florida"
+  },
+  {
+   "name": "UCLA",
+   "id": "ncaad1w:ucla",
+   "city": "Los Angeles, California"
+  },
+  {
+   "name": "UConn",
+   "id": "ncaad1w:uconn",
+   "city": "Storrs, Connecticut"
+  },
+  {
+   "name": "UIC",
+   "id": "ncaad1w:uic",
+   "city": "Chicago, Illinois"
+  },
+  {
+   "name": "UMass",
+   "id": "ncaad1w:umass",
+   "city": "Amherst, Massachusetts"
+  },
+  {
+   "name": "UMass Lowell",
+   "id": "ncaad1w:umass-lowell",
+   "city": "Lowell, Massachusetts"
+  },
+  {
+   "name": "UMBC",
+   "id": "ncaad1w:umbc",
+   "city": "Catonsville, Maryland"
+  },
+  {
+   "name": "UNC Asheville",
+   "id": "ncaad1w:unc-asheville",
+   "city": "Asheville, North Carolina"
+  },
+  {
+   "name": "UNC Greensboro",
+   "id": "ncaad1w:unc-greensboro",
+   "city": "Greensboro, North Carolina"
+  },
+  {
+   "name": "UNC Wilmington",
+   "id": "ncaad1w:unc-wilmington",
+   "city": "Wilmington, North Carolina"
+  },
+  {
+   "name": "UNLV",
+   "id": "ncaad1w:unlv",
+   "city": "Las Vegas, Nevada"
+  },
+  {
+   "name": "USC",
+   "id": "ncaad1w:usc",
+   "city": "Los Angeles, California"
+  },
+  {
+   "name": "USC Upstate",
+   "id": "ncaad1w:usc-upstate",
+   "city": "Spartanburg, South Carolina"
+  },
+  {
+   "name": "UT Martin",
+   "id": "ncaad1w:ut-martin",
+   "city": "Martin, Tennessee"
+  },
+  {
+   "name": "UT Rio Grande Valley",
+   "id": "ncaad1w:ut-rio-grande-valley",
+   "city": "Edinburg, Texas"
+  },
+  {
+   "name": "Utah",
+   "id": "ncaad1w:utah",
+   "city": "Salt Lake City, Utah"
+  },
+  {
+   "name": "Utah State",
+   "id": "ncaad1w:utah-state",
+   "city": "Logan, Utah"
+  },
+  {
+   "name": "Utah Tech",
+   "id": "ncaad1w:utah-tech",
+   "city": "St. George, Utah"
+  },
+  {
+   "name": "Utah Valley",
+   "id": "ncaad1w:utah-valley",
+   "city": "Orem, Utah"
+  },
+  {
+   "name": "UTEP",
+   "id": "ncaad1w:utep",
+   "city": "El Paso, Texas"
+  },
+  {
+   "name": "UTSA",
+   "id": "ncaad1w:utsa",
+   "city": "San Antonio, Texas"
+  },
+  {
+   "name": "Valparaiso",
+   "id": "ncaad1w:valparaiso",
+   "city": "Valparaiso, Indiana"
+  },
+  {
+   "name": "Vanderbilt",
+   "id": "ncaad1w:vanderbilt",
+   "city": "Nashville, Tennessee"
+  },
+  {
+   "name": "VCU",
+   "id": "ncaad1w:vcu",
+   "city": "Richmond, Virginia"
+  },
+  {
+   "name": "Vermont",
+   "id": "ncaad1w:vermont",
+   "city": "Burlington, Vermont"
+  },
+  {
+   "name": "Villanova",
+   "id": "ncaad1w:villanova",
+   "city": "Villanova, Pennsylvania"
+  },
+  {
+   "name": "Virginia",
+   "id": "ncaad1w:virginia",
+   "city": "Charlottesville, Virginia"
+  },
+  {
+   "name": "Virginia Tech",
+   "id": "ncaad1w:virginia-tech",
+   "city": "Blacksburg, Virginia"
+  },
+  {
+   "name": "VMI",
+   "id": "ncaad1w:vmi",
+   "city": "Lexington, Virginia"
+  },
+  {
+   "name": "Wagner",
+   "id": "ncaad1w:wagner",
+   "city": "Staten Island (New York City), New York"
+  },
+  {
+   "name": "Wake Forest",
+   "id": "ncaad1w:wake-forest",
+   "city": "Winston-Salem, North Carolina"
+  },
+  {
+   "name": "Washington",
+   "id": "ncaad1w:washington",
+   "city": "Seattle, Washington"
+  },
+  {
+   "name": "Washington State",
+   "id": "ncaad1w:washington-state",
+   "city": "Pullman, Washington"
+  },
+  {
+   "name": "Weber State",
+   "id": "ncaad1w:weber-state",
+   "city": "Ogden, Utah"
+  },
+  {
+   "name": "West Florida",
+   "id": "ncaad1w:west-florida",
+   "city": "Pensacola, Florida"
+  },
+  {
+   "name": "West Georgia",
+   "id": "ncaad1w:west-georgia",
+   "city": "Carrollton, Georgia"
+  },
+  {
+   "name": "West Virginia",
+   "id": "ncaad1w:west-virginia",
+   "city": "Morgantown, West Virginia"
+  },
+  {
+   "name": "Western Carolina",
+   "id": "ncaad1w:western-carolina",
+   "city": "Cullowhee, North Carolina"
+  },
+  {
+   "name": "Western Illinois",
+   "id": "ncaad1w:western-illinois",
+   "city": "Macomb, Illinois"
+  },
+  {
+   "name": "Western Kentucky",
+   "id": "ncaad1w:western-kentucky",
+   "city": "Bowling Green, Kentucky"
+  },
+  {
+   "name": "Western Michigan",
+   "id": "ncaad1w:western-michigan",
+   "city": "Kalamazoo, Michigan"
+  },
+  {
+   "name": "William & Mary",
+   "id": "ncaad1w:william-mary",
+   "city": "Williamsburg, Virginia"
+  },
+  {
+   "name": "Winthrop",
+   "id": "ncaad1w:winthrop",
+   "city": "Rock Hill, South Carolina"
+  },
+  {
+   "name": "Wisconsin",
+   "id": "ncaad1w:wisconsin",
+   "city": "Madison, Wisconsin"
+  },
+  {
+   "name": "Wofford",
+   "id": "ncaad1w:wofford",
+   "city": "Spartanburg, South Carolina"
+  },
+  {
+   "name": "Wright State",
+   "id": "ncaad1w:wright-state",
+   "city": "Dayton, Ohio"
+  },
+  {
+   "name": "Wyoming",
+   "id": "ncaad1w:wyoming",
+   "city": "Laramie, Wyoming"
+  },
+  {
+   "name": "Xavier",
+   "id": "ncaad1w:xavier",
+   "city": "Cincinnati, Ohio"
+  },
+  {
+   "name": "Yale",
+   "id": "ncaad1w:yale",
+   "city": "New Haven, Connecticut"
+  },
+  {
+   "name": "Youngstown State",
+   "id": "ncaad1w:youngstown-state",
+   "city": "Youngstown, Ohio"
+  }
+ ],
+ "ncaad2m": [
+  {
+   "name": "Adams State University",
+   "id": "ncaad2m:adams-state-university",
+   "city": "Alamosa, Colorado"
+  },
+  {
+   "name": "Adelphi University",
+   "id": "ncaad2m:adelphi-university",
+   "city": "Garden City, New York"
+  },
+  {
+   "name": "American International College",
+   "id": "ncaad2m:american-international-college",
+   "city": "Springfield, Massachusetts"
+  },
+  {
+   "name": "Anderson University",
+   "id": "ncaad2m:anderson-university",
+   "city": "Anderson, South Carolina"
+  },
+  {
+   "name": "Ashland University",
+   "id": "ncaad2m:ashland-university",
+   "city": "Ashland, Ohio"
+  },
+  {
+   "name": "Assumption University",
+   "id": "ncaad2m:assumption-university",
+   "city": "Worcester, Massachusetts"
+  },
+  {
+   "name": "Auburn University at Montgomery",
+   "id": "ncaad2m:auburn-university-at-montgomery",
+   "city": "Montgomery, Alabama"
+  },
+  {
+   "name": "Barry University",
+   "id": "ncaad2m:barry-university",
+   "city": "Miami Shores, Florida"
+  },
+  {
+   "name": "Barton College",
+   "id": "ncaad2m:barton-college",
+   "city": "Wilson, North Carolina"
+  },
+  {
+   "name": "Belmont Abbey College",
+   "id": "ncaad2m:belmont-abbey-college",
+   "city": "Belmont, North Carolina"
+  },
+  {
+   "name": "Bentley University",
+   "id": "ncaad2m:bentley-university",
+   "city": "Waltham, Massachusetts"
+  },
+  {
+   "name": "Biola University",
+   "id": "ncaad2m:biola-university",
+   "city": "La Mirada, California"
+  },
+  {
+   "name": "Caldwell University",
+   "id": "ncaad2m:caldwell-university",
+   "city": "Caldwell, New Jersey"
+  },
+  {
+   "name": "California State Polytechnic University, Humboldt (Cal Poly Humboldt)",
+   "id": "ncaad2m:california-state-polytechnic-university-humboldt-cal-poly-humboldt",
+   "city": "Arcata, California"
+  },
+  {
+   "name": "California State Polytechnic University, Pomona (Cal Poly Pomona)",
+   "id": "ncaad2m:california-state-polytechnic-university-pomona-cal-poly-pomona",
+   "city": "Pomona, California"
+  },
+  {
+   "name": "California State University, Chico (Chico State)",
+   "id": "ncaad2m:california-state-university-chico-chico-state",
+   "city": "Chico, California"
+  },
+  {
+   "name": "California State University, Dominguez Hills",
+   "id": "ncaad2m:california-state-university-dominguez-hills",
+   "city": "Carson, California"
+  },
+  {
+   "name": "California State University, East Bay",
+   "id": "ncaad2m:california-state-university-east-bay",
+   "city": "Hayward, California"
+  },
+  {
+   "name": "California State University, Los Angeles",
+   "id": "ncaad2m:california-state-university-los-angeles",
+   "city": "Los Angeles, California"
+  },
+  {
+   "name": "California State University, Monterey Bay",
+   "id": "ncaad2m:california-state-university-monterey-bay",
+   "city": "Seaside, California"
+  },
+  {
+   "name": "California State University, San Bernardino",
+   "id": "ncaad2m:california-state-university-san-bernardino",
+   "city": "San Bernardino, California"
+  },
+  {
+   "name": "California State University, San Marcos",
+   "id": "ncaad2m:california-state-university-san-marcos",
+   "city": "San Marcos, California"
+  },
+  {
+   "name": "California State University, Stanislaus",
+   "id": "ncaad2m:california-state-university-stanislaus",
+   "city": "Turlock, California"
+  },
+  {
+   "name": "Carson–Newman University",
+   "id": "ncaad2m:carson-newman-university",
+   "city": "Jefferson City, Tennessee"
+  },
+  {
+   "name": "Catawba College",
+   "id": "ncaad2m:catawba-college",
+   "city": "Salisbury, North Carolina"
+  },
+  {
+   "name": "Cedarville University",
+   "id": "ncaad2m:cedarville-university",
+   "city": "Cedarville, Ohio"
+  },
+  {
+   "name": "Chaminade University of Honolulu",
+   "id": "ncaad2m:chaminade-university-of-honolulu",
+   "city": "Honolulu, Hawai'i"
+  },
+  {
+   "name": "Chestnut Hill College",
+   "id": "ncaad2m:chestnut-hill-college",
+   "city": "Philadelphia, Pennsylvania"
+  },
+  {
+   "name": "Chowan University",
+   "id": "ncaad2m:chowan-university",
+   "city": "Murfreesboro, North Carolina"
+  },
+  {
+   "name": "Christian Brothers University",
+   "id": "ncaad2m:christian-brothers-university",
+   "city": "Memphis, Tennessee"
+  },
+  {
+   "name": "Clayton State University",
+   "id": "ncaad2m:clayton-state-university",
+   "city": "Morrow, Georgia"
+  },
+  {
+   "name": "Coker University",
+   "id": "ncaad2m:coker-university",
+   "city": "Hartsville, South Carolina"
+  },
+  {
+   "name": "College of Staten Island",
+   "id": "ncaad2m:college-of-staten-island",
+   "city": "Staten Island, New York"
+  },
+  {
+   "name": "Colorado Christian University",
+   "id": "ncaad2m:colorado-christian-university",
+   "city": "Lakewood, Colorado"
+  },
+  {
+   "name": "Colorado Mesa University",
+   "id": "ncaad2m:colorado-mesa-university",
+   "city": "Grand Junction, Colorado"
+  },
+  {
+   "name": "Colorado School of Mines",
+   "id": "ncaad2m:colorado-school-of-mines",
+   "city": "Golden, Colorado"
+  },
+  {
+   "name": "Colorado State University–Pueblo",
+   "id": "ncaad2m:colorado-state-university-pueblo",
+   "city": "Pueblo, Colorado"
+  },
+  {
+   "name": "Commonwealth University-Bloomsburg",
+   "id": "ncaad2m:commonwealth-university-bloomsburg",
+   "city": "Bloomsburg, Pennsylvania"
+  },
+  {
+   "name": "Commonwealth University-Lock Haven",
+   "id": "ncaad2m:commonwealth-university-lock-haven",
+   "city": "Lock Haven, Pennsylvania"
+  },
+  {
+   "name": "Concord University",
+   "id": "ncaad2m:concord-university",
+   "city": "Athens, West Virginia"
+  },
+  {
+   "name": "Concordia University–Irvine",
+   "id": "ncaad2m:concordia-university-irvine",
+   "city": "Irvine, California"
+  },
+  {
+   "name": "Converse University",
+   "id": "ncaad2m:converse-university",
+   "city": "Spartanburg, South Carolina"
+  },
+  {
+   "name": "D'Youville University",
+   "id": "ncaad2m:d-youville-university",
+   "city": "Buffalo, New York"
+  },
+  {
+   "name": "Daemen University",
+   "id": "ncaad2m:daemen-university",
+   "city": "Amherst, New York"
+  },
+  {
+   "name": "Dallas Baptist University",
+   "id": "ncaad2m:dallas-baptist-university",
+   "city": "Dallas, Texas"
+  },
+  {
+   "name": "Davenport University",
+   "id": "ncaad2m:davenport-university",
+   "city": "Grand Rapids, Michigan"
+  },
+  {
+   "name": "Davis & Elkins College",
+   "id": "ncaad2m:davis-elkins-college",
+   "city": "Elkins, West Virginia"
+  },
+  {
+   "name": "Delta State University",
+   "id": "ncaad2m:delta-state-university",
+   "city": "Cleveland, Mississippi"
+  },
+  {
+   "name": "Dominican University New York",
+   "id": "ncaad2m:dominican-university-new-york",
+   "city": "Orangeburg, New York"
+  },
+  {
+   "name": "Dominican University of California",
+   "id": "ncaad2m:dominican-university-of-california",
+   "city": "San Rafael, California"
+  },
+  {
+   "name": "Drury University",
+   "id": "ncaad2m:drury-university",
+   "city": "Springfield, Missouri"
+  },
+  {
+   "name": "East Stroudsburg University of Pennsylvania",
+   "id": "ncaad2m:east-stroudsburg-university-of-pennsylvania",
+   "city": "East Stroudsburg, Pennsylvania"
+  },
+  {
+   "name": "Eckerd College",
+   "id": "ncaad2m:eckerd-college",
+   "city": "St. Petersburg, Florida"
+  },
+  {
+   "name": "Embry–Riddle Aeronautical University",
+   "id": "ncaad2m:embry-riddle-aeronautical-university",
+   "city": "Daytona Beach, Florida"
+  },
+  {
+   "name": "Emmanuel University",
+   "id": "ncaad2m:emmanuel-university",
+   "city": "Franklin Springs, Georgia"
+  },
+  {
+   "name": "Emory and Henry University",
+   "id": "ncaad2m:emory-and-henry-university",
+   "city": "Emory, Virginia"
+  },
+  {
+   "name": "Erskine College",
+   "id": "ncaad2m:erskine-college",
+   "city": "Due West, South Carolina"
+  },
+  {
+   "name": "Felician University",
+   "id": "ncaad2m:felician-university",
+   "city": "Rutherford, New Jersey"
+  },
+  {
+   "name": "Flagler College",
+   "id": "ncaad2m:flagler-college",
+   "city": "St. Augustine, Florida"
+  },
+  {
+   "name": "Florida Institute of Technology",
+   "id": "ncaad2m:florida-institute-of-technology",
+   "city": "Melbourne, Florida"
+  },
+  {
+   "name": "Florida Southern College",
+   "id": "ncaad2m:florida-southern-college",
+   "city": "Lakeland, Florida"
+  },
+  {
+   "name": "Fort Hays State University",
+   "id": "ncaad2m:fort-hays-state-university",
+   "city": "Hays, Kansas"
+  },
+  {
+   "name": "Fort Lewis College",
+   "id": "ncaad2m:fort-lewis-college",
+   "city": "Durango, Colorado"
+  },
+  {
+   "name": "Francis Marion University",
+   "id": "ncaad2m:francis-marion-university",
+   "city": "Florence, South Carolina"
+  },
+  {
+   "name": "Franklin Pierce University",
+   "id": "ncaad2m:franklin-pierce-university",
+   "city": "Rindge, New Hampshire"
+  },
+  {
+   "name": "Fresno Pacific University",
+   "id": "ncaad2m:fresno-pacific-university",
+   "city": "Fresno, California"
+  },
+  {
+   "name": "Frostburg State University",
+   "id": "ncaad2m:frostburg-state-university",
+   "city": "Frostburg, Maryland"
+  },
+  {
+   "name": "Gannon University",
+   "id": "ncaad2m:gannon-university",
+   "city": "Erie, Pennsylvania"
+  },
+  {
+   "name": "Georgia Southwestern State University",
+   "id": "ncaad2m:georgia-southwestern-state-university",
+   "city": "Americus, Georgia"
+  },
+  {
+   "name": "Georgian Court University",
+   "id": "ncaad2m:georgian-court-university",
+   "city": "Lakewood, New Jersey"
+  },
+  {
+   "name": "Goldey–Beacom College",
+   "id": "ncaad2m:goldey-beacom-college",
+   "city": "Pike Creek Valley, Delaware"
+  },
+  {
+   "name": "Harding University",
+   "id": "ncaad2m:harding-university",
+   "city": "Searcy, Arkansas"
+  },
+  {
+   "name": "Hawai'i Pacific University",
+   "id": "ncaad2m:hawai-i-pacific-university",
+   "city": "Honolulu, Hawai'i"
+  },
+  {
+   "name": "Holy Family University",
+   "id": "ncaad2m:holy-family-university",
+   "city": "Philadelphia, Pennsylvania"
+  },
+  {
+   "name": "Jessup University",
+   "id": "ncaad2m:jessup-university",
+   "city": "Rocklin, California"
+  },
+  {
+   "name": "Kentucky Wesleyan College",
+   "id": "ncaad2m:kentucky-wesleyan-college",
+   "city": "Owensboro, Kentucky"
+  },
+  {
+   "name": "King University",
+   "id": "ncaad2m:king-university",
+   "city": "Bristol, Tennessee"
+  },
+  {
+   "name": "Lake Erie College",
+   "id": "ncaad2m:lake-erie-college",
+   "city": "Painesville, Ohio"
+  },
+  {
+   "name": "Lander University",
+   "id": "ncaad2m:lander-university",
+   "city": "Greenwood, South Carolina"
+  },
+  {
+   "name": "Lee University",
+   "id": "ncaad2m:lee-university",
+   "city": "Cleveland, Tennessee"
+  },
+  {
+   "name": "Lees–McRae College",
+   "id": "ncaad2m:lees-mcrae-college",
+   "city": "Banner Elk, North Carolina"
+  },
+  {
+   "name": "Lenoir–Rhyne University",
+   "id": "ncaad2m:lenoir-rhyne-university",
+   "city": "Hickory, North Carolina"
+  },
+  {
+   "name": "Lewis University",
+   "id": "ncaad2m:lewis-university",
+   "city": "Romeoville, Illinois"
+  },
+  {
+   "name": "Lincoln Memorial University",
+   "id": "ncaad2m:lincoln-memorial-university",
+   "city": "Harrogate, Tennessee"
+  },
+  {
+   "name": "Lincoln University",
+   "id": "ncaad2m:lincoln-university",
+   "city": "Jefferson City, Missouri"
+  },
+  {
+   "name": "Lubbock Christian University",
+   "id": "ncaad2m:lubbock-christian-university",
+   "city": "Lubbock, Texas"
+  },
+  {
+   "name": "Lynn University",
+   "id": "ncaad2m:lynn-university",
+   "city": "Boca Raton, Florida"
+  },
+  {
+   "name": "Malone University",
+   "id": "ncaad2m:malone-university",
+   "city": "Canton, Ohio"
+  },
+  {
+   "name": "Mars Hill University",
+   "id": "ncaad2m:mars-hill-university",
+   "city": "Mars Hill, North Carolina"
+  },
+  {
+   "name": "Maryville University",
+   "id": "ncaad2m:maryville-university",
+   "city": "St. Louis, Missouri"
+  },
+  {
+   "name": "McKendree University",
+   "id": "ncaad2m:mckendree-university",
+   "city": "Lebanon, Illinois"
+  },
+  {
+   "name": "Mercy University",
+   "id": "ncaad2m:mercy-university",
+   "city": "Dobbs Ferry, New York"
+  },
+  {
+   "name": "Metropolitan State University of Denver",
+   "id": "ncaad2m:metropolitan-state-university-of-denver",
+   "city": "Denver, Colorado"
+  },
+  {
+   "name": "Midwestern State University",
+   "id": "ncaad2m:midwestern-state-university",
+   "city": "Wichita Falls, Texas"
+  },
+  {
+   "name": "Millersville University of Pennsylvania",
+   "id": "ncaad2m:millersville-university-of-pennsylvania",
+   "city": "Millersville, Pennsylvania"
+  },
+  {
+   "name": "Mississippi Christian University",
+   "id": "ncaad2m:mississippi-christian-university",
+   "city": "Clinton, Mississippi"
+  },
+  {
+   "name": "Missouri University of Science and Technology",
+   "id": "ncaad2m:missouri-university-of-science-and-technology",
+   "city": "Rolla, Missouri"
+  },
+  {
+   "name": "Molloy University",
+   "id": "ncaad2m:molloy-university",
+   "city": "Rockville Centre, New York"
+  },
+  {
+   "name": "Newberry College",
+   "id": "ncaad2m:newberry-college",
+   "city": "Newberry, South Carolina"
+  },
+  {
+   "name": "Newman University",
+   "id": "ncaad2m:newman-university",
+   "city": "Wichita, Kansas"
+  },
+  {
+   "name": "North Greenville University",
+   "id": "ncaad2m:north-greenville-university",
+   "city": "Tigerville, South Carolina"
+  },
+  {
+   "name": "Northeastern State University",
+   "id": "ncaad2m:northeastern-state-university",
+   "city": "Tahlequah, Oklahoma"
+  },
+  {
+   "name": "Northern Michigan University",
+   "id": "ncaad2m:northern-michigan-university",
+   "city": "Marquette, Michigan"
+  },
+  {
+   "name": "Northwest Nazarene University",
+   "id": "ncaad2m:northwest-nazarene-university",
+   "city": "Nampa, Idaho"
+  },
+  {
+   "name": "Northwood University",
+   "id": "ncaad2m:northwood-university",
+   "city": "Midland, Michigan"
+  },
+  {
+   "name": "Nova Southeastern University",
+   "id": "ncaad2m:nova-southeastern-university",
+   "city": "Davie, Florida"
+  },
+  {
+   "name": "Ohio Dominican University",
+   "id": "ncaad2m:ohio-dominican-university",
+   "city": "Columbus, Ohio"
+  },
+  {
+   "name": "Oklahoma Christian University",
+   "id": "ncaad2m:oklahoma-christian-university",
+   "city": "Oklahoma City, Oklahoma"
+  },
+  {
+   "name": "Ouachita Baptist University",
+   "id": "ncaad2m:ouachita-baptist-university",
+   "city": "Arkadelphia, Arkansas"
+  },
+  {
+   "name": "Pace University",
+   "id": "ncaad2m:pace-university",
+   "city": "Pleasantville, New York"
+  },
+  {
+   "name": "Palm Beach Atlantic University",
+   "id": "ncaad2m:palm-beach-atlantic-university",
+   "city": "West Palm Beach, Florida"
+  },
+  {
+   "name": "Pennsylvania Western University, California (PennWest California)",
+   "id": "ncaad2m:pennsylvania-western-university-california-pennwest-california",
+   "city": "California, Pennsylvania"
+  },
+  {
+   "name": "Point Loma Nazarene University",
+   "id": "ncaad2m:point-loma-nazarene-university",
+   "city": "San Diego, California"
+  },
+  {
+   "name": "Point Park University",
+   "id": "ncaad2m:point-park-university",
+   "city": "Pittsburgh, Pennsylvania"
+  },
+  {
+   "name": "Post University",
+   "id": "ncaad2m:post-university",
+   "city": "Waterbury, Connecticut"
+  },
+  {
+   "name": "Purdue University Northwest",
+   "id": "ncaad2m:purdue-university-northwest",
+   "city": "Hammond, Indiana"
+  },
+  {
+   "name": "Queens College",
+   "id": "ncaad2m:queens-college",
+   "city": "Flushing, New York"
+  },
+  {
+   "name": "Quincy University",
+   "id": "ncaad2m:quincy-university",
+   "city": "Quincy, Illinois"
+  },
+  {
+   "name": "Regis University",
+   "id": "ncaad2m:regis-university",
+   "city": "Denver, Colorado"
+  },
+  {
+   "name": "Roberts Wesleyan University",
+   "id": "ncaad2m:roberts-wesleyan-university",
+   "city": "North Chili, New York"
+  },
+  {
+   "name": "Rockhurst University",
+   "id": "ncaad2m:rockhurst-university",
+   "city": "Kansas City, Missouri"
+  },
+  {
+   "name": "Rogers State University",
+   "id": "ncaad2m:rogers-state-university",
+   "city": "Claremore, Oklahoma"
+  },
+  {
+   "name": "Rollins College",
+   "id": "ncaad2m:rollins-college",
+   "city": "Winter Park, Florida"
+  },
+  {
+   "name": "Roosevelt University",
+   "id": "ncaad2m:roosevelt-university",
+   "city": "Chicago, Illinois"
+  },
+  {
+   "name": "Saginaw Valley State University",
+   "id": "ncaad2m:saginaw-valley-state-university",
+   "city": "University Center, Michigan"
+  },
+  {
+   "name": "Saint Leo University",
+   "id": "ncaad2m:saint-leo-university",
+   "city": "St. Leo, Florida"
+  },
+  {
+   "name": "Saint Martin's University",
+   "id": "ncaad2m:saint-martin-s-university",
+   "city": "Lacey, Washington"
+  },
+  {
+   "name": "Saint Michael's College",
+   "id": "ncaad2m:saint-michael-s-college",
+   "city": "Colchester, Vermont"
+  },
+  {
+   "name": "Salem University",
+   "id": "ncaad2m:salem-university",
+   "city": "Salem, West Virginia"
+  },
+  {
+   "name": "Seattle Pacific University",
+   "id": "ncaad2m:seattle-pacific-university",
+   "city": "Seattle, Washington"
+  },
+  {
+   "name": "Seton Hill University",
+   "id": "ncaad2m:seton-hill-university",
+   "city": "Greensburg, Pennsylvania"
+  },
+  {
+   "name": "Shaw University",
+   "id": "ncaad2m:shaw-university",
+   "city": "Raleigh, North Carolina"
+  },
+  {
+   "name": "Shepherd University",
+   "id": "ncaad2m:shepherd-university",
+   "city": "Shepherdstown, West Virginia"
+  },
+  {
+   "name": "Shippensburg University of Pennsylvania",
+   "id": "ncaad2m:shippensburg-university-of-pennsylvania",
+   "city": "Shippensburg, Pennsylvania"
+  },
+  {
+   "name": "Shorter University",
+   "id": "ncaad2m:shorter-university",
+   "city": "Rome, Georgia"
+  },
+  {
+   "name": "Simon Fraser University",
+   "id": "ncaad2m:simon-fraser-university",
+   "city": "Burnaby, British Columbia"
+  },
+  {
+   "name": "Slippery Rock University of Pennsylvania",
+   "id": "ncaad2m:slippery-rock-university-of-pennsylvania",
+   "city": "Slippery Rock, Pennsylvania"
+  },
+  {
+   "name": "South Dakota School of Mines and Technology",
+   "id": "ncaad2m:south-dakota-school-of-mines-and-technology",
+   "city": "Rapid City, South Dakota"
+  },
+  {
+   "name": "Southern Connecticut State University",
+   "id": "ncaad2m:southern-connecticut-state-university",
+   "city": "New Haven, Connecticut"
+  },
+  {
+   "name": "Southern Nazarene University",
+   "id": "ncaad2m:southern-nazarene-university",
+   "city": "Bethany, Oklahoma"
+  },
+  {
+   "name": "Southern New Hampshire University",
+   "id": "ncaad2m:southern-new-hampshire-university",
+   "city": "Manchester, New Hampshire"
+  },
+  {
+   "name": "Southern Wesleyan University",
+   "id": "ncaad2m:southern-wesleyan-university",
+   "city": "Central, South Carolina"
+  },
+  {
+   "name": "Southwest Baptist University",
+   "id": "ncaad2m:southwest-baptist-university",
+   "city": "Bolivar, Missouri"
+  },
+  {
+   "name": "Spring Hill College",
+   "id": "ncaad2m:spring-hill-college",
+   "city": "Mobile, Alabama"
+  },
+  {
+   "name": "St. Cloud State University",
+   "id": "ncaad2m:st-cloud-state-university",
+   "city": "St. Cloud, Minnesota"
+  },
+  {
+   "name": "St. Mary's University",
+   "id": "ncaad2m:st-mary-s-university",
+   "city": "San Antonio, Texas"
+  },
+  {
+   "name": "St. Thomas Aquinas College",
+   "id": "ncaad2m:st-thomas-aquinas-college",
+   "city": "Sparkill, New York"
+  },
+  {
+   "name": "Sul Ross State University",
+   "id": "ncaad2m:sul-ross-state-university",
+   "city": "Alpine, Texas"
+  },
+  {
+   "name": "Texas A&M International University",
+   "id": "ncaad2m:texas-a-m-international-university",
+   "city": "Laredo, Texas"
+  },
+  {
+   "name": "Thomas Jefferson University (Jefferson)",
+   "id": "ncaad2m:thomas-jefferson-university-jefferson",
+   "city": "Philadelphia, Pennsylvania"
+  },
+  {
+   "name": "Thomas More University",
+   "id": "ncaad2m:thomas-more-university",
+   "city": "Crestview Hills, Kentucky"
+  },
+  {
+   "name": "Tiffin University",
+   "id": "ncaad2m:tiffin-university",
+   "city": "Tiffin, Ohio"
+  },
+  {
+   "name": "Trevecca Nazarene University",
+   "id": "ncaad2m:trevecca-nazarene-university",
+   "city": "Nashville, Tennessee"
+  },
+  {
+   "name": "Truman State University",
+   "id": "ncaad2m:truman-state-university",
+   "city": "Kirksville, Missouri"
+  },
+  {
+   "name": "Tusculum College",
+   "id": "ncaad2m:tusculum-college",
+   "city": "Greeneville, Tennessee"
+  },
+  {
+   "name": "Tuskegee University",
+   "id": "ncaad2m:tuskegee-university",
+   "city": "Tuskegee, Alabama"
+  },
+  {
+   "name": "Union University",
+   "id": "ncaad2m:union-university",
+   "city": "Jackson, Tennessee"
+  },
+  {
+   "name": "University of Alabama in Huntsville",
+   "id": "ncaad2m:university-of-alabama-in-huntsville",
+   "city": "Huntsville, Alabama"
+  },
+  {
+   "name": "University of Bridgeport",
+   "id": "ncaad2m:university-of-bridgeport",
+   "city": "Bridgeport, Connecticut"
+  },
+  {
+   "name": "University of California, Merced (UC Merced)",
+   "id": "ncaad2m:university-of-california-merced-uc-merced",
+   "city": "Merced, California"
+  },
+  {
+   "name": "University of Charleston",
+   "id": "ncaad2m:university-of-charleston",
+   "city": "Charleston, West Virginia"
+  },
+  {
+   "name": "University of Colorado Colorado Springs (UCCS)",
+   "id": "ncaad2m:university-of-colorado-colorado-springs-uccs",
+   "city": "Colorado Springs, Colorado"
+  },
+  {
+   "name": "University of Findlay",
+   "id": "ncaad2m:university-of-findlay",
+   "city": "Findlay, Ohio"
+  },
+  {
+   "name": "University of Hawai'i at Hilo",
+   "id": "ncaad2m:university-of-hawai-i-at-hilo",
+   "city": "Hilo, Hawai'i"
+  },
+  {
+   "name": "University of Illinois at Springfield",
+   "id": "ncaad2m:university-of-illinois-at-springfield",
+   "city": "Springfield, Illinois"
+  },
+  {
+   "name": "University of Indianapolis",
+   "id": "ncaad2m:university-of-indianapolis",
+   "city": "Indianapolis, Indiana"
+  },
+  {
+   "name": "University of Jamestown",
+   "id": "ncaad2m:university-of-jamestown",
+   "city": "Jamestown, North Dakota"
+  },
+  {
+   "name": "University of Missouri–St. Louis",
+   "id": "ncaad2m:university-of-missouri-st-louis",
+   "city": "St. Louis, Missouri"
+  },
+  {
+   "name": "University of Montevallo",
+   "id": "ncaad2m:university-of-montevallo",
+   "city": "Montevallo, Alabama"
+  },
+  {
+   "name": "University of Mount Olive",
+   "id": "ncaad2m:university-of-mount-olive",
+   "city": "Mount Olive, North Carolina"
+  },
+  {
+   "name": "University of North Georgia",
+   "id": "ncaad2m:university-of-north-georgia",
+   "city": "Dahlonega, Georgia"
+  },
+  {
+   "name": "University of Pittsburgh at Johnstown",
+   "id": "ncaad2m:university-of-pittsburgh-at-johnstown",
+   "city": "Johnstown, Pennsylvania"
+  },
+  {
+   "name": "University of Puerto Rico at Bayamón",
+   "id": "ncaad2m:university-of-puerto-rico-at-bayamon",
+   "city": "Bayamón, Puerto Rico"
+  },
+  {
+   "name": "University of South Carolina Aiken",
+   "id": "ncaad2m:university-of-south-carolina-aiken",
+   "city": "Aiken, South Carolina"
+  },
+  {
+   "name": "University of Tampa",
+   "id": "ncaad2m:university-of-tampa",
+   "city": "Tampa, Florida"
+  },
+  {
+   "name": "University of Texas at Dallas",
+   "id": "ncaad2m:university-of-texas-at-dallas",
+   "city": "Richardson, Texas"
+  },
+  {
+   "name": "University of Texas at Tyler",
+   "id": "ncaad2m:university-of-texas-at-tyler",
+   "city": "Tyler, Texas"
+  },
+  {
+   "name": "University of the District of Columbia",
+   "id": "ncaad2m:university-of-the-district-of-columbia",
+   "city": "Washington, District of Columbia"
+  },
+  {
+   "name": "University of West Alabama",
+   "id": "ncaad2m:university-of-west-alabama",
+   "city": "Livingston, Alabama"
+  },
+  {
+   "name": "University of Wisconsin–Parkside (Parkside)",
+   "id": "ncaad2m:university-of-wisconsin-parkside-parkside",
+   "city": "Kenosha, Wisconsin"
+  },
+  {
+   "name": "Upper Iowa University",
+   "id": "ncaad2m:upper-iowa-university",
+   "city": "Fayette, Iowa"
+  },
+  {
+   "name": "Vanguard University",
+   "id": "ncaad2m:vanguard-university",
+   "city": "Costa Mesa, California"
+  },
+  {
+   "name": "Virginia State University",
+   "id": "ncaad2m:virginia-state-university",
+   "city": "Ettrick, Virginia"
+  },
+  {
+   "name": "Walsh University",
+   "id": "ncaad2m:walsh-university",
+   "city": "North Canton, Ohio"
+  },
+  {
+   "name": "West Chester University",
+   "id": "ncaad2m:west-chester-university",
+   "city": "West Chester, Pennsylvania"
+  },
+  {
+   "name": "West Liberty University",
+   "id": "ncaad2m:west-liberty-university",
+   "city": "West Liberty, West Virginia"
+  },
+  {
+   "name": "West Texas A&M University",
+   "id": "ncaad2m:west-texas-a-m-university",
+   "city": "Canyon, Texas"
+  },
+  {
+   "name": "West Virginia Wesleyan College",
+   "id": "ncaad2m:west-virginia-wesleyan-college",
+   "city": "Buckhannon, West Virginia"
+  },
+  {
+   "name": "Western Oregon University",
+   "id": "ncaad2m:western-oregon-university",
+   "city": "Monmouth, Oregon"
+  },
+  {
+   "name": "Western Washington University",
+   "id": "ncaad2m:western-washington-university",
+   "city": "Bellingham, Washington"
+  },
+  {
+   "name": "Westminster University",
+   "id": "ncaad2m:westminster-university",
+   "city": "Salt Lake City, Utah"
+  },
+  {
+   "name": "Westmont College",
+   "id": "ncaad2m:westmont-college",
+   "city": "Santa Barbara, California"
+  },
+  {
+   "name": "Wheeling University",
+   "id": "ncaad2m:wheeling-university",
+   "city": "Wheeling, West Virginia"
+  },
+  {
+   "name": "William Jewell College",
+   "id": "ncaad2m:william-jewell-college",
+   "city": "Liberty, Missouri"
+  },
+  {
+   "name": "Wilmington University",
+   "id": "ncaad2m:wilmington-university",
+   "city": "New Castle, Delaware"
+  },
+  {
+   "name": "Wingate University",
+   "id": "ncaad2m:wingate-university",
+   "city": "Wingate, North Carolina"
+  },
+  {
+   "name": "Young Harris College",
+   "id": "ncaad2m:young-harris-college",
+   "city": "Young Harris, Georgia"
+  }
+ ],
+ "ncaad2w": [
+  {
+   "name": "Adams State University",
+   "id": "ncaad2w:adams-state-university",
+   "city": "Alamosa, Colorado"
+  },
+  {
+   "name": "Adelphi University",
+   "id": "ncaad2w:adelphi-university",
+   "city": "Garden City, New York"
+  },
+  {
+   "name": "Allen University",
+   "id": "ncaad2w:allen-university",
+   "city": "Columbia, South Carolina"
+  },
+  {
+   "name": "American International College",
+   "id": "ncaad2w:american-international-college",
+   "city": "Springfield, Massachusetts"
+  },
+  {
+   "name": "Anderson University",
+   "id": "ncaad2w:anderson-university",
+   "city": "Anderson, South Carolina"
+  },
+  {
+   "name": "Angelo State University",
+   "id": "ncaad2w:angelo-state-university",
+   "city": "San Angelo, Texas"
+  },
+  {
+   "name": "Ashland University",
+   "id": "ncaad2w:ashland-university",
+   "city": "Ashland, Ohio"
+  },
+  {
+   "name": "Assumption University",
+   "id": "ncaad2w:assumption-university",
+   "city": "Worcester, Massachusetts"
+  },
+  {
+   "name": "Auburn University at Montgomery",
+   "id": "ncaad2w:auburn-university-at-montgomery",
+   "city": "Montgomery, Alabama"
+  },
+  {
+   "name": "Augustana University",
+   "id": "ncaad2w:augustana-university",
+   "city": "Sioux Falls, South Dakota"
+  },
+  {
+   "name": "Barry University",
+   "id": "ncaad2w:barry-university",
+   "city": "Miami Shores, Florida"
+  },
+  {
+   "name": "Barton College",
+   "id": "ncaad2w:barton-college",
+   "city": "Wilson, North Carolina"
+  },
+  {
+   "name": "Belmont Abbey College",
+   "id": "ncaad2w:belmont-abbey-college",
+   "city": "Belmont, North Carolina"
+  },
+  {
+   "name": "Bemidji State University",
+   "id": "ncaad2w:bemidji-state-university",
+   "city": "Bemidji, Minnesota"
+  },
+  {
+   "name": "Bentley University",
+   "id": "ncaad2w:bentley-university",
+   "city": "Waltham, Massachusetts"
+  },
+  {
+   "name": "Biola University",
+   "id": "ncaad2w:biola-university",
+   "city": "La Mirada, California"
+  },
+  {
+   "name": "Black Hills State University",
+   "id": "ncaad2w:black-hills-state-university",
+   "city": "Spearfish, South Dakota"
+  },
+  {
+   "name": "Bluefield State University",
+   "id": "ncaad2w:bluefield-state-university",
+   "city": "Bluefield, West Virginia"
+  },
+  {
+   "name": "Caldwell University",
+   "id": "ncaad2w:caldwell-university",
+   "city": "Caldwell, New Jersey"
+  },
+  {
+   "name": "California State Polytechnic University, Humboldt (Cal Poly Humboldt)",
+   "id": "ncaad2w:california-state-polytechnic-university-humboldt-cal-poly-humboldt",
+   "city": "Arcata, California"
+  },
+  {
+   "name": "California State Polytechnic University, Pomona (Cal Poly Pomona)",
+   "id": "ncaad2w:california-state-polytechnic-university-pomona-cal-poly-pomona",
+   "city": "Pomona, California"
+  },
+  {
+   "name": "California State University San Marcos",
+   "id": "ncaad2w:california-state-university-san-marcos",
+   "city": "San Marcos, California"
+  },
+  {
+   "name": "California State University, Chico (Chico State)",
+   "id": "ncaad2w:california-state-university-chico-chico-state",
+   "city": "Chico, California"
+  },
+  {
+   "name": "California State University, Dominguez Hills",
+   "id": "ncaad2w:california-state-university-dominguez-hills",
+   "city": "Carson, California"
+  },
+  {
+   "name": "California State University, East Bay",
+   "id": "ncaad2w:california-state-university-east-bay",
+   "city": "Hayward, California"
+  },
+  {
+   "name": "California State University, Los Angeles",
+   "id": "ncaad2w:california-state-university-los-angeles",
+   "city": "Los Angeles, California"
+  },
+  {
+   "name": "California State University, Monterey Bay",
+   "id": "ncaad2w:california-state-university-monterey-bay",
+   "city": "Seaside, California"
+  },
+  {
+   "name": "California State University, San Bernardino",
+   "id": "ncaad2w:california-state-university-san-bernardino",
+   "city": "San Bernardino, California"
+  },
+  {
+   "name": "California State University, Stanislaus",
+   "id": "ncaad2w:california-state-university-stanislaus",
+   "city": "Turlock, California"
+  },
+  {
+   "name": "Carson–Newman University",
+   "id": "ncaad2w:carson-newman-university",
+   "city": "Jefferson City, Tennessee"
+  },
+  {
+   "name": "Catawba College",
+   "id": "ncaad2w:catawba-college",
+   "city": "Salisbury, North Carolina"
+  },
+  {
+   "name": "Cedarville University",
+   "id": "ncaad2w:cedarville-university",
+   "city": "Cedarville, Ohio"
+  },
+  {
+   "name": "Central Washington University",
+   "id": "ncaad2w:central-washington-university",
+   "city": "Ellensburg, Washington"
+  },
+  {
+   "name": "Chaminade University of Honolulu",
+   "id": "ncaad2w:chaminade-university-of-honolulu",
+   "city": "Honolulu, Hawai'i"
+  },
+  {
+   "name": "Chestnut Hill College",
+   "id": "ncaad2w:chestnut-hill-college",
+   "city": "Philadelphia, Pennsylvania"
+  },
+  {
+   "name": "Chowan University",
+   "id": "ncaad2w:chowan-university",
+   "city": "Murfreesboro, North Carolina"
+  },
+  {
+   "name": "Christian Brothers University",
+   "id": "ncaad2w:christian-brothers-university",
+   "city": "Memphis, Tennessee"
+  },
+  {
+   "name": "Clayton State University",
+   "id": "ncaad2w:clayton-state-university",
+   "city": "Morrow, Georgia"
+  },
+  {
+   "name": "Coker University",
+   "id": "ncaad2w:coker-university",
+   "city": "Hartsville, South Carolina"
+  },
+  {
+   "name": "College of Staten Island",
+   "id": "ncaad2w:college-of-staten-island",
+   "city": "Staten Island, New York"
+  },
+  {
+   "name": "Colorado Christian University",
+   "id": "ncaad2w:colorado-christian-university",
+   "city": "Lakewood, Colorado"
+  },
+  {
+   "name": "Colorado Mesa University",
+   "id": "ncaad2w:colorado-mesa-university",
+   "city": "Grand Junction, Colorado"
+  },
+  {
+   "name": "Colorado School of Mines",
+   "id": "ncaad2w:colorado-school-of-mines",
+   "city": "Golden, Colorado"
+  },
+  {
+   "name": "Colorado State University–Pueblo",
+   "id": "ncaad2w:colorado-state-university-pueblo",
+   "city": "Pueblo, Colorado"
+  },
+  {
+   "name": "Columbus State University",
+   "id": "ncaad2w:columbus-state-university",
+   "city": "Columbus, Georgia"
+  },
+  {
+   "name": "Commonwealth University-Bloomsburg",
+   "id": "ncaad2w:commonwealth-university-bloomsburg",
+   "city": "Bloomsburg, Pennsylvania"
+  },
+  {
+   "name": "Commonwealth University-Lock Haven",
+   "id": "ncaad2w:commonwealth-university-lock-haven",
+   "city": "Lock Haven, Pennsylvania"
+  },
+  {
+   "name": "Commonwealth University-Mansfield",
+   "id": "ncaad2w:commonwealth-university-mansfield",
+   "city": "Mansfield, Pennsylvania"
+  },
+  {
+   "name": "Concord University",
+   "id": "ncaad2w:concord-university",
+   "city": "Athens, West Virginia"
+  },
+  {
+   "name": "Concordia University–Irvine",
+   "id": "ncaad2w:concordia-university-irvine",
+   "city": "Irvine, California"
+  },
+  {
+   "name": "Concordia University–St. Paul",
+   "id": "ncaad2w:concordia-university-st-paul",
+   "city": "St. Paul, Minnesota"
+  },
+  {
+   "name": "Converse University",
+   "id": "ncaad2w:converse-university",
+   "city": "Spartanburg, South Carolina"
+  },
+  {
+   "name": "D'Youville University",
+   "id": "ncaad2w:d-youville-university",
+   "city": "Buffalo, New York"
+  },
+  {
+   "name": "Daemen University",
+   "id": "ncaad2w:daemen-university",
+   "city": "Amherst, New York"
+  },
+  {
+   "name": "Dallas Baptist University",
+   "id": "ncaad2w:dallas-baptist-university",
+   "city": "Dallas, Texas"
+  },
+  {
+   "name": "Davenport University",
+   "id": "ncaad2w:davenport-university",
+   "city": "Grand Rapids, Michigan"
+  },
+  {
+   "name": "Davis & Elkins College",
+   "id": "ncaad2w:davis-elkins-college",
+   "city": "Elkins, West Virginia"
+  },
+  {
+   "name": "Delta State University",
+   "id": "ncaad2w:delta-state-university",
+   "city": "Cleveland, Mississippi"
+  },
+  {
+   "name": "Dominican University New York",
+   "id": "ncaad2w:dominican-university-new-york",
+   "city": "Orangeburg, New York"
+  },
+  {
+   "name": "Dominican University of California",
+   "id": "ncaad2w:dominican-university-of-california",
+   "city": "San Rafael, California"
+  },
+  {
+   "name": "Drury University",
+   "id": "ncaad2w:drury-university",
+   "city": "Springfield, Missouri"
+  },
+  {
+   "name": "East Central University",
+   "id": "ncaad2w:east-central-university",
+   "city": "Ada, Oklahoma"
+  },
+  {
+   "name": "East Stroudsburg University of Pennsylvania",
+   "id": "ncaad2w:east-stroudsburg-university-of-pennsylvania",
+   "city": "East Stroudsburg, Pennsylvania"
+  },
+  {
+   "name": "Eastern New Mexico University",
+   "id": "ncaad2w:eastern-new-mexico-university",
+   "city": "Portales, New Mexico"
+  },
+  {
+   "name": "Eckerd College",
+   "id": "ncaad2w:eckerd-college",
+   "city": "St. Petersburg, Florida"
+  },
+  {
+   "name": "Edward Waters University",
+   "id": "ncaad2w:edward-waters-university",
+   "city": "Jacksonville, Florida"
+  },
+  {
+   "name": "Embry–Riddle Aeronautical University",
+   "id": "ncaad2w:embry-riddle-aeronautical-university",
+   "city": "Daytona Beach, Florida"
+  },
+  {
+   "name": "Emmanuel University",
+   "id": "ncaad2w:emmanuel-university",
+   "city": "Franklin Springs, Georgia"
+  },
+  {
+   "name": "Emory and Henry University",
+   "id": "ncaad2w:emory-and-henry-university",
+   "city": "Emory, Virginia"
+  },
+  {
+   "name": "Emporia State University",
+   "id": "ncaad2w:emporia-state-university",
+   "city": "Emporia, Kansas"
+  },
+  {
+   "name": "Erskine College",
+   "id": "ncaad2w:erskine-college",
+   "city": "Due West, South Carolina"
+  },
+  {
+   "name": "Fairmont State University",
+   "id": "ncaad2w:fairmont-state-university",
+   "city": "Fairmont, West Virginia"
+  },
+  {
+   "name": "Felician University",
+   "id": "ncaad2w:felician-university",
+   "city": "Rutherford, New Jersey"
+  },
+  {
+   "name": "Ferris State University",
+   "id": "ncaad2w:ferris-state-university",
+   "city": "Big Rapids, Michigan"
+  },
+  {
+   "name": "Flagler College",
+   "id": "ncaad2w:flagler-college",
+   "city": "St. Augustine, Florida"
+  },
+  {
+   "name": "Florida Institute of Technology",
+   "id": "ncaad2w:florida-institute-of-technology",
+   "city": "Melbourne, Florida"
+  },
+  {
+   "name": "Florida Southern College",
+   "id": "ncaad2w:florida-southern-college",
+   "city": "Lakeland, Florida"
+  },
+  {
+   "name": "Fort Hays State University",
+   "id": "ncaad2w:fort-hays-state-university",
+   "city": "Hays, Kansas"
+  },
+  {
+   "name": "Fort Lewis College",
+   "id": "ncaad2w:fort-lewis-college",
+   "city": "Durango, Colorado"
+  },
+  {
+   "name": "Francis Marion University",
+   "id": "ncaad2w:francis-marion-university",
+   "city": "Florence, South Carolina"
+  },
+  {
+   "name": "Franklin Pierce University",
+   "id": "ncaad2w:franklin-pierce-university",
+   "city": "Rindge, New Hampshire"
+  },
+  {
+   "name": "Fresno Pacific University",
+   "id": "ncaad2w:fresno-pacific-university",
+   "city": "Fresno, California"
+  },
+  {
+   "name": "Frostburg State University",
+   "id": "ncaad2w:frostburg-state-university",
+   "city": "Frostburg, Maryland"
+  },
+  {
+   "name": "Gannon University",
+   "id": "ncaad2w:gannon-university",
+   "city": "Erie, Pennsylvania"
+  },
+  {
+   "name": "Georgia College & State University",
+   "id": "ncaad2w:georgia-college-state-university",
+   "city": "Milledgeville, Georgia"
+  },
+  {
+   "name": "Georgia Southwestern State University",
+   "id": "ncaad2w:georgia-southwestern-state-university",
+   "city": "Americus, Georgia"
+  },
+  {
+   "name": "Georgian Court University",
+   "id": "ncaad2w:georgian-court-university",
+   "city": "Lakewood, New Jersey"
+  },
+  {
+   "name": "Goldey–Beacom College",
+   "id": "ncaad2w:goldey-beacom-college",
+   "city": "Pike Creek Valley, Delaware"
+  },
+  {
+   "name": "Grand Valley State University",
+   "id": "ncaad2w:grand-valley-state-university",
+   "city": "Allendale, Michigan"
+  },
+  {
+   "name": "Harding University",
+   "id": "ncaad2w:harding-university",
+   "city": "Searcy, Arkansas"
+  },
+  {
+   "name": "Hawai'i Pacific University",
+   "id": "ncaad2w:hawai-i-pacific-university",
+   "city": "Honolulu, Hawai'i"
+  },
+  {
+   "name": "Holy Family University",
+   "id": "ncaad2w:holy-family-university",
+   "city": "Philadelphia, Pennsylvania"
+  },
+  {
+   "name": "Indiana University of Pennsylvania",
+   "id": "ncaad2w:indiana-university-of-pennsylvania",
+   "city": "Indiana, Pennsylvania"
+  },
+  {
+   "name": "Jessup University",
+   "id": "ncaad2w:jessup-university",
+   "city": "Rocklin, California"
+  },
+  {
+   "name": "Kentucky Wesleyan College",
+   "id": "ncaad2w:kentucky-wesleyan-college",
+   "city": "Owensboro, Kentucky"
+  },
+  {
+   "name": "King University",
+   "id": "ncaad2w:king-university",
+   "city": "Bristol, Tennessee"
+  },
+  {
+   "name": "Kutztown University of Pennsylvania",
+   "id": "ncaad2w:kutztown-university-of-pennsylvania",
+   "city": "Kutztown, Pennsylvania"
+  },
+  {
+   "name": "Lake Erie College",
+   "id": "ncaad2w:lake-erie-college",
+   "city": "Painesville, Ohio"
+  },
+  {
+   "name": "Lander University",
+   "id": "ncaad2w:lander-university",
+   "city": "Greenwood, South Carolina"
+  },
+  {
+   "name": "Lee University",
+   "id": "ncaad2w:lee-university",
+   "city": "Cleveland, Tennessee"
+  },
+  {
+   "name": "Lees–McRae College",
+   "id": "ncaad2w:lees-mcrae-college",
+   "city": "Banner Elk, North Carolina"
+  },
+  {
+   "name": "Lenoir–Rhyne University",
+   "id": "ncaad2w:lenoir-rhyne-university",
+   "city": "Hickory, North Carolina"
+  },
+  {
+   "name": "Lewis University",
+   "id": "ncaad2w:lewis-university",
+   "city": "Romeoville, Illinois"
+  },
+  {
+   "name": "Lincoln Memorial University",
+   "id": "ncaad2w:lincoln-memorial-university",
+   "city": "Harrogate, Tennessee"
+  },
+  {
+   "name": "Lincoln University (Missouri)",
+   "id": "ncaad2w:lincoln-university-missouri",
+   "city": "Jefferson City, Missouri"
+  },
+  {
+   "name": "Lincoln University (Pennsylvania)",
+   "id": "ncaad2w:lincoln-university-pennsylvania",
+   "city": "Chester County, Pennsylvania"
+  },
+  {
+   "name": "Lubbock Christian University",
+   "id": "ncaad2w:lubbock-christian-university",
+   "city": "Lubbock, Texas"
+  },
+  {
+   "name": "Lynn University",
+   "id": "ncaad2w:lynn-university",
+   "city": "Boca Raton, Florida"
+  },
+  {
+   "name": "Malone University",
+   "id": "ncaad2w:malone-university",
+   "city": "Canton, Ohio"
+  },
+  {
+   "name": "Mars Hill University",
+   "id": "ncaad2w:mars-hill-university",
+   "city": "Mars Hill, North Carolina"
+  },
+  {
+   "name": "Maryville University",
+   "id": "ncaad2w:maryville-university",
+   "city": "St. Louis, Missouri"
+  },
+  {
+   "name": "McKendree University",
+   "id": "ncaad2w:mckendree-university",
+   "city": "Lebanon, Illinois"
+  },
+  {
+   "name": "Mercy University",
+   "id": "ncaad2w:mercy-university",
+   "city": "Dobbs Ferry, New York"
+  },
+  {
+   "name": "Metropolitan State University of Denver",
+   "id": "ncaad2w:metropolitan-state-university-of-denver",
+   "city": "Denver, Colorado"
+  },
+  {
+   "name": "Michigan Technological University",
+   "id": "ncaad2w:michigan-technological-university",
+   "city": "Houghton, Michigan"
+  },
+  {
+   "name": "Midwestern State University",
+   "id": "ncaad2w:midwestern-state-university",
+   "city": "Wichita Falls, Texas"
+  },
+  {
+   "name": "Millersville University of Pennsylvania",
+   "id": "ncaad2w:millersville-university-of-pennsylvania",
+   "city": "Millersville, Pennsylvania"
+  },
+  {
+   "name": "Minnesota State University Moorhead",
+   "id": "ncaad2w:minnesota-state-university-moorhead",
+   "city": "Moorhead, Minnesota"
+  },
+  {
+   "name": "Minnesota State University, Mankato",
+   "id": "ncaad2w:minnesota-state-university-mankato",
+   "city": "Mankato, Minnesota"
+  },
+  {
+   "name": "Minot State University",
+   "id": "ncaad2w:minot-state-university",
+   "city": "Minot, North Dakota"
+  },
+  {
+   "name": "Mississippi Christian University",
+   "id": "ncaad2w:mississippi-christian-university",
+   "city": "Clinton, Mississippi"
+  },
+  {
+   "name": "Missouri Southern State University",
+   "id": "ncaad2w:missouri-southern-state-university",
+   "city": "Joplin, Missouri"
+  },
+  {
+   "name": "Missouri University of Science and Technology",
+   "id": "ncaad2w:missouri-university-of-science-and-technology",
+   "city": "Rolla, Missouri"
+  },
+  {
+   "name": "Missouri Western State University",
+   "id": "ncaad2w:missouri-western-state-university",
+   "city": "St. Joseph, Missouri"
+  },
+  {
+   "name": "Molloy University",
+   "id": "ncaad2w:molloy-university",
+   "city": "Rockville Centre, New York"
+  },
+  {
+   "name": "Montana State University Billings",
+   "id": "ncaad2w:montana-state-university-billings",
+   "city": "Billings, Montana"
+  },
+  {
+   "name": "New Mexico Highlands University",
+   "id": "ncaad2w:new-mexico-highlands-university",
+   "city": "Las Vegas, New Mexico"
+  },
+  {
+   "name": "Newberry College",
+   "id": "ncaad2w:newberry-college",
+   "city": "Newberry, South Carolina"
+  },
+  {
+   "name": "Newman University",
+   "id": "ncaad2w:newman-university",
+   "city": "Wichita, Kansas"
+  },
+  {
+   "name": "North Greenville University",
+   "id": "ncaad2w:north-greenville-university",
+   "city": "Tigerville, South Carolina"
+  },
+  {
+   "name": "Northeastern State University",
+   "id": "ncaad2w:northeastern-state-university",
+   "city": "Tahlequah, Oklahoma"
+  },
+  {
+   "name": "Northern Michigan University",
+   "id": "ncaad2w:northern-michigan-university",
+   "city": "Marquette, Michigan"
+  },
+  {
+   "name": "Northern State University",
+   "id": "ncaad2w:northern-state-university",
+   "city": "Aberdeen, South Dakota"
+  },
+  {
+   "name": "Northwest Missouri State University",
+   "id": "ncaad2w:northwest-missouri-state-university",
+   "city": "Missouri, Missouri"
+  },
+  {
+   "name": "Northwest Nazarene University",
+   "id": "ncaad2w:northwest-nazarene-university",
+   "city": "Nampa, Idaho"
+  },
+  {
+   "name": "Northwestern Oklahoma State University",
+   "id": "ncaad2w:northwestern-oklahoma-state-university",
+   "city": "Alva, Oklahoma"
+  },
+  {
+   "name": "Northwood University",
+   "id": "ncaad2w:northwood-university",
+   "city": "Midland, Michigan"
+  },
+  {
+   "name": "Nova Southeastern University",
+   "id": "ncaad2w:nova-southeastern-university",
+   "city": "Davie, Florida"
+  },
+  {
+   "name": "Ohio Dominican University",
+   "id": "ncaad2w:ohio-dominican-university",
+   "city": "Columbus, Ohio"
+  },
+  {
+   "name": "Oklahoma Baptist University",
+   "id": "ncaad2w:oklahoma-baptist-university",
+   "city": "Shawnee, Oklahoma"
+  },
+  {
+   "name": "Oklahoma Christian University",
+   "id": "ncaad2w:oklahoma-christian-university",
+   "city": "Oklahoma City, Oklahoma"
+  },
+  {
+   "name": "Ouachita Baptist University",
+   "id": "ncaad2w:ouachita-baptist-university",
+   "city": "Arkadelphia, Arkansas"
+  },
+  {
+   "name": "Pace University",
+   "id": "ncaad2w:pace-university",
+   "city": "Pleasantville, New York"
+  },
+  {
+   "name": "Palm Beach Atlantic University",
+   "id": "ncaad2w:palm-beach-atlantic-university",
+   "city": "West Palm Beach, Florida"
+  },
+  {
+   "name": "Pennsylvania Western University – California (PennWest California)",
+   "id": "ncaad2w:pennsylvania-western-university-california-pennwest-california",
+   "city": "California, Pennsylvania"
+  },
+  {
+   "name": "Pennsylvania Western University – Clarion (PennWest Clarion)",
+   "id": "ncaad2w:pennsylvania-western-university-clarion-pennwest-clarion",
+   "city": "California, Pennsylvania"
+  },
+  {
+   "name": "Pennsylvania Western University – Edinboro (PennWest Edinboro)",
+   "id": "ncaad2w:pennsylvania-western-university-edinboro-pennwest-edinboro",
+   "city": "Edinboro, Pennsylvania"
+  },
+  {
+   "name": "Point Loma Nazarene University",
+   "id": "ncaad2w:point-loma-nazarene-university",
+   "city": "San Diego, California"
+  },
+  {
+   "name": "Point Park University",
+   "id": "ncaad2w:point-park-university",
+   "city": "Pittsburgh, Pennsylvania"
+  },
+  {
+   "name": "Post University",
+   "id": "ncaad2w:post-university",
+   "city": "Waterbury, Connecticut"
+  },
+  {
+   "name": "Purdue University Northwest",
+   "id": "ncaad2w:purdue-university-northwest",
+   "city": "Hammond, Indiana"
+  },
+  {
+   "name": "Queens College",
+   "id": "ncaad2w:queens-college",
+   "city": "Flushing, New York"
+  },
+  {
+   "name": "Quincy University",
+   "id": "ncaad2w:quincy-university",
+   "city": "Quincy, Illinois"
+  },
+  {
+   "name": "Regis University",
+   "id": "ncaad2w:regis-university",
+   "city": "Denver, Colorado"
+  },
+  {
+   "name": "Roberts Wesleyan University",
+   "id": "ncaad2w:roberts-wesleyan-university",
+   "city": "North Chili, New York"
+  },
+  {
+   "name": "Rockhurst University",
+   "id": "ncaad2w:rockhurst-university",
+   "city": "Kansas City, Missouri"
+  },
+  {
+   "name": "Rogers State University",
+   "id": "ncaad2w:rogers-state-university",
+   "city": "Claremore, Oklahoma"
+  },
+  {
+   "name": "Rollins College",
+   "id": "ncaad2w:rollins-college",
+   "city": "Winter Park, Florida"
+  },
+  {
+   "name": "Roosevelt University",
+   "id": "ncaad2w:roosevelt-university",
+   "city": "Chicago, Illinois"
+  },
+  {
+   "name": "Saginaw Valley State University",
+   "id": "ncaad2w:saginaw-valley-state-university",
+   "city": "University Center, Michigan"
+  },
+  {
+   "name": "Saint Leo University",
+   "id": "ncaad2w:saint-leo-university",
+   "city": "St. Leo, Florida"
+  },
+  {
+   "name": "Saint Martin's University",
+   "id": "ncaad2w:saint-martin-s-university",
+   "city": "Lacey, Washington"
+  },
+  {
+   "name": "Saint Michael's College",
+   "id": "ncaad2w:saint-michael-s-college",
+   "city": "Colchester, Vermont"
+  },
+  {
+   "name": "Salem University",
+   "id": "ncaad2w:salem-university",
+   "city": "Salem, West Virginia"
+  },
+  {
+   "name": "San Francisco State University",
+   "id": "ncaad2w:san-francisco-state-university",
+   "city": "San Francisco, California"
+  },
+  {
+   "name": "Seattle Pacific University",
+   "id": "ncaad2w:seattle-pacific-university",
+   "city": "Seattle, Washington"
+  },
+  {
+   "name": "Seton Hill University",
+   "id": "ncaad2w:seton-hill-university",
+   "city": "Greensburg, Pennsylvania"
+  },
+  {
+   "name": "Shaw University",
+   "id": "ncaad2w:shaw-university",
+   "city": "Raleigh, North Carolina"
+  },
+  {
+   "name": "Shepherd University",
+   "id": "ncaad2w:shepherd-university",
+   "city": "Shepherdstown, West Virginia"
+  },
+  {
+   "name": "Shippensburg University of Pennsylvania",
+   "id": "ncaad2w:shippensburg-university-of-pennsylvania",
+   "city": "Shippensburg, Pennsylvania"
+  },
+  {
+   "name": "Shorter University",
+   "id": "ncaad2w:shorter-university",
+   "city": "Rome, Georgia"
+  },
+  {
+   "name": "Simon Fraser University",
+   "id": "ncaad2w:simon-fraser-university",
+   "city": "Burnaby, British Columbia"
+  },
+  {
+   "name": "Slippery Rock University of Pennsylvania",
+   "id": "ncaad2w:slippery-rock-university-of-pennsylvania",
+   "city": "Slippery Rock, Pennsylvania"
+  },
+  {
+   "name": "Southern Connecticut State University",
+   "id": "ncaad2w:southern-connecticut-state-university",
+   "city": "New Haven, Connecticut"
+  },
+  {
+   "name": "Southern Nazarene University",
+   "id": "ncaad2w:southern-nazarene-university",
+   "city": "Bethany, Oklahoma"
+  },
+  {
+   "name": "Southern New Hampshire University",
+   "id": "ncaad2w:southern-new-hampshire-university",
+   "city": "Manchester, New Hampshire"
+  },
+  {
+   "name": "Southern Wesleyan University",
+   "id": "ncaad2w:southern-wesleyan-university",
+   "city": "Central, South Carolina"
+  },
+  {
+   "name": "Southwest Baptist University",
+   "id": "ncaad2w:southwest-baptist-university",
+   "city": "Bolivar, Missouri"
+  },
+  {
+   "name": "Southwest Minnesota State University",
+   "id": "ncaad2w:southwest-minnesota-state-university",
+   "city": "Marshall, Minnesota"
+  },
+  {
+   "name": "Southwestern Oklahoma State University",
+   "id": "ncaad2w:southwestern-oklahoma-state-university",
+   "city": "Weatherford, Oklahoma"
+  },
+  {
+   "name": "Spring Hill College",
+   "id": "ncaad2w:spring-hill-college",
+   "city": "Mobile, Alabama"
+  },
+  {
+   "name": "St. Cloud State University",
+   "id": "ncaad2w:st-cloud-state-university",
+   "city": "St. Cloud, Minnesota"
+  },
+  {
+   "name": "St. Edward's University",
+   "id": "ncaad2w:st-edward-s-university",
+   "city": "Austin, Texas"
+  },
+  {
+   "name": "St. Mary's University",
+   "id": "ncaad2w:st-mary-s-university",
+   "city": "San Antonio, Texas"
+  },
+  {
+   "name": "St. Thomas Aquinas College",
+   "id": "ncaad2w:st-thomas-aquinas-college",
+   "city": "Sparkill, New York"
+  },
+  {
+   "name": "Sul Ross State University",
+   "id": "ncaad2w:sul-ross-state-university",
+   "city": "Alpine, Texas"
+  },
+  {
+   "name": "Texas A&M International University",
+   "id": "ncaad2w:texas-a-m-international-university",
+   "city": "Laredo, Texas"
+  },
+  {
+   "name": "Texas Woman's University",
+   "id": "ncaad2w:texas-woman-s-university",
+   "city": "Denton, Texas"
+  },
+  {
+   "name": "Thomas Jefferson University (Jefferson)",
+   "id": "ncaad2w:thomas-jefferson-university-jefferson",
+   "city": "Philadelphia, Pennsylvania"
+  },
+  {
+   "name": "Thomas More University",
+   "id": "ncaad2w:thomas-more-university",
+   "city": "Crestview Hills, Kentucky"
+  },
+  {
+   "name": "Tiffin University",
+   "id": "ncaad2w:tiffin-university",
+   "city": "Tiffin, Ohio"
+  },
+  {
+   "name": "Trevecca Nazarene University",
+   "id": "ncaad2w:trevecca-nazarene-university",
+   "city": "Nashville, Tennessee"
+  },
+  {
+   "name": "Truman State University (Truman)",
+   "id": "ncaad2w:truman-state-university-truman",
+   "city": "Kirksville, Missouri"
+  },
+  {
+   "name": "Tusculum University",
+   "id": "ncaad2w:tusculum-university",
+   "city": "Greeneville, Tennessee"
+  },
+  {
+   "name": "Tuskegee University",
+   "id": "ncaad2w:tuskegee-university",
+   "city": "Tuskegee, Alabama"
+  },
+  {
+   "name": "Union University",
+   "id": "ncaad2w:union-university",
+   "city": "Jackson, Tennessee"
+  },
+  {
+   "name": "University of Alabama in Huntsville",
+   "id": "ncaad2w:university-of-alabama-in-huntsville",
+   "city": "Huntsville, Alabama"
+  },
+  {
+   "name": "University of Bridgeport",
+   "id": "ncaad2w:university-of-bridgeport",
+   "city": "Bridgeport, Connecticut"
+  },
+  {
+   "name": "University of California, Merced (UC Merced)",
+   "id": "ncaad2w:university-of-california-merced-uc-merced",
+   "city": "Merced, California"
+  },
+  {
+   "name": "University of Central Missouri",
+   "id": "ncaad2w:university-of-central-missouri",
+   "city": "Warrensburg, Missouri"
+  },
+  {
+   "name": "University of Central Oklahoma",
+   "id": "ncaad2w:university-of-central-oklahoma",
+   "city": "Oklahoma, Oklahoma"
+  },
+  {
+   "name": "University of Charleston",
+   "id": "ncaad2w:university-of-charleston",
+   "city": "Charleston, West Virginia"
+  },
+  {
+   "name": "University of Colorado Colorado Springs",
+   "id": "ncaad2w:university-of-colorado-colorado-springs",
+   "city": "Colorado Springs, Colorado"
+  },
+  {
+   "name": "University of Findlay",
+   "id": "ncaad2w:university-of-findlay",
+   "city": "Findlay, Ohio"
+  },
+  {
+   "name": "University of Hawai'i at Hilo",
+   "id": "ncaad2w:university-of-hawai-i-at-hilo",
+   "city": "Hilo, Hawai'i"
+  },
+  {
+   "name": "University of Illinois at Springfield",
+   "id": "ncaad2w:university-of-illinois-at-springfield",
+   "city": "Springfield, Illinois"
+  },
+  {
+   "name": "University of Indianapolis",
+   "id": "ncaad2w:university-of-indianapolis",
+   "city": "Indianapolis, Indiana"
+  },
+  {
+   "name": "University of Jamestown",
+   "id": "ncaad2w:university-of-jamestown",
+   "city": "Jamestown, North Dakota"
+  },
+  {
+   "name": "University of Mary",
+   "id": "ncaad2w:university-of-mary",
+   "city": "Bismarck, North Dakota"
+  },
+  {
+   "name": "University of Minnesota Crookston",
+   "id": "ncaad2w:university-of-minnesota-crookston",
+   "city": "Crookston, Minnesota"
+  },
+  {
+   "name": "University of Minnesota Duluth",
+   "id": "ncaad2w:university-of-minnesota-duluth",
+   "city": "Duluth, Minnesota"
+  },
+  {
+   "name": "University of Missouri–St. Louis",
+   "id": "ncaad2w:university-of-missouri-st-louis",
+   "city": "St. Louis, Missouri"
+  },
+  {
+   "name": "University of Montevallo",
+   "id": "ncaad2w:university-of-montevallo",
+   "city": "Montevallo, Alabama"
+  },
+  {
+   "name": "University of Mount Olive",
+   "id": "ncaad2w:university-of-mount-olive",
+   "city": "Mount Olive, North Carolina"
+  },
+  {
+   "name": "University of Nebraska at Kearney",
+   "id": "ncaad2w:university-of-nebraska-at-kearney",
+   "city": "Kearney, Nebraska"
+  },
+  {
+   "name": "University of North Carolina at Pembroke",
+   "id": "ncaad2w:university-of-north-carolina-at-pembroke",
+   "city": "Pembroke, North Carolina"
+  },
+  {
+   "name": "University of North Georgia",
+   "id": "ncaad2w:university-of-north-georgia",
+   "city": "Dahlonega, Georgia"
+  },
+  {
+   "name": "University of Pittsburgh at Johnstown",
+   "id": "ncaad2w:university-of-pittsburgh-at-johnstown",
+   "city": "Johnstown, Pennsylvania"
+  },
+  {
+   "name": "University of Puerto Rico at Bayamón",
+   "id": "ncaad2w:university-of-puerto-rico-at-bayamon",
+   "city": "Bayamón, Puerto Rico"
+  },
+  {
+   "name": "University of Puerto Rico, Río Piedras",
+   "id": "ncaad2w:university-of-puerto-rico-rio-piedras",
+   "city": "San Juan, Puerto Rico"
+  },
+  {
+   "name": "University of Sioux Falls",
+   "id": "ncaad2w:university-of-sioux-falls",
+   "city": "Sioux Falls, South Dakota"
+  },
+  {
+   "name": "University of South Carolina Aiken",
+   "id": "ncaad2w:university-of-south-carolina-aiken",
+   "city": "Aiken, South Carolina"
+  },
+  {
+   "name": "University of South Carolina Beaufort",
+   "id": "ncaad2w:university-of-south-carolina-beaufort",
+   "city": "Bluffton, South Carolina"
+  },
+  {
+   "name": "University of Tampa",
+   "id": "ncaad2w:university-of-tampa",
+   "city": "Tampa, Florida"
+  },
+  {
+   "name": "University of Texas at Dallas",
+   "id": "ncaad2w:university-of-texas-at-dallas",
+   "city": "Richardson, Texas"
+  },
+  {
+   "name": "University of Texas at Tyler",
+   "id": "ncaad2w:university-of-texas-at-tyler",
+   "city": "Tyler, Texas"
+  },
+  {
+   "name": "University of Texas Permian Basin",
+   "id": "ncaad2w:university-of-texas-permian-basin",
+   "city": "Odessa, Texas"
+  },
+  {
+   "name": "University of West Alabama",
+   "id": "ncaad2w:university-of-west-alabama",
+   "city": "Livingston, Alabama"
+  },
+  {
+   "name": "University of Wisconsin–Parkside",
+   "id": "ncaad2w:university-of-wisconsin-parkside",
+   "city": "Kenosha, Wisconsin"
+  },
+  {
+   "name": "Upper Iowa University",
+   "id": "ncaad2w:upper-iowa-university",
+   "city": "Fayette, Iowa"
+  },
+  {
+   "name": "Ursuline College",
+   "id": "ncaad2w:ursuline-college",
+   "city": "Pepper Pike, Ohio"
+  },
+  {
+   "name": "Valdosta State University",
+   "id": "ncaad2w:valdosta-state-university",
+   "city": "Valdosta, Georgia"
+  },
+  {
+   "name": "Vanguard University",
+   "id": "ncaad2w:vanguard-university",
+   "city": "Costa Mesa, California"
+  },
+  {
+   "name": "Virginia State University",
+   "id": "ncaad2w:virginia-state-university",
+   "city": "Ettrick, Virginia"
+  },
+  {
+   "name": "Walsh University",
+   "id": "ncaad2w:walsh-university",
+   "city": "North Canton, Ohio"
+  },
+  {
+   "name": "Washburn University",
+   "id": "ncaad2w:washburn-university",
+   "city": "Topeka, Kansas"
+  },
+  {
+   "name": "Wayne State College",
+   "id": "ncaad2w:wayne-state-college",
+   "city": "Wayne, Nebraska"
+  },
+  {
+   "name": "Wayne State University",
+   "id": "ncaad2w:wayne-state-university",
+   "city": "Detroit, Michigan"
+  },
+  {
+   "name": "West Chester University",
+   "id": "ncaad2w:west-chester-university",
+   "city": "West Chester, Pennsylvania"
+  },
+  {
+   "name": "West Liberty University",
+   "id": "ncaad2w:west-liberty-university",
+   "city": "West Liberty, West Virginia"
+  },
+  {
+   "name": "West Texas A&M University",
+   "id": "ncaad2w:west-texas-a-m-university",
+   "city": "Canyon, Texas"
+  },
+  {
+   "name": "West Virginia State University",
+   "id": "ncaad2w:west-virginia-state-university",
+   "city": "Institute, West Virginia"
+  },
+  {
+   "name": "West Virginia Wesleyan College",
+   "id": "ncaad2w:west-virginia-wesleyan-college",
+   "city": "Buckhannon, West Virginia"
+  },
+  {
+   "name": "Western Colorado University",
+   "id": "ncaad2w:western-colorado-university",
+   "city": "Gunnison, Colorado"
+  },
+  {
+   "name": "Western Oregon University",
+   "id": "ncaad2w:western-oregon-university",
+   "city": "Monmouth, Oregon"
+  },
+  {
+   "name": "Western Washington University",
+   "id": "ncaad2w:western-washington-university",
+   "city": "Bellingham, Washington"
+  },
+  {
+   "name": "Westminster University",
+   "id": "ncaad2w:westminster-university",
+   "city": "Salt Lake City, Utah"
+  },
+  {
+   "name": "Westmont College",
+   "id": "ncaad2w:westmont-college",
+   "city": "Santa Barbara, California"
+  },
+  {
+   "name": "Wheeling University",
+   "id": "ncaad2w:wheeling-university",
+   "city": "Wheeling, West Virginia"
+  },
+  {
+   "name": "William Jewell College",
+   "id": "ncaad2w:william-jewell-college",
+   "city": "Liberty, Missouri"
+  },
+  {
+   "name": "Wilmington University",
+   "id": "ncaad2w:wilmington-university",
+   "city": "New Castle, Delaware"
+  },
+  {
+   "name": "Wingate University",
+   "id": "ncaad2w:wingate-university",
+   "city": "Wingate, North Carolina"
+  },
+  {
+   "name": "Winona State University",
+   "id": "ncaad2w:winona-state-university",
+   "city": "Winona, Minnesota"
+  },
+  {
+   "name": "Young Harris College",
+   "id": "ncaad2w:young-harris-college",
+   "city": "Young Harris, Georgia"
+  }
  ]
 }

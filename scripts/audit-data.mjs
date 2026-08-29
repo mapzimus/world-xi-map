@@ -19,6 +19,10 @@ const groundPath = path.join(root, "data", "ground-locations.json");
 const groundLocations = fs.existsSync(groundPath)
   ? (JSON.parse(fs.readFileSync(groundPath, "utf8")).venues ?? {})
   : {};
+const campusPath = path.join(root, "data", "ncaa-campuses.json");
+const ncaaCampuses = fs.existsSync(campusPath)
+  ? (JSON.parse(fs.readFileSync(campusPath, "utf8")).campuses ?? {})
+  : {};
 const overridesPath = path.join(root, "data", "overrides.json");
 const overrides = fs.existsSync(overridesPath) ? JSON.parse(fs.readFileSync(overridesPath, "utf8")) : {};
 
@@ -77,7 +81,13 @@ for (const f of features) {
 for (const [key, fs_] of byLeague) {
   if (fs_.length < 4) continue;
   const centre = [median(fs_.map((f) => f.geometry.coordinates[0])), median(fs_.map((f) => f.geometry.coordinates[1]))];
-  const distances = fs_.map((f) => ({ f, km: haversineKm(centre, f.geometry.coordinates) }));
+  // A campus point never went through a name geocode — it is the institution's
+  // own coordinate — so it cannot be the wrong-continent match this check is
+  // looking for, and NCAA divisions really do run from Honolulu to Maine.
+  // build-data.mjs still bbox-checks these.
+  const distances = fs_.filter((f) => prop(f).precision !== "campus")
+    .map((f) => ({ f, km: haversineKm(centre, f.geometry.coordinates) }));
+  if (distances.length < 4) continue;
   const typical = median(distances.map((d) => d.km)) || 1;
   for (const { f, km } of distances) {
     if (km > Math.max(2500, typical * 8)) {
@@ -120,20 +130,23 @@ for (const f of features) {
 
 const KNOWN_SOURCES = new Set(["wikidata", "wikipedia", "osm", "census", "override"]);
 for (const f of features) {
-  if (!["venue", "city"].includes(prop(f).precision)) flag("precision", `${prop(f).name}: precision "${prop(f).precision}"`);
+  if (!["venue", "city", "campus"].includes(prop(f).precision)) flag("precision", `${prop(f).name}: precision "${prop(f).precision}"`);
   if (!KNOWN_SOURCES.has(prop(f).source)) flag("provenance", `${prop(f).name}: source "${prop(f).source}"`);
   // an OSM-derived point is the ODbL part of this dataset; it must be listed in
   // data/osm-venues.json so the attribution can be traced back to a feature
   if (prop(f).source === "osm"
       && !osmVenues[prop(f).id]
       && groundLocations[prop(f).id]?.source !== "osm"
+      && ncaaCampuses[prop(f).id]?.source !== "osm"
       && overrides[prop(f).id]?.source !== "osm") {
     flag("provenance", `${prop(f).name}: sourced from OSM but traceable to none of data/osm-venues.json, data/ground-locations.json or a declared override`);
   }
   // the census geocoder is public domain, but the claim still has to be
   // traceable to the list that made it
-  if (prop(f).source === "census" && groundLocations[prop(f).id]?.source !== "census") {
-    flag("provenance", `${prop(f).name}: sourced from the census geocoder but not listed in data/ground-locations.json`);
+  if (prop(f).source === "census"
+      && groundLocations[prop(f).id]?.source !== "census"
+      && ncaaCampuses[prop(f).id]?.source !== "census") {
+    flag("provenance", `${prop(f).name}: sourced from the census geocoder but not listed in data/ground-locations.json or data/ncaa-campuses.json`);
   }
   const { crest, wikidata, qid } = prop(f);
   // A crest is either hotlinked from Wikimedia or committed under data/crests
@@ -155,10 +168,10 @@ for (const f of features) {
 
 // --- report ---------------------------------------------------------------
 const counts = (key) => features.reduce((n, f) => n + (prop(f)[key] ? 1 : 0), 0);
-const cityPlaced = features.filter((f) => prop(f).precision === "city").length;
+const byPrecision = (p) => features.filter((f) => prop(f).precision === p).length;
 if (!quiet) {
   console.log(`${features.length} clubs · ${leagues.length} leagues · generated ${data.metadata.generated}`);
-  console.log(`  ${features.length - cityPlaced} on their ground, ${cityPlaced} on their town`);
+  console.log(`  ${byPrecision("venue")} on their ground, ${byPrecision("campus")} on a campus, ${byPrecision("city")} on their town`);
   console.log(`  ${counts("capacity")} with a capacity, ${counts("crest")} with a crest, ` +
               `${features.filter((f) => !prop(f).qid).length} with no Wikidata item`);
   const bySource = {};

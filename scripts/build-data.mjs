@@ -39,6 +39,7 @@ const GROUPS = [
   { key: "americas", label: "Americas — men",               genders: ["men"] },
   { key: "africa",   label: "Africa — men",                 genders: ["men"] },
   { key: "asia",     label: "Asia & Pacific — men",         genders: ["men"] },
+  { key: "ncaa",     label: "NCAA college soccer",          genders: ["men", "women"] },
   { key: "women",    label: "Women — rest of the world",    genders: ["women"] },
 ];
 
@@ -65,6 +66,10 @@ const LEAGUES = [
   { key: "nwsl",       label: "National Women's Soccer League", country: "United States", gender: "women", color: "#9be15d", bbox: [-125, 24, -66, 49.5], group: "usa", tier: "D1 · women" },
   { key: "uslsuper",   label: "USL Super League",               country: "United States", gender: "women", color: "#f06292", bbox: [-125, 24, -66, 50], group: "usa", tier: "D1 · women" },
   { key: "wleague",    label: "USL W League",                   country: "United States", gender: "women", color: "#ce93d8", bbox: [-125, 24, -66, 50], group: "usa", tier: "pre-professional · women" },
+  { key: "ncaad1m",    label: "NCAA Division I — men",           country: "United States", gender: "men",   color: "#4fc3f7", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · men" },
+  { key: "ncaad1w",    label: "NCAA Division I — women",         country: "United States", gender: "women", color: "#81d4fa", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · women" },
+  { key: "ncaad2m",    label: "NCAA Division II — men",          country: "United States", gender: "men",   color: "#4db6ac", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · men" },
+  { key: "ncaad2w",    label: "NCAA Division II — women",        country: "United States", gender: "women", color: "#80cbc4", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · women" },
   { key: "ligamx",     label: "Liga MX",                        country: "Mexico",        gender: "men",   color: "#43a047", bbox: [-118, 17.9, -86, 33.5], group: "americas" },
   { key: "brasileirao", label: "Brasileirão Série A",           country: "Brazil",        gender: "men",   color: "#fdd835", bbox: [-58, -31, -34, 0], group: "americas" },
   { key: "argprimera", label: "Primera División",               country: "Argentina",     gender: "men",   color: "#8ecae6", bbox: [-69.5, -38.5, -56, -24], group: "americas" },
@@ -428,6 +433,15 @@ const groundLocations = fs.existsSync(groundPath)
   ? (JSON.parse(fs.readFileSync(groundPath, "utf8")).venues ?? {})
   : {};
 
+// NCAA programmes are placed on their campus, not a ground: a university is
+// not a football club, and Wikidata carries no home venue (P115) for any of
+// them. These are campus centroids and are emitted with precision "campus",
+// which the map labels approximate exactly as it does a club on its town.
+const campusPath = path.join(root, "data", "ncaa-campuses.json");
+const ncaaCampuses = fs.existsSync(campusPath)
+  ? (JSON.parse(fs.readFileSync(campusPath, "utf8")).campuses ?? {})
+  : {};
+
 // Rosters are data and can be hand-edited, so the pipeline does not trust them
 // to be free of the league tables' own placeholders. "TBD" is not a stadium.
 const PLACEHOLDER_VENUE = /^(tbd|tba|n\/?a|none|unknown|-|—|–)$/i;
@@ -480,6 +494,14 @@ for (const league of LEAGUES) {
     // Resolve the ground before the town, and say which one we ended up on.
     // A trailing "(Town)" is a Wikipedia disambiguator, not part of the name,
     // so the bare name is tried too.
+    // A campus placement short-circuits the ground and town lookups: there is
+    // no ground to find, and the campus is a better answer than the town.
+    const campus = !coord ? ncaaCampuses[base] : null;
+    if (campus?.coord) {
+      coord = campus.coord;
+      precision = "campus";
+      source = campus.source ?? "wikidata";
+    }
     const rosterVenue = cleanVenue(entry.venue);
     if (!coord && rosterVenue) {
       const bare = rosterVenue.replace(/\s*\([^)]*\)\s*$/, "").trim();
@@ -522,13 +544,14 @@ for (const league of LEAGUES) {
     if (!inBbox(coord, league.bbox)) {
       warnings.push(`${league.label} / ${name} (${id}): coordinate ${coord} outside ${league.country} bbox`);
     }
-    if (!capacity) warnings.push(`${league.label} / ${name} (${id}): no capacity`);
+    if (!capacity && precision !== "campus") warnings.push(`${league.label} / ${name} (${id}): no capacity`);
     // A crest committed under data/crests wins: those are the clubs Wikipedia
     // and Wikidata have nothing for, fetched by scripts/fetch-crests.mjs. The
     // path stays relative to the data file so the hosted mirror resolves it too.
     let crest = o.crest ?? null;
     if (!crest && localCrests.has(base)) crest = `crests/${base}.png`;
     if (!crest && localCrests.has(id)) crest = `crests/${id}.png`;
+    if (!crest && campus?.logo) crest = commonsThumb(campus.logo);
     if (!crest && club.article) crest = await crestForArticle(club.article);
     if (!crest && club.logo) crest = commonsThumb(club.logo);
     features.push({

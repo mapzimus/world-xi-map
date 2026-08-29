@@ -1,0 +1,10 @@
+{
+ "note": "Institutions with no coordinate on either Wikidata (P625) or their Wikipedia article. Each was resolved by hand and carries its source; all are still emitted with precision \"campus\", i.e. approximate.",
+ "campuses": {
+  "Coker University": { "coord": [-80.06743, 34.37774], "source": "osm", "ref": "node/357117244" },
+  "Northwood University": { "coord": [-84.27893, 43.62858], "source": "osm", "ref": "relation/19447567" },
+  "Virginia State University": { "coord": [-77.41950, 37.23834], "source": "osm", "ref": "relation/8620935" },
+  "Wilmington University": { "coord": [-75.58700, 39.68213], "source": "osm", "ref": "way/964235911" },
+  "University of Puerto Rico at Bayamón": { "coord": [-66.14818, 18.34483], "source": "census", "ref": "170 Carr 174, Bayamon PR" }
+ }
+}
