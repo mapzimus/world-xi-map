@@ -676,6 +676,73 @@ for (const [k, names] of byCoord) {
   if (names.length > 1) console.log(`shared point ${k}: ${names.join(" + ")}`);
 }
 
+// A club we could not place on a ground sits on its town's centre, and in the
+// open US tiers a lot of clubs share a town: 16 on San Antonio's centre, 16 on
+// Chicago's. They drew as one dot, so fifteen of them were unclickable and the
+// density of the amateur game was invisible.
+//
+// Spread them on a small ring around that centre. This invents no precision —
+// the point was never the ground, and the popup already says so — and the ring
+// is smaller than the town, so every club stays inside the place it belongs to.
+// Only "city" precision moves: a shared *ground* is a real fact (San Siro), and
+// so is a men's and women's programme on one campus.
+const SPREAD_MAX_M = 800;
+// FNV-1a, seeded so one id can yield several independent values. Everything
+// here is derived from it and nothing from Math.random: a build with no data
+// change has to produce byte-identical coordinates, or every rebuild churns
+// the file.
+function hash32(str, seed = 0x811c9dc5) {
+  let h = seed;
+  for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
+  return h;
+}
+const unit = (str, seed) => hash32(str, seed) / 0x100000000;
+{
+  const townGroups = new Map();
+  for (const f of features) {
+    if (f.properties.precision !== "city") continue;
+    const k = f.geometry.coordinates.join(",");
+    if (!townGroups.has(k)) townGroups.set(k, []);
+    townGroups.get(k).push(f);
+  }
+  let spread = 0, piles = 0;
+  for (const [k, group] of townGroups) {
+    if (group.length < 2) continue;
+    piles++;
+    // sorted by id so the ring order is the same on every rebuild
+    group.sort((a, b) => a.properties.id.localeCompare(b.properties.id));
+    const [lng, lat] = group[0].geometry.coordinates;
+    const rotate = unit(k) * 2 * Math.PI;
+    // Sized so a bigger pile spreads wider, capped so nothing leaves its town.
+    const radius = Math.min(SPREAD_MAX_M, 200 * Math.sqrt(group.length));
+    const step = (2 * Math.PI) / group.length;
+    const mPerDegLat = 111320;
+    const mPerDegLng = 111320 * Math.cos((lat * Math.PI) / 180) || 1;
+    group.forEach((f, i) => {
+      // Sixteen clubs at even angles and one radius drew a rosette on San
+      // Antonio's centre — a flower that reads as a rendering artefact rather
+      // than as data. Each club keeps its own angular slot, so they stay as far
+      // apart as the radius allows, but jitters inside it and takes a radius
+      // that fills the disc instead of sitting on its edge. sqrt() on the
+      // radius keeps the points evenly dense rather than bunched at the middle.
+      const id = f.properties.id;
+      const angle = rotate + step * i + step * 0.7 * (unit(id, 0x9e3779b1) - 0.5);
+      const r = radius * Math.sqrt(0.18 + 0.82 * unit(id, 0x85ebca6b));
+      f.geometry.coordinates = [
+        round5(lng + (r * Math.cos(angle)) / mPerDegLng),
+        round5(lat + (r * Math.sin(angle)) / mPerDegLat),
+      ];
+      // The town centre this club was actually placed on. Recording it rather
+      // than just a flag keeps the real position in the data — and lets the
+      // audit measure the offset against the true centre instead of inferring
+      // one, which merged two rings 3.7 km apart and mis-flagged four clubs.
+      f.properties.spread = [round5(lng), round5(lat)];
+      spread++;
+    });
+  }
+  if (piles) console.log(`${spread} town-placed clubs on ${piles} shared points spread onto a ring of up to ${SPREAD_MAX_M} m`);
+}
+
 const cityPlaced = features.filter((f) => f.properties.precision === "city");
 if (cityPlaced.length) {
   console.log(`${cityPlaced.length}/${features.length} clubs placed on their city, not their ground`);
