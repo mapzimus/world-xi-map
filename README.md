@@ -118,26 +118,74 @@ and released again when a league is switched off.
 
 ## Data
 
-- **Rosters** (`data/rosters.json`) are hand-curated per league. Wikidata's
-  league-membership statements (P118) are far too stale to derive a season
-  roster from, so membership is pinned by reading each league's Wikipedia
-  article — the season article's standings and stadium tables for the
-  professional leagues, the league article's "Current teams" table for the US
-  amateur tiers, whose season articles are incomplete — and resolving club
-  articles to QIDs via enwiki sitelinks.
+- **Rosters** (`data/rosters.json`) are pinned per league by reading that
+  league's Wikipedia season article. Wikidata's own league-membership statements
+  (P118) are far too stale to derive a season roster from. Two scripts do this,
+  because the two halves of the dataset have opposite problems:
+  `scripts/build-rosters-intl.mjs` resolves clubs to QIDs and lets Wikidata
+  supply everything else, while `scripts/build-rosters.mjs` reads venue and city
+  straight out of the table for the US amateur tiers, whose clubs are not in
+  Wikidata at all. Which article each league comes from is recorded in
+  `data/roster-sources.json`.
 - **Stadiums** come from Wikidata (CC0): home venue (P115), coordinates (P625),
   capacity (P1083).
-- **Crests** are resolved from each club's English Wikipedia infobox (falling
-  back to Wikidata P154) and hotlinked from `upload.wikimedia.org` at runtime.
-  Image files are deliberately **not** committed: current club crests are mostly
-  non-free, and they remain trademarks of their clubs. 873 of 1,039 clubs have
-  one; the rest render as league-coloured dots.
+- **Crests** come from two places. Most are resolved from each club's English
+  Wikipedia infobox (falling back to Wikidata P154) and hotlinked from
+  `upload.wikimedia.org`. The lower US pyramid is not on Wikipedia at all, so
+  126 crests are committed under `data/crests/` and addressed relative to the
+  data file — see below. 1,661 of 1,697 clubs have one; the rest render as
+  league-coloured dots. Crests remain the trademarks of their clubs.
 - **Hand fixes** live in `data/overrides.json`, keyed by club id with a `note`
   explaining each one. They are merged last, so they survive regeneration. An
   override may also declare `source`, so a coordinate inherited from elsewhere
   keeps the licence it came with instead of being laundered into a generic
   "override" — three W League sides whose table gives no ground inherit it from
   the same club's men's entry in the same town, and say so.
+
+### Reading a season article
+
+`build-rosters-intl.mjs` takes a league key and its season article and returns
+the clubs. Almost all of the work is in not returning the wrong ones, and each
+guard below is there because the naive version got it wrong:
+
+- **Only the current-teams section.** Sweeping every table on the page also
+  collects the all-time-participants and past-champions lists, which put Gwardia
+  Warsaw — dissolved in 1996 — in this season's Ekstraklasa.
+- **But not "Team changes".** That heading matches any loose rule containing
+  "team" and lists only the promoted and relegated sides, which returned 14
+  clubs for a 24-club division.
+- **Articles disagree about where the clubs live.** The Ekstraklasa has them
+  under `Teams`; EFL League One has no such heading and goes straight to
+  `Stadiums and locations`; the National League covers three divisions at once,
+  so only the first matching subsection counts; the UAE Pro League and the
+  Uzbekistan Super League have no teams section at all and their only per-club
+  table is the kit-and-personnel one, which is the last-resort fallback.
+- **A club is identified by what it has, not what it says it is.** A P31
+  whitelist looked reasonable and was wrong inside one league: Legia Warsaw is
+  typed `Q103229495` rather than the `Q476028` every other Polish club uses, so
+  the whitelist silently dropped the champions. Clubs carry a league (P118) or a
+  home venue (P115); cities and stadiums carry neither.
+- **But people carry P118 as well.** The kit-and-personnel tables name a manager
+  in every row, so the property test alone signed up Paulo Sousa, Slaviša
+  Jokanović, Vladimir Ivić, Thievy Bifouma, Alireza Mansourian and Ricardo
+  Sousa as football clubs. They only surfaced because each then failed the build
+  for having no home ground — an accidental safety net, not a check. Humans
+  (`P31 = Q5`) are now excluded outright.
+- **The ground is read from the table too.** Wikidata's P115 is preferred, but
+  it is missing for plenty of well-known clubs — AFC Fylde, Wealdstone,
+  Worthing and Carrarese among them — and with nothing to fall back on the
+  pipeline dropped them from the map entirely rather than placing them
+  approximately. The Stadium and Location columns the article already prints
+  cover 574 of the 686 clubs in these leagues. Reading them is rowspan-aware,
+  so a ground shared by two clubs attaches to both.
+- **Redirects are resolved first.** Wikidata matches sitelinks exactly, and
+  league tables are full of redirects. This alone is the difference between 17
+  and 18 clubs in Ligue 2.
+
+A league is only as complete as English Wikipedia is: a club with no article has
+no QID and cannot be placed this way. That is why a few leagues come in under
+their real size — the Ghana Premier League and the Malaysia Super League most
+visibly — rather than being padded out with guesses.
 
 ### Clubs below the professional tiers
 
@@ -162,13 +210,77 @@ consequences are baked into the schema rather than hidden:
 - **`source` says where each coordinate came from** — `wikidata`, `wikipedia`,
   `osm`, `census` or `override` — so the ODbL-licensed subset of this dataset
   can be identified without guessing.
-- **`precision` says how exact each point is.** All 1,039 clubs now sit on
-  their own ground (`"venue"`); none is left on a town centroid. The
-  approximate-placement path is still there and still tested, because a future
-  expansion will reintroduce clubs whose ground nobody has published yet: such
-  a club is labelled approximate in the popup and excluded from the
-  shared-stadium grouping — two clubs on one town centroid are a geocoding
-  artefact, not tenants of one stadium.
+- **`precision` says how exact each point is.** 1,685 of 1,697 clubs sit on
+  their own ground (`"venue"`). The remaining 12 — Ghanaian, Moroccan, Serbian,
+  Iranian, Uzbek and Venezuelan grounds that OpenStreetMap does not map and that
+  English Wikipedia does not carry under a matching name — are placed on their
+  town and labelled approximate in the popup, and are excluded from the
+  shared-stadium grouping, because two clubs on one town centroid are a
+  geocoding artefact rather than tenants of one stadium. Every club in the US
+  pyramid is on its own pitch, and the harness asserts that specifically.
+
+### Crests Wikipedia does not have
+
+164 clubs — almost all USL League Two, NPSL and USL W — had no crest anywhere in
+Wikipedia or Wikidata. Only about one in eight has an English Wikipedia article,
+and those that do carry no infobox image. `data/crest-sources.json` records
+where each replacement came from and `scripts/fetch-crests.mjs` downloads them:
+
+| source | crests |
+|---|---|
+| USL's own league-team pages | 80 |
+| the men's side's crest, reused for the women's team | 21 |
+| Wikipedia / Wikidata, name **and** country verified | 13 |
+| the club's own website | 25 |
+
+They are committed rather than hotlinked for a practical reason as much as a
+licensing one: `deboxCrest()` needs pixel access to lift a solid background,
+club sites do not send CORS headers, and a club-site logo is exactly the kind
+that arrives as a white-backed JPEG. Fetching runs through a real browser, so
+SVG, WebP and GIF sources all normalise to one 128px PNG without an image
+library.
+
+Three guards exist because the first pass got them wrong:
+
+- **A name match is not enough.** "FC Olympia" found a Czech club and "Atlético
+  Unión" one in Tenerife, both plausible on the name alone. Candidates are now
+  checked against the league's country (P17).
+- **The right site can still yield the wrong image.** Club sites tag their
+  social buttons `logo` too, so Osner's FC was handed *Facebook's* mark.
+  Filenames matching a social network are rejected, and one carrying the club's
+  own name is preferred over its position in the markup.
+- **The domain guess can find the wrong organisation.** `statesville.com` is the
+  local newspaper and `santacruz.org` the tourism board; both mention soccer, so
+  a content check passed. Those two are excluded by hand rather than shipped.
+
+A wrong crest is worse than no crest, which is why the sheet gets looked at.
+
+### Crests that render as a box
+
+Most crests are transparent PNGs and sit on the globe cleanly. A handful are
+JPEGs, or PNGs flattened onto a solid plate, and those render as an opaque
+rectangle while everything around them blends — New England Revolution II being
+the obvious one. `deboxCrest()` in `app.js` lifts a flat background back out at
+load time, on the client, so nothing has to be re-hosted.
+
+The interesting part is the three guards that decide when *not* to:
+
+1. The entire 1px border must be opaque and at least 80% a single colour. A
+   crest whose artwork genuinely bleeds to the edge (Blau-Weiß Linz, Kifisia)
+   never enters the fill.
+2. What survives must still hold together. Lifting a true background leaves the
+   crest whole; eating through line art shatters it. If the largest surviving
+   connected component is under half the remaining ink, the fill is undone —
+   this is what rescues Orbit College and Como Women.
+3. What survives must still be visible. Minneapolis City is a black crow and
+   black lettering: legible on its white plate, all but invisible once the dark
+   globe shows through. Where nearly all the surviving ink is dark, the plate is
+   doing real work and is kept.
+
+The fill only ever spreads inward from the border, so white enclosed *by* the
+logo is safe. Measured over every crest in the dataset: 17 de-boxed, and the
+other 750-odd untouched — including the 81 whose own artwork is more than half
+white, which is also why a white backing plate was rejected as the fix.
 
 ### Grounds from OpenStreetMap
 
@@ -232,6 +344,25 @@ of sitting there looking authoritative. Entries placed on a street, and the one
 lifted from a Wikipedia article, have nothing to re-run and are reported as
 skipped.
 
+### Two checks that exist because the failure was silent
+
+`check-crests.mjs` verifies every crest the dataset points at. A dead URL is
+worse than a missing one: a 404 falls back to the league-coloured dot, which
+looks exactly like a club that never had a crest. Hibernian's crest was removed
+from its Wikipedia article, the cached URL went stale, and a Scottish
+Premiership side rendered as a plain dot for as long as nobody looked. Across
+1,405 hotlinked URLs it is the only one. The script is single-threaded and
+retries 429s with backoff, because the first ad-hoc version ran four workers at
+120 ms, rate-limited itself, and reported 1,113 failures that were not real.
+
+`check-defunct.mjs` asks Wikidata for a dissolution date (P576/P2669) on every
+club. It reports rather than deletes, and the distinction matters: all eight
+clubs it currently flags still exist. Hornchurch is in the 2026–27 National
+League despite Wikidata recording it as dissolved in 2005, because the article
+covers a club that folded and reformed under one item. What the check really
+finds is a *conflict* between a current-season roster and Wikidata's history —
+which is a thing to look at, not a thing to act on automatically.
+
 **Licence.** OpenStreetMap data is ODbL. `data/clubs.geojson` embeds
 OSM-derived coordinates and is therefore a derived database: it is distributed
 under [ODbL 1.0](https://www.openstreetmap.org/copyright) and any use must
@@ -252,6 +383,11 @@ node scripts/build-rosters.mjs --write # apply that diff to data/rosters.json
 node scripts/geocode-osm.mjs           # report which unplaced grounds OSM can resolve
 node scripts/geocode-osm.mjs --write   # apply that to data/osm-venues.json
 node scripts/verify-grounds.mjs        # re-geocode data/ground-locations.json, fail on drift
+node scripts/build-rosters-intl.mjs    # diff every non-US league against its season article
+node scripts/build-rosters-intl.mjs --write
+node scripts/fetch-crests.mjs          # download the crests Wikipedia does not carry
+node scripts/check-crests.mjs          # verify every crest still resolves
+node scripts/check-defunct.mjs         # clubs Wikidata says have dissolved
 node scripts/build-data.mjs            # uses cached API responses in .cache/
 node scripts/build-data.mjs --refresh  # refetch everything
 node scripts/build-data.mjs --check    # verify only, don't rewrite clubs.geojson

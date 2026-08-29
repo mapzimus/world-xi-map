@@ -5012,5 +5012,3943 @@
    "venue": "La Costa Canyon High School",
    "city": "Carlsbad, California"
   }
+ ],
+ "efl1": [
+  {
+   "name": "AFC Wimbledon",
+   "qid": "Q48851",
+   "venue": "Plough Lane",
+   "city": "London (Wimbledon)"
+  },
+  {
+   "name": "Barnsley F.C.",
+   "qid": "Q19442",
+   "venue": "Oakwell",
+   "city": "Barnsley"
+  },
+  {
+   "name": "Blackpool F.C.",
+   "qid": "Q19449",
+   "venue": "Bloomfield Road",
+   "city": "Blackpool"
+  },
+  {
+   "name": "Bradford City A.F.C.",
+   "qid": "Q48879",
+   "venue": "Valley Parade",
+   "city": "Bradford"
+  },
+  {
+   "name": "Bromley F.C.",
+   "qid": "Q1584552",
+   "venue": "Hayes Lane",
+   "city": "London (Bromley)"
+  },
+  {
+   "name": "Burton Albion F.C.",
+   "qid": "Q48929",
+   "venue": "Pirelli Stadium",
+   "city": "Burton upon Trent"
+  },
+  {
+   "name": "Cambridge United F.C.",
+   "qid": "Q18509",
+   "venue": "Abbey Stadium",
+   "city": "Cambridge"
+  },
+  {
+   "name": "Doncaster Rovers F.C.",
+   "qid": "Q19589",
+   "venue": "Eco-Power Stadium",
+   "city": "Doncaster"
+  },
+  {
+   "name": "Huddersfield Town A.F.C.",
+   "qid": "Q19473",
+   "venue": "Kirklees Stadium",
+   "city": "Huddersfield"
+  },
+  {
+   "name": "Leicester City F.C.",
+   "qid": "Q19481",
+   "venue": "King Power Stadium",
+   "city": "Leicester"
+  },
+  {
+   "name": "Leyton Orient F.C.",
+   "qid": "Q19595",
+   "venue": "Brisbane Road",
+   "city": "London (Leyton)"
+  },
+  {
+   "name": "Luton Town F.C.",
+   "qid": "Q18520",
+   "venue": "Kenilworth Road",
+   "city": "Luton"
+  },
+  {
+   "name": "Mansfield Town F.C.",
+   "qid": "Q18522",
+   "venue": "Field Mill",
+   "city": "Mansfield"
+  },
+  {
+   "name": "Milton Keynes Dons F.C.",
+   "qid": "Q248188",
+   "venue": "Stadium MK",
+   "city": "Milton Keynes"
+  },
+  {
+   "name": "Notts County F.C.",
+   "qid": "Q19598",
+   "venue": "Meadow Lane",
+   "city": "Nottingham"
+  },
+  {
+   "name": "Oxford United F.C.",
+   "qid": "Q48946",
+   "venue": "Kassam Stadium",
+   "city": "Oxford"
+  },
+  {
+   "name": "Peterborough United F.C.",
+   "qid": "Q19495",
+   "venue": "London Road Stadium",
+   "city": "Peterborough"
+  },
+  {
+   "name": "Plymouth Argyle F.C.",
+   "qid": "Q48947",
+   "venue": "Home Park",
+   "city": "Plymouth"
+  },
+  {
+   "name": "Reading F.C.",
+   "qid": "Q18729",
+   "venue": "Madejski Stadium",
+   "city": "Reading"
+  },
+  {
+   "name": "Sheffield Wednesday F.C.",
+   "qid": "Q19498",
+   "venue": "Hillsborough Stadium",
+   "city": "Sheffield (Hillsborough)"
+  },
+  {
+   "name": "Stevenage F.C.",
+   "qid": "Q9426",
+   "venue": "Broadhall Way",
+   "city": "Stevenage"
+  },
+  {
+   "name": "Stockport County F.C.",
+   "qid": "Q18526",
+   "venue": "Edgeley Park",
+   "city": "Stockport (Edgeley)"
+  },
+  {
+   "name": "Wigan Athletic F.C.",
+   "qid": "Q18750",
+   "venue": "Brick Community Stadium",
+   "city": "Wigan"
+  },
+  {
+   "name": "Wycombe Wanderers F.C.",
+   "qid": "Q48953",
+   "venue": "Adams Park",
+   "city": "High Wycombe"
+  }
+ ],
+ "efl2": [
+  {
+   "name": "Accrington Stanley F.C.",
+   "qid": "Q48843",
+   "venue": "Crown Ground",
+   "city": "Accrington"
+  },
+  {
+   "name": "Barnet F.C.",
+   "qid": "Q9408",
+   "venue": "The Hive Stadium",
+   "city": "London (Canons Park)"
+  },
+  {
+   "name": "Bristol Rovers F.C.",
+   "qid": "Q48925",
+   "venue": "Memorial Stadium",
+   "city": "Bristol (Horfield)"
+  },
+  {
+   "name": "Cheltenham Town F.C.",
+   "qid": "Q48932",
+   "venue": "Whaddon Road",
+   "city": "Cheltenham"
+  },
+  {
+   "name": "Chesterfield F.C.",
+   "qid": "Q48935",
+   "venue": "SMH Group Stadium",
+   "city": "Chesterfield"
+  },
+  {
+   "name": "Colchester United F.C.",
+   "qid": "Q19578",
+   "venue": "Colchester Community Stadium",
+   "city": "Colchester"
+  },
+  {
+   "name": "Crawley Town F.C.",
+   "qid": "Q19584",
+   "venue": "Broadfield Stadium",
+   "city": "Crawley"
+  },
+  {
+   "name": "Crewe Alexandra F.C.",
+   "qid": "Q19587",
+   "venue": "Gresty Road",
+   "city": "Crewe"
+  },
+  {
+   "name": "Exeter City F.C.",
+   "qid": "Q48939",
+   "venue": "St James Park",
+   "city": "Exeter"
+  },
+  {
+   "name": "Fleetwood Town F.C.",
+   "qid": "Q48941",
+   "venue": "Highbury Stadium",
+   "city": "Fleetwood"
+  },
+  {
+   "name": "Gillingham F.C.",
+   "qid": "Q48943",
+   "venue": "Priestfield Stadium",
+   "city": "Gillingham"
+  },
+  {
+   "name": "Grimsby Town F.C.",
+   "qid": "Q18515",
+   "venue": "Blundell Park",
+   "city": "Cleethorpes"
+  },
+  {
+   "name": "Newport County A.F.C.",
+   "qid": "Q18523",
+   "venue": "Rodney Parade",
+   "city": "Newport"
+  },
+  {
+   "name": "Northampton Town F.C.",
+   "qid": "Q48945",
+   "venue": "Sixfields Stadium",
+   "city": "Northampton (Sixfields)"
+  },
+  {
+   "name": "Oldham Athletic A.F.C.",
+   "qid": "Q19601",
+   "venue": "Boundary Park",
+   "city": "Oldham"
+  },
+  {
+   "name": "Port Vale F.C.",
+   "qid": "Q48948",
+   "venue": "Vale Park",
+   "city": "Stoke-on-Trent (Burslem)"
+  },
+  {
+   "name": "Rochdale A.F.C.",
+   "qid": "Q48949",
+   "venue": "Spotland Stadium",
+   "city": "Rochdale"
+  },
+  {
+   "name": "Rotherham United F.C.",
+   "qid": "Q48950",
+   "venue": "New York Stadium",
+   "city": "Rotherham"
+  },
+  {
+   "name": "Salford City F.C.",
+   "qid": "Q18460",
+   "venue": "Moor Lane",
+   "city": "Salford"
+  },
+  {
+   "name": "Shrewsbury Town F.C.",
+   "qid": "Q19626",
+   "venue": "New Meadow",
+   "city": "Shrewsbury"
+  },
+  {
+   "name": "Swindon Town F.C.",
+   "qid": "Q19634",
+   "venue": "County Ground",
+   "city": "Swindon"
+  },
+  {
+   "name": "Tranmere Rovers F.C.",
+   "qid": "Q19637",
+   "venue": "Prenton Park",
+   "city": "Birkenhead (Prenton)"
+  },
+  {
+   "name": "Walsall F.C.",
+   "qid": "Q19644",
+   "venue": "Bescot Stadium",
+   "city": "Walsall (Bescot)"
+  },
+  {
+   "name": "York City F.C.",
+   "qid": "Q48954",
+   "venue": "York Community Stadium",
+   "city": "York"
+  }
+ ],
+ "natlge": [
+  {
+   "name": "AFC Fylde",
+   "qid": "Q18280",
+   "venue": "Mill Farm Sports Village",
+   "city": "Wesham"
+  },
+  {
+   "name": "Aldershot Town F.C.",
+   "qid": "Q48862",
+   "venue": "The Recreation Ground",
+   "city": "Aldershot"
+  },
+  {
+   "name": "Altrincham F.C.",
+   "qid": "Q18660",
+   "venue": "Moss Lane",
+   "city": "Altrincham"
+  },
+  {
+   "name": "Barrow A.F.C.",
+   "qid": "Q18507",
+   "venue": "Holker Street",
+   "city": "Barrow-in-Furness"
+  },
+  {
+   "name": "Boreham Wood F.C.",
+   "qid": "Q4094837",
+   "venue": "Meadow Park",
+   "city": "Borehamwood"
+  },
+  {
+   "name": "Boston United F.C.",
+   "qid": "Q894605",
+   "venue": "Boston Community Stadium",
+   "city": "Boston"
+  },
+  {
+   "name": "Carlisle United F.C.",
+   "qid": "Q19575",
+   "venue": "Brunton Park",
+   "city": "Carlisle"
+  },
+  {
+   "name": "Eastleigh F.C.",
+   "qid": "Q2303493",
+   "venue": "Ten Acres",
+   "city": "Eastleigh"
+  },
+  {
+   "name": "FC Halifax Town",
+   "qid": "Q5214935",
+   "venue": "The Shay",
+   "city": "Halifax"
+  },
+  {
+   "name": "Forest Green Rovers F.C.",
+   "qid": "Q18512",
+   "venue": "The New Lawn",
+   "city": "Nailsworth"
+  },
+  {
+   "name": "Gateshead F.C.",
+   "qid": "Q18513",
+   "venue": "Gateshead International Stadium",
+   "city": "Gateshead"
+  },
+  {
+   "name": "Harrogate Town A.F.C.",
+   "qid": "Q2219286",
+   "venue": "Wetherby Road",
+   "city": "Harrogate"
+  },
+  {
+   "name": "Hartlepool United F.C.",
+   "qid": "Q19592",
+   "venue": "Victoria Park",
+   "city": "Hartlepool"
+  },
+  {
+   "name": "Hornchurch F.C.",
+   "qid": "Q4500008",
+   "venue": "Hornchurch Stadium",
+   "city": "London (Upminster)"
+  },
+  {
+   "name": "Kidderminster Harriers F.C.",
+   "qid": "Q18518",
+   "venue": "Aggborough Stadium",
+   "city": "Kidderminster"
+  },
+  {
+   "name": "Scunthorpe United F.C.",
+   "qid": "Q19615",
+   "venue": "Glanford Park",
+   "city": "Scunthorpe"
+  },
+  {
+   "name": "Solihull Moors F.C.",
+   "qid": "Q2975959",
+   "venue": "Damson Park",
+   "city": "Solihull"
+  },
+  {
+   "name": "Southend United F.C.",
+   "qid": "Q48951",
+   "venue": "Roots Hall",
+   "city": "Southend-on-Sea"
+  },
+  {
+   "name": "Sutton United F.C.",
+   "qid": "Q2454929",
+   "venue": "Gander Green Lane",
+   "city": "London (Sutton)"
+  },
+  {
+   "name": "Tamworth F.C.",
+   "qid": "Q18527",
+   "venue": "The Lamb Ground",
+   "city": "Tamworth"
+  },
+  {
+   "name": "Wealdstone F.C.",
+   "qid": "Q9437",
+   "venue": "Grosvenor Vale",
+   "city": "London (Ruislip)"
+  },
+  {
+   "name": "Woking F.C.",
+   "qid": "Q18528",
+   "venue": "Kingfield Stadium",
+   "city": "Woking"
+  },
+  {
+   "name": "Worthing F.C.",
+   "qid": "Q2676506",
+   "venue": "Woodside Road",
+   "city": "Worthing"
+  },
+  {
+   "name": "Yeovil Town F.C.",
+   "qid": "Q19651",
+   "venue": "Huish Park",
+   "city": "Yeovil"
+  }
+ ],
+ "bundesliga2": [
+  {
+   "name": "1. FC Heidenheim 1846",
+   "qid": "Q162251",
+   "venue": "Voith-Arena",
+   "city": "Heidenheim"
+  },
+  {
+   "name": "1. FC Kaiserslautern",
+   "qid": "Q8466",
+   "venue": "Fritz-Walter-Stadion",
+   "city": "Kaiserslautern"
+  },
+  {
+   "name": "1. FC Magdeburg",
+   "qid": "Q155730",
+   "venue": "Avnet Arena",
+   "city": "Magdeburg"
+  },
+  {
+   "name": "1. FC Nürnberg",
+   "qid": "Q15786",
+   "venue": "Max-Morlock-Stadion",
+   "city": "Nuremberg"
+  },
+  {
+   "name": "Arminia Bielefeld",
+   "qid": "Q105844",
+   "venue": "Schüco-Arena",
+   "city": "Bielefeld"
+  },
+  {
+   "name": "Dynamo Dresden",
+   "qid": "Q141931",
+   "venue": "Rudolf-Harbig-Stadion",
+   "city": "Dresden"
+  },
+  {
+   "name": "Eintracht Braunschweig",
+   "qid": "Q154053",
+   "venue": "Eintracht-Stadion",
+   "city": "Braunschweig"
+  },
+  {
+   "name": "FC Energie Cottbus",
+   "qid": "Q107818",
+   "venue": "LEAG Energie Stadion",
+   "city": "Cottbus"
+  },
+  {
+   "name": "FC St. Pauli",
+   "qid": "Q6463",
+   "venue": "Millerntor-Stadion",
+   "city": "Hamburg"
+  },
+  {
+   "name": "Hannover 96",
+   "qid": "Q33748",
+   "venue": "Heinz von Heiden Arena",
+   "city": "Hanover"
+  },
+  {
+   "name": "Hertha BSC",
+   "qid": "Q102720",
+   "venue": "Olympiastadion",
+   "city": "Berlin"
+  },
+  {
+   "name": "Holstein Kiel",
+   "qid": "Q157828",
+   "venue": "Holstein-Stadion",
+   "city": "Kiel"
+  },
+  {
+   "name": "Karlsruher SC",
+   "qid": "Q105853",
+   "venue": "BBBank Wildpark",
+   "city": "Karlsruhe"
+  },
+  {
+   "name": "SpVgg Greuther Fürth",
+   "qid": "Q153539",
+   "venue": "Sportpark Ronhof Thomas Sommer",
+   "city": "Fürth"
+  },
+  {
+   "name": "SV Darmstadt 98",
+   "qid": "Q479351",
+   "venue": "Merck-Stadion am Böllenfalltor",
+   "city": "Darmstadt"
+  },
+  {
+   "name": "VfL Bochum",
+   "qid": "Q105861",
+   "venue": "Vonovia Ruhrstadion",
+   "city": "Bochum"
+  },
+  {
+   "name": "VfL Osnabrück",
+   "qid": "Q160530",
+   "venue": "Stadion an der Bremer Brücke",
+   "city": "Osnabrück"
+  },
+  {
+   "name": "VfL Wolfsburg",
+   "qid": "Q101859",
+   "venue": "Volkswagen Arena",
+   "city": "Wolfsburg"
+  }
+ ],
+ "serieb": [
+  {
+   "name": "Ascoli Calcio 1898 FC",
+   "qid": "Q6630",
+   "venue": "Stadio Cino e Lillo Del Duca",
+   "city": "Ascoli Piceno"
+  },
+  {
+   "name": "Benevento Calcio",
+   "qid": "Q652516",
+   "venue": "Stadio Ciro Vigorito",
+   "city": "Benevento"
+  },
+  {
+   "name": "Calcio Padova",
+   "qid": "Q8428",
+   "venue": "Stadio Comunale Euganeo",
+   "city": "Padua"
+  },
+  {
+   "name": "Carrarese Calcio",
+   "qid": "Q650365",
+   "venue": "Stadio dei Marmi",
+   "city": "Carrara"
+  },
+  {
+   "name": "Cesena FC",
+   "qid": "Q16848949",
+   "venue": "Stadio Dino Manuzzi",
+   "city": "Cesena"
+  },
+  {
+   "name": "Empoli FC",
+   "qid": "Q6703",
+   "venue": "Stadio Carlo Castellani",
+   "city": "Empoli"
+  },
+  {
+   "name": "F.C. Südtirol",
+   "qid": "Q1387710",
+   "venue": "Stadio Marco Druso",
+   "city": "Bolzano"
+  },
+  {
+   "name": "Hellas Verona FC",
+   "qid": "Q8639",
+   "venue": "Stadio Marcantonio Bentegodi",
+   "city": "Verona"
+  },
+  {
+   "name": "LR Vicenza",
+   "qid": "Q56542463",
+   "venue": "Stadio Romeo Menti",
+   "city": "Vicenza"
+  },
+  {
+   "name": "Mantova 1911",
+   "qid": "Q430993",
+   "venue": "Stadio Danilo Martelli",
+   "city": "Mantua"
+  },
+  {
+   "name": "Modena F.C.",
+   "qid": "Q8408",
+   "venue": "Stadio Alberto Braglia",
+   "city": "Modena"
+  },
+  {
+   "name": "Palermo F.C.",
+   "qid": "Q2674",
+   "venue": "Stadio Renzo Barbera",
+   "city": "Palermo"
+  },
+  {
+   "name": "Pisa SC",
+   "qid": "Q289613",
+   "venue": "Arena Garibaldi",
+   "city": "Pisa"
+  },
+  {
+   "name": "S.S. Arezzo",
+   "qid": "Q297430",
+   "venue": "Stadio Città di Arezzo",
+   "city": "Arezzo"
+  },
+  {
+   "name": "S.S. Juve Stabia",
+   "qid": "Q6748",
+   "venue": "Stadio Comunale Romeo Menti",
+   "city": "Castellammare di Stabia"
+  },
+  {
+   "name": "U.C. Sampdoria",
+   "qid": "Q1457"
+  },
+  {
+   "name": "U.S. Avellino 1912",
+   "qid": "Q298217",
+   "venue": "Stadio Partenio-Adriano Lombardi",
+   "city": "Avellino"
+  },
+  {
+   "name": "Unione Sportiva Catanzaro",
+   "qid": "Q501372",
+   "venue": "Stadio Nicola Ceravolo",
+   "city": "Catanzaro"
+  },
+  {
+   "name": "US Cremonese",
+   "qid": "Q759482",
+   "venue": "Stadio Giovanni Zini",
+   "city": "Cremona"
+  },
+  {
+   "name": "Virtus Entella",
+   "qid": "Q2276413",
+   "venue": "Stadio Comunale",
+   "city": "Chiavari"
+  }
+ ],
+ "laliga2": [
+  {
+   "name": "AD Ceuta FC",
+   "qid": "Q5773365",
+   "venue": "Estadio Alfonso Murube",
+   "city": "Ceuta"
+  },
+  {
+   "name": "Albacete Balompié",
+   "qid": "Q576285",
+   "venue": "Estadio Carlos Belmonte",
+   "city": "Albacete"
+  },
+  {
+   "name": "Burgos CF",
+   "qid": "Q852079",
+   "venue": "Estadio El Plantío",
+   "city": "Burgos"
+  },
+  {
+   "name": "C.D. Tenerife",
+   "qid": "Q216661",
+   "venue": "Estadio Heliodoro Rodríguez López",
+   "city": "Santa Cruz de Tenerife"
+  },
+  {
+   "name": "Cádiz Club de Fútbol",
+   "qid": "Q460448",
+   "venue": "JP Financial Estadio",
+   "city": "Cádiz"
+  },
+  {
+   "name": "CD Castellón",
+   "qid": "Q743557",
+   "venue": "Estadio SkyFi Castàlia",
+   "city": "Castellón de la Plana"
+  },
+  {
+   "name": "CD Eldense",
+   "qid": "Q600232",
+   "venue": "Estadio Pepico Amat",
+   "city": "Elda"
+  },
+  {
+   "name": "CD Leganés",
+   "qid": "Q856119",
+   "venue": "Estadio Ontime Butarque",
+   "city": "Leganés"
+  },
+  {
+   "name": "Centre d'Esports Sabadell Futbol Club",
+   "qid": "Q12260",
+   "venue": "Nova Creu Alta",
+   "city": "Sabadell"
+  },
+  {
+   "name": "Córdoba CF",
+   "qid": "Q10499",
+   "venue": "Estadio Bahrain Victorious Nuevo Arcángel de Córdoba",
+   "city": "Córdoba"
+  },
+  {
+   "name": "FC Andorra",
+   "qid": "Q1386854",
+   "venue": "Nou Estadi Encamp",
+   "city": "Encamp"
+  },
+  {
+   "name": "Girona FC",
+   "qid": "Q11945",
+   "venue": "Estadio Municipal de Montilivi",
+   "city": "Girona"
+  },
+  {
+   "name": "Granada CF",
+   "qid": "Q8812",
+   "venue": "Estadio Nuevo Los Cármenes",
+   "city": "Granada"
+  },
+  {
+   "name": "RC Celta Fortuna",
+   "qid": "Q2311865",
+   "venue": "Estadio ABANCA Balaídos",
+   "city": "Vigo"
+  },
+  {
+   "name": "RCD Mallorca",
+   "qid": "Q8835",
+   "venue": "Estadi Mallorca Son Moix",
+   "city": "Palma"
+  },
+  {
+   "name": "Real Oviedo",
+   "qid": "Q271574",
+   "venue": "Estadio Carlos Tartiere",
+   "city": "Oviedo"
+  },
+  {
+   "name": "Real Sociedad B",
+   "qid": "Q1067750",
+   "venue": "Estadio Zubieta",
+   "city": "San Sebastián"
+  },
+  {
+   "name": "Real Valladolid",
+   "qid": "Q10319",
+   "venue": "Estadio Municipal José Zorrilla",
+   "city": "Valladolid"
+  },
+  {
+   "name": "SD Eibar",
+   "qid": "Q770740",
+   "venue": "Estadio Municipal de Ipurua",
+   "city": "Eibar"
+  },
+  {
+   "name": "Sporting de Gijón",
+   "qid": "Q12278",
+   "venue": "Estadio El Molinón-Enrique Castro \"Quini\"",
+   "city": "Gijón"
+  },
+  {
+   "name": "UD Las Palmas",
+   "qid": "Q11979",
+   "venue": "Estadio Gran Canaria",
+   "city": "Las Palmas"
+  },
+  {
+   "name": "Unión Deportiva Almería",
+   "qid": "Q10407",
+   "venue": "UD Almería Stadium",
+   "city": "Almería"
+  }
+ ],
+ "ligue2": [
+  {
+   "name": "A.S. Nancy-Lorraine",
+   "qid": "Q19523",
+   "venue": "Stade Marcel Picot",
+   "city": "Nancy"
+  },
+  {
+   "name": "AS Saint-Étienne",
+   "qid": "Q19521",
+   "venue": "Stade Geoffroy Guichard",
+   "city": "Saint-Étienne"
+  },
+  {
+   "name": "Clermont Foot 63",
+   "qid": "Q870182"
+  },
+  {
+   "name": "Dijon FCO",
+   "qid": "Q503317",
+   "venue": "Stade Gaston Gérard",
+   "city": "Dijon"
+  },
+  {
+   "name": "En Avant de Guingamp",
+   "qid": "Q459148",
+   "venue": "Stade de Roudourou",
+   "city": "Guingamp"
+  },
+  {
+   "name": "F.C. Annecy",
+   "qid": "Q1140695",
+   "venue": "Parc des Sports",
+   "city": "Annecy"
+  },
+  {
+   "name": "FC Metz",
+   "qid": "Q221525",
+   "venue": "Stade Saint-Symphorien",
+   "city": "Longeville-lès-Metz"
+  },
+  {
+   "name": "FC Nantes",
+   "qid": "Q192071",
+   "venue": "Stade de la Beaujoire",
+   "city": "Nantes"
+  },
+  {
+   "name": "FC Sochaux-Montbéliard",
+   "qid": "Q19512",
+   "venue": "Stade Auguste-Bonal",
+   "city": "Montbéliard"
+  },
+  {
+   "name": "Grenoble Foot 38",
+   "qid": "Q209509",
+   "venue": "Stade des Alpes",
+   "city": "Grenoble"
+  },
+  {
+   "name": "Montpellier Hérault Sport Club",
+   "qid": "Q19513",
+   "venue": "Stade de la Mosson",
+   "city": "Montpellier"
+  },
+  {
+   "name": "Pau Football Club",
+   "qid": "Q288419",
+   "venue": "Nouste Camp",
+   "city": "Pau"
+  },
+  {
+   "name": "Red Star F.C.",
+   "qid": "Q522283",
+   "venue": "Stade Bauer",
+   "city": "Paris (Saint-Ouen)"
+  },
+  {
+   "name": "Rodez AF",
+   "qid": "Q292231",
+   "venue": "Stade Paul Lignon",
+   "city": "Rodez"
+  },
+  {
+   "name": "Stade de Reims",
+   "qid": "Q208228",
+   "venue": "Stade Auguste-Delaune",
+   "city": "Reims"
+  },
+  {
+   "name": "Stade Lavallois",
+   "qid": "Q760736",
+   "venue": "Stade Francis Le Basser",
+   "city": "Laval"
+  },
+  {
+   "name": "US Boulogne",
+   "qid": "Q309400",
+   "venue": "Stade de la Libération",
+   "city": "Boulogne-sur-Mer"
+  },
+  {
+   "name": "USL Dunkerque",
+   "qid": "Q1815297",
+   "venue": "Stade Marcel Tribut",
+   "city": "Dunkirk"
+  }
+ ],
+ "eerste": [
+  {
+   "name": "Almere City FC",
+   "qid": "Q653119",
+   "venue": "Yanmar Stadion",
+   "city": "Almere"
+  },
+  {
+   "name": "De Graafschap",
+   "qid": "Q221927",
+   "venue": "Stadion De Vijverberg",
+   "city": "Doetinchem"
+  },
+  {
+   "name": "FC Den Bosch",
+   "qid": "Q875169",
+   "venue": "Stadion De Vliert",
+   "city": "'s-Hertogenbosch"
+  },
+  {
+   "name": "FC Dordrecht",
+   "qid": "Q1045811",
+   "venue": "M-Scores Stadion",
+   "city": "Dordrecht"
+  },
+  {
+   "name": "FC Eindhoven",
+   "qid": "Q876699",
+   "venue": "Jan Louwers Stadion",
+   "city": "Eindhoven"
+  },
+  {
+   "name": "FC Emmen",
+   "qid": "Q1061627",
+   "venue": "De Oude Meerdijk",
+   "city": "Emmen"
+  },
+  {
+   "name": "FC Volendam",
+   "qid": "Q738060",
+   "venue": "Kras Stadion",
+   "city": "Volendam"
+  },
+  {
+   "name": "Helmond Sport",
+   "qid": "Q636315",
+   "venue": "GS Staalwerken Stadion",
+   "city": "Helmond"
+  },
+  {
+   "name": "Heracles Almelo",
+   "qid": "Q11961",
+   "venue": "Asito Stadion",
+   "city": "Almelo"
+  },
+  {
+   "name": "Jong Ajax",
+   "qid": "Q1770361",
+   "venue": "Sportpark De Toekomst",
+   "city": "Amsterdam"
+  },
+  {
+   "name": "Jong AZ",
+   "qid": "Q50573061",
+   "venue": "AFAS Trainingscomplex",
+   "city": "Alkmaar"
+  },
+  {
+   "name": "Jong FC Utrecht",
+   "qid": "Q24068131",
+   "venue": "Sportcomplex Zoudenbalch",
+   "city": "Utrecht"
+  },
+  {
+   "name": "Jong PSV",
+   "qid": "Q13534332",
+   "venue": "PSV Campus De Herdgang",
+   "city": "Eindhoven"
+  },
+  {
+   "name": "MVV Maastricht",
+   "qid": "Q876568",
+   "venue": "Stadion De Geusselt",
+   "city": "Maastricht"
+  },
+  {
+   "name": "NAC Breda",
+   "qid": "Q332642",
+   "venue": "Rat Verlegh Stadion",
+   "city": "Breda"
+  },
+  {
+   "name": "RKC Waalwijk",
+   "qid": "Q24699",
+   "venue": "Mandemakers Stadion",
+   "city": "Waalwijk"
+  },
+  {
+   "name": "Roda JC Kerkrade",
+   "qid": "Q24719",
+   "venue": "Parkstad Limburg Stadion",
+   "city": "Kerkrade"
+  },
+  {
+   "name": "SBV Vitesse",
+   "qid": "Q219233",
+   "venue": "GelreDome",
+   "city": "Arnhem"
+  },
+  {
+   "name": "TOP Oss",
+   "qid": "Q1149034",
+   "venue": "Frans Heesenstadion",
+   "city": "Oss"
+  },
+  {
+   "name": "VVV-Venlo",
+   "qid": "Q24689",
+   "venue": "Covebo Stadion - De Koel",
+   "city": "Venlo"
+  }
+ ],
+ "poland": [
+  {
+   "name": "GKS Katowice",
+   "qid": "Q925935",
+   "venue": "Arena Katowice",
+   "city": "Katowice"
+  },
+  {
+   "name": "Górnik Zabrze",
+   "qid": "Q134255",
+   "venue": "Ernest Pohl Stadium",
+   "city": "Zabrze"
+  },
+  {
+   "name": "Jagiellonia Białystok",
+   "qid": "Q189170",
+   "venue": "Chorten Arena",
+   "city": "Białystok"
+  },
+  {
+   "name": "Korona Kielce",
+   "qid": "Q730219",
+   "venue": "Exbud Arena",
+   "city": "Kielce"
+  },
+  {
+   "name": "KS Cracovia",
+   "qid": "Q24074158",
+   "venue": "Marshal Józef Piłsudski Stadium",
+   "city": "Kraków"
+  },
+  {
+   "name": "Lech Poznań",
+   "qid": "Q52942",
+   "venue": "Enea Stadium",
+   "city": "Poznań"
+  },
+  {
+   "name": "Legia Warsaw",
+   "qid": "Q193749",
+   "venue": "Polish Army Stadium",
+   "city": "Warsaw"
+  },
+  {
+   "name": "Motor Lublin",
+   "qid": "Q727918",
+   "venue": "Motor Lublin Arena",
+   "city": "Lublin"
+  },
+  {
+   "name": "Piast Gliwice",
+   "qid": "Q668112",
+   "venue": "Piotr Wieczorek Stadium",
+   "city": "Gliwice"
+  },
+  {
+   "name": "Pogoń Szczecin",
+   "qid": "Q836991",
+   "venue": "Florian Krygier Stadium",
+   "city": "Szczecin"
+  },
+  {
+   "name": "Radomiak Radom",
+   "qid": "Q2000763",
+   "venue": "Czachor Brothers Stadium",
+   "city": "Radom"
+  },
+  {
+   "name": "Raków Częstochowa",
+   "qid": "Q287236",
+   "venue": "Miejski Stadion Piłkarski Raków",
+   "city": "Częstochowa"
+  },
+  {
+   "name": "RTS Widzew Łódź",
+   "qid": "Q244981",
+   "venue": "Widzew Łódź Stadium",
+   "city": "Łódź"
+  },
+  {
+   "name": "Śląsk Wrocław",
+   "qid": "Q328655",
+   "venue": "Tarczyński Arena Wrocław",
+   "city": "Wrocław"
+  },
+  {
+   "name": "Wieczysta Kraków",
+   "qid": "Q86677609",
+   "venue": "Henryk Reyman Synerise Arena",
+   "city": "Kraków"
+  },
+  {
+   "name": "Wisła Kraków",
+   "qid": "Q190943",
+   "venue": "Henryk Reyman Synerise Arena",
+   "city": "Kraków"
+  },
+  {
+   "name": "Wisła Płock",
+   "qid": "Q1475269",
+   "venue": "Kazimierz Górski Orlen Stadium",
+   "city": "Płock"
+  },
+  {
+   "name": "Zagłębie Lubin",
+   "qid": "Q140497",
+   "venue": "KGHM Zagłębie Arena",
+   "city": "Lubin"
+  }
+ ],
+ "czech": [
+  {
+   "name": "1. FC Slovácko",
+   "qid": "Q847499",
+   "venue": "Městský fotbalový stadion Miroslava Valenty",
+   "city": "Uherské Hradiště"
+  },
+  {
+   "name": "AC Sparta Prague",
+   "qid": "Q193481",
+   "venue": "epet ARENA",
+   "city": "Prague"
+  },
+  {
+   "name": "Bohemians 1905",
+   "qid": "Q849221",
+   "venue": "Ďolíček",
+   "city": "Prague"
+  },
+  {
+   "name": "FC Baník Ostrava",
+   "qid": "Q329471",
+   "venue": "Městský stadion (Ostrava)",
+   "city": "Ostrava"
+  },
+  {
+   "name": "FC Hradec Králové",
+   "qid": "Q581423",
+   "venue": "Malšovická aréna",
+   "city": "Hradec Králové"
+  },
+  {
+   "name": "FC Viktoria Plzeň",
+   "qid": "Q206838",
+   "venue": "Doosan Arena",
+   "city": "Plzeň"
+  },
+  {
+   "name": "FC Zbrojovka Brno",
+   "qid": "Q724832",
+   "venue": "Městský fotbalový stadion Srbská",
+   "city": "Brno"
+  },
+  {
+   "name": "FC Zlín",
+   "qid": "Q39183",
+   "venue": "Letná Stadion (Zlín)",
+   "city": "Zlín"
+  },
+  {
+   "name": "FK Jablonec",
+   "qid": "Q425599",
+   "venue": "Stadion Střelnice",
+   "city": "Jablonec nad Nisou"
+  },
+  {
+   "name": "FK Mladá Boleslav",
+   "qid": "Q328332",
+   "venue": "Lokotrans Aréna",
+   "city": "Mladá Boleslav"
+  },
+  {
+   "name": "FK Pardubice",
+   "qid": "Q3038689",
+   "venue": "CFIG Arena",
+   "city": "Pardubice"
+  },
+  {
+   "name": "FK Teplice",
+   "qid": "Q738886",
+   "venue": "Na Stínadlech",
+   "city": "Teplice"
+  },
+  {
+   "name": "SK Artis Brno",
+   "qid": "Q12050697",
+   "venue": "Městský fotbalový stadion Srbská",
+   "city": "Brno"
+  },
+  {
+   "name": "SK Sigma Olomouc",
+   "qid": "Q385518",
+   "venue": "Andrův stadion",
+   "city": "Olomouc"
+  },
+  {
+   "name": "SK Slavia Prague",
+   "qid": "Q194393",
+   "venue": "Fortuna Arena",
+   "city": "Prague"
+  }
+ ],
+ "croatia": [
+  {
+   "name": "GNK Dinamo Zagreb",
+   "qid": "Q172803",
+   "venue": "Maksimir",
+   "city": "Zagreb"
+  },
+  {
+   "name": "HNK Gorica",
+   "qid": "Q918425",
+   "venue": "ŠRC Velika Gorica",
+   "city": "Velika Gorica"
+  },
+  {
+   "name": "HNK Hajduk Split",
+   "qid": "Q181216",
+   "venue": "Poljud",
+   "city": "Split"
+  },
+  {
+   "name": "HNK Rijeka",
+   "qid": "Q318969",
+   "venue": "Rujevica",
+   "city": "Rijeka"
+  },
+  {
+   "name": "NK Istra 1961",
+   "qid": "Q725916",
+   "venue": "Stadion Aldo Drosina",
+   "city": "Pula"
+  },
+  {
+   "name": "NK Lokomotiva",
+   "qid": "Q959086",
+   "venue": "Maksimir",
+   "city": "Zagreb"
+  },
+  {
+   "name": "NK Osijek",
+   "qid": "Q738876",
+   "venue": "Gradski vrt",
+   "city": "Osijek"
+  },
+  {
+   "name": "NK Rudeš",
+   "qid": "Q6954589",
+   "venue": "ŠRC Velika Gorica",
+   "city": "Zagreb"
+  },
+  {
+   "name": "NK Slaven Belupo",
+   "qid": "Q368909",
+   "venue": "Stadion Ivan Kušek-Apaš",
+   "city": "Koprivnica"
+  },
+  {
+   "name": "NK Varaždin ŠN",
+   "qid": "Q16958147",
+   "venue": "Stadion Varteks",
+   "city": "Varaždin"
+  }
+ ],
+ "serbia": [
+  {
+   "name": "FK Crvena zvezda",
+   "qid": "Q173009",
+   "venue": "Rajko Mitić Stadium",
+   "city": "Belgrade"
+  },
+  {
+   "name": "FK Čukarički",
+   "qid": "Q213161",
+   "venue": "Čukarički Stadium",
+   "city": "Belgrade"
+  },
+  {
+   "name": "FK IMT",
+   "qid": "Q31181880",
+   "venue": "Lagator Stadium",
+   "city": "Belgrade"
+  },
+  {
+   "name": "FK Mačva Šabac",
+   "qid": "Q2614598",
+   "venue": "FK Mačva Stadium",
+   "city": "Šabac"
+  },
+  {
+   "name": "FK Mladost Lučani",
+   "qid": "Q1945740",
+   "venue": "SRC Mr Radoš Milovanović",
+   "city": "Lučani"
+  },
+  {
+   "name": "FK Novi Pazar",
+   "qid": "Q995069",
+   "venue": "Novi Pazar City Stadium",
+   "city": "Novi Pazar"
+  },
+  {
+   "name": "FK Partizan",
+   "qid": "Q188656",
+   "venue": "Partizan Stadium",
+   "city": "Belgrade"
+  },
+  {
+   "name": "FK Radnički 1923",
+   "qid": "Q421665",
+   "venue": "Čika Dača Stadium",
+   "city": "Kragujevac"
+  },
+  {
+   "name": "FK Radnički Niš",
+   "qid": "Q1137993",
+   "venue": "Čair Stadium",
+   "city": "Niš"
+  },
+  {
+   "name": "FK Radnik Surdulica",
+   "qid": "Q5426356",
+   "venue": "Surdulica City Stadium",
+   "city": "Surdulica"
+  },
+  {
+   "name": "FK Vojvodina",
+   "qid": "Q207501",
+   "venue": "Karađorđe Stadium",
+   "city": "Novi Sad"
+  },
+  {
+   "name": "FK Železničar Pančevo",
+   "qid": "Q12760457",
+   "venue": "SC Mladost Stadium",
+   "city": "Pančevo"
+  },
+  {
+   "name": "FK Zemun",
+   "qid": "Q1323373",
+   "venue": "Stadium Dragan Džajić",
+   "city": "Belgrade"
+  },
+  {
+   "name": "OFK Beograd",
+   "qid": "Q209619",
+   "venue": "SC FSS (temporarily)",
+   "city": "Belgrade"
+  }
+ ],
+ "romania": [
+  {
+   "name": "CFR Cluj",
+   "qid": "Q205998",
+   "venue": "Dr. Constantin Rădulescu",
+   "city": "Cluj-Napoca"
+  },
+  {
+   "name": "CS Universitatea Craiova",
+   "qid": "Q16838020",
+   "venue": "Ion Oblemenco",
+   "city": "Craiova"
+  },
+  {
+   "name": "FC Argeș",
+   "qid": "Q841245",
+   "venue": "Orășenesc, at Mioveni",
+   "city": "Mioveni"
+  },
+  {
+   "name": "FC Botoșani",
+   "qid": "Q1262822",
+   "venue": "Botoșani Municipal",
+   "city": "Botoșani"
+  },
+  {
+   "name": "FC Corvinul Hunedoara",
+   "qid": "Q1135735",
+   "venue": "Francisc von Neuman at Arad",
+   "city": "Hunedoara"
+  },
+  {
+   "name": "FC Dinamo Bucharest",
+   "qid": "Q204237",
+   "venue": "Arcul de Triumf",
+   "city": "Bucharest"
+  },
+  {
+   "name": "FC Petrolul Ploiești",
+   "qid": "Q1322550",
+   "venue": "Ilie Oană",
+   "city": "Ploiești"
+  },
+  {
+   "name": "FC Rapid București",
+   "qid": "Q245162",
+   "venue": "Superbet Arena-Giulești",
+   "city": "Bucharest"
+  },
+  {
+   "name": "FC Universitatea Cluj",
+   "qid": "Q753462",
+   "venue": "Cluj Arena",
+   "city": "Cluj-Napoca"
+  },
+  {
+   "name": "FC UTA Arad",
+   "qid": "Q680770",
+   "venue": "Francisc von Neuman",
+   "city": "Arad"
+  },
+  {
+   "name": "FC Voluntari",
+   "qid": "Q18129096",
+   "venue": "Anghel Iordănescu",
+   "city": "Voluntari"
+  },
+  {
+   "name": "FCSB",
+   "qid": "Q179658",
+   "venue": "Arena Națională",
+   "city": "Bucharest"
+  },
+  {
+   "name": "FK Csíkszereda",
+   "qid": "Q23051672",
+   "venue": "Miercurea Ciuc Municipal",
+   "city": "Miercurea Ciuc"
+  },
+  {
+   "name": "SC Oțelul Galați",
+   "qid": "Q220863",
+   "venue": "Oțelul",
+   "city": "Galați"
+  },
+  {
+   "name": "Sepsi OSK Sfântu Gheorghe",
+   "qid": "Q20429561",
+   "venue": "Sepsi Arena Stadium",
+   "city": "Sfântu Gheorghe"
+  },
+  {
+   "name": "SSC Farul Constanța",
+   "qid": "Q368104",
+   "venue": "Central Stadium of the Gheorghe Hagi",
+   "city": "Ovidiu"
+  }
+ ],
+ "ukraine": [
+  {
+   "name": "FC Chornomorets Odesa",
+   "qid": "Q44296"
+  },
+  {
+   "name": "FC Dynamo Kyiv",
+   "qid": "Q179075"
+  },
+  {
+   "name": "FC Epitsentr Kamianets-Podilskyi",
+   "qid": "Q25446408"
+  },
+  {
+   "name": "FC Karpaty Lviv",
+   "qid": "Q223360"
+  },
+  {
+   "name": "FC Kolos Kovalivka",
+   "qid": "Q20077871"
+  },
+  {
+   "name": "FC Kryvbas Kryvyi Rih",
+   "qid": "Q750434"
+  },
+  {
+   "name": "FC Kudrivka",
+   "qid": "Q120458868",
+   "venue": "Stadion Avanhard"
+  },
+  {
+   "name": "FC Livyi Bereh Kyiv",
+   "qid": "Q107466898"
+  },
+  {
+   "name": "FC LNZ Cherkasy",
+   "qid": "Q55189861"
+  },
+  {
+   "name": "FC Metalist 1925 Kharkiv",
+   "qid": "Q28704136",
+   "venue": "Arena Livyi Bereh"
+  },
+  {
+   "name": "FC Obolon Kyiv",
+   "qid": "Q13463676"
+  },
+  {
+   "name": "FC Polissya Zhytomyr",
+   "qid": "Q2036903"
+  },
+  {
+   "name": "FC Shakhtar Donetsk",
+   "qid": "Q172969"
+  },
+  {
+   "name": "FC Zorya Luhansk",
+   "qid": "Q754307",
+   "venue": "Stadion Dynamo imeni Lobanovskoho"
+  },
+  {
+   "name": "FSC Bukovyna Chernivtsi",
+   "qid": "Q2947829",
+   "venue": "Stadion Ukraina"
+  },
+  {
+   "name": "NK Veres Rivne",
+   "qid": "Q2635403"
+  }
+ ],
+ "russia": [
+  {
+   "name": "FC Akhmat Grozny",
+   "qid": "Q240444"
+  },
+  {
+   "name": "FC Akron Tolyatti",
+   "qid": "Q65124755"
+  },
+  {
+   "name": "FC Baltika Kaliningrad",
+   "qid": "Q795978"
+  },
+  {
+   "name": "FC Dinamo Moscow",
+   "qid": "Q17497"
+  },
+  {
+   "name": "FC Dynamo Makhachkala",
+   "qid": "Q2494171"
+  },
+  {
+   "name": "FC Fakel Voronezh",
+   "qid": "Q1388889"
+  },
+  {
+   "name": "FC Krasnodar",
+   "qid": "Q220854"
+  },
+  {
+   "name": "FC Krylia Sovetov Samara",
+   "qid": "Q274778"
+  },
+  {
+   "name": "FC Lokomotiv Moscow",
+   "qid": "Q29115"
+  },
+  {
+   "name": "FC Orenburg",
+   "qid": "Q2095484"
+  },
+  {
+   "name": "FC Rodina Moscow",
+   "qid": "Q66210522"
+  },
+  {
+   "name": "FC Rostov",
+   "qid": "Q182930"
+  },
+  {
+   "name": "FC Zenit Saint Petersburg",
+   "qid": "Q29108"
+  },
+  {
+   "name": "PFC CSKA Moscow",
+   "qid": "Q176371"
+  },
+  {
+   "name": "Rubin Kazan",
+   "qid": "Q170040"
+  },
+  {
+   "name": "Spartak Moscow",
+   "qid": "Q29112"
+  }
+ ],
+ "hungary": [
+  {
+   "name": "Budapest Honvéd FC",
+   "qid": "Q275612",
+   "venue": "Bozsik Aréna",
+   "city": "Budapest (Kispest)"
+  },
+  {
+   "name": "Debreceni VSC",
+   "qid": "Q205732",
+   "venue": "Nagyerdei Stadion",
+   "city": "Debrecen"
+  },
+  {
+   "name": "Ferencvárosi TC",
+   "qid": "Q208396",
+   "venue": "Groupama Aréna",
+   "city": "Budapest (Ferencváros)"
+  },
+  {
+   "name": "Győri ETO FC",
+   "qid": "Q276346",
+   "venue": "ETO Park",
+   "city": "Győr"
+  },
+  {
+   "name": "Kisvárda FC",
+   "qid": "Q19861407",
+   "venue": "Várkerti Stadion",
+   "city": "Kisvárda"
+  },
+  {
+   "name": "MTK Budapest FC",
+   "qid": "Q208406",
+   "venue": "Hidegkuti Nándor Stadion",
+   "city": "Budapest (Józsefváros)"
+  },
+  {
+   "name": "Nyíregyháza Spartacus FC",
+   "qid": "Q1051340",
+   "venue": "Városi Stadion",
+   "city": "Nyíregyháza"
+  },
+  {
+   "name": "Paksi FC",
+   "qid": "Q915352",
+   "venue": "Fehérvári úti Stadion",
+   "city": "Paks"
+  },
+  {
+   "name": "Vasas FC",
+   "qid": "Q255296",
+   "venue": "Illovszky Rudolf Stadion",
+   "city": "Budapest (Angyalföld)"
+  },
+  {
+   "name": "Zalaegerszegi TE",
+   "qid": "Q144952",
+   "venue": "ZTE Aréna",
+   "city": "Zalaegerszeg"
+  }
+ ],
+ "bulgaria": [
+  {
+   "name": "Botev Plovdiv",
+   "qid": "Q597250",
+   "venue": "Stadion Hristo Botev",
+   "city": "Plovdiv"
+  },
+  {
+   "name": "FC Arda",
+   "qid": "Q5424818",
+   "venue": "Arena Arda",
+   "city": "Kardzhali"
+  },
+  {
+   "name": "FC CSKA 1948 Sofia",
+   "qid": "Q26223027",
+   "venue": "Stadion Bistritsa",
+   "city": "Bistritsa"
+  },
+  {
+   "name": "FC Dunav Ruse",
+   "qid": "Q1387056",
+   "venue": "Gradski stadion",
+   "city": "Ruse"
+  },
+  {
+   "name": "FC Lokomotiv 1929 Sofia",
+   "qid": "Q309025",
+   "venue": "Stadion Lokomotiv",
+   "city": "Sofia"
+  },
+  {
+   "name": "PFC Beroe Stara Zagora",
+   "qid": "Q374254"
+  },
+  {
+   "name": "PFC Cherno More Varna",
+   "qid": "Q290629",
+   "venue": "Stadion Ticha",
+   "city": "Varna"
+  },
+  {
+   "name": "PFC CSKA Sofia",
+   "qid": "Q136433",
+   "venue": "Stadion Balgarska Armia · Vasil Levski National Stadium",
+   "city": "Sofia"
+  },
+  {
+   "name": "PFC Dobrudzha Dobrich",
+   "qid": "Q762017"
+  },
+  {
+   "name": "PFC Levski Sofia",
+   "qid": "Q144190",
+   "venue": "Stadion Georgi Asparuhov",
+   "city": "Sofia"
+  },
+  {
+   "name": "PFC Lokomotiv Plovdiv",
+   "qid": "Q1124841",
+   "venue": "Stadion Lokomotiv",
+   "city": "Plovdiv"
+  },
+  {
+   "name": "PFC Ludogorets 1945",
+   "qid": "Q1339086",
+   "venue": "Huvepharma Arena",
+   "city": "Razgrad"
+  },
+  {
+   "name": "PFC Montana",
+   "qid": "Q1462564"
+  },
+  {
+   "name": "PFC Slavia Sofia",
+   "qid": "Q643434",
+   "venue": "Stadion Aleksandar Shalamanov",
+   "city": "Sofia"
+  },
+  {
+   "name": "PFC Spartak Varna",
+   "qid": "Q1635778",
+   "venue": "Stadion Spartak",
+   "city": "Varna"
+  },
+  {
+   "name": "POFC Botev Vratsa",
+   "qid": "Q634701",
+   "venue": "Stadion Hristo Botev",
+   "city": "Vratsa"
+  },
+  {
+   "name": "Septemvri Sofia PFC",
+   "qid": "Q1859826",
+   "venue": "Vasil Levski National Stadium",
+   "city": "Sofia"
+  }
+ ],
+ "slovakia": [
+  {
+   "name": "FC Košice",
+   "qid": "Q5426448",
+   "venue": "Košická futbalová aréna",
+   "city": "Košice"
+  },
+  {
+   "name": "FC Spartak Trnava",
+   "qid": "Q459218",
+   "venue": "Anton Malatinský Stadium",
+   "city": "Trnava"
+  },
+  {
+   "name": "FK AS Trenčín",
+   "qid": "Q223264",
+   "venue": "Štadión Sihoť",
+   "city": "Trenčín"
+  },
+  {
+   "name": "KFC Komárno",
+   "qid": "Q921158",
+   "venue": "ViOn Aréna",
+   "city": "Komárno"
+  },
+  {
+   "name": "MFK Ružomberok",
+   "qid": "Q757110",
+   "venue": "Štadión pod Čebraťom",
+   "city": "Ružomberok"
+  },
+  {
+   "name": "MFK Skalica",
+   "qid": "Q629843",
+   "venue": "Mestský štadión Skalica",
+   "city": "Skalica"
+  },
+  {
+   "name": "MFK Zemplín Michalovce",
+   "qid": "Q3174200",
+   "venue": "Mestský futbalový štadión",
+   "city": "Michalovce"
+  },
+  {
+   "name": "MŠK Žilina",
+   "qid": "Q209640",
+   "venue": "Štadión pod Dubňom",
+   "city": "Žilina"
+  },
+  {
+   "name": "ŠK Slovan Bratislava",
+   "qid": "Q192253",
+   "venue": "Tehelné pole",
+   "city": "Bratislava"
+  },
+  {
+   "name": "ŽP Šport Podbrezová",
+   "qid": "Q535121",
+   "venue": "ZELPO Aréna",
+   "city": "Podbrezová"
+  }
+ ],
+ "slovenia": [
+  {
+   "name": "DNŠ Primorje",
+   "qid": "Q5205823",
+   "venue": "Ajdovščina Stadium",
+   "city": "Ajdovščina"
+  },
+  {
+   "name": "FC Koper",
+   "qid": "Q44305",
+   "venue": "Bonifika Stadium",
+   "city": "Koper"
+  },
+  {
+   "name": "NK Aluminij",
+   "qid": "Q31420",
+   "venue": "Aluminij Sports Park",
+   "city": "Kidričevo"
+  },
+  {
+   "name": "NK Bravo",
+   "qid": "Q64363556",
+   "venue": "Stožice Stadium",
+   "city": "Ljubljana"
+  },
+  {
+   "name": "NK Celje",
+   "qid": "Q31533",
+   "venue": "Stadion Z'dežele",
+   "city": "Celje"
+  },
+  {
+   "name": "NK Domžale",
+   "qid": "Q384850",
+   "venue": "Domžale Sports Park",
+   "city": "Domžale"
+  },
+  {
+   "name": "NK Maribor",
+   "qid": "Q210530",
+   "venue": "Ljudski vrt",
+   "city": "Maribor"
+  },
+  {
+   "name": "NK Olimpija Ljubljana",
+   "qid": "Q31932",
+   "venue": "Stožice Stadium",
+   "city": "Ljubljana"
+  },
+  {
+   "name": "NK Radomlje",
+   "qid": "Q6954580",
+   "venue": "Domžale Sports Park",
+   "city": "Domžale"
+  },
+  {
+   "name": "ŠD NŠ Mura 05",
+   "qid": "Q14428120",
+   "venue": "Fazanerija City Stadium",
+   "city": "Murska Sobota"
+  }
+ ],
+ "finland": [
+  {
+   "name": "AC Oulu",
+   "qid": "Q289516",
+   "venue": "Raatti Stadium",
+   "city": "Oulu"
+  },
+  {
+   "name": "FC Ilves",
+   "qid": "Q2608062",
+   "venue": "Tammelan Stadion",
+   "city": "Tampere"
+  },
+  {
+   "name": "FC Inter Turku",
+   "qid": "Q222877",
+   "venue": "Veritas Stadion",
+   "city": "Turku"
+  },
+  {
+   "name": "FC Lahti",
+   "qid": "Q476880",
+   "venue": "Lahti Stadium",
+   "city": "Lahti"
+  },
+  {
+   "name": "FF Jaro",
+   "qid": "Q746853",
+   "venue": "Project Liv Arena",
+   "city": "Jakobstad (Pietarsaari)"
+  },
+  {
+   "name": "Helsingin Jalkapalloklubi",
+   "qid": "Q208584",
+   "venue": "Bolt Arena",
+   "city": "Töölö, Helsinki"
+  },
+  {
+   "name": "IF Gnistan",
+   "qid": "Q5970899",
+   "venue": "Markku.fi Areena",
+   "city": "Oulunkylä, Helsinki"
+  },
+  {
+   "name": "IFK Mariehamn",
+   "qid": "Q252276",
+   "venue": "Wiklöf Holding Arena",
+   "city": "Mariehamn"
+  },
+  {
+   "name": "Kuopion Palloseura",
+   "qid": "Q382324",
+   "venue": "Väre Areena",
+   "city": "Kuopio"
+  },
+  {
+   "name": "Seinäjoen Jalkapallokerho",
+   "qid": "Q2185704",
+   "venue": "OmaSP Stadion",
+   "city": "Seinäjoki"
+  },
+  {
+   "name": "TPS Turku",
+   "qid": "Q223813"
+  },
+  {
+   "name": "Vaasan Palloseura",
+   "qid": "Q726266",
+   "venue": "Hietalahti Stadium",
+   "city": "Vaasa"
+  }
+ ],
+ "ireland": [
+  {
+   "name": "Bohemian F.C.",
+   "qid": "Q212708",
+   "venue": "Dalymount Park",
+   "city": "Dublin (Phibsborough)"
+  },
+  {
+   "name": "Derry City F.C.",
+   "qid": "Q459622",
+   "venue": "Ryan McBride Brandywell Stadium",
+   "city": "Derry"
+  },
+  {
+   "name": "Drogheda United F.C.",
+   "qid": "Q761498",
+   "venue": "Sullivan and Lambe Park",
+   "city": "Drogheda"
+  },
+  {
+   "name": "Dundalk F.C.",
+   "qid": "Q338557",
+   "venue": "Oriel Park",
+   "city": "Dundalk"
+  },
+  {
+   "name": "Galway United F.C.",
+   "qid": "Q945043",
+   "venue": "Eamonn Deacy Park",
+   "city": "Galway"
+  },
+  {
+   "name": "Shamrock Rovers F.C.",
+   "qid": "Q203976",
+   "venue": "Tallaght Stadium",
+   "city": "Dublin (Tallaght)"
+  },
+  {
+   "name": "Shelbourne F.C.",
+   "qid": "Q394474",
+   "venue": "Tolka Park",
+   "city": "Dublin (Drumcondra)"
+  },
+  {
+   "name": "Sligo Rovers F.C.",
+   "qid": "Q244874",
+   "venue": "The Showgrounds",
+   "city": "Sligo"
+  },
+  {
+   "name": "St Patrick's Athletic F.C.",
+   "qid": "Q394452",
+   "venue": "Richmond Park",
+   "city": "Dublin (Inchicore)"
+  },
+  {
+   "name": "Waterford United F.C.",
+   "qid": "Q394466",
+   "venue": "RSC",
+   "city": "Waterford"
+  }
+ ],
+ "morocco": [
+  {
+   "name": "COD Meknès",
+   "qid": "Q1023966",
+   "venue": "Honneur Stadium",
+   "city": "Meknès"
+  },
+  {
+   "name": "Difaa Hassani El Jadidi",
+   "qid": "Q1224332"
+  },
+  {
+   "name": "FAR Rabat",
+   "qid": "Q1270141"
+  },
+  {
+   "name": "FUS de Rabat",
+   "qid": "Q1389863",
+   "venue": "Moulay Hassan Stadium",
+   "city": "Rabat"
+  },
+  {
+   "name": "Hassania Agadir",
+   "qid": "Q1588638",
+   "city": "Agadir"
+  },
+  {
+   "name": "IR Tanger",
+   "qid": "Q1503393",
+   "venue": "Ibn Batouta Stadium",
+   "city": "Tanger"
+  },
+  {
+   "name": "KACM",
+   "qid": "Q1476115",
+   "city": "Marrakech"
+  },
+  {
+   "name": "Maghreb of Fez",
+   "qid": "Q1121108"
+  },
+  {
+   "name": "Moghreb Atlético Tetuán",
+   "qid": "Q929697",
+   "venue": "Saniat Rmel Stadium",
+   "city": "Tetouan"
+  },
+  {
+   "name": "Nahdat Zemamra",
+   "qid": "Q16121558",
+   "venue": "Ahmed Choukri Stadium",
+   "city": "Zemamra"
+  },
+  {
+   "name": "Raja Club Athletic",
+   "qid": "Q1051514",
+   "venue": "Mohammed V Stadium",
+   "city": "Casablanca"
+  },
+  {
+   "name": "RS Berkane",
+   "qid": "Q3424751",
+   "venue": "Berkane Municipal Stadium",
+   "city": "Berkane"
+  },
+  {
+   "name": "Union de Touarga",
+   "qid": "Q3550032",
+   "venue": "Al Medina Stadium",
+   "city": "Rabat"
+  },
+  {
+   "name": "Widad Témara",
+   "qid": "Q7998498",
+   "venue": "Yacoub El Mansour Stadium",
+   "city": "Temara"
+  },
+  {
+   "name": "Wydad Athletic Club",
+   "qid": "Q1139095",
+   "venue": "Mohammed V Stadium",
+   "city": "Casablanca"
+  }
+ ],
+ "nigeria": [
+  {
+   "name": "Abia Warriors F.C.",
+   "qid": "Q4667535",
+   "venue": "Umuahia Township Stadium",
+   "city": "Umuahia"
+  },
+  {
+   "name": "Bendel Insurance F.C.",
+   "qid": "Q816763",
+   "venue": "Samuel Ogbemudia Stadium",
+   "city": "Benin City"
+  },
+  {
+   "name": "Enugu Rangers",
+   "qid": "Q1535290",
+   "venue": "Nnamdi Azikiwe Stadium",
+   "city": "Enugu"
+  },
+  {
+   "name": "Enyimba International F.C.",
+   "qid": "Q1051147",
+   "venue": "Enyimba International Stadium",
+   "city": "Aba"
+  },
+  {
+   "name": "Ikorodu City F.C.",
+   "qid": "Q130297835",
+   "venue": "Onikan Stadium",
+   "city": "Ikorodu, Lagos State"
+  },
+  {
+   "name": "Kano Pillars F.C.",
+   "qid": "Q1512917",
+   "venue": "Sani Abacha Stadium",
+   "city": "Kano"
+  },
+  {
+   "name": "Katsina United FC",
+   "qid": "Q7580073",
+   "venue": "Muhammadu Dikko Stadium",
+   "city": "Katsina"
+  },
+  {
+   "name": "Kwara United F.C.",
+   "qid": "Q3090612",
+   "venue": "Kwara State Stadium",
+   "city": "Ilorin"
+  },
+  {
+   "name": "Nasarawa United F.C.",
+   "qid": "Q2599024",
+   "venue": "Lafia Township Stadium",
+   "city": "Lafia"
+  },
+  {
+   "name": "Niger Tornadoes F.C.",
+   "qid": "Q1989660",
+   "venue": "Bako Kontagora Stadium",
+   "city": "Minna"
+  },
+  {
+   "name": "Plateau United F.C.",
+   "qid": "Q2325798",
+   "venue": "New Jos Stadium",
+   "city": "Jos"
+  },
+  {
+   "name": "Ranchers Bees FC",
+   "qid": "Q3090619"
+  },
+  {
+   "name": "Rivers United F.C.",
+   "qid": "Q23058207",
+   "venue": "Adokiye Amiesimaka Stadium",
+   "city": "Port Harcourt"
+  },
+  {
+   "name": "Shooting Stars SC",
+   "qid": "Q1512943",
+   "venue": "Lekan Salami Stadium",
+   "city": "Ibadan"
+  },
+  {
+   "name": "Sporting Lagos F.C.",
+   "qid": "Q112049958"
+  },
+  {
+   "name": "Warri Wolves F.C.",
+   "qid": "Q3137573",
+   "venue": "Ozoro Stadium",
+   "city": "Warri"
+  }
+ ],
+ "algeria": [
+  {
+   "name": "ASO Chlef",
+   "qid": "Q297929",
+   "venue": "Mohamed Boumezrag Stadium",
+   "city": "Chlef"
+  },
+  {
+   "name": "CR Belouizdad",
+   "qid": "Q679638",
+   "venue": "Nelson Mandela Stadium",
+   "city": "Algiers"
+  },
+  {
+   "name": "CR Témouchent",
+   "qid": "Q1965913",
+   "venue": "Omar Oucief Stadium",
+   "city": "Aïn Témouchent"
+  },
+  {
+   "name": "CS Constantine",
+   "qid": "Q591230",
+   "venue": "Chahid Hamlaoui Stadium",
+   "city": "Constantine"
+  },
+  {
+   "name": "ES Ben Aknoun",
+   "qid": "Q109024172",
+   "venue": "20 August 1955 Stadium",
+   "city": "Algiers"
+  },
+  {
+   "name": "ES Sétif",
+   "qid": "Q1059484",
+   "venue": "8 May 1945 Stadium",
+   "city": "Sétif"
+  },
+  {
+   "name": "JS Kabylie",
+   "qid": "Q862218",
+   "venue": "Hocine Aït Ahmed Stadium",
+   "city": "Tizi Ouzou"
+  },
+  {
+   "name": "JS Saoura",
+   "qid": "Q618203",
+   "venue": "20 August 1955 Stadium",
+   "city": "Béchar"
+  },
+  {
+   "name": "MC Algiers",
+   "qid": "Q1044640",
+   "venue": "Ali La Pointe Stadium",
+   "city": "Algiers"
+  },
+  {
+   "name": "Mouloudia Club of Oran",
+   "qid": "Q574298",
+   "venue": "Miloud Hadefi Stadium",
+   "city": "Oran"
+  },
+  {
+   "name": "US Biskra",
+   "qid": "Q2038410",
+   "venue": "Bouhafs Chabi Stadium",
+   "city": "Biskra"
+  },
+  {
+   "name": "USM Alger",
+   "qid": "Q912225",
+   "venue": "Stade du 5 Juillet",
+   "city": "Algiers"
+  },
+  {
+   "name": "USM Khenchela",
+   "qid": "Q7866473",
+   "venue": "Amar Hamam Stadium",
+   "city": "Khenchela"
+  }
+ ],
+ "tunisia": [
+  {
+   "name": "AS Marsa",
+   "qid": "Q2167815",
+   "venue": "Abdelaziz Chtioui Stadium",
+   "city": "Tunis (La Marsa)"
+  },
+  {
+   "name": "CA Bizertine",
+   "qid": "Q1102961",
+   "venue": "15 October Stadium",
+   "city": "Bizerte"
+  },
+  {
+   "name": "Club Africain",
+   "qid": "Q1102938",
+   "venue": "Hammadi Agrebi Stadium",
+   "city": "Tunis (Bab Jedid)"
+  },
+  {
+   "name": "CS Hammam-Lif",
+   "qid": "Q1103140",
+   "venue": "Bou Kornine Stadium",
+   "city": "Tunis (Hammam-Lif)"
+  },
+  {
+   "name": "CS Sfaxien",
+   "qid": "Q1024482",
+   "venue": "Taieb Mhiri Stadium",
+   "city": "Sfax"
+  },
+  {
+   "name": "ES Hammam-Sousse",
+   "qid": "Q3058489",
+   "venue": "Bou Ali Lahouar Stadium",
+   "city": "Sousse (Hammam Sousse)"
+  },
+  {
+   "name": "ES Zarzis",
+   "qid": "Q1368447",
+   "venue": "Abdessalam Kazouz Stadium",
+   "city": "Zarzis"
+  },
+  {
+   "name": "Espérance Sportive de Tunis",
+   "qid": "Q44897",
+   "venue": "Hammadi Agrebi Stadium",
+   "city": "Tunis (Bab Souika)"
+  },
+  {
+   "name": "Etoile Sportive de Metlaoui",
+   "qid": "Q3592516",
+   "venue": "Métlaoui Municipal Stadium",
+   "city": "Métlaoui"
+  },
+  {
+   "name": "Étoile Sportive du Sahel",
+   "qid": "Q290540",
+   "venue": "Sousse Olympic Stadium",
+   "city": "Sousse"
+  },
+  {
+   "name": "Olympique Béja",
+   "qid": "Q1530211",
+   "venue": "Boujemaa Kmiti Stadium",
+   "city": "Béja"
+  },
+  {
+   "name": "Stade Tunisien",
+   "qid": "Q1851954",
+   "venue": "Hédi Enneifer Stadium",
+   "city": "Tunis (Le Bardo)"
+  },
+  {
+   "name": "US Ben Guerdane",
+   "qid": "Q3550543",
+   "venue": "7 March Stadium",
+   "city": "Ben Guerdane"
+  },
+  {
+   "name": "US Monastir",
+   "qid": "Q2145744",
+   "venue": "Mustapha Ben Jannet Stadium",
+   "city": "Monastir"
+  }
+ ],
+ "ghana": [
+  {
+   "name": "Accra Hearts of Oak SC",
+   "qid": "Q339560",
+   "venue": "Accra Sports Stadium",
+   "city": "Accra"
+  },
+  {
+   "name": "Aduana Stars",
+   "qid": "Q378797"
+  },
+  {
+   "name": "All Blacks F.C.",
+   "qid": "Q873237",
+   "venue": "Swedru Sports Stadium",
+   "city": "Swedru"
+  },
+  {
+   "name": "Asante Kotoko F.C.",
+   "qid": "Q578491",
+   "venue": "Baba Yara Stadium",
+   "city": "Kumasi"
+  },
+  {
+   "name": "Bechem United",
+   "qid": "Q813584",
+   "venue": "Nana Gyeabour's Park",
+   "city": "Bechem"
+  },
+  {
+   "name": "Berekum Chelsea F.C.",
+   "qid": "Q818994",
+   "venue": "Berekum Sports Stadium",
+   "city": "Berekum"
+  },
+  {
+   "name": "Bibiani Gold Stars FC",
+   "qid": "Q16733604",
+   "venue": "Dun's Park",
+   "city": "Bibiani"
+  },
+  {
+   "name": "Dreams FC",
+   "qid": "Q19577036",
+   "venue": "Dawu Sports Stadium",
+   "city": "Dawu"
+  },
+  {
+   "name": "Heart of Lions F.C.",
+   "qid": "Q1592443",
+   "venue": "Kpando Stadium",
+   "city": "Kpando"
+  },
+  {
+   "name": "Karela United FC",
+   "qid": "Q55615697",
+   "venue": "Naa Sheriga Sports Complex",
+   "city": "Nalerigu"
+  },
+  {
+   "name": "Medeama SC",
+   "qid": "Q672815",
+   "venue": "TNA Park",
+   "city": "Tarkwa"
+  },
+  {
+   "name": "Samartex",
+   "qid": "Q16734063",
+   "venue": "Nsenkyire Sports Arena",
+   "city": "Samreboi"
+  },
+  {
+   "name": "Techiman Eleven Wonders FC",
+   "qid": "Q55634784",
+   "venue": "Obuasi Len Clay Sports Stadium",
+   "city": "Techiman"
+  }
+ ],
+ "iran": [
+  {
+   "name": "Aluminium Arak F.C.",
+   "qid": "Q25424586",
+   "venue": "Imam Khomeini",
+   "city": "Arak"
+  },
+  {
+   "name": "Chadormalu S.C.",
+   "qid": "Q113320608",
+   "venue": "Shahid Nassiri",
+   "city": "Ardakan"
+  },
+  {
+   "name": "Esteghlal F.C.",
+   "qid": "Q455971",
+   "venue": "Azadi",
+   "city": "Tehran"
+  },
+  {
+   "name": "Esteghlal Khuzestan F.C.",
+   "qid": "Q5400867",
+   "venue": "Takhti،Ghadir Stadium",
+   "city": "Ahvaz"
+  },
+  {
+   "name": "Fajr Sepasi F.C.",
+   "qid": "Q797521",
+   "venue": "Pars",
+   "city": "Shiraz"
+  },
+  {
+   "name": "Foolad F.C.",
+   "qid": "Q862851",
+   "venue": "Foolad Arena",
+   "city": "Ahvaz"
+  },
+  {
+   "name": "Gol Gohar F.C.",
+   "qid": "Q5578206",
+   "venue": "Shahid Qasem Soleimani",
+   "city": "Sirjan"
+  },
+  {
+   "name": "Kheybar Khorramabad F.C.",
+   "qid": "Q15989127",
+   "venue": "Takhti Khorramabad",
+   "city": "Khorramabad"
+  },
+  {
+   "name": "Malavan F.C.",
+   "qid": "Q537201",
+   "venue": "Sirous Ghayeghran",
+   "city": "Bandar-e Anzali"
+  },
+  {
+   "name": "Nassaji Mazandaran F.C.",
+   "qid": "Q6417239",
+   "venue": "Vatani Stadium",
+   "city": "Qaem Shahr"
+  },
+  {
+   "name": "Paykan F.C.",
+   "qid": "Q1473386",
+   "venue": "Shohadaye Shahr-e Qods Stadium",
+   "city": "Tehran"
+  },
+  {
+   "name": "Persepolis F.C.",
+   "qid": "Q242260",
+   "venue": "Azadi",
+   "city": "Tehran"
+  },
+  {
+   "name": "Sanat Naft F.C.",
+   "qid": "Q2032044",
+   "venue": "Takhti",
+   "city": "Abadan"
+  },
+  {
+   "name": "Sepahan F.C.",
+   "qid": "Q31660",
+   "venue": "Naghsh-e-Jahan",
+   "city": "Isfahan"
+  },
+  {
+   "name": "Shams Azar F.C.",
+   "qid": "Q5947679",
+   "venue": "Sardar Azadegan",
+   "city": "Qazvin"
+  },
+  {
+   "name": "Tractor F.C",
+   "qid": "Q32358",
+   "venue": "Yadegar-e Emam",
+   "city": "Tabriz"
+  },
+  {
+   "name": "Zob Ahan F.C.",
+   "qid": "Q218033",
+   "venue": "Fooladshahr",
+   "city": "Fooladshahr"
+  }
+ ],
+ "thailand": [
+  {
+   "name": "Ayutthaya United F.C.",
+   "qid": "Q22886933",
+   "venue": "Ayutthaya Province Stadium",
+   "city": "Ayutthaya"
+  },
+  {
+   "name": "Bangkok United F.C.",
+   "qid": "Q806495",
+   "venue": "True BG Stadium",
+   "city": "Thanyaburi"
+  },
+  {
+   "name": "BG Pathum United F.C.",
+   "qid": "Q1386893",
+   "venue": "True BG Stadium",
+   "city": "Thanyaburi"
+  },
+  {
+   "name": "Buriram United F.C.",
+   "qid": "Q252065",
+   "venue": "Chang Arena",
+   "city": "Buriram"
+  },
+  {
+   "name": "Chiangrai United F.C.",
+   "qid": "Q2793662",
+   "venue": "Singha Chiangrai Stadium",
+   "city": "Ban Du"
+  },
+  {
+   "name": "Chonburi F.C.",
+   "qid": "Q1387004",
+   "venue": "Chonburi Daikin Stadium",
+   "city": "Chonburi"
+  },
+  {
+   "name": "Lamphun Warrior F.C.",
+   "qid": "Q6482429",
+   "venue": "Lamphun Warriors Stadium",
+   "city": "Lamphun"
+  },
+  {
+   "name": "Pattani F.C.",
+   "qid": "Q6417886",
+   "venue": "Rainbow Stadium",
+   "city": "Pattani"
+  },
+  {
+   "name": "Port F.C.",
+   "qid": "Q580378",
+   "venue": "PAT Stadium",
+   "city": "Khlong Toei"
+  },
+  {
+   "name": "Prachuap F.C.",
+   "qid": "Q6640756",
+   "venue": "Sam Ao Stadium",
+   "city": "Prachuap Khiri Khan"
+  },
+  {
+   "name": "Rasisalai United F.C.",
+   "qid": "Q113630689",
+   "venue": "Sisaket Provincial Stadium",
+   "city": "Rasi Salai"
+  },
+  {
+   "name": "Ratchaburi Mitr Phol F.C.",
+   "qid": "Q4352413",
+   "venue": "Dragon Solar Park",
+   "city": "Ratchaburi"
+  },
+  {
+   "name": "Rayong F.C.",
+   "qid": "Q6640728",
+   "venue": "Rayong Province Stadium",
+   "city": "Rayong"
+  },
+  {
+   "name": "Sisaket United F.C.",
+   "qid": "Q18359121",
+   "venue": "Sri Nakhon Lamduan",
+   "city": "Mueang Sisaket"
+  },
+  {
+   "name": "Sukhothai F.C.",
+   "qid": "Q6640806",
+   "venue": "Thalay Luang Stadium",
+   "city": "Sukhothai"
+  },
+  {
+   "name": "Uthai Thani F.C.",
+   "qid": "Q4925132",
+   "venue": "Uthai Thani Province Stadium",
+   "city": "Uthai Thani"
+  },
+  {
+   "name": "WU Nakhon Si United F.C.",
+   "qid": "Q18393553"
+  }
+ ],
+ "indonesia": [
+  {
+   "name": "Arema F.C.",
+   "qid": "Q252008",
+   "venue": "Kanjuruhan",
+   "city": "Malang"
+  },
+  {
+   "name": "Bali United F.C.",
+   "qid": "Q4430615",
+   "venue": "Kapten I Wayan Dipta",
+   "city": "Gianyar"
+  },
+  {
+   "name": "Bhayangkara F.C.",
+   "qid": "Q24264243",
+   "venue": "Sumpah Pemuda",
+   "city": "Bandar Lampung"
+  },
+  {
+   "name": "Borneo F.C. Samarinda",
+   "qid": "Q16007952",
+   "venue": "Segiri",
+   "city": "Samarinda"
+  },
+  {
+   "name": "Dewa United F.C.",
+   "qid": "Q105654131",
+   "venue": "Banten International",
+   "city": "Serang"
+  },
+  {
+   "name": "Madura United F.C.",
+   "qid": "Q1630850",
+   "venue": "Gelora Ratu Pamelingan",
+   "city": "Pamekasan"
+  },
+  {
+   "name": "Persebaya Surabaya",
+   "qid": "Q3375671",
+   "venue": "Gelora Bung Tomo",
+   "city": "Surabaya"
+  },
+  {
+   "name": "Persib Bandung",
+   "qid": "Q1630834",
+   "venue": "Gelora Bandung Lautan Api",
+   "city": "Bandung"
+  },
+  {
+   "name": "Persija Jakarta",
+   "qid": "Q593708",
+   "venue": "Jakarta International",
+   "city": "Jakarta"
+  },
+  {
+   "name": "Persijap Jepara",
+   "qid": "Q1816244",
+   "venue": "Gelora Bumi Kartini",
+   "city": "Jepara"
+  },
+  {
+   "name": "Persik Kediri",
+   "qid": "Q1329072",
+   "venue": "Brawijaya",
+   "city": "Kediri"
+  },
+  {
+   "name": "Persita Tangerang",
+   "qid": "Q929522",
+   "venue": "Indomilk Arena",
+   "city": "Tangerang"
+  },
+  {
+   "name": "PS Barito Putera",
+   "qid": "Q4430270"
+  },
+  {
+   "name": "PSIM Yogyakarta",
+   "qid": "Q3359860",
+   "venue": "Sultan Agung, at Bantul",
+   "city": "Yogyakarta"
+  },
+  {
+   "name": "PSIS Semarang",
+   "qid": "Q926389"
+  },
+  {
+   "name": "PSM Makassar",
+   "qid": "Q1209713",
+   "venue": "Gelora B.J. Habibie, at Parepare",
+   "city": "Makassar"
+  },
+  {
+   "name": "PSS Sleman",
+   "qid": "Q3359889",
+   "venue": "Maguwoharjo",
+   "city": "Sleman"
+  }
+ ],
+ "uzbekistan": [
+  {
+   "name": "F.C. Bunyodkor",
+   "qid": "Q628763",
+   "city": "Tashkent"
+  },
+  {
+   "name": "FC AGMK",
+   "qid": "Q770528",
+   "city": "Olmaliq"
+  },
+  {
+   "name": "FC Khorazm",
+   "qid": "Q1162788",
+   "city": "Urgench"
+  },
+  {
+   "name": "FC Neftchi Fergana",
+   "qid": "Q870279",
+   "city": "Fergana"
+  },
+  {
+   "name": "FC Surkhon Termez",
+   "qid": "Q19916771",
+   "city": "Termez"
+  },
+  {
+   "name": "FK Andijan",
+   "qid": "Q1388791"
+  },
+  {
+   "name": "FK Buxoro",
+   "qid": "Q1263906",
+   "city": "Bukhara"
+  },
+  {
+   "name": "FK Dinamo Samarqand",
+   "qid": "Q770541",
+   "city": "Samarkand"
+  },
+  {
+   "name": "FK Mash'al Mubarek",
+   "qid": "Q1388979",
+   "city": "Mubarak"
+  },
+  {
+   "name": "Kokand 1912",
+   "qid": "Q16256009",
+   "city": "Kokand"
+  },
+  {
+   "name": "Lokomotiv Tashkent",
+   "qid": "Q609912",
+   "city": "Tashkent"
+  },
+  {
+   "name": "Nasaf Qarshi",
+   "qid": "Q1150723",
+   "city": "Qarshi"
+  },
+  {
+   "name": "Navbahor Namangan",
+   "qid": "Q1101346"
+  },
+  {
+   "name": "Pakhtakor Tashkent FK",
+   "qid": "Q732106",
+   "city": "Tashkent"
+  },
+  {
+   "name": "PFK Qizilqum",
+   "qid": "Q770564"
+  },
+  {
+   "name": "Sogdiana Jizzakh",
+   "qid": "Q1101350"
+  }
+ ],
+ "uae": [
+  {
+   "name": "Ajman Club",
+   "qid": "Q378368"
+  },
+  {
+   "name": "Al Ain FC",
+   "qid": "Q812720"
+  },
+  {
+   "name": "Al Dhafra Club",
+   "qid": "Q426874"
+  },
+  {
+   "name": "Al Jazira Club",
+   "qid": "Q429630"
+  },
+  {
+   "name": "Al Wasl FC",
+   "qid": "Q520066"
+  },
+  {
+   "name": "Al-Wahda S.C.C.",
+   "qid": "Q283767"
+  },
+  {
+   "name": "Alshariqa",
+   "qid": "Q812723"
+  },
+  {
+   "name": "Baniyas SC",
+   "qid": "Q1344302"
+  },
+  {
+   "name": "Dibba Club",
+   "qid": "Q20970938"
+  },
+  {
+   "name": "Kalba FC",
+   "qid": "Q3804552"
+  },
+  {
+   "name": "Khor Fakkan Club",
+   "qid": "Q6878716"
+  },
+  {
+   "name": "Shabab AlAhli Dubai Club",
+   "qid": "Q424943"
+  },
+  {
+   "name": "Sharjah FC",
+   "qid": "Q286801"
+  }
+ ],
+ "qatar": [
+  {
+   "name": "Al Ahli SC",
+   "qid": "Q284452",
+   "venue": "Hamad bin Khalifa Stadium",
+   "city": "Doha"
+  },
+  {
+   "name": "Al Sadd Sports Club",
+   "qid": "Q283545",
+   "venue": "Jassim bin Hamad Stadium",
+   "city": "Doha"
+  },
+  {
+   "name": "Al-Arabi SC",
+   "qid": "Q283760",
+   "venue": "Grand Hamad Stadium",
+   "city": "Doha"
+  },
+  {
+   "name": "Al-Duhail SC",
+   "qid": "Q1056948",
+   "venue": "Abdullah bin Khalifa Stadium",
+   "city": "Doha"
+  },
+  {
+   "name": "Al-Gharafa SC",
+   "qid": "Q428211",
+   "venue": "Thani bin Jassim Stadium",
+   "city": "Doha"
+  },
+  {
+   "name": "Al-Rayyan",
+   "qid": "Q311268",
+   "venue": "Ahmad bin Ali Stadium",
+   "city": "Al Rayyan"
+  },
+  {
+   "name": "Al-Sailiya Sports Club",
+   "qid": "Q812719",
+   "venue": "Hamad bin Khalifa Stadium",
+   "city": "Doha"
+  },
+  {
+   "name": "Al-Shahaniya Sports Club",
+   "qid": "Q4703218",
+   "venue": "Grand Hamad Stadium",
+   "city": "Doha"
+  },
+  {
+   "name": "Al-Shamal Sports Club",
+   "qid": "Q812760",
+   "venue": "Al-Shamal SC Stadium",
+   "city": "Al Shamal"
+  },
+  {
+   "name": "Al-Wakrah Sports Club",
+   "qid": "Q284281",
+   "venue": "Saoud bin Abdulrahman Stadium",
+   "city": "Al Wakrah"
+  },
+  {
+   "name": "Qatar SC",
+   "qid": "Q1051203",
+   "venue": "Suheim bin Hamad Stadium",
+   "city": "Doha"
+  },
+  {
+   "name": "Umm Salal SC",
+   "qid": "Q958008",
+   "venue": "Thani bin Jassim Stadium",
+   "city": "Doha"
+  }
+ ],
+ "vietnam": [
+  {
+   "name": "Binh Phuoc F.C.",
+   "qid": "Q20984268"
+  },
+  {
+   "name": "Cong An Ha Noi FC",
+   "qid": "Q116196832",
+   "venue": "Hang Day",
+   "city": "Hanoi"
+  },
+  {
+   "name": "Cong An Ho Chi Minh City FC",
+   "qid": "Q949702",
+   "venue": "Thong Nhat · Binh Duong",
+   "city": "Ho Chi Minh City"
+  },
+  {
+   "name": "Haiphong Football Club",
+   "qid": "Q2301143",
+   "venue": "Lach Tray",
+   "city": "Haiphong"
+  },
+  {
+   "name": "Hanoi FC",
+   "qid": "Q560392",
+   "venue": "Hang Day",
+   "city": "Hanoi"
+  },
+  {
+   "name": "Hoang Anh Gia Lai F.C.",
+   "qid": "Q1201894",
+   "venue": "Pleiku",
+   "city": "Gia Lai"
+  },
+  {
+   "name": "Hong Linh Ha Tinh F.C.",
+   "qid": "Q55333364"
+  },
+  {
+   "name": "Nam Dinh F.C.",
+   "qid": "Q341892",
+   "venue": "Thiên Trường",
+   "city": "Ninh Binh"
+  },
+  {
+   "name": "Ninh Bình FC",
+   "qid": "Q49055341",
+   "venue": "Ninh Binh",
+   "city": "Ninh Binh"
+  },
+  {
+   "name": "SHB Da Nang F.C.",
+   "qid": "Q632990",
+   "venue": "Chi Lang",
+   "city": "Da Nang"
+  },
+  {
+   "name": "Sông Lam Nghệ An F.C.",
+   "qid": "Q541779"
+  },
+  {
+   "name": "Thanh Hóa F.C.",
+   "qid": "Q1387720",
+   "venue": "Thanh Hoa",
+   "city": "Thanh Hoa"
+  },
+  {
+   "name": "Viettel Football Club",
+   "qid": "Q406796"
+  }
+ ],
+ "malaysia": [
+  {
+   "name": "Duli Pengiran Muda Mahkota Football Club",
+   "qid": "Q2719759",
+   "venue": "Hassanal Bolkiah National Stadium",
+   "city": "Bandar Seri Begawan"
+  },
+  {
+   "name": "Johor Darul Ta'zim F.C.",
+   "qid": "Q72521",
+   "venue": "Sultan Ibrahim Stadium",
+   "city": "Iskandar Puteri"
+  },
+  {
+   "name": "Kuala Lumpur City F.C.",
+   "qid": "Q25427474",
+   "venue": "Kuala Lumpur Stadium",
+   "city": "Cheras"
+  },
+  {
+   "name": "Kuching City F.C.",
+   "qid": "Q24908591",
+   "venue": "Taha Ariffin Stadium",
+   "city": "Kuching"
+  },
+  {
+   "name": "Negeri Sembilan FA",
+   "qid": "Q288031",
+   "venue": "Tuanku Abdul Rahman Stadium",
+   "city": "Seremban"
+  },
+  {
+   "name": "Penang F.C.",
+   "qid": "Q918609",
+   "venue": "City Stadium",
+   "city": "George Town, Penang"
+  },
+  {
+   "name": "Sabah F.C.",
+   "qid": "Q3099791",
+   "venue": "Likas Stadium",
+   "city": "Kota Kinabalu"
+  },
+  {
+   "name": "Selangor F.C.",
+   "qid": "Q1835695",
+   "venue": "MBPJ Stadium",
+   "city": "Petaling Jaya"
+  },
+  {
+   "name": "Terengganu F.C.",
+   "qid": "Q1395647",
+   "venue": "Sultan Mizan Zainal Abidin Stadium",
+   "city": "Kuala Nerus"
+  }
+ ],
+ "iraq": [
+  {
+   "name": "Al-Gharraf SC",
+   "qid": "Q118947147",
+   "venue": "Al-Nasiriya International Stadium",
+   "city": "Dhi Qar (Al-Gharraf)"
+  },
+  {
+   "name": "Al-Kahraba",
+   "qid": "Q4115917",
+   "venue": "Al-Zawraa Stadium",
+   "city": "Baghdad (Al-Wazireya Al-Sinaaiya)"
+  },
+  {
+   "name": "Al-Karkh SC",
+   "qid": "Q584719",
+   "venue": "Sharar Haidar Stadium",
+   "city": "Baghdad (Mansour)"
+  },
+  {
+   "name": "Al-Karma SC",
+   "qid": "Q118900487",
+   "venue": "Al-Jolan Stadium",
+   "city": "Al-Anbar (Al-Karma)"
+  },
+  {
+   "name": "Al-Mina'a SC",
+   "qid": "Q75407",
+   "venue": "Al-Minaa Olympic Stadium",
+   "city": "Basra (Al-Maqal)"
+  },
+  {
+   "name": "Al-Naft",
+   "qid": "Q2829384",
+   "venue": "Sharar Haidar Stadium",
+   "city": "Baghdad (Shaab)"
+  },
+  {
+   "name": "Al-Quwa Al-Jawiya",
+   "qid": "Q285510",
+   "venue": "Al-Madina Stadium",
+   "city": "Baghdad (Al-Rusafa)"
+  },
+  {
+   "name": "Al-Shorta Baghdad",
+   "qid": "Q117996",
+   "venue": "Al-Shorta Stadium",
+   "city": "Baghdad (Al-Rusafa)"
+  },
+  {
+   "name": "Al-Zawra'a SC",
+   "qid": "Q284668",
+   "venue": "Al-Zawraa Stadium",
+   "city": "Baghdad (Sheikh Maaruf, Al-Shaljiya)"
+  },
+  {
+   "name": "Diyala FC",
+   "qid": "Q5285016",
+   "venue": "Diyala Stadium",
+   "city": "Diyala (Baquba)"
+  },
+  {
+   "name": "Duhok SC",
+   "qid": "Q1999653",
+   "venue": "Duhok Stadium",
+   "city": "Duhok"
+  },
+  {
+   "name": "Erbil SC",
+   "qid": "Q1156579",
+   "venue": "Franso Hariri Stadium",
+   "city": "Erbil"
+  },
+  {
+   "name": "Karbalaa FC",
+   "qid": "Q4166058",
+   "venue": "Karbala International Stadium",
+   "city": "Karbala"
+  },
+  {
+   "name": "Mosul FC",
+   "qid": "Q2612802",
+   "venue": "Franso Hariri Stadium",
+   "city": "Mosul"
+  },
+  {
+   "name": "Naft Maysan",
+   "qid": "Q16845471",
+   "venue": "Maysan Olympic Stadium",
+   "city": "Maysan (Amara)"
+  },
+  {
+   "name": "Newroz SC",
+   "qid": "Q4311440",
+   "venue": "Newroz Stadium",
+   "city": "Sulaymaniya"
+  },
+  {
+   "name": "Talaba SC",
+   "qid": "Q310830",
+   "venue": "Al-Madina Stadium",
+   "city": "Baghdad (Hayy Qahira)"
+  },
+  {
+   "name": "Zakho S.C.",
+   "qid": "Q382534",
+   "venue": "Zakho International Stadium",
+   "city": "Duhok (Zakho)"
+  }
+ ],
+ "canada": [
+  {
+   "name": "Atlético Ottawa",
+   "qid": "Q84127265",
+   "venue": "TD Place Stadium",
+   "city": "Ottawa, Ontario"
+  },
+  {
+   "name": "Cavalry FC",
+   "qid": "Q53795705",
+   "venue": "ATCO Field",
+   "city": "Foothills County, Alberta"
+  },
+  {
+   "name": "FC Supra du Québec",
+   "qid": "Q136387848",
+   "venue": "Stade Boréale",
+   "city": "Laval, Quebec"
+  },
+  {
+   "name": "Forge FC",
+   "qid": "Q55639736",
+   "venue": "Hamilton Stadium",
+   "city": "Hamilton, Ontario"
+  },
+  {
+   "name": "HFX Wanderers FC",
+   "qid": "Q54944515",
+   "venue": "Wanderers Grounds",
+   "city": "Halifax, Nova Scotia"
+  },
+  {
+   "name": "Inter Toronto FC",
+   "qid": "Q53590124",
+   "venue": "York Lions Stadium",
+   "city": "Toronto, Ontario"
+  },
+  {
+   "name": "Pacific FC",
+   "qid": "Q56063575",
+   "venue": "Starlight Stadium",
+   "city": "Langford, British Columbia"
+  },
+  {
+   "name": "Vancouver FC",
+   "qid": "Q115104762",
+   "venue": "Willoughby Community Park",
+   "city": "Langley, British Columbia"
+  }
+ ],
+ "costarica": [
+  {
+   "name": "Asociación Deportiva San Carlos",
+   "qid": "Q290891",
+   "venue": "Carlos Ugalde",
+   "city": "Ciudad Quesada"
+  },
+  {
+   "name": "C.S. Cartaginés",
+   "qid": "Q1024460",
+   "venue": "\"Fello\" Meza",
+   "city": "Cartago"
+  },
+  {
+   "name": "C.S. Herediano",
+   "qid": "Q82429",
+   "venue": "Carlos Alvarado",
+   "city": "Santa Bárbara"
+  },
+  {
+   "name": "Deportivo Saprissa",
+   "qid": "Q868582",
+   "venue": "Ricardo Saprissa",
+   "city": "San Juan"
+  },
+  {
+   "name": "Guadalupe Fútbol Club",
+   "qid": "Q29588491",
+   "venue": "\"Colleya\" Fonseca",
+   "city": "Guadalupe"
+  },
+  {
+   "name": "Liga Deportiva Alajuelense",
+   "qid": "Q1322654",
+   "venue": "Alejandro Morera Soto",
+   "city": "Alajuela"
+  },
+  {
+   "name": "Maroto Erick Lonnis Culo Roto Futbol Club",
+   "qid": "Q24828730",
+   "venue": "Ernesto Rohrmoser",
+   "city": "San José (Pavas)"
+  },
+  {
+   "name": "Municipal Liberia",
+   "qid": "Q1424158"
+  },
+  {
+   "name": "Municipal Pérez Zeledón",
+   "qid": "Q290878"
+  },
+  {
+   "name": "Puntarenas F.C.",
+   "qid": "Q958577",
+   "venue": "\"Lito\" Pérez",
+   "city": "Puntarenas"
+  }
+ ],
+ "colombia": [
+  {
+   "name": "Alianza Fútbol Club",
+   "qid": "Q124310966",
+   "venue": "Armando Maestre Pavajeau",
+   "city": "Valledupar"
+  },
+  {
+   "name": "América de Cali",
+   "qid": "Q391987",
+   "venue": "Pascual Guerrero",
+   "city": "Cali"
+  },
+  {
+   "name": "Atlético Bucaramanga",
+   "qid": "Q757418",
+   "venue": "Américo Montanini",
+   "city": "Bucaramanga"
+  },
+  {
+   "name": "Atlético Nacional",
+   "qid": "Q332605",
+   "venue": "Atanasio Girardot",
+   "city": "Medellín"
+  },
+  {
+   "name": "Boyacá Chicó F.C.",
+   "qid": "Q332863",
+   "venue": "La Independencia",
+   "city": "Tunja"
+  },
+  {
+   "name": "Cúcuta Deportivo",
+   "qid": "Q616380",
+   "venue": "General Santander",
+   "city": "Cúcuta"
+  },
+  {
+   "name": "Deportes Tolima",
+   "qid": "Q332532",
+   "venue": "Manuel Murillo Toro",
+   "city": "Ibagué"
+  },
+  {
+   "name": "Deportivo Cali",
+   "qid": "Q663400",
+   "venue": "Deportivo Cali",
+   "city": "Palmira"
+  },
+  {
+   "name": "Deportivo Independiente Medellín",
+   "qid": "Q332527",
+   "venue": "Atanasio Girardot",
+   "city": "Medellín"
+  },
+  {
+   "name": "Deportivo Pasto",
+   "qid": "Q332858",
+   "venue": "Departamental Libertad",
+   "city": "Pasto"
+  },
+  {
+   "name": "Deportivo Pereira",
+   "qid": "Q515178",
+   "venue": "Centenario",
+   "city": "Armenia"
+  },
+  {
+   "name": "Fortaleza Fútbol Club",
+   "qid": "Q5472511",
+   "venue": "Metropolitano de Techo",
+   "city": "Bogotá"
+  },
+  {
+   "name": "Gold Eagles",
+   "qid": "Q332833",
+   "venue": "Cincuentenario",
+   "city": "Medellín"
+  },
+  {
+   "name": "Independiente Santa Fe",
+   "qid": "Q1424072",
+   "venue": "Nemesio Camacho El Campín",
+   "city": "Bogotá"
+  },
+  {
+   "name": "Internacional de Bogotá",
+   "qid": "Q137324985",
+   "venue": "Metropolitano de Techo",
+   "city": "Bogotá"
+  },
+  {
+   "name": "Jaguares de Córdoba",
+   "qid": "Q5924752",
+   "venue": "Jaraguay",
+   "city": "Montería"
+  },
+  {
+   "name": "Junior de Barranquilla",
+   "qid": "Q332524",
+   "venue": "Metropolitano Roberto Meléndez",
+   "city": "Barranquilla"
+  },
+  {
+   "name": "Llaneros",
+   "qid": "Q6661327",
+   "venue": "Bello Horizonte – Rey Pelé",
+   "city": "Villavicencio"
+  },
+  {
+   "name": "Millonarios",
+   "qid": "Q391984",
+   "venue": "Nemesio Camacho El Campín",
+   "city": "Bogotá"
+  },
+  {
+   "name": "Once Caldas",
+   "qid": "Q47533",
+   "venue": "Palogrande",
+   "city": "Manizales"
+  }
+ ],
+ "chile": [
+  {
+   "name": "Audax Italiano",
+   "qid": "Q758689",
+   "venue": "Bicentenario de La Florida",
+   "city": "Santiago (La Florida)"
+  },
+  {
+   "name": "C.D. Palestino",
+   "qid": "Q719719",
+   "venue": "Municipal de La Cisterna",
+   "city": "Santiago (La Cisterna)"
+  },
+  {
+   "name": "C.D. Universidad de Concepción",
+   "qid": "Q721560",
+   "venue": "Ester Roa Rebolledo",
+   "city": "Concepción"
+  },
+  {
+   "name": "Club de Deportes Limache",
+   "qid": "Q105144613",
+   "venue": "Lucio Fariña Fernández",
+   "city": "Quillota"
+  },
+  {
+   "name": "Club Deportes Concepción",
+   "qid": "Q2317166",
+   "venue": "Ester Roa Rebolledo",
+   "city": "Concepción"
+  },
+  {
+   "name": "Club Deportes La Serena",
+   "qid": "Q642098",
+   "venue": "La Portada",
+   "city": "La Serena"
+  },
+  {
+   "name": "Club Deportivo Huachipato",
+   "qid": "Q1023191",
+   "venue": "Huachipato-CAP Acero",
+   "city": "Talcahuano"
+  },
+  {
+   "name": "Club Deportivo Ñublense",
+   "qid": "Q2317539",
+   "venue": "Nelson Oyarzún Arenas",
+   "city": "Chillán"
+  },
+  {
+   "name": "Club Deportivo Universidad Católica",
+   "qid": "Q427446",
+   "venue": "Claro Arena",
+   "city": "Santiago (Las Condes)"
+  },
+  {
+   "name": "Club Social y Deportivo Colo Colo",
+   "qid": "Q207373",
+   "venue": "Monumental David Arellano",
+   "city": "Santiago (Macul)"
+  },
+  {
+   "name": "Club Universidad de Chile",
+   "qid": "Q737753",
+   "venue": "Nacional Julio Martínez Prádanos",
+   "city": "Santiago (Ñuñoa)"
+  },
+  {
+   "name": "Cobresal",
+   "qid": "Q642669"
+  },
+  {
+   "name": "Coquimbo Unido",
+   "qid": "Q2407595",
+   "venue": "Francisco Sánchez Rumoroso",
+   "city": "Coquimbo"
+  },
+  {
+   "name": "Everton de Viña del Mar",
+   "qid": "Q1103684",
+   "venue": "Sausalito",
+   "city": "Viña del Mar"
+  },
+  {
+   "name": "O'Higgins F.C.",
+   "qid": "Q719722",
+   "venue": "El Teniente",
+   "city": "Rancagua"
+  },
+  {
+   "name": "Unión La Calera",
+   "qid": "Q719383",
+   "venue": "Nicolás Chahuán Nazar",
+   "city": "La Calera"
+  }
+ ],
+ "uruguay": [
+  {
+   "name": "Albion F.C.",
+   "qid": "Q568435",
+   "city": "Montevideo"
+  },
+  {
+   "name": "Boston River",
+   "qid": "Q1022910",
+   "city": "Florida"
+  },
+  {
+   "name": "C.A. Cerro",
+   "qid": "Q719344",
+   "city": "Montevideo"
+  },
+  {
+   "name": "C.A. Progreso",
+   "qid": "Q420106",
+   "city": "Montevideo"
+  },
+  {
+   "name": "Central Español",
+   "qid": "Q1053786",
+   "city": "Montevideo"
+  },
+  {
+   "name": "Cerro Largo FC",
+   "qid": "Q1055895",
+   "city": "Melo"
+  },
+  {
+   "name": "Club Atlético Peñarol",
+   "qid": "Q16320",
+   "city": "Montevideo"
+  },
+  {
+   "name": "Club Nacional de Football",
+   "qid": "Q499616",
+   "city": "Montevideo"
+  },
+  {
+   "name": "Danubio F.C.",
+   "qid": "Q584316",
+   "city": "Montevideo"
+  },
+  {
+   "name": "Defensor Sporting Club",
+   "qid": "Q844238",
+   "city": "Montevideo"
+  },
+  {
+   "name": "Deportivo Maldonado",
+   "qid": "Q1023199",
+   "city": "Maldonado"
+  },
+  {
+   "name": "Juventud de Las Piedras",
+   "qid": "Q217644",
+   "city": "Las Piedras"
+  },
+  {
+   "name": "Liverpool F.C. (Montevideo)",
+   "qid": "Q1131189",
+   "city": "Montevideo"
+  },
+  {
+   "name": "Montevideo City Torque",
+   "qid": "Q48646",
+   "city": "Montevideo"
+  },
+  {
+   "name": "Montevideo Wanderers Fútbol Club",
+   "qid": "Q872702",
+   "city": "Montevideo"
+  },
+  {
+   "name": "Racing Club de Montevideo",
+   "qid": "Q1417183",
+   "city": "Montevideo"
+  }
+ ],
+ "peru": [
+  {
+   "name": "Asociación Deportiva Tarma",
+   "qid": "Q4807509",
+   "venue": "Unión Tarma",
+   "city": "Tarma"
+  },
+  {
+   "name": "Atlético Grau",
+   "qid": "Q3288724",
+   "venue": "Campeones del 36",
+   "city": "Sullana"
+  },
+  {
+   "name": "Cienciano",
+   "qid": "Q602482",
+   "venue": "Garcilaso",
+   "city": "Cusco"
+  },
+  {
+   "name": "Club Alianza Lima",
+   "qid": "Q572957",
+   "venue": "Alejandro Villanueva",
+   "city": "Lima"
+  },
+  {
+   "name": "Club Deportivo Garcilaso",
+   "qid": "Q5136204",
+   "venue": "Garcilaso",
+   "city": "Cusco"
+  },
+  {
+   "name": "Club Deportivo Los Chankas",
+   "qid": "Q23409530",
+   "venue": "Los Chankas",
+   "city": "Andahuaylas"
+  },
+  {
+   "name": "Club Sporting Cristal",
+   "qid": "Q604581",
+   "venue": "Alberto Gallardo",
+   "city": "Lima"
+  },
+  {
+   "name": "Club Universitario de Deportes",
+   "qid": "Q19066",
+   "venue": "Monumental",
+   "city": "Lima"
+  },
+  {
+   "name": "Cultural and Sports Club Technical University of Cajamarca",
+   "qid": "Q971843",
+   "venue": "Héroes de San Ramón",
+   "city": "Cajamarca"
+  },
+  {
+   "name": "Cusco FC",
+   "qid": "Q602397",
+   "venue": "Garcilaso",
+   "city": "Cusco"
+  },
+  {
+   "name": "FBC Melgar",
+   "qid": "Q602542",
+   "venue": "Virgen de Chapi",
+   "city": "Arequipa"
+  },
+  {
+   "name": "Merchants United Social, Sports and Cultural Association",
+   "qid": "Q5151530",
+   "venue": "Juan Maldonado Gamarra",
+   "city": "Cutervo"
+  },
+  {
+   "name": "Sport Boys",
+   "qid": "Q603060",
+   "venue": "Miguel Grau",
+   "city": "Callao"
+  },
+  {
+   "name": "Sport Huancayo",
+   "qid": "Q602987",
+   "venue": "Huancayo",
+   "city": "Huancayo"
+  },
+  {
+   "name": "Sports Association Club Alianza Atlético de Sullana",
+   "qid": "Q509510",
+   "venue": "Campeones del 36",
+   "city": "Sullana"
+  }
+ ],
+ "ecuador": [
+  {
+   "name": "Barcelona S.C.",
+   "qid": "Q248782",
+   "venue": "Monumental Banco Pichincha",
+   "city": "Guayaquil"
+  },
+  {
+   "name": "C.D. Cuenca",
+   "qid": "Q248765",
+   "venue": "Banco del Austro Alejandro Serrano Aguilar",
+   "city": "Cuenca"
+  },
+  {
+   "name": "Club Social y Deportivo Macará",
+   "qid": "Q249636"
+  },
+  {
+   "name": "Club Sport Emelec",
+   "qid": "Q249612"
+  },
+  {
+   "name": "Delfín Sporting Club",
+   "qid": "Q5253709",
+   "venue": "Jocay",
+   "city": "Manta"
+  },
+  {
+   "name": "Guayaquil City F.C.",
+   "qid": "Q5136217",
+   "venue": "Christian Benítez",
+   "city": "Guayaquil"
+  },
+  {
+   "name": "Independiente del Valle",
+   "qid": "Q249648",
+   "venue": "Banco Guayaquil",
+   "city": "Quito"
+  },
+  {
+   "name": "Liga Deportiva Universitaria de Quito",
+   "qid": "Q249643",
+   "venue": "Rodrigo Paz Delgado",
+   "city": "Quito"
+  },
+  {
+   "name": "Manta Fútbol Club",
+   "qid": "Q2501106",
+   "venue": "Jocay",
+   "city": "Manta"
+  },
+  {
+   "name": "Mushuc Runa Sporting Club",
+   "qid": "Q6034679"
+  },
+  {
+   "name": "Orense S.C.",
+   "qid": "Q6052286",
+   "venue": "Banco de Machala 9 de Mayo",
+   "city": "Machala"
+  },
+  {
+   "name": "Sociedad Deportiva Aucas",
+   "qid": "Q2476133",
+   "venue": "Cooprogreso Gonzalo Pozo Ripalda",
+   "city": "Quito"
+  },
+  {
+   "name": "Técnico Universitario",
+   "qid": "Q332866",
+   "venue": "Bellavista Universidad Indoamérica",
+   "city": "Ambato"
+  },
+  {
+   "name": "Universidad Católica del Ecuador",
+   "qid": "Q2308911",
+   "venue": "Olímpico Atahualpa",
+   "city": "Quito"
+  }
+ ],
+ "bolivia": [
+  {
+   "name": "Academia de Balompié Boliviano",
+   "qid": "Q4671099",
+   "venue": "Municipal de Villa Ingenio",
+   "city": "El Alto"
+  },
+  {
+   "name": "C.D. San Antonio Bulo Bulo",
+   "qid": "Q123925120",
+   "venue": "Carlos Villegas",
+   "city": "Entre Ríos"
+  },
+  {
+   "name": "Club Always Ready",
+   "qid": "Q1102942",
+   "venue": "Municipal de Villa Ingenio",
+   "city": "El Alto"
+  },
+  {
+   "name": "Club Aurora",
+   "qid": "Q127925",
+   "venue": "Félix Capriles",
+   "city": "Cochabamba"
+  },
+  {
+   "name": "Club Blooming",
+   "qid": "Q94571",
+   "venue": "Ramón Tahuichi Aguilera",
+   "city": "Santa Cruz de la Sierra"
+  },
+  {
+   "name": "Club Bolívar",
+   "qid": "Q128024",
+   "venue": "Hernando Siles",
+   "city": "La Paz"
+  },
+  {
+   "name": "Club Independiente Petrolero",
+   "qid": "Q2018250",
+   "venue": "Olímpico Patria",
+   "city": "Sucre"
+  },
+  {
+   "name": "Club Real Potosí",
+   "qid": "Q128022",
+   "venue": "Víctor Agustín Ugarte",
+   "city": "Potosí"
+  },
+  {
+   "name": "Guabirá",
+   "qid": "Q128049",
+   "venue": "Gilberto Parada",
+   "city": "Montero"
+  },
+  {
+   "name": "Nacional Potosí",
+   "qid": "Q676897",
+   "venue": "Víctor Agustín Ugarte",
+   "city": "Potosí"
+  },
+  {
+   "name": "Oriente Petrolero",
+   "qid": "Q127923",
+   "venue": "Ramón Tahuichi Aguilera",
+   "city": "Santa Cruz de la Sierra"
+  },
+  {
+   "name": "The Strongest",
+   "qid": "Q128020",
+   "venue": "Hernando Siles",
+   "city": "La Paz"
+  }
+ ],
+ "venezuela": [
+  {
+   "name": "Academia Puerto Cabello",
+   "qid": "Q17619991",
+   "venue": "La Bombonerita",
+   "city": "Puerto Cabello"
+  },
+  {
+   "name": "Carabobo F.C.",
+   "qid": "Q1035297",
+   "venue": "Misael Delgado",
+   "city": "Valencia"
+  },
+  {
+   "name": "Caracas Fútbol Club",
+   "qid": "Q1130244",
+   "venue": "Olímpico de la UCV",
+   "city": "Caracas"
+  },
+  {
+   "name": "Deportivo La Guaira F.C.",
+   "qid": "Q628860",
+   "venue": "Olímpico de la UCV",
+   "city": "Caracas"
+  },
+  {
+   "name": "Estudiantes de Mérida",
+   "qid": "Q786500",
+   "venue": "Metropolitano de Mérida",
+   "city": "Mérida"
+  },
+  {
+   "name": "Internacional de Bogotá",
+   "qid": "Q178378",
+   "venue": "Polideportivo de Pueblo Nuevo",
+   "city": "San Cristóbal"
+  },
+  {
+   "name": "Metropolitanos FC",
+   "qid": "Q6012105",
+   "venue": "Olímpico de la UCV",
+   "city": "Caracas"
+  },
+  {
+   "name": "Monagas Sport Club",
+   "qid": "Q1636856",
+   "venue": "Monumental de Maturín",
+   "city": "Maturín"
+  },
+  {
+   "name": "Portuguesa FC",
+   "qid": "Q1458264",
+   "venue": "General José Antonio Páez",
+   "city": "Acarigua"
+  },
+  {
+   "name": "Trujillanos FC",
+   "qid": "Q1879895",
+   "venue": "José Alberto Pérez",
+   "city": "Valera"
+  },
+  {
+   "name": "Universidad Central de Venezuela Fútbol Club",
+   "qid": "Q3076549",
+   "venue": "Olímpico de la UCV",
+   "city": "Caracas"
+  },
+  {
+   "name": "Yaracuyanos FC",
+   "qid": "Q1169088"
+  },
+  {
+   "name": "Zamora F.C.",
+   "qid": "Q145885",
+   "venue": "Agustín Tovar",
+   "city": "Barinas"
+  }
  ]
 }

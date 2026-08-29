@@ -100,6 +100,24 @@ for (const f of features) {
   if (!Number.isInteger(c) || c <= 0) flag("capacity", `${prop(f).name}: capacity ${c}`);
   else if (c > 120000) flag("capacity", `${prop(f).leagueKey}/${prop(f).name}: capacity ${c} is larger than any real ground`);
 }
+// Things that are not clubs but pass every structural test. Extraction reads
+// league-article tables, which also link managers and, in the Indonesian and
+// Uzbek cases, national sides — Brazil and the Netherlands even have a home
+// venue, so they placed cleanly and only a bbox warning betrayed them. The
+// extractor now excludes humans and representative teams; this is the net under
+// it, because the next variant will not announce itself either.
+const NOT_A_CLUB = [
+  [/\bnational\b.*\bteam\b/i, "a national side, not a club"],
+  [/\b(men's|women's)\s+national\b/i, "a national side, not a club"],
+  [/\bnational football team\b/i, "a national side, not a club"],
+  [/\b(under-\d+|U-?\d+)\s+national\b/i, "a national youth side, not a club"],
+];
+for (const f of features) {
+  for (const [re, why] of NOT_A_CLUB) {
+    if (re.test(prop(f).name)) { flag("roster", `${prop(f).leagueKey}/${prop(f).name}: ${why}`); break; }
+  }
+}
+
 const KNOWN_SOURCES = new Set(["wikidata", "wikipedia", "osm", "census", "override"]);
 for (const f of features) {
   if (!["venue", "city"].includes(prop(f).precision)) flag("precision", `${prop(f).name}: precision "${prop(f).precision}"`);
@@ -118,7 +136,19 @@ for (const f of features) {
     flag("provenance", `${prop(f).name}: sourced from the census geocoder but not listed in data/ground-locations.json`);
   }
   const { crest, wikidata, qid } = prop(f);
-  if (crest && !/^https:\/\/(upload|commons)\.wikimedia\.org\//.test(crest)) flag("links", `${prop(f).name}: crest served from ${String(crest).slice(0, 60)}`);
+  // A crest is either hotlinked from Wikimedia or committed under data/crests
+  // and addressed relative to the data file. A local one has to actually be
+  // there — a path in the geojson pointing at a missing file would render as a
+  // broken image with nothing else to say so.
+  if (crest) {
+    if (/^crests\/[^/]+\.png$/.test(crest)) {
+      if (!fs.existsSync(path.join(root, "data", crest))) {
+        flag("crests", `${prop(f).name}: crest file data/${crest} is missing`);
+      }
+    } else if (!/^https:\/\/(upload|commons)\.wikimedia\.org\//.test(crest)) {
+      flag("links", `${prop(f).name}: crest served from ${String(crest).slice(0, 60)}`);
+    }
+  }
   if (qid && wikidata !== `https://www.wikidata.org/wiki/${qid}`) flag("links", `${prop(f).name}: wikidata link does not match its qid`);
   if (!qid && wikidata !== null) flag("links", `${prop(f).name}: no qid but a wikidata link`);
 }

@@ -1,7 +1,7 @@
 {
  "note": "Ground coordinates resolved from OpenStreetMap for clubs Wikidata and Wikipedia do not cover. Regenerate with scripts/geocode-osm.mjs.",
  "licence": "Data © OpenStreetMap contributors, ODbL 1.0 — https://www.openstreetmap.org/copyright",
- "generated": "2026-08-28",
+ "generated": "2026-08-29",
  "venues": {
   "Q115907719": null,
   "Q60750067": null,
@@ -991,6 +991,36 @@
   },
   "wleague:west-seattle-rhodies-fc": null,
   "Q129485845@wleague": null,
-  "Q3196357": null
+  "Q3196357": null,
+  "Q86677609": null,
+  "Q2614598": null,
+  "Q12760457": null,
+  "Q16121558": null,
+  "Q7998498": null,
+  "Q873237": null,
+  "Q813584": null,
+  "Q16733604": {
+   "club": "Bibiani Gold Stars FC",
+   "league": "ghana",
+   "venue": "Dun's Park",
+   "matched": "Dun's Park",
+   "osm": "way/665592936",
+   "tag": "leisure=pitch",
+   "coord": [
+    -2.32058,
+    6.45844
+   ],
+   "kmFromTown": 27.1,
+   "town": [
+    -2.35,
+    6.21667
+   ]
+  },
+  "Q55615697": null,
+  "Q16734063": null,
+  "Q55634784": null,
+  "Q113320608": null,
+  "Q137324985": null,
+  "Q17619991": null
  }
 }
