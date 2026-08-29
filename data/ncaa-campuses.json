@@ -14239,7 +14239,7 @@
    ],
    "precision": "campus",
    "source": "wikipedia",
-   "article": "Catholic higher education",
+   "article": "Catholic University of America",
    "institution": "Q179036",
    "state": "DC",
    "conference": "Landmark Conference"
@@ -14790,7 +14790,7 @@
    ],
    "precision": "campus",
    "source": "wikipedia",
-   "article": "Franklin College",
+   "article": "Franklin College (Indiana)",
    "institution": "Q5491372",
    "state": "IN",
    "conference": "Heartland Collegiate Athletic Conference"
@@ -14858,7 +14858,7 @@
    ],
    "precision": "campus",
    "source": "wikipedia",
-   "article": "Gordon College",
+   "article": "Gordon College (Massachusetts)",
    "institution": "Q5585004",
    "state": "MA",
    "conference": "Conference of New England"
@@ -14995,7 +14995,7 @@
    ],
    "precision": "campus",
    "source": "wikipedia",
-   "article": "Heidelberg University",
+   "article": "Heidelberg University (Ohio)",
    "institution": "Q5698693",
    "state": "OH",
    "conference": "Ohio Athletic Conference"
@@ -15328,7 +15328,7 @@
    ],
    "precision": "campus",
    "source": "wikipedia",
-   "article": "Knox College",
+   "article": "Knox College (Illinois)",
    "institution": "Q669442",
    "state": "IL",
    "conference": "Midwest Conference"
@@ -15533,7 +15533,7 @@
    ],
    "precision": "campus",
    "source": "wikipedia",
-   "article": "University of Manchester",
+   "article": "Manchester University (Indiana)",
    "institution": "Q6747552",
    "state": "IN",
    "conference": "Heartland Collegiate Athletic Conference"
@@ -16280,7 +16280,7 @@
    ],
    "precision": "campus",
    "source": "wikipedia",
-   "article": "Ripon College",
+   "article": "Ripon College (Wisconsin)",
    "institution": "Q7335662",
    "state": "WI",
    "conference": "Midwest Conference"
@@ -16395,7 +16395,7 @@
    "conference": "Atlantic East Conference"
   },
   "ncaad3m:saint-francis-university": {
-   "name": "Saint Francis University ",
+   "name": "Saint Francis University",
    "coord": [
     -78.6399,
     40.5061
@@ -16736,7 +16736,7 @@
    ],
    "precision": "campus",
    "source": "wikipedia",
-   "article": "State University of New York at Morrisville",
+   "article": "State University of New York at New Paltz",
    "institution": "Q7603625",
    "state": "NY",
    "conference": "State University of New York Athletic Conference"
@@ -17307,7 +17307,7 @@
    ],
    "precision": "campus",
    "source": "wikipedia",
-   "article": "University of New England",
+   "article": "University of New England (United States)",
    "institution": "Q8215036",
    "state": "ME",
    "conference": "Conference of New England"
@@ -17890,7 +17890,7 @@
    ],
    "precision": "campus",
    "source": "wikipedia",
-   "article": "Wilson College",
+   "article": "Wilson College (Pennsylvania)",
    "institution": "Q8023017",
    "state": "PA",
    "conference": "United East Conference"
@@ -18498,7 +18498,7 @@
    ],
    "precision": "campus",
    "source": "wikipedia",
-   "article": "Catholic higher education",
+   "article": "Catholic University of America",
    "institution": "Q179036",
    "state": "DC",
    "conference": "Landmark Conference"
@@ -19077,7 +19077,7 @@
    ],
    "precision": "campus",
    "source": "wikipedia",
-   "article": "Franklin College",
+   "article": "Franklin College (Indiana)",
    "institution": "Q5491372",
    "state": "IN",
    "conference": "Heartland Collegiate Athletic Conference"
@@ -19131,7 +19131,7 @@
    ],
    "precision": "campus",
    "source": "wikipedia",
-   "article": "Gordon College",
+   "article": "Gordon College (Massachusetts)",
    "institution": "Q5585004",
    "state": "MA",
    "conference": "Conference of New England"
@@ -19254,7 +19254,7 @@
    ],
    "precision": "campus",
    "source": "wikipedia",
-   "article": "Heidelberg University",
+   "article": "Heidelberg University (Ohio)",
    "institution": "Q5698693",
    "state": "OH",
    "conference": "Ohio Athletic Conference"
@@ -19586,7 +19586,7 @@
    ],
    "precision": "campus",
    "source": "wikipedia",
-   "article": "Knox College",
+   "article": "Knox College (Illinois)",
    "institution": "Q669442",
    "state": "IL",
    "conference": "Midwest Conference"
@@ -19791,7 +19791,7 @@
    ],
    "precision": "campus",
    "source": "wikipedia",
-   "article": "University of Manchester",
+   "article": "Manchester University (Indiana)",
    "institution": "Q6747552",
    "state": "IN",
    "conference": "Heartland Collegiate Athletic Conference"
@@ -20552,7 +20552,7 @@
    ],
    "precision": "campus",
    "source": "wikipedia",
-   "article": "Ripon College",
+   "article": "Ripon College (Wisconsin)",
    "institution": "Q7335662",
    "state": "WI",
    "conference": "Midwest Conference"
@@ -20667,7 +20667,7 @@
    "conference": "Atlantic East Conference"
   },
   "ncaad3w:saint-francis-university": {
-   "name": "Saint Francis University ",
+   "name": "Saint Francis University",
    "coord": [
     -78.6399,
     40.5061
@@ -21050,7 +21050,7 @@
    ],
    "precision": "campus",
    "source": "wikipedia",
-   "article": "State University of New York at Morrisville",
+   "article": "State University of New York at New Paltz",
    "institution": "Q7603625",
    "state": "NY",
    "conference": "State University of New York Athletic Conference"
@@ -21635,7 +21635,7 @@
    ],
    "precision": "campus",
    "source": "wikipedia",
-   "article": "University of New England",
+   "article": "University of New England (United States)",
    "institution": "Q8215036",
    "state": "ME",
    "conference": "Conference of New England"
@@ -22232,7 +22232,7 @@
    ],
    "precision": "campus",
    "source": "wikipedia",
-   "article": "Wilson College",
+   "article": "Wilson College (Pennsylvania)",
    "institution": "Q8023017",
    "state": "PA",
    "conference": "United East Conference"

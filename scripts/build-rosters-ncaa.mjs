@@ -90,7 +90,10 @@ if (fs.existsSync(d3Path)) {
     // `city` stays null: the directory gives a state code, and geocoding "MI"
   // would place a school in the middle of Michigan. The campus coordinate is
   // the placement, and a school without one is dropped rather than guessed at.
-  const d3 = (i) => ({ article: i.name, program: null, nickname: null, name: i.name, city: null, state: i.state, conference: i.conference });
+  // the directory pads some names — "Saint Francis University " — and that
+  // trailing space would reach the map as part of the club's name
+  const d3 = (i) => { const n = String(i.name).trim();
+    return { article: n, program: null, nickname: null, name: n, city: null, state: i.state, conference: i.conference }; };
   programs.ncaad3m = known.filter((i) => i.men).map(d3);
   programs.ncaad3w = known.filter((i) => i.women).map(d3);
   const unknown = institutions.length - known.length;
@@ -367,7 +370,10 @@ console.log(`${progTitles.length} programme articles: ${[...prog.values()].filte
       const coord = [Math.round(c.lon * 1e5) / 1e5, Math.round(c.lat * 1e5) / 1e5];
       const st = stateOf.get(orig);
       if (st && !inState(coord, st)) { console.log(`   rejected ${pg.title} for ${orig}: not in ${st}`); continue; }
-      info.set(t, { qid, logo: null, coord, coordSource: "wikipedia" });
+      // record the article the coordinate actually came from. Leaving the old
+      // one made Manchester University (Indiana) read "University of
+      // Manchester" — right coordinate, wrong label, and nothing to catch it.
+      info.set(t, { qid, logo: null, coord, coordSource: "wikipedia", article: pg.title });
       recovered++;
       break;
     }
@@ -425,7 +431,7 @@ for (const [key, list] of Object.entries(programs)) {
     } else if (w?.coord) {
       onCampus++;
       campuses[id] = { name: p.name, coord: w.coord, precision: "campus", source: w.coordSource ?? "wikidata",
-        article: t, institution: w.qid, ...(p.state ? { state: p.state } : {}),
+        article: w.article ?? t, institution: w.qid, ...(p.state ? { state: p.state } : {}),
         ...(pr?.logo && logoUrl.has(pr.logo) ? { crest: logoUrl.get(pr.logo) } : w.logo ? { logo: w.logo } : {}),
         ...(p.conference ? { conference: p.conference } : {}) };
     } else unplaced.push(`${key}/${p.name}`);
