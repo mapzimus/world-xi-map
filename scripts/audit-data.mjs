@@ -146,23 +146,28 @@ for (const f of features) {
 }
 
 const KNOWN_SOURCES = new Set(["wikidata", "wikipedia", "osm", "census", "override"]);
+// A club in two leagues carries an id qualified with the league ("Q16958734@usl2"),
+// but the hand-resolved files are keyed by the bare id. build-data.mjs falls back
+// to the base; so must this, or a correctly-sourced ground reads as untraceable.
+const base = (id) => String(id).split("@")[0];
+const traced = (table, id, src) => table[id]?.source === src || table[base(id)]?.source === src;
 for (const f of features) {
   if (!["venue", "city", "campus"].includes(prop(f).precision)) flag("precision", `${prop(f).name}: precision "${prop(f).precision}"`);
   if (!KNOWN_SOURCES.has(prop(f).source)) flag("provenance", `${prop(f).name}: source "${prop(f).source}"`);
   // an OSM-derived point is the ODbL part of this dataset; it must be listed in
   // data/osm-venues.json so the attribution can be traced back to a feature
   if (prop(f).source === "osm"
-      && !osmVenues[prop(f).id]
-      && groundLocations[prop(f).id]?.source !== "osm"
-      && ncaaCampuses[prop(f).id]?.source !== "osm"
-      && overrides[prop(f).id]?.source !== "osm") {
+      && !osmVenues[prop(f).id] && !osmVenues[base(prop(f).id)]
+      && !traced(groundLocations, prop(f).id, "osm")
+      && !traced(ncaaCampuses, prop(f).id, "osm")
+      && !traced(overrides, prop(f).id, "osm")) {
     flag("provenance", `${prop(f).name}: sourced from OSM but traceable to none of data/osm-venues.json, data/ground-locations.json or a declared override`);
   }
   // the census geocoder is public domain, but the claim still has to be
   // traceable to the list that made it
   if (prop(f).source === "census"
-      && groundLocations[prop(f).id]?.source !== "census"
-      && ncaaCampuses[prop(f).id]?.source !== "census") {
+      && !traced(groundLocations, prop(f).id, "census")
+      && !traced(ncaaCampuses, prop(f).id, "census")) {
     flag("provenance", `${prop(f).name}: sourced from the census geocoder but not listed in data/ground-locations.json or data/ncaa-campuses.json`);
   }
   const { crest, wikidata, qid } = prop(f);

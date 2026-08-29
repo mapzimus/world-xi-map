@@ -66,6 +66,9 @@ const LEAGUES = [
   { key: "nwsl",       label: "National Women's Soccer League", country: "United States", gender: "women", color: "#9be15d", bbox: [-125, 24, -66, 49.5], group: "usa", tier: "D1 · women" },
   { key: "uslsuper",   label: "USL Super League",               country: "United States", gender: "women", color: "#f06292", bbox: [-125, 24, -66, 50], group: "usa", tier: "D1 · women" },
   { key: "wleague",    label: "USL W League",                   country: "United States", gender: "women", color: "#ce93d8", bbox: [-125, 24, -66, 50], group: "usa", tier: "pre-professional · women" },
+  { key: "upsl",       label: "United Premier Soccer League",    country: "United States", gender: "men",   color: "#bcaaa4", bbox: [-180, 15, -64, 72], group: "usa", tier: "amateur · men & women" },
+  { key: "apsl",       label: "American Premier Soccer League",  country: "United States", gender: "men",   color: "#8d6e63", bbox: [-180, 15, -64, 72], group: "usa", tier: "amateur · men" },
+  { key: "wpsl",       label: "Women's Premier Soccer League",   country: "United States", gender: "women", color: "#f48fb1", bbox: [-180, 15, -64, 72], group: "usa", tier: "pre-professional · women" },
   { key: "ncaad1m",    label: "NCAA Division I — men",           country: "United States", gender: "men",   color: "#4fc3f7", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · men" },
   { key: "ncaad1w",    label: "NCAA Division I — women",         country: "United States", gender: "women", color: "#81d4fa", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · women" },
   { key: "ncaad2m",    label: "NCAA Division II — men",          country: "United States", gender: "men",   color: "#4db6ac", bbox: [-180, 15, -64, 72], group: "ncaa", tier: "college · men" },
@@ -520,15 +523,25 @@ for (const league of LEAGUES) {
       if (near) { coord = near.coord; precision = "venue"; source = near.source; }
     }
     const rosterVenue = cleanVenue(entry.venue);
+    // The town is resolved first so it can vet the ground. Looking a ground up
+    // by title alone accepts any article that happens to carry that name:
+    // "Blackburn High School" is in Melbourne and "Lions Stadium" is in
+    // Queensland, which is where two Nebraska and Minnesota clubs ended up.
+    // Distinctive stadium names are fine either way; generic American ones are
+    // a coin flip across the planet without this.
+    const townCoord = !coord && entry.city ? await geocode(entry.city) : null;
     if (!coord && rosterVenue) {
       const bare = rosterVenue.replace(/\s*\([^)]*\)\s*$/, "").trim();
       for (const candidate of bare && bare !== rosterVenue ? [rosterVenue, bare] : [rosterVenue]) {
         const hit = await geocode(candidate);
-        if (hit) { coord = hit.coord; precision = "venue"; source = hit.source; break; }
+        if (!hit) continue;
+        if (townCoord && haversineKm(townCoord.coord, hit.coord) > NEAR_TOWN_KM) {
+          warnings.push(`${league.label} / ${name} (${id}): "${candidate}" resolves ${Math.round(haversineKm(townCoord.coord, hit.coord))} km from ${entry.city}, rejected`);
+          continue;
+        }
+        coord = hit.coord; precision = "venue"; source = hit.source; break;
       }
     }
-    // only pay for the town lookup when the ground did not resolve
-    const townCoord = !coord && entry.city ? await geocode(entry.city) : null;
     if (!coord && rosterVenue) {
       const byLabel = await geocodeByLabel(rosterVenue, townCoord?.coord ?? null);
       if (byLabel) { coord = byLabel.coord; precision = "venue"; source = byLabel.source; }

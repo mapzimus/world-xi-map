@@ -1059,6 +1059,50 @@
    "address": "1780 Old Salem Rd SE, Conyers, GA 30013",
    "note": "Friends Field at Rockdale Youth Soccer Complex, Conyers GA (per club ticketing listings)",
    "kmFromTown": 38
+  },
+  "Q124352892": {
+   "club": "CT United FC",
+   "venue": "Morrone Stadium",
+   "coord": [
+    -72.255,
+    41.80111
+   ],
+   "source": "wikipedia",
+   "note": "Plays at UConn's Morrone Stadium in Storrs, 78 km from the New Haven the league table lists, so the town-proximity guard rightly refused to take the name on trust. Confirmed from the stadium's own article."
+  },
+  "Q16958734": {
+   "club": "FC Motown",
+   "venue": "Ranger Stadium",
+   "coord": [
+    -74.42774,
+    40.7633
+   ],
+   "source": "osm",
+   "osm": "way/56463101",
+   "tag": "leisure=stadium",
+   "note": "Drew University's Ranger Stadium in Madison, New Jersey. The Wikipedia article of that name is a different ground 2,195 km away."
+  },
+  "npsl:ristozi-fc": {
+   "club": "Ristozi FC",
+   "venue": "Mustang Stadium",
+   "coord": [
+    -76.77952,
+    39.42845
+   ],
+   "source": "osm",
+   "osm": "way/210454291",
+   "tag": "leisure=stadium",
+   "note": "Stevenson University's Mustang Stadium in Owings Mills. The Wikipedia article of that name is a different ground 3,866 km away."
+  },
+  "wleague:ac-connecticut-women": {
+   "club": "AC Connecticut women",
+   "venue": "Trinity Health Stadium",
+   "coord": [
+    -72.6611,
+    41.7538
+   ],
+   "source": "wikipedia",
+   "note": "Plays at Hartford's Trinity Health Stadium, 66 km from the Newtown the league table lists. Confirmed from the stadium's own article."
   }
  }
 }

@@ -191,10 +191,15 @@ for (const t of progTitles) {
   // display half is the name in use, the target half is where to look it up.
   // The first wikilink is the first ground, which is the one kept.
   const venueArticle = linkTarget(stadiumRaw);
-  const venue = stadiumRaw
-    ? cell(firstOf(stadiumRaw)).replace(/\s+(?:presented|sponsored)\s+by\s+.*$/i, "").trim() || null
-    : null;
-  const capRaw = firstOf(field(wt, "capacity") ?? "") || null;
+  // Some infoboxes put the capacity inside the stadium field —
+  // "Rogers Stadium (Capacity 7,909)". That is a capacity, not part of the
+  // ground's name, so it moves to the field that means it.
+  const named = stadiumRaw
+    ? cell(firstOf(stadiumRaw)).replace(/\s+(?:presented|sponsored)\s+by\s+.*$/i, "").trim()
+    : "";
+  const inName = /\(\s*(?:capacity[:\s]*)?([\d,]{3,})\s*\)\s*$/i.exec(named);
+  const venue = (inName ? named.slice(0, inName.index).trim() : named) || null;
+  const capRaw = firstOf(field(wt, "capacity") ?? "") || inName?.[1] || null;
   const cap = capRaw ? Number(String(capRaw).replace(/\[\[|\]\]|,/g, "").match(/\d+/)?.[0] ?? "") : null;
   prog.set(t, { logo, venue: venue || null, venueArticle, capacity: Number.isFinite(cap) && cap > 0 ? cap : null });
 }
