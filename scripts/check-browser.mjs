@@ -104,6 +104,55 @@ console.log("\nBoots with canvas readback denied (fingerprinting defences)");
   ok("the map layers did initialise", !/failed to initialise/i.test(r.readout), r.readout);
 }
 
+// ---------------------------------------------------------------- mobile
+// The sheet used to be closable only by pressing the same pill again — no
+// header, no close button, nothing dismissing it — while covering 59% of a
+// phone screen. Reaching for the map has to get you back to the map.
+async function phone(steps) {
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+  await ctx.route(/tiles\.openfreemap\.org/i, (r) => /styles?\//.test(r.request().url())
+    ? r.fulfill({ status: 200, contentType: "application/json", headers: { "access-control-allow-origin": "*" },
+        body: JSON.stringify({ version: 8, sources: {}, layers: [{ id: "bg", type: "background", paint: { "background-color": "#101828" } }] }) })
+    : r.fulfill({ status: 204, headers: { "access-control-allow-origin": "*" }, body: "" }));
+  await ctx.route(/upload\.wikimedia\.org/i, (r) =>
+    r.fulfill({ status: 200, contentType: "image/png", headers: { "access-control-allow-origin": "*" }, body: PNG }));
+  const page = await ctx.newPage();
+  await page.goto(base, { waitUntil: "domcontentloaded", timeout: 60000 });
+  await page.waitForTimeout(6000);
+  const shown = (sel) => page.evaluate((s) => {
+    const el = document.querySelector(s);
+    if (!el) return false;
+    const cs = getComputedStyle(el);
+    return cs.display !== "none" && cs.visibility !== "hidden" && el.getBoundingClientRect().height > 0;
+  }, sel);
+  const openLegend = () => page.locator('.sheet-bar button[data-sheet="legend"]').click();
+  await steps({ page, shown, openLegend });
+  await ctx.close();
+}
+
+console.log("\nOn a phone, the filter sheet gets out of the way");
+await phone(async ({ page, shown, openLegend }) => {
+  ok("nothing covers the map at rest", !(await shown(".legend")) && !(await shown("#sheet-head")));
+  await openLegend(); await page.waitForTimeout(500);
+  ok("the sheet opens with a visible way to close it", await shown("#sheet-head"));
+  const h = await page.evaluate(() => Math.round(document.querySelector(".legend").getBoundingClientRect().height / innerHeight * 100));
+  ok(`the sheet leaves most of the screen as map (${h}%)`, h <= 50, `${h}% of the viewport`);
+  await page.locator("#sheet-close").click(); await page.waitForTimeout(500);
+  ok("Done closes it", !(await shown(".legend")) && !(await shown("#sheet-head")));
+});
+await phone(async ({ page, shown, openLegend }) => {
+  await openLegend(); await page.waitForTimeout(500);
+  await page.mouse.move(195, 200); await page.mouse.down();
+  await page.mouse.move(235, 250, { steps: 8 }); await page.mouse.up();
+  await page.waitForTimeout(700);
+  ok("reaching for the map closes it", !(await shown(".legend")));
+});
+await phone(async ({ page, shown, openLegend }) => {
+  await openLegend(); await page.waitForTimeout(500);
+  await page.locator(".legend [data-league]").first().click(); await page.waitForTimeout(500);
+  ok("but toggling a league does not", await shown(".legend"));
+});
+
 await browser.close();
 server.close();
 console.log(failures ? `\n${failures} check(s) failed` : "\nall checks passed");
