@@ -236,6 +236,9 @@ console.log("\nThe gender and country facets narrow the list and the map togethe
   await page.reload({ waitUntil: "domcontentloaded" });
   await page.waitForFunction(() => !!window.__worldxi?.leagues?.length, null, { timeout: 30000 });
   const grouping = await page.evaluate(() => {
+    // With the tiers facet at its default the all-lower-tier NCAA section is
+    // rightly absent, so open it up before counting sections.
+    window.__worldxi.setFacet({ tiers: "all" });
     const keys = [...document.querySelectorAll("#legend-list [data-group]")].map((el) => el.dataset.group);
     return { keys, leagues: window.__worldxi.leagues.map((l) => l.group) };
   });
@@ -260,6 +263,97 @@ console.log("\nThe gender and country facets narrow the list and the map togethe
   const aliasHits = await page.evaluate(() => ["Cal Poly", "UCSD", "UConn"]
     .map((q) => ({ q, hits: window.__worldxi.searchClubs(q).map((h) => h.name) })));
   for (const { q, hits } of aliasHits) ok(`"${q}" finds its programme`, hits.length > 0, hits.join(", "));
+
+  ok("no page errors", pageErrors.length === 0, pageErrors[0] ?? "");
+  await ctx.close();
+}
+
+// ------------------------------------------------- default view & places
+// The opening view is every nation's top flight; the lower tiers, college and
+// amateur leagues wait behind one checkbox. And a place — a nation, continent,
+// US state or metro — is a camera move offered in search, never a filter.
+console.log("\nThe default view is every nation's top flight, with places to fly to");
+{
+  const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } });
+  await ctx.route(/tiles\.openfreemap\.org/i, (r) => /styles?\//.test(r.request().url())
+    ? r.fulfill({ status: 200, contentType: "application/json", headers: { "access-control-allow-origin": "*" },
+        body: JSON.stringify({ version: 8, sources: {}, layers: [{ id: "bg", type: "background", paint: { "background-color": "#101828" } }] }) })
+    : r.fulfill({ status: 204, headers: { "access-control-allow-origin": "*" }, body: "" }));
+  await ctx.route(/upload\.wikimedia\.org/i, (r) =>
+    r.fulfill({ status: 200, contentType: "image/png", headers: { "access-control-allow-origin": "*" }, body: PNG }));
+  const page = await ctx.newPage();
+  const pageErrors = [];
+  page.on("pageerror", (e) => pageErrors.push(String(e)));
+  await page.goto(base, { waitUntil: "domcontentloaded", timeout: 60000 });
+  await page.waitForFunction(() => !!window.__worldxi?.leagues?.length, null, { timeout: 30000 });
+  await page.waitForTimeout(3000);
+
+  const fresh = await page.evaluate(() => ({
+    state: window.__worldxi.state,
+    topKeys: window.__worldxi.leagues.filter((l) => l.topFlight).map((l) => l.key),
+    lowerCount: window.__worldxi.leagues.filter((l) => !l.topFlight).length,
+    shown: window.__worldxi.shownClubCount(),
+  }));
+  ok("the data marks a lower tier at all", fresh.lowerCount >= 20, `${fresh.lowerCount} lower-tier leagues`);
+  ok("a first visit switches on exactly the top flights",
+     fresh.state.on.length === fresh.topKeys.length && fresh.state.on.every((k) => fresh.topKeys.includes(k)),
+     `${fresh.state.on.length} on, ${fresh.topKeys.length} top flights`);
+  ok("and the tiers facet starts narrowed", fresh.state.tiers === "top", fresh.state.tiers);
+  ok("far more than the big five are drawn", fresh.shown > 1500, `shown=${fresh.shown}`);
+
+  // The checkbox is the one way in to the lower tiers, so it has to really
+  // reveal them — and unticking has to hide, not switch off.
+  const before = await page.evaluate(() => document.querySelectorAll("#legend-list [data-league]").length);
+  await page.locator("#tier-filter").check();
+  const opened = await page.evaluate(() => ({
+    rows: document.querySelectorAll("#legend-list [data-league]").length,
+    tiers: window.__worldxi.state.tiers, on: window.__worldxi.state.on.length,
+  }));
+  ok("ticking the box lists the lower tiers", opened.tiers === "all" && opened.rows > before,
+     `${before} -> ${opened.rows} rows`);
+  await page.locator("#tier-filter").uncheck();
+  const closed = await page.evaluate(() => ({
+    rows: document.querySelectorAll("#legend-list [data-league]").length,
+    on: window.__worldxi.state.on.length,
+  }));
+  ok("unticking hides them without switching anything off",
+     closed.rows === before && closed.on === opened.on, `rows=${closed.rows} on=${closed.on}`);
+
+  // Places: the metadata carries all four kinds, search offers them, and
+  // choosing one moves the camera without touching a single filter.
+  const kinds = await page.evaluate(() => new Set(window.__worldxi.places.map((pl) => pl.kind)).size);
+  ok("places carry all four kinds", kinds === 4, `${kinds} kinds`);
+  await page.fill("#club-search", "greater london");
+  await page.waitForTimeout(400);
+  const placeRow = await page.locator(".search-place").count();
+  ok("searching a place offers a place row", placeRow > 0, `${placeRow} rows`);
+  const pre = await page.evaluate(() => ({ on: window.__worldxi.state.on.length, tiers: window.__worldxi.state.tiers }));
+  await page.evaluate(() => {
+    const pl = window.__worldxi.searchPlaces("greater london")[0];
+    window.__worldxi.flyToPlace(pl);
+  });
+  await page.waitForTimeout(2500);
+  const after = await page.evaluate(() => ({
+    center: window.__worldxi.mapCenter(), on: window.__worldxi.state.on.length, tiers: window.__worldxi.state.tiers,
+  }));
+  ok("flying to Greater London lands on London",
+     after.center && Math.abs(after.center[0] - -0.1) < 1.5 && Math.abs(after.center[1] - 51.5) < 1.5,
+     JSON.stringify(after.center));
+  ok("a place never touches the filters", after.on === pre.on && after.tiers === pre.tiers);
+
+  // The country picker is the exception by design: it frames the country and
+  // makes sure something of it is visible.
+  await page.selectOption("#country-filter", "Japan");
+  await page.waitForTimeout(2500);
+  const jp = await page.evaluate(() => ({
+    center: window.__worldxi.mapCenter(), country: window.__worldxi.state.country,
+    visible: window.__worldxi.state.visible,
+  }));
+  ok("picking a country flies to it",
+     jp.center && jp.center[0] > 125 && jp.center[0] < 150 && jp.center[1] > 28 && jp.center[1] < 46,
+     JSON.stringify(jp.center));
+  ok("and its clubs are visible", jp.country === "Japan" && jp.visible.length > 0,
+     `visible=${jp.visible.join(",")}`);
 
   ok("no page errors", pageErrors.length === 0, pageErrors[0] ?? "");
   await ctx.close();

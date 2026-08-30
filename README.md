@@ -1,10 +1,10 @@
 # World XI
 
-Every club of 99 leagues, plotted at its home stadium on an interactive 3D
+Every club of 158 leagues in 120 nations, plotted at its home stadium on an interactive 3D
 globe — club crests on league-coloured markers, searchable, filterable, and
 backed by a reproducible data pipeline.
 
-**5,036 clubs across 158 leagues in 120 countries — including the whole United
+**5,094 clubs across 158 leagues in 120 countries — including the whole United
 States pyramid from MLS down through the open amateur tiers, and 1,634 NCAA
 soccer programmes across Divisions I, II and III, men's and women's.**
 
@@ -104,18 +104,23 @@ Japan's first autumn-spring 2026-27 season.
 
 ## Using it
 
-- **Only the big five are shown at first.** Every other league stays off until
-  you open its section in the legend and switch it on — otherwise a thousand
-  crests arrive at once and the globe turns to soup. Your choices are remembered
-  between visits. The US section starts *expanded but switched off*, so the
-  pyramid is visible without being loaded.
+- **Every nation's top flight is shown at first.** The lower tiers, college
+  and amateur leagues wait behind one checkbox in the legend — otherwise five
+  thousand crests arrive at once and the globe turns to soup. Ticking it lists
+  them; each still has to be switched on. Your choices are remembered between
+  visits.
+- **Fly somewhere.** Search offers places as well as clubs — a continent, any
+  nation, a US state, or a metro area like Greater London — and picking one
+  frames it without touching your filters. The continent chips under the
+  filters do the same, and picking a country in the dropdown flies there and
+  switches its top flight on if nothing of it was showing.
 - **Search** any club or stadium (`/` focuses the box). Accents are optional:
   `besiktas` finds Beşiktaş, `bodo` finds Bodø/Glimt, and `bernabeu` finds Real
   Madrid by its ground. Picking a club whose league is hidden switches that
   league on and flies to it.
 - **Numbers** lists the biggest and smallest grounds, every shared stadium, and
   average capacity per league; each row flies to the club. The figures cover all
-  99 leagues regardless of what is filtered, so they stay put as you toggle —
+  158 leagues regardless of what is filtered, so they stay put as you toggle —
   and double as a way into leagues you have not turned on.
 - **Click any marker** for stadium, capacity, that club's capacity rank within
   its league, and the nearest other club in the dataset by great-circle
