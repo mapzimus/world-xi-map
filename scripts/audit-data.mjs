@@ -216,6 +216,43 @@ if (!quiet) {
   for (const f of features) bySource[prop(f).source] = (bySource[prop(f).source] ?? 0) + 1;
   console.log(`  coordinates by source: ${Object.entries(bySource).map(([k, v]) => `${k} ${v}`).join(", ")}`);
 }
+// Clubs the pipeline could not place on a ground sit on their town's centre,
+// and where several shared one they are spread onto a small ring so each is
+// clickable. Two things have to hold, or the spread is inventing a location
+// rather than making one legible.
+{
+  const spread = features.filter((f) => prop(f).spread);
+  // 1. no two town-placed clubs are left on the same point
+  const at = new Map();
+  for (const f of features) {
+    if (prop(f).precision !== "city") continue;
+    const k = f.geometry.coordinates.join(",");
+    at.set(k, (at.get(k) ?? 0) + 1);
+  }
+  for (const [k, n] of at) if (n > 1) flag("spread", `${n} town-placed clubs still share ${k}`);
+
+  // 2. every club stays inside the town it belongs to, measured against the
+  //    centre the pipeline recorded on it. An earlier version of this check
+  //    inferred the centre by bucketing nearby points, which merged two rings
+  //    3.7 km apart and flagged four clubs that were never more than 480 m out.
+  const R_KM = 6371.0088, rad = (d) => (d * Math.PI) / 180;
+  const km = (a, b) => {
+    const dLat = rad(b[1] - a[1]), dLon = rad(b[0] - a[0]);
+    const h = Math.sin(dLat / 2) ** 2 + Math.cos(rad(a[1])) * Math.cos(rad(b[1])) * Math.sin(dLon / 2) ** 2;
+    return 2 * R_KM * Math.asin(Math.min(1, Math.sqrt(h)));
+  };
+  for (const f of spread) {
+    const centre = prop(f).spread;
+    if (!Array.isArray(centre) || centre.length !== 2) {
+      flag("spread", `${prop(f).name} is marked spread but records no town centre`);
+      continue;
+    }
+    const d = km(centre, f.geometry.coordinates);
+    if (d > 0.801) flag("spread", `${prop(f).name} sits ${Math.round(d * 1000)} m from its town centre, past the 800 m ring`);
+  }
+  if (spread.length) console.log(`  ${spread.length} town-placed clubs spread off a shared centre`);
+}
+
 if (!issues.length) {
   console.log("no issues found");
   process.exit(0);

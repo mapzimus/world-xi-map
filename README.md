@@ -579,10 +579,47 @@ the US lower tiers, Brazil, Argentina, K League, the Chinese Super League,
 Scandinavia). The US summer leagues — USL League Two, NPSL, the W League — turn
 over between February and May.
 
-For the US leagues, run `node scripts/build-rosters.mjs`, read the diff, then
-re-run it with `--write`. For everything else, re-read the league's new season
-article and edit `data/rosters.json` by hand. Then run
-`node scripts/build-data.mjs --refresh` and re-check the per-league counts.
+`data/roster-sources.json` records the exact season article each of the 44
+article-driven leagues was read from, so the first step is to check those titles
+against the new season rather than trying to remember which is which.
+
+Four scripts build rosters, and which one a league needs depends on what
+Wikipedia publishes for it. Each prints a diff first and only writes with
+`--write`, so read the diff every time:
+
+| script | covers |
+|---|---|
+| `build-rosters-intl.mjs` | every league with a season article — most of the world |
+| `build-rosters.mjs` | the professional US pyramid, whose season articles are incomplete |
+| `build-rosters-amateur.mjs` | UPSL, APSL, WPSL, UWS, MWPL, GCPL — league articles with a current-members table |
+| `build-rosters-ncaa.mjs` | the college programmes |
+
+The NCAA path has a step before it: Division III has no programme list, so
+`scan-d3-sponsorship.mjs` reads each school's athletics-site navigation and
+`scan-d3-conferences.mjs` fills in the schools whose site refuses a read, from
+their conference's sponsorship table. Re-run those when the season turns over,
+not on every build — they are slow and mostly unchanged year to year.
+
+Then rebuild and check:
+
+```sh
+node scripts/build-data.mjs --refresh   # --refresh ignores the cached SPARQL
+npm run audit                           # data invariants; must report no issues
+npm run check-defunct                   # a club that folded and came back is fine
+npm run check-browser                   # 40 checks across five browser boots
+```
+
+Re-check the per-league counts against the season articles, then mirror
+`index.html`, `app.js`, `styles.css` and `data/` into the lab copy per the
+procedure at the top of this file.
+
+**What to watch.** A count that drops is the signal that matters: a league whose
+article was restructured yields fewer clubs rather than failing. `check-defunct`
+separates a club that folded and came back from one that folded and stayed gone
+— only the latter should ever be dropped. And every silent bug this project has
+shipped was one where a lookup that *could not tell* got recorded as a definite
+"no", so if a scan reports a school or club as absent, check that it actually
+read the page before believing it.
 
 ## Run locally
 
