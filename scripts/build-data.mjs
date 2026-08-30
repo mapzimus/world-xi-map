@@ -221,8 +221,6 @@ const LEAGUES = [
   { key: "macedonia", label: "Macedonian First League", country: "North Macedonia", gender: "men", color: "#e6aa56", bbox: [20.2, 40.6, 23.3, 42.6], group: "eu" },
   { key: "guatemala", label: "Liga Nacional", country: "Guatemala", gender: "men", color: "#7adccf", bbox: [-92.5, 13.4, -87.9, 18.1], group: "americas" },
   { key: "nicaragua", label: "Liga Primera", country: "Nicaragua", gender: "men", color: "#d534ba", bbox: [-87.9, 10.5, -82.4, 15.3], group: "americas" },
-  { key: "cameroon", label: "Elite One", country: "Cameroon", gender: "men", color: "#98e240", bbox: [8.2, 1.4, 16.4, 13.3], group: "africa" },
-  { key: "zimbabwe", label: "Premier Soccer League", country: "Zimbabwe", gender: "men", color: "#6682d6", bbox: [25, -22.7, 33.3, -15.4], group: "africa" },
   { key: "myanmar", label: "Myanmar National League", country: "Myanmar", gender: "men", color: "#e27873", bbox: [92, 9.3, 101.4, 28.8], group: "asia" },
   { key: "laos", label: "Lao League 1", country: "Laos", gender: "men", color: "#2adf66", bbox: [99.8, 13.7, 107.9, 22.7], group: "asia" },
 ];
@@ -658,8 +656,23 @@ for (const league of LEAGUES) {
       problems.push(`${league.label} / ${name} (${id}): no coordinate (venue: ${venueName ?? "none"})`);
       continue;
     }
+    // A coordinate outside the league's own country is not a warning, it is a
+    // wrong placement: Wikidata handed the Zambian Green Buffaloes Shreveport's
+    // Independence Stadium and Botswana's Mochudi Centre Chiefs the University
+    // at *Buffalo*'s ground, and three Maldivian clubs geocoded onto Port
+    // Moresby's National Football Stadium. Warn-and-ship buried those among
+    // 1,900 warnings and put five clubs on the wrong continent. Discard the
+    // coordinate, fall back to the club's town, and failing that exclude the
+    // club by name — a missing dot is honest, a transplanted one is not.
     if (!inBbox(coord, league.bbox)) {
-      warnings.push(`${league.label} / ${name} (${id}): coordinate ${coord} outside ${league.country} bbox`);
+      const rescue = entry.city ? await geocode(entry.city) : null;
+      if (rescue && inBbox(rescue.coord, league.bbox)) {
+        warnings.push(`${league.label} / ${name} (${id}): "${venueName}" at ${coord} is outside ${league.country} — placed on ${entry.city} instead`);
+        coord = rescue.coord; precision = "city"; source = rescue.source; venueName = null;
+      } else {
+        problems.push(`${league.label} / ${name} (${id}): resolved outside ${league.country} (${coord}) and the town could not rescue it`);
+        continue;
+      }
     }
     if (!capacity && precision !== "campus") warnings.push(`${league.label} / ${name} (${id}): no capacity`);
     // A crest committed under data/crests wins: those are the clubs Wikipedia

@@ -9,6 +9,11 @@
 // that is dormant. Guessing any of that would put wrong clubs on a map.
 //
 //   node scripts/probe-world-leagues.mjs
+//
+// Probing addable is necessary, not sufficient: Zimbabwe extracted 18 clubs
+// and placed 3 (a standings-only article names no grounds and no towns), and
+// Cameroon placed 3 of 7. Both were dropped after the build rather than
+// shipped as half-leagues — re-probe them when a new season article appears.
 import fs from "node:fs";
 
 const UA = { "User-Agent": "WorldXIMap/0.1 (https://github.com/mapzimus/world-xi-map)" };

@@ -4,7 +4,7 @@ Every club of 99 leagues, plotted at its home stadium on an interactive 3D
 globe — club crests on league-coloured markers, searchable, filterable, and
 backed by a reproducible data pipeline.
 
-**4,182 clubs across 99 leagues in 65 countries — including the whole United
+**5,036 clubs across 158 leagues in 120 countries — including the whole United
 States pyramid from MLS down through the open amateur tiers, and 1,634 NCAA
 soccer programmes across Divisions I, II and III, men's and women's.**
 
