@@ -56,10 +56,17 @@ const SKIP_LINK = /^(File|Image|Category|Template|Help|Portal|Special|Wikipedia)
 // Ekstraklasa puts them under "Teams" with a "Stadiums and locations" child,
 // while EFL League One has no "Teams" heading at all and goes straight to a
 // top-level "Stadiums and locations".
-const TEAMS_SECTION = /^(teams|clubs|participating|stadium|stadia|venues|grounds)/i;
+// "Qualified" (past tense, anchored) is the New Zealand National League's
+// heading for this season's field — the league is a qualification-then-national
+// format, and "Qualified clubs" is its teams section. Anchoring keeps the
+// forward-looking "Qualification for 2027…" sections out.
+const TEAMS_SECTION = /^(teams|clubs|participating|stadium|stadia|venues|grounds|qualified)/i;
 // last resort: some articles (UAE Pro League, Uzbekistan) have no teams or
 // stadiums section at all, and the only per-club table is the kit/personnel one
-const FALLBACK_SECTION = /^personnel/i;
+// ...and Zimbabwe's article has no club listing at all, only a standings
+// table, so the standings are the second-to-last resort: their Team column
+// links the clubs, and the Wikidata vetting strips the rest.
+const FALLBACK_SECTION = /^(personnel|standings|league_table)/i;
 // ...and which never do, at any depth. "Team changes" is the trap: it matches
 // any loose "team" rule and lists the promoted and relegated sides, which is
 // how a first pass returned 14 clubs for a 24-club division.
@@ -89,8 +96,21 @@ function teamTables(html) {
         if (m.index < top.at || m.index >= end) continue;
         const own = owner(m.index);
         // the fallback section *is* an excluded name, so only apply the
-        // exclusion to subsections below whichever section was chosen
-        if (own && own !== top && NOT_TEAMS.test(own.id)) continue;
+        // exclusion to subsections below whichever section was chosen.
+        // The exclusion is by heading, and headings can lie by omission: the
+        // Zambia Super League's club/stadium table follows the "Changes from
+        // previous season" h3 with no heading of its own, so ownership filed
+        // it as a changes list and the league read as empty. What a table *is*
+        // beats where it sits — a promoted/relegated list never carries a
+        // Stadium or Location column, so a table whose own header does is a
+        // teams table wherever it appears.
+        if (own && own !== top && NOT_TEAMS.test(own.id)) {
+          const hdr = [...m[0].matchAll(/<th[^>]*>([\s\S]*?)<\/th>/g)]
+            .map((h) => h[1].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim());
+          const clubCol = hdr.some((h) => /^(team|club)s?$/i.test(h));
+          const placeCol = hdr.some((h) => /^(stadium|venue|ground|location|city)/i.test(h));
+          if (!clubCol || !placeCol) continue;
+        }
         tables.push(m[0]);
       }
     }
@@ -202,6 +222,19 @@ function venuesByTitle(html) {
 // whitelist quietly dropped the champions. Every football club carries a league
 // (P118) or a home venue (P115); no city or stadium carries either.
 const CLUB_MARKERS = ["P118", "P115"];
+// In the nations Wikidata covers thinly, a club's item often carries *neither*
+// marker — every club of the Zambia Super League and the Kyrgyz Premier League
+// vetted out, and their leagues read as empty. For those, being *typed* as a
+// club is accepted instead. This is a fallback under the markers, not a
+// replacement for them: the Legia Warsaw lesson (typed Q103229495, not the
+// Q476028 its whole league uses) is why a type whitelist alone was wrong, but
+// as an OR it can only recover clubs, never lose one.
+const CLUB_TYPES = new Set([
+  "Q476028",     // association football club
+  "Q103229495",  // professional sports club (Legia's type)
+  "Q15944511",   // women's association football club
+  "Q847017",     // sports club — never a city, stadium, or person
+]);
 // ...but a person carries P118 too. The kit-and-personnel tables name the
 // manager in every row, so without this the Romanian, Iranian, Iraqi and UAE
 // rosters picked up Paulo Sousa, Slaviša Jokanović and Thievy Bifouma as
@@ -250,7 +283,9 @@ async function qidsForTitles(titles) {
       const types = (ent.claims?.P31 ?? []).map((c) => c.mainsnak?.datavalue?.value?.id);
       if (types.includes(HUMAN)) continue;
       if (ent.claims?.[REPRESENTS_A_COUNTRY]?.length) continue;
-      if (!CLUB_MARKERS.some((prop) => ent.claims?.[prop]?.length)) continue;
+      const marked = CLUB_MARKERS.some((prop) => ent.claims?.[prop]?.length);
+      const typed = types.some((t) => CLUB_TYPES.has(t));
+      if (!marked && !typed) continue;
       // a stadium can name the club that plays there; a club never has P641
       // "sport" pointing at itself with an occupant list, so exclude venues by
       // their own marker instead

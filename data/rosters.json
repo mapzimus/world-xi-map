@@ -6566,67 +6566,83 @@
  "russia": [
   {
    "name": "FC Akhmat Grozny",
-   "qid": "Q240444"
+   "qid": "Q240444",
+   "city": "Grozny"
   },
   {
    "name": "FC Akron Tolyatti",
-   "qid": "Q65124755"
+   "qid": "Q65124755",
+   "city": "Tolyatti"
   },
   {
    "name": "FC Baltika Kaliningrad",
-   "qid": "Q795978"
+   "qid": "Q795978",
+   "city": "Kaliningrad"
   },
   {
    "name": "FC Dinamo Moscow",
-   "qid": "Q17497"
+   "qid": "Q17497",
+   "city": "Moscow"
   },
   {
    "name": "FC Dynamo Makhachkala",
-   "qid": "Q2494171"
+   "qid": "Q2494171",
+   "city": "Makhachkala"
   },
   {
    "name": "FC Fakel Voronezh",
-   "qid": "Q1388889"
+   "qid": "Q1388889",
+   "city": "Voronezh"
   },
   {
    "name": "FC Krasnodar",
-   "qid": "Q220854"
+   "qid": "Q220854",
+   "city": "Krasnodar"
   },
   {
    "name": "FC Krylia Sovetov Samara",
-   "qid": "Q274778"
+   "qid": "Q274778",
+   "city": "Samara"
   },
   {
    "name": "FC Lokomotiv Moscow",
-   "qid": "Q29115"
+   "qid": "Q29115",
+   "city": "Moscow"
   },
   {
    "name": "FC Orenburg",
-   "qid": "Q2095484"
+   "qid": "Q2095484",
+   "city": "Orenburg"
   },
   {
    "name": "FC Rodina Moscow",
-   "qid": "Q66210522"
+   "qid": "Q66210522",
+   "city": "Moscow"
   },
   {
    "name": "FC Rostov",
-   "qid": "Q182930"
+   "qid": "Q182930",
+   "city": "Rostov-on-Don"
   },
   {
    "name": "FC Zenit Saint Petersburg",
-   "qid": "Q29108"
+   "qid": "Q29108",
+   "city": "Saint Petersburg"
   },
   {
    "name": "PFC CSKA Moscow",
-   "qid": "Q176371"
+   "qid": "Q176371",
+   "city": "Moscow"
   },
   {
    "name": "Rubin Kazan",
-   "qid": "Q170040"
+   "qid": "Q170040",
+   "city": "Kazan"
   },
   {
    "name": "Spartak Moscow",
-   "qid": "Q29112"
+   "qid": "Q29112",
+   "city": "Moscow"
   }
  ],
  "hungary": [
@@ -6813,6 +6829,12 @@
    "qid": "Q921158",
    "venue": "ViOn Aréna",
    "city": "Komárno"
+  },
+  {
+   "name": "MFK Dukla Banská Bystrica",
+   "qid": "Q33501180",
+   "venue": "Národný Atletický Štadión",
+   "city": "Banská Bystrica"
   },
   {
    "name": "MFK Ružomberok",
@@ -7049,6 +7071,12 @@
  ],
  "morocco": [
   {
+   "name": "Amal Tiznit",
+   "qid": "Q12247408",
+   "venue": "El Massira Stadium",
+   "city": "Tiznit"
+  },
+  {
    "name": "COD Meknès",
    "qid": "Q1023966",
    "venue": "Honneur Stadium",
@@ -7139,10 +7167,20 @@
    "city": "Umuahia"
   },
   {
+   "name": "Barau FC",
+   "qid": "Q135735622",
+   "venue": "Sani Abacha Stadium",
+   "city": "Dambatta"
+  },
+  {
    "name": "Bendel Insurance F.C.",
    "qid": "Q816763",
    "venue": "Samuel Ogbemudia Stadium",
    "city": "Benin City"
+  },
+  {
+   "name": "Doma United FC",
+   "qid": "Q117041774"
   },
   {
    "name": "Enugu Rangers",
@@ -7163,6 +7201,10 @@
    "city": "Ikorodu, Lagos State"
   },
   {
+   "name": "Inter Lagos F.C.",
+   "qid": "Q125867024"
+  },
+  {
    "name": "Kano Pillars F.C.",
    "qid": "Q1512917",
    "venue": "Sani Abacha Stadium",
@@ -7173,6 +7215,12 @@
    "qid": "Q7580073",
    "venue": "Muhammadu Dikko Stadium",
    "city": "Katsina"
+  },
+  {
+   "name": "Kun Khalifat FC",
+   "qid": "Q133321673",
+   "venue": "Dan Anyiam Stadium",
+   "city": "Owerri"
   },
   {
    "name": "Kwara United F.C.",
@@ -7263,6 +7311,12 @@
    "city": "Sétif"
   },
   {
+   "name": "JS El Biar",
+   "qid": "Q3178164",
+   "venue": "Mustapha Tchaker Stadium",
+   "city": "El Biar"
+  },
+  {
    "name": "JS Kabylie",
    "qid": "Q862218",
    "venue": "Hocine Aït Ahmed Stadium",
@@ -7275,6 +7329,12 @@
    "city": "Béchar"
   },
   {
+   "name": "MB Rouissat",
+   "qid": "Q21656780",
+   "venue": "18 February Stadium",
+   "city": "Rouissat"
+  },
+  {
    "name": "MC Algiers",
    "qid": "Q1044640",
    "venue": "Ali La Pointe Stadium",
@@ -7285,6 +7345,12 @@
    "qid": "Q574298",
    "venue": "Miloud Hadefi Stadium",
    "city": "Oran"
+  },
+  {
+   "name": "Olympique Akbou",
+   "qid": "Q119804968",
+   "venue": "Martyrs Stadium",
+   "city": "Akbou"
   },
   {
    "name": "US Biskra",
@@ -7367,10 +7433,22 @@
    "city": "Sousse"
   },
   {
+   "name": "Jeunesse sportive d'El Omrane",
+   "qid": "Q101096459",
+   "venue": "Chedly Zouiten Stadium",
+   "city": "Tunis (El Omrane)"
+  },
+  {
    "name": "Olympique Béja",
    "qid": "Q1530211",
    "venue": "Boujemaa Kmiti Stadium",
    "city": "Béja"
+  },
+  {
+   "name": "PS Sakiet Eddaïer",
+   "qid": "Q101113843",
+   "venue": "Taieb Mhiri Stadium",
+   "city": "Sfax (Sakiet Eddaïer)"
   },
   {
    "name": "Stade Tunisien",
@@ -7467,6 +7545,12 @@
    "qid": "Q55634784",
    "venue": "Obuasi Len Clay Sports Stadium",
    "city": "Techiman"
+  },
+  {
+   "name": "Vision F.C.",
+   "qid": "Q18395548",
+   "venue": "Nii Adjei Kraku II Sports Complex",
+   "city": "Tema"
   }
  ],
  "iran": [
@@ -7523,6 +7607,12 @@
    "qid": "Q537201",
    "venue": "Sirous Ghayeghran",
    "city": "Bandar-e Anzali"
+  },
+  {
+   "name": "Mes Shahr-e Babak Kerman F.C.",
+   "qid": "Q9212038",
+   "venue": "Shohadaye Mes Shahr-e Babak",
+   "city": "Shahr-e Babak"
   },
   {
    "name": "Nassaji Mazandaran F.C.",
@@ -7707,10 +7797,28 @@
    "city": "Serang"
   },
   {
+   "name": "Farmel F.C.",
+   "qid": "Q110969495",
+   "venue": "Tuah Pahoe",
+   "city": "Palangkaraya"
+  },
+  {
+   "name": "Garudayaksa F.C.",
+   "qid": "Q134713230",
+   "venue": "Pakansari",
+   "city": "Bogor"
+  },
+  {
    "name": "Madura United F.C.",
    "qid": "Q1630850",
    "venue": "Gelora Ratu Pamelingan",
    "city": "Pamekasan"
+  },
+  {
+   "name": "Malut United F.C.",
+   "qid": "Q110998651",
+   "venue": "Jatidiri",
+   "city": "Semarang"
   },
   {
    "name": "Persebaya Surabaya",
@@ -7779,21 +7887,25 @@
   {
    "name": "F.C. Bunyodkor",
    "qid": "Q628763",
+   "venue": "Milliy Stadium",
    "city": "Tashkent"
   },
   {
    "name": "FC AGMK",
    "qid": "Q770528",
+   "venue": "AGMK Stadium",
    "city": "Olmaliq"
   },
   {
    "name": "FC Khorazm",
    "qid": "Q1162788",
+   "venue": "Xorazm Stadium",
    "city": "Urgench"
   },
   {
    "name": "FC Neftchi Fergana",
    "qid": "Q870279",
+   "venue": "Istiqlol Stadium",
    "city": "Fergana"
   },
   {
@@ -7803,26 +7915,32 @@
   },
   {
    "name": "FK Andijan",
-   "qid": "Q1388791"
+   "qid": "Q1388791",
+   "venue": "Bobur Arena",
+   "city": "Andijan"
   },
   {
    "name": "FK Buxoro",
    "qid": "Q1263906",
+   "venue": "Buxoro Arena",
    "city": "Bukhara"
   },
   {
    "name": "FK Dinamo Samarqand",
    "qid": "Q770541",
+   "venue": "Dinamo Samarkand Stadium",
    "city": "Samarkand"
   },
   {
    "name": "FK Mash'al Mubarek",
    "qid": "Q1388979",
-   "city": "Mubarak"
+   "venue": "Bahrom Vafoev Stadium",
+   "city": "Muborak"
   },
   {
    "name": "Kokand 1912",
    "qid": "Q16256009",
+   "venue": "Markaziy Stadium",
    "city": "Kokand"
   },
   {
@@ -7833,24 +7951,32 @@
   {
    "name": "Nasaf Qarshi",
    "qid": "Q1150723",
+   "venue": "Markaziy Stadium",
    "city": "Qarshi"
   },
   {
    "name": "Navbahor Namangan",
-   "qid": "Q1101346"
+   "qid": "Q1101346",
+   "venue": "Markaziy Stadium",
+   "city": "Namangan"
   },
   {
    "name": "Pakhtakor Tashkent FK",
    "qid": "Q732106",
+   "venue": "Pakhtakor Central Stadium",
    "city": "Tashkent"
   },
   {
    "name": "PFK Qizilqum",
-   "qid": "Q770564"
+   "qid": "Q770564",
+   "venue": "Youth Sports Complex",
+   "city": "Navoiy"
   },
   {
    "name": "Sogdiana Jizzakh",
-   "qid": "Q1101350"
+   "qid": "Q1101350",
+   "venue": "Sogdiana Stadium",
+   "city": "Jizzakh"
   }
  ],
  "uae": [
@@ -7861,6 +7987,10 @@
   {
    "name": "Al Ain FC",
    "qid": "Q812720"
+  },
+  {
+   "name": "Al Bataeh Club",
+   "qid": "Q43032630"
   },
   {
    "name": "Al Dhafra Club",
@@ -7983,6 +8113,12 @@
  ],
  "vietnam": [
   {
+   "name": "Bac Ninh FC",
+   "qid": "Q65171245",
+   "venue": "Việt Yên",
+   "city": "Bac Ninh"
+  },
+  {
    "name": "Binh Phuoc F.C.",
    "qid": "Q20984268"
   },
@@ -8061,10 +8197,22 @@
    "city": "Bandar Seri Begawan"
   },
   {
+   "name": "Immigration F.C.",
+   "qid": "Q96381982",
+   "venue": "Tuanku Syed Putra Stadium",
+   "city": "Kangar"
+  },
+  {
    "name": "Johor Darul Ta'zim F.C.",
    "qid": "Q72521",
    "venue": "Sultan Ibrahim Stadium",
    "city": "Iskandar Puteri"
+  },
+  {
+   "name": "Kelantan Red Warrior F.C.",
+   "qid": "Q131686593",
+   "venue": "Sultan Muhammad IV Stadium",
+   "city": "Kota Bharu"
   },
   {
    "name": "Kuala Lumpur City F.C.",
@@ -8077,6 +8225,12 @@
    "qid": "Q24908591",
    "venue": "Taha Ariffin Stadium",
    "city": "Kuching"
+  },
+  {
+   "name": "Melaka F.C.",
+   "qid": "Q116196905",
+   "venue": "Hang Jebat Stadium",
+   "city": "Krubong"
   },
   {
    "name": "Negeri Sembilan FA",
@@ -8115,6 +8269,12 @@
    "qid": "Q118947147",
    "venue": "Al-Nasiriya International Stadium",
    "city": "Dhi Qar (Al-Gharraf)"
+  },
+  {
+   "name": "Al-Jolan SC",
+   "qid": "Q107739748",
+   "venue": "Al-Jolan Stadium",
+   "city": "Al-Anbar (Falluja)"
   },
   {
    "name": "Al-Kahraba",
@@ -8181,6 +8341,12 @@
    "qid": "Q1156579",
    "venue": "Franso Hariri Stadium",
    "city": "Erbil"
+  },
+  {
+   "name": "Gas Al-Shamal",
+   "qid": "Q16839919",
+   "venue": "Newroz Stadium",
+   "city": "Kirkuk"
   },
   {
    "name": "Karbalaa FC",
@@ -8665,6 +8831,12 @@
    "city": "Andahuaylas"
   },
   {
+   "name": "Club Deportivo Moquegua",
+   "qid": "Q130467118",
+   "venue": "25 de Noviembre",
+   "city": "Moquegua"
+  },
+  {
    "name": "Club Sporting Cristal",
    "qid": "Q604581",
    "venue": "Alberto Gallardo",
@@ -8693,6 +8865,18 @@
    "qid": "Q602542",
    "venue": "Virgen de Chapi",
    "city": "Arequipa"
+  },
+  {
+   "name": "FC Cajamarca",
+   "qid": "Q131583124",
+   "venue": "Héroes de San Ramón",
+   "city": "Cajamarca"
+  },
+  {
+   "name": "Juan Pablo II College Sports Club Association",
+   "qid": "Q123575473",
+   "venue": "Complejo Juan Pablo II",
+   "city": "Chongoyape"
   },
   {
    "name": "Merchants United Social, Sports and Cultural Association",
@@ -8759,6 +8943,18 @@
    "city": "Quito"
   },
   {
+   "name": "Leones Futbol Club",
+   "qid": "Q109313809",
+   "venue": "Olímpico Jaime Terán",
+   "city": "Atuntaqui"
+  },
+  {
+   "name": "Libertad Fútbol Club",
+   "qid": "Q105484053",
+   "venue": "Reina del Cisne",
+   "city": "Loja"
+  },
+  {
    "name": "Liga Deportiva Universitaria de Quito",
    "qid": "Q249643",
    "venue": "Rodrigo Paz Delgado",
@@ -8813,6 +9009,12 @@
    "city": "Entre Ríos"
   },
   {
+   "name": "CDT Real Oruro",
+   "qid": "Q131425581",
+   "venue": "Jesús Bermúdez",
+   "city": "Oruro"
+  },
+  {
    "name": "Club Always Ready",
    "qid": "Q1102942",
    "venue": "Municipal de Villa Ingenio",
@@ -8849,10 +9051,28 @@
    "city": "Potosí"
   },
   {
+   "name": "Club Real Tomayapo",
+   "qid": "Q104605993",
+   "venue": "IV Centenario",
+   "city": "Tarija"
+  },
+  {
+   "name": "F.C. Universitario de Vinto",
+   "qid": "Q110123008",
+   "venue": "Félix Capriles",
+   "city": "Cochabamba"
+  },
+  {
    "name": "Guabirá",
    "qid": "Q128049",
    "venue": "Gilberto Parada",
    "city": "Montero"
+  },
+  {
+   "name": "Gualvertrucho Villaroel San José",
+   "qid": "Q111162309",
+   "venue": "Jesús Bermúdez",
+   "city": "Oruro"
   },
   {
    "name": "Nacional Potosí",
@@ -8881,6 +9101,12 @@
    "city": "Puerto Cabello"
   },
   {
+   "name": "Anzoátegui F.C.",
+   "qid": "Q131735881",
+   "venue": "José Antonio Anzoátegui",
+   "city": "Puerto La Cruz"
+  },
+  {
    "name": "Carabobo F.C.",
    "qid": "Q1035297",
    "venue": "Misael Delgado",
@@ -8897,6 +9123,12 @@
    "qid": "Q628860",
    "venue": "Olímpico de la UCV",
    "city": "Caracas"
+  },
+  {
+   "name": "Deportivo Rayo Zuliano",
+   "qid": "Q116504962",
+   "venue": "José Pachencho Romero",
+   "city": "Maracaibo"
   },
   {
    "name": "Estudiantes de Mérida",
@@ -26136,6 +26368,3682 @@
    "id": "gcpl:valdosta-fc",
    "city": "Valdosta, Georgia",
    "venue": "North Lowndes Park"
+  }
+ ],
+ "albania": [
+  {
+   "name": "AF Elbasani",
+   "qid": "Q112072621",
+   "venue": "Elbasan Arena",
+   "city": "Elbasan"
+  },
+  {
+   "name": "FK Vora",
+   "qid": "Q13384986"
+  },
+  {
+   "name": "K.F. Tirana",
+   "qid": "Q210170",
+   "venue": "Selman Stërmasi Stadium",
+   "city": "Tirana"
+  },
+  {
+   "name": "KF Egnatia",
+   "qid": "Q1302027",
+   "venue": "Egnatia Arena",
+   "city": "Rrogozhinë"
+  },
+  {
+   "name": "KF Laçi",
+   "qid": "Q60701",
+   "venue": "Laçi Stadium",
+   "city": "Laç"
+  },
+  {
+   "name": "KF Skënderbeu",
+   "qid": "Q73996"
+  },
+  {
+   "name": "KF Teuta Durrës",
+   "qid": "Q81635",
+   "venue": "Niko Dovana Stadium",
+   "city": "Durrës"
+  },
+  {
+   "name": "KS Dinamo Tirana",
+   "qid": "Q34120",
+   "venue": "Elbasan Arena",
+   "city": "Tirana"
+  },
+  {
+   "name": "KS Vllaznia Shkodër",
+   "qid": "Q81566"
+  },
+  {
+   "name": "Partizani Tirana",
+   "qid": "Q845772",
+   "venue": "Arena e Demave",
+   "city": "Tirana"
+  }
+ ],
+ "andorra": [
+  {
+   "name": "Atlètic Club d'Escaldes",
+   "qid": "Q757407",
+   "city": "Escaldes-Engordany"
+  },
+  {
+   "name": "CE Carroi",
+   "qid": "Q20925503",
+   "city": "Andorra la Vella"
+  },
+  {
+   "name": "CF Esperança d'Andorra",
+   "qid": "Q118928270",
+   "city": "Andorra la Vella"
+  },
+  {
+   "name": "FC Ordino",
+   "qid": "Q5425084",
+   "city": "Ordino"
+  },
+  {
+   "name": "FC Pas de la Casa",
+   "qid": "Q25394925",
+   "city": "El Pas de la Casa"
+  },
+  {
+   "name": "FC Rànger's",
+   "qid": "Q994804",
+   "city": "Andorra la Vella"
+  },
+  {
+   "name": "FC Santa Coloma",
+   "qid": "Q221766",
+   "city": "Santa Coloma"
+  },
+  {
+   "name": "Futbol Club Penya d'Andorra",
+   "qid": "Q2743725",
+   "city": "Andorra la Vella"
+  },
+  {
+   "name": "Inter Club d'Escaldes",
+   "qid": "Q729512",
+   "city": "Escaldes-Engordany"
+  },
+  {
+   "name": "UE Santa Coloma",
+   "qid": "Q647795",
+   "city": "Santa Coloma"
+  }
+ ],
+ "armenia": [
+  {
+   "name": "Alashkert FC",
+   "qid": "Q2035339",
+   "venue": "Abovyan City Stadium",
+   "city": "Abovyan"
+  },
+  {
+   "name": "BKMA Yerevan",
+   "qid": "Q2035312",
+   "venue": "Yerevan Football Academy Stadium",
+   "city": "Yerevan (Avan)"
+  },
+  {
+   "name": "FC Ararat Yerevan",
+   "qid": "Q332702",
+   "venue": "Vazgen Sargsyan Republican Stadium",
+   "city": "Yerevan (Kentron)"
+  },
+  {
+   "name": "FC Ararat-Armenia",
+   "qid": "Q39056364",
+   "venue": "Yerevan Football Academy Stadium",
+   "city": "Yerevan (Avan)"
+  },
+  {
+   "name": "FC Noah",
+   "qid": "Q34479193",
+   "venue": "Abovyan City Stadium",
+   "city": "Abovyan"
+  },
+  {
+   "name": "FC Pyunik",
+   "qid": "Q244317",
+   "venue": "Junior Sport Stadium",
+   "city": "Yerevan (Shengavit)"
+  },
+  {
+   "name": "FC Syunik",
+   "qid": "Q134937660",
+   "venue": "Sisian City Stadium",
+   "city": "Sisian"
+  },
+  {
+   "name": "FC Urartu",
+   "qid": "Q757253",
+   "venue": "Urartu Stadium",
+   "city": "Yerevan (Malatia-Sebastia)"
+  },
+  {
+   "name": "FC Van",
+   "qid": "Q74112200",
+   "venue": "Charentsavan City Stadium",
+   "city": "Charentsavan"
+  },
+  {
+   "name": "Gandzasar-Kapan FC",
+   "qid": "Q847326",
+   "venue": "Junior Sport Stadium",
+   "city": "Yerevan (Shengavit)"
+  },
+  {
+   "name": "Shirak FC",
+   "qid": "Q666827",
+   "venue": "Gyumri City Stadium",
+   "city": "Gyumri"
+  }
+ ],
+ "azerbaijan": [
+  {
+   "name": "Araz PFK",
+   "qid": "Q11040351",
+   "venue": "Dalga Arena",
+   "city": "Nakhchivan, Baku"
+  },
+  {
+   "name": "Gabala FC",
+   "qid": "Q908477",
+   "venue": "Gabala City Stadium",
+   "city": "Qabala"
+  },
+  {
+   "name": "Imishli",
+   "qid": "Q132159651"
+  },
+  {
+   "name": "Kapaz PFC",
+   "qid": "Q846357",
+   "venue": "Ganja City Stadium",
+   "city": "Ganja"
+  },
+  {
+   "name": "Neftchi Baku PFC",
+   "qid": "Q218074",
+   "venue": "Neftchi Arena",
+   "city": "Baku"
+  },
+  {
+   "name": "Qarabağ FK",
+   "qid": "Q723476",
+   "venue": "Tofiq Bahramov Stadium",
+   "city": "Aghdam, Baku"
+  },
+  {
+   "name": "Sabah Football Club",
+   "qid": "Q43082535"
+  },
+  {
+   "name": "Shafa Baku",
+   "qid": "Q2450828",
+   "venue": "TBD",
+   "city": "Baku"
+  },
+  {
+   "name": "Shamakhi FK",
+   "qid": "Q723471",
+   "venue": "Shamakhi City Stadium",
+   "city": "Shamakhi"
+  },
+  {
+   "name": "Sumgayit PFC",
+   "qid": "Q260200",
+   "venue": "Mehdi Huseynzade Stadium",
+   "city": "Sumgait"
+  },
+  {
+   "name": "Turan Tovuz PFK",
+   "qid": "Q750779",
+   "venue": "Tovuz City Stadium",
+   "city": "Tovuz"
+  },
+  {
+   "name": "Zira FK",
+   "qid": "Q18129467",
+   "venue": "Zira Sport Complex",
+   "city": "Zira, Baku"
+  }
+ ],
+ "belarus": [
+  {
+   "name": "FC Arsenal Dzerzhinsk",
+   "qid": "Q61768552",
+   "venue": "City Stadium",
+   "city": "Dzerzhinsk"
+  },
+  {
+   "name": "FC Baranovichi",
+   "qid": "Q2496995",
+   "venue": "Lokomotiv Stadium",
+   "city": "Baranovichi"
+  },
+  {
+   "name": "FC BATE Borisov",
+   "qid": "Q191101",
+   "venue": "Borisov Arena",
+   "city": "Borisov"
+  },
+  {
+   "name": "FC Belshina Bobruisk",
+   "qid": "Q756110",
+   "venue": "Spartak Stadium",
+   "city": "Bobruisk"
+  },
+  {
+   "name": "FC Dinamo Minsk",
+   "qid": "Q211477",
+   "venue": "Dinamo Stadium",
+   "city": "Minsk"
+  },
+  {
+   "name": "FC Dnepr Mogilev",
+   "qid": "Q834555",
+   "venue": "Spartak Stadium",
+   "city": "Mogilev"
+  },
+  {
+   "name": "FC Dynamo Brest",
+   "qid": "Q772725"
+  },
+  {
+   "name": "FC Gomel",
+   "qid": "Q726285",
+   "venue": "Central Stadium",
+   "city": "Gomel"
+  },
+  {
+   "name": "FC Isloch Minsk Raion",
+   "qid": "Q11624718",
+   "venue": "FC Minsk Stadium",
+   "city": "Minsk"
+  },
+  {
+   "name": "FC Maxline Viciebsk",
+   "qid": "Q281780",
+   "venue": "Vitebsky CSK",
+   "city": "Vitebsk"
+  },
+  {
+   "name": "FC Minsk",
+   "qid": "Q594092",
+   "venue": "Traktar Stadium",
+   "city": "Minsk"
+  },
+  {
+   "name": "FC Naftan Novopolotsk",
+   "qid": "Q840765",
+   "venue": "Atlant Stadium",
+   "city": "Novopolotsk"
+  },
+  {
+   "name": "FC Neman Grodno",
+   "qid": "Q545869",
+   "venue": "Neman Stadium",
+   "city": "Grodno"
+  },
+  {
+   "name": "FC Slavia-Mozyr",
+   "qid": "Q1165833",
+   "venue": "Yunost Stadium",
+   "city": "Mozyr"
+  },
+  {
+   "name": "FC Torpedo-BelAZ Zhodino",
+   "qid": "Q757109",
+   "venue": "Torpedo Stadium",
+   "city": "Zhodino"
+  },
+  {
+   "name": "FC Vitebsk",
+   "qid": "Q846362",
+   "venue": "Vitebsky CSK",
+   "city": "Vitebsk"
+  }
+ ],
+ "bosnia": [
+  {
+   "name": "FK Borac Banja Luka",
+   "qid": "Q128897",
+   "venue": "Banja Luka City Stadium",
+   "city": "Banja Luka"
+  },
+  {
+   "name": "FK BSK Banja Luka",
+   "qid": "Q1292264",
+   "venue": "Stadion Krupa na Vrbasu",
+   "city": "Banja Luka"
+  },
+  {
+   "name": "FK Radnik Bijeljina",
+   "qid": "Q26363",
+   "venue": "Bijeljina City Stadium",
+   "city": "Bijeljina"
+  },
+  {
+   "name": "FK Sarajevo",
+   "qid": "Q239663",
+   "venue": "Asim Ferhatović Hase",
+   "city": "Sarajevo (Koševo)"
+  },
+  {
+   "name": "FK Sloga Doboj",
+   "qid": "Q3443529",
+   "venue": "Luke Stadium",
+   "city": "Doboj"
+  },
+  {
+   "name": "FK Velež Mostar",
+   "qid": "Q818698",
+   "venue": "Stadion Rođeni",
+   "city": "Mostar (Vrapčići)"
+  },
+  {
+   "name": "FK Željezničar Sarajevo",
+   "qid": "Q219929",
+   "venue": "Grbavica",
+   "city": "Sarajevo (Grbavica)"
+  },
+  {
+   "name": "HŠK Zrinjski Mostar",
+   "qid": "Q399282",
+   "venue": "Stadion pod Bijelim Brijegom",
+   "city": "Mostar"
+  },
+  {
+   "name": "NK Čelik Zenica",
+   "qid": "Q39290",
+   "venue": "Bilino Polje",
+   "city": "Zenica"
+  },
+  {
+   "name": "NK Široki Brijeg",
+   "qid": "Q263258",
+   "venue": "Pecara",
+   "city": "Široki Brijeg"
+  }
+ ],
+ "cyprus": [
+  {
+   "name": "AC Omonia",
+   "qid": "Q240783",
+   "venue": "GSP Stadium",
+   "city": "Nicosia"
+  },
+  {
+   "name": "AEK Larnaca F.C.",
+   "qid": "Q291447",
+   "venue": "AEK Arena",
+   "city": "Larnaca"
+  },
+  {
+   "name": "AEL Limassol FC",
+   "qid": "Q291471",
+   "venue": "Alphamega Stadium",
+   "city": "Limassol"
+  },
+  {
+   "name": "Anorthosis Famagusta FC",
+   "qid": "Q141688",
+   "venue": "Antonis Papadopoulos Stadium",
+   "city": "Famagusta"
+  },
+  {
+   "name": "APOEL F.C.",
+   "qid": "Q131378",
+   "venue": "GSP Stadium",
+   "city": "Nicosia"
+  },
+  {
+   "name": "Apollon Limassol FC",
+   "qid": "Q428047",
+   "venue": "Alphamega Stadium",
+   "city": "Limassol"
+  },
+  {
+   "name": "Aris Limassol F.C.",
+   "qid": "Q367788",
+   "venue": "Alphamega Stadium",
+   "city": "Limassol"
+  },
+  {
+   "name": "Enosi Neon Ypsona-Digenis Ipsona",
+   "qid": "Q17444660",
+   "venue": "Tsirion Stadium",
+   "city": "Limassol"
+  },
+  {
+   "name": "Karmiotissa Pano Polemidion",
+   "qid": "Q12878793",
+   "venue": "Tsirion Stadium",
+   "city": "Limassol"
+  },
+  {
+   "name": "Nea Salamis Famagusta FC",
+   "qid": "Q714581",
+   "venue": "Ammochostos Epistrofi Stadium",
+   "city": "Famagusta"
+  },
+  {
+   "name": "Olympiakos Nicosia FC",
+   "qid": "Q280814",
+   "venue": "GSP Stadium",
+   "city": "Nicosia"
+  },
+  {
+   "name": "Omonia Aradippou",
+   "qid": "Q2569908",
+   "venue": "AEK Arena",
+   "city": "Aradippou"
+  },
+  {
+   "name": "PAC Omonia 29M",
+   "qid": "Q113318729",
+   "venue": "Katokopia Stadium",
+   "city": "Nicosia"
+  },
+  {
+   "name": "Pafos FC",
+   "qid": "Q17442894",
+   "venue": "Stelios Kyriakides Stadium",
+   "city": "Paphos"
+  }
+ ],
+ "estonia": [
+  {
+   "name": "FC Flora Tallinn",
+   "qid": "Q222861",
+   "venue": "A. Le Coq Arena",
+   "city": "Tallinn"
+  },
+  {
+   "name": "FC Kuressaare",
+   "qid": "Q620846",
+   "venue": "Kuressaare linnastaadion",
+   "city": "Kuressaare"
+  },
+  {
+   "name": "FC Nõmme United",
+   "qid": "Q5425073",
+   "venue": "Männiku Stadium",
+   "city": "Tallinn"
+  },
+  {
+   "name": "FCI Levadia Tallinn",
+   "qid": "Q210849",
+   "venue": "A. Le Coq Arena",
+   "city": "Tallinn"
+  },
+  {
+   "name": "Harju JK Laagri",
+   "qid": "Q56275728",
+   "venue": "Laagri Stadium",
+   "city": "Laagri"
+  },
+  {
+   "name": "JK Narva Trans",
+   "qid": "Q477830",
+   "venue": "Narva Kalev-Fama Stadium",
+   "city": "Narva"
+  },
+  {
+   "name": "JK Tammeka Tartu",
+   "qid": "Q1483314",
+   "venue": "Tartu Tamme Stadium",
+   "city": "Tartu"
+  },
+  {
+   "name": "Nõmme Kalju FC",
+   "qid": "Q752339",
+   "venue": "Hiiu Stadium",
+   "city": "Tallinn"
+  },
+  {
+   "name": "Paide Linnameeskond",
+   "qid": "Q568348",
+   "venue": "Paide kunstmuruväljak",
+   "city": "Paide"
+  },
+  {
+   "name": "Pärnu JK Vaprus",
+   "qid": "Q28340330",
+   "venue": "Pärnu Rannastaadion",
+   "city": "Pärnu"
+  }
+ ],
+ "faroe": [
+  {
+   "name": "07 Vestur",
+   "qid": "Q161217",
+   "venue": "Á Dungasandi",
+   "city": "Sørvágur"
+  },
+  {
+   "name": "B36 Tórshavn",
+   "qid": "Q330978",
+   "venue": "Gundadalur",
+   "city": "Tórshavn"
+  },
+  {
+   "name": "B68 Toftir",
+   "qid": "Q516425",
+   "venue": "Svangaskarð",
+   "city": "Toftir"
+  },
+  {
+   "name": "EB/Streymur",
+   "qid": "Q497835",
+   "venue": "í Hólmanum",
+   "city": "Eiði"
+  },
+  {
+   "name": "FC Suðuroy",
+   "qid": "Q856036",
+   "venue": "á Eiðinum Stadium",
+   "city": "Vágur"
+  },
+  {
+   "name": "Havnar Bóltfelag",
+   "qid": "Q369420",
+   "venue": "Gundadalur",
+   "city": "Tórshavn"
+  },
+  {
+   "name": "KÍ Klaksvík",
+   "qid": "Q723457",
+   "venue": "Við Djúpumýrar",
+   "city": "Klaksvík"
+  },
+  {
+   "name": "NSÍ Runavík",
+   "qid": "Q216857",
+   "venue": "Við Løkin",
+   "city": "Runavík"
+  },
+  {
+   "name": "SÍ Sørvágur",
+   "qid": "Q745364"
+  },
+  {
+   "name": "TB Tvøroyri",
+   "qid": "Q778858",
+   "venue": "Við Stórá",
+   "city": "Tvøroyri"
+  },
+  {
+   "name": "Víkingur Gøta",
+   "qid": "Q3543925",
+   "venue": "Sarpugerði",
+   "city": "Norðragøta"
+  }
+ ],
+ "georgia": [
+  {
+   "name": "FC Dila Gori",
+   "qid": "Q643042",
+   "venue": "Tengiz Burjanadze Stadium",
+   "city": "Gori"
+  },
+  {
+   "name": "FC Dinamo Batumi",
+   "qid": "Q1346756",
+   "venue": "Adjarabet Arena",
+   "city": "Batumi"
+  },
+  {
+   "name": "FC Dinamo Tbilisi",
+   "qid": "Q201006",
+   "venue": "Boris Paichadze Stadium · David Petriashvili Arena",
+   "city": "Tbilisi"
+  },
+  {
+   "name": "FC Gagra",
+   "qid": "Q376846",
+   "venue": "David Petriashvili Arena",
+   "city": "Tbilisi"
+  },
+  {
+   "name": "FC Iberia 1999",
+   "qid": "Q16374651",
+   "venue": "Mikheil Meskhi Stadium",
+   "city": "Tbilisi"
+  },
+  {
+   "name": "FC Rustavi",
+   "qid": "Q107630644",
+   "venue": "David Petriashvili Arena, Tbilisi",
+   "city": "Rustavi"
+  },
+  {
+   "name": "FC Samgurali Tskhaltubo",
+   "qid": "Q3498493"
+  },
+  {
+   "name": "FC Spaeri",
+   "qid": "Q109236652",
+   "venue": "Mikheil Meskhi Stadium - 2",
+   "city": "Tbilisi"
+  },
+  {
+   "name": "FC Torpedo Kutaisi",
+   "qid": "Q38781",
+   "venue": "Ramaz Shengelia Stadium",
+   "city": "Kutaisi"
+  },
+  {
+   "name": "Meshakhte Tkibuli",
+   "qid": "Q5425058",
+   "venue": "26 May Stadium, Tsqaltubo",
+   "city": "Tkibuli"
+  }
+ ],
+ "iceland": [
+  {
+   "name": "Breiðablik men's football",
+   "qid": "Q41634649",
+   "venue": "Kópavogsvöllur",
+   "city": "Kópavogur"
+  },
+  {
+   "name": "FH men's football",
+   "qid": "Q97516218",
+   "venue": "Kaplakriki",
+   "city": "Hafnarfjörður"
+  },
+  {
+   "name": "Íþróttabandalag Akraness",
+   "qid": "Q291691",
+   "venue": "ELKEM völlurinn",
+   "city": "Akranes"
+  },
+  {
+   "name": "Íþróttabandalag Vestmannaeyja",
+   "qid": "Q291716",
+   "venue": "Hásteinsvöllur",
+   "city": "Vestmannaeyjar"
+  },
+  {
+   "name": "Keflavík Football Club",
+   "qid": "Q835853",
+   "venue": "Keflavíkurvöllur",
+   "city": "Keflavík"
+  },
+  {
+   "name": "Knattspyrnufélag Akureyrar",
+   "qid": "Q571264",
+   "venue": "Greifavöllurinn",
+   "city": "Akureyri"
+  },
+  {
+   "name": "Knattspyrnufélagið Fram",
+   "qid": "Q752278",
+   "venue": "Lambhagavöllur",
+   "city": "Reykjavík"
+  },
+  {
+   "name": "Knattspyrnufélagið Víkingur",
+   "qid": "Q1140538",
+   "venue": "Víkingsvöllur",
+   "city": "Reykjavík"
+  },
+  {
+   "name": "KR Reykjavík",
+   "qid": "Q221702",
+   "venue": "Meistaravellir",
+   "city": "Reykjavík"
+  },
+  {
+   "name": "Stjarnan",
+   "qid": "Q279886",
+   "venue": "Samsung völlurinn",
+   "city": "Garðabær"
+  },
+  {
+   "name": "Valur",
+   "qid": "Q597715",
+   "venue": "N1 Völlurinn",
+   "city": "Reykjavík"
+  },
+  {
+   "name": "Þór Akureyri men's football",
+   "qid": "Q74116224",
+   "venue": "Þórsvöllur",
+   "city": "Akureyri"
+  }
+ ],
+ "israel": [
+  {
+   "name": "Beitar Jerusalem F.C.",
+   "qid": "Q223727",
+   "venue": "Teddy Stadium",
+   "city": "Jerusalem"
+  },
+  {
+   "name": "Bnei Sakhnin F.C.",
+   "qid": "Q1130570",
+   "venue": "Doha Stadium",
+   "city": "Sakhnin"
+  },
+  {
+   "name": "Hapoel Be'er Sheva F.C.",
+   "qid": "Q986529",
+   "venue": "Turner Stadium",
+   "city": "Be'er Sheva"
+  },
+  {
+   "name": "Hapoel Haifa F.C.",
+   "qid": "Q455991",
+   "venue": "Sammy Ofer Stadium",
+   "city": "Haifa"
+  },
+  {
+   "name": "Hapoel Jerusalem F.C.",
+   "qid": "Q2259417",
+   "venue": "Teddy Stadium",
+   "city": "Jerusalem"
+  },
+  {
+   "name": "Hapoel Petah Tikva F.C.",
+   "qid": "Q1130537",
+   "venue": "HaMoshava Stadium",
+   "city": "Petah Tikva"
+  },
+  {
+   "name": "Hapoel Ramat Gan Giv'atayim F.C.",
+   "qid": "Q1344306",
+   "venue": "Rehovot Stadium",
+   "city": "Ramat Gan"
+  },
+  {
+   "name": "Hapoel Tel Aviv F.C.",
+   "qid": "Q206585",
+   "venue": "Bloomfield Stadium",
+   "city": "Tel Aviv"
+  },
+  {
+   "name": "Ironi Kiryat Shmona F.C.",
+   "qid": "Q907321",
+   "venue": "Netanya Stadium",
+   "city": "Kiryat Shmona"
+  },
+  {
+   "name": "Ironi Tiberias F.C.",
+   "qid": "Q2912223",
+   "venue": "Barel Stadium",
+   "city": "Tiberias"
+  },
+  {
+   "name": "Maccabi Haifa F.C.",
+   "qid": "Q2129100",
+   "venue": "Sammy Ofer Stadium",
+   "city": "Haifa"
+  },
+  {
+   "name": "Maccabi Netanya F.C.",
+   "qid": "Q426513",
+   "venue": "Miriam Stadium",
+   "city": "Netanya"
+  },
+  {
+   "name": "Maccabi Petah Tikva F.C.",
+   "qid": "Q49711",
+   "venue": "HaMoshava Stadium",
+   "city": "Petah Tikva"
+  }
+ ],
+ "kazakhstan": [
+  {
+   "name": "FC Aktobe",
+   "qid": "Q194170",
+   "venue": "Central Stadium",
+   "city": "Aktobe"
+  },
+  {
+   "name": "FC Altai Semey",
+   "qid": "Q23057839",
+   "venue": "Vostok Stadium",
+   "city": "Oskemen"
+  },
+  {
+   "name": "FC Astana",
+   "qid": "Q779698",
+   "venue": "Astana Arena",
+   "city": "Astana"
+  },
+  {
+   "name": "FC Atyrau",
+   "qid": "Q733451",
+   "venue": "Munaishy Stadium",
+   "city": "Atyrau"
+  },
+  {
+   "name": "FC Irtysh Pavlodar",
+   "qid": "Q723483",
+   "venue": "Central Stadium",
+   "city": "Pavlodar"
+  },
+  {
+   "name": "FC Kairat",
+   "qid": "Q420594",
+   "venue": "Central Stadium",
+   "city": "Almaty"
+  },
+  {
+   "name": "FC Kaisar",
+   "qid": "Q740568",
+   "venue": "Gany Muratbayev Stadium",
+   "city": "Kyzylorda"
+  },
+  {
+   "name": "FC Kyzylzhar",
+   "qid": "Q630939",
+   "venue": "Karasai Stadium",
+   "city": "Petropavl"
+  },
+  {
+   "name": "FC Okzhetpes",
+   "qid": "Q931971",
+   "venue": "Torpedo Stadium",
+   "city": "Kokshetau"
+  },
+  {
+   "name": "FC Tobol",
+   "qid": "Q477814",
+   "venue": "Central Stadium",
+   "city": "Kostanay"
+  },
+  {
+   "name": "FC Ulytau",
+   "qid": "Q1046326",
+   "venue": "Metallurg Stadium",
+   "city": "Jezkazgan"
+  },
+  {
+   "name": "FC Yelimay",
+   "qid": "Q933068"
+  },
+  {
+   "name": "FC Zhenis",
+   "qid": "Q753004",
+   "venue": "Astana Arena",
+   "city": "Astana"
+  },
+  {
+   "name": "FC Zhetysu",
+   "qid": "Q546557",
+   "venue": "Samat Suyumbayev Stadium",
+   "city": "Taldykorgan"
+  },
+  {
+   "name": "Kaspii Aqtau",
+   "qid": "Q1735177"
+  }
+ ],
+ "kosovo": [
+  {
+   "name": "FC Prishtina",
+   "qid": "Q1111374",
+   "venue": "Fadil Vokrri Stadium",
+   "city": "Prishtinë"
+  },
+  {
+   "name": "KF Ballkani",
+   "qid": "Q1718604",
+   "venue": "Suva Reka City Stadium",
+   "city": "Suharekë"
+  },
+  {
+   "name": "KF Drenica",
+   "qid": "Q1666636",
+   "venue": "Bajram Aliu Stadium",
+   "city": "Skenderaj"
+  },
+  {
+   "name": "KF Drita",
+   "qid": "Q1718607",
+   "venue": "Gjilan Synthetic Grass Stadium",
+   "city": "Gjilan"
+  },
+  {
+   "name": "KF Dukagjini",
+   "qid": "Q26861262",
+   "venue": "18 June Stadium",
+   "city": "Klinë"
+  },
+  {
+   "name": "KF Feronikeli",
+   "qid": "Q1228264",
+   "venue": "Rexhep Rexhepi Stadium",
+   "city": "Drenas"
+  },
+  {
+   "name": "KF Gjilani",
+   "qid": "Q569932",
+   "venue": "Gjilan Synthetic Grass Stadium",
+   "city": "Gjilan"
+  },
+  {
+   "name": "KF Llapi",
+   "qid": "Q1718617",
+   "venue": "Zahir Pajaziti Stadium",
+   "city": "Podujevë"
+  },
+  {
+   "name": "KF Malisheva",
+   "qid": "Q85772919",
+   "venue": "Liman Gegaj Stadium",
+   "city": "Malishevë"
+  },
+  {
+   "name": "KF Vushtrria",
+   "qid": "Q1718614",
+   "venue": "Ferki Aliu Stadium",
+   "city": "Vushtrri"
+  }
+ ],
+ "latvia": [
+  {
+   "name": "BFC Daugavpils",
+   "qid": "Q4155223",
+   "venue": "Esplanādes stadions"
+  },
+  {
+   "name": "FC RFS",
+   "qid": "Q995093",
+   "venue": "LNK Sporta Parks"
+  },
+  {
+   "name": "FK Auda",
+   "qid": "Q1388798",
+   "venue": "Skonto Stadium"
+  },
+  {
+   "name": "FK Grobiņa",
+   "qid": "Q28024243",
+   "venue": "Daugava Stadium (Liepāja)"
+  },
+  {
+   "name": "FS Jelgava",
+   "qid": "Q108457654",
+   "venue": "Zemgale Olympic Center"
+  },
+  {
+   "name": "Ogre United",
+   "qid": "Q134883767",
+   "venue": "Ogres stadions"
+  },
+  {
+   "name": "Riga FC",
+   "qid": "Q19963391",
+   "venue": "Skonto Stadium"
+  },
+  {
+   "name": "SK Super Nova",
+   "qid": "Q57652441",
+   "venue": "Jānis Skredelis' Stadium"
+  },
+  {
+   "name": "Tukums 2000",
+   "qid": "Q4465069",
+   "venue": "Tukuma Pilsētas Stadions"
+  }
+ ],
+ "lithuania": [
+  {
+   "name": "DFK Dainava",
+   "qid": "Q25497952",
+   "venue": "Alytus Stadium",
+   "city": "Alytus"
+  },
+  {
+   "name": "FA Šiauliai",
+   "qid": "Q16478096",
+   "venue": "Savivaldybė Stadium",
+   "city": "Šiauliai"
+  },
+  {
+   "name": "FC Džiugas",
+   "qid": "Q12654311",
+   "venue": "Telšiai Central Stadium",
+   "city": "Telšiai"
+  },
+  {
+   "name": "FC Hegelmann",
+   "qid": "Q12654265",
+   "venue": "Raudondvaris Stadium",
+   "city": "Kaunas"
+  },
+  {
+   "name": "FK Banga Gargždai",
+   "qid": "Q806459",
+   "venue": "Gargždai Stadium",
+   "city": "Gargždai"
+  },
+  {
+   "name": "FK Kauno Žalgiris",
+   "qid": "Q12654411",
+   "venue": "Darius and Girėnas Stadium",
+   "city": "Kaunas"
+  },
+  {
+   "name": "FK Riteriai",
+   "qid": "Q14657783",
+   "venue": "LFF Stadium",
+   "city": "Vilnius"
+  },
+  {
+   "name": "FK Sūduva",
+   "qid": "Q757104",
+   "venue": "Marijampolė Football Arena",
+   "city": "Marijampolė"
+  },
+  {
+   "name": "FK Žalgiris",
+   "qid": "Q500988",
+   "venue": "LFF Stadium",
+   "city": "Vilnius"
+  }
+ ],
+ "luxembourg": [
+  {
+   "name": "F91 Dudelange",
+   "qid": "Q221752",
+   "venue": "Stade Jos Nosbaum",
+   "city": "Dudelange"
+  },
+  {
+   "name": "FC Atert Bissen",
+   "qid": "Q3063068",
+   "venue": "Terrain ZAC Klengbousbierg",
+   "city": "Bissen"
+  },
+  {
+   "name": "FC Differdange 03",
+   "qid": "Q591339",
+   "venue": "Municipal Stadium vun der Stad Déifferdeng",
+   "city": "Differdange"
+  },
+  {
+   "name": "FC Etzella Ettelbruck",
+   "qid": "Q922140",
+   "venue": "Stade Am Deich",
+   "city": "Ettelbruck"
+  },
+  {
+   "name": "FC Progrès Niederkorn",
+   "qid": "Q933046",
+   "venue": "Stade Jos Haupert",
+   "city": "Niederkorn"
+  },
+  {
+   "name": "FC Swift Hesperange",
+   "qid": "Q1542781",
+   "venue": "Stade Alphonse Theis",
+   "city": "Hesperange"
+  },
+  {
+   "name": "FC UNA Strassen",
+   "qid": "Q1387792",
+   "venue": "Stade An de Millewisen",
+   "city": "Strassen"
+  },
+  {
+   "name": "FC Wiltz 71",
+   "qid": "Q1387887",
+   "venue": "Stade Am Pëtz",
+   "city": "Wiltz"
+  },
+  {
+   "name": "Football Club Victoria Rosport",
+   "qid": "Q1756279",
+   "venue": "VictoriArena",
+   "city": "Rosport"
+  },
+  {
+   "name": "Jeunesse Esch",
+   "qid": "Q433541",
+   "venue": "Stade de la Frontière",
+   "city": "Esch-sur-Alzette"
+  },
+  {
+   "name": "Racing FC Union Luxembourg",
+   "qid": "Q693092",
+   "venue": "Stade Achille Hammerel",
+   "city": "Luxembourg"
+  },
+  {
+   "name": "U.N. Käerjeng '97",
+   "qid": "Q770936",
+   "venue": "Stade Um Dribbel",
+   "city": "Bascharage"
+  },
+  {
+   "name": "US Hostert",
+   "qid": "Q773360",
+   "venue": "Stade Jos Becker",
+   "city": "Hostert"
+  },
+  {
+   "name": "US Mondorf-les-Bains",
+   "qid": "Q1119349",
+   "venue": "Stade John Grün",
+   "city": "Mondorf-les-Bains"
+  },
+  {
+   "name": "US Rumelange",
+   "qid": "Q1751591",
+   "venue": "Stade Municipale, Rumelange",
+   "city": "Rumelange"
+  }
+ ],
+ "malta": [
+  {
+   "name": "Birkirkara F.C.",
+   "qid": "Q803976",
+   "city": "Birkirkara"
+  },
+  {
+   "name": "Floriana F.C.",
+   "qid": "Q728557",
+   "city": "Floriana"
+  },
+  {
+   "name": "Gżira United F.C.",
+   "qid": "Q393302",
+   "city": "Gżira"
+  },
+  {
+   "name": "Ħamrun Spartans F.C.",
+   "qid": "Q343030",
+   "city": "Ħamrun"
+  },
+  {
+   "name": "Hibernians F.C.",
+   "qid": "Q936187",
+   "city": "Paola"
+  },
+  {
+   "name": "Marsaxlokk F.C.",
+   "qid": "Q386670",
+   "city": "Marsaxlokk"
+  },
+  {
+   "name": "Mosta F.C.",
+   "qid": "Q391790",
+   "city": "Mosta"
+  },
+  {
+   "name": "Naxxar Lions F.C.",
+   "qid": "Q3337356",
+   "city": "Naxxar"
+  },
+  {
+   "name": "Sliema Wanderers F.C.",
+   "qid": "Q1289495",
+   "city": "Sliema"
+  },
+  {
+   "name": "St. Patrick F.C.",
+   "qid": "Q300812",
+   "city": "Żabbar"
+  },
+  {
+   "name": "Tarxien Rainbows F.C.",
+   "qid": "Q930725",
+   "city": "Tarxien"
+  },
+  {
+   "name": "Valletta F.C.",
+   "qid": "Q331589",
+   "city": "Valletta"
+  }
+ ],
+ "montenegro": [
+  {
+   "name": "FK Arsenal Tivat",
+   "qid": "Q1354304",
+   "venue": "Stadion u Parku",
+   "city": "Tivat"
+  },
+  {
+   "name": "FK Bokelj",
+   "qid": "Q1388826",
+   "venue": "Stadion pod Vrmcem",
+   "city": "Kotor"
+  },
+  {
+   "name": "FK Budućnost Podgorica",
+   "qid": "Q219264",
+   "venue": "Stadion pod Goricom",
+   "city": "Podgorica"
+  },
+  {
+   "name": "FK Dečić",
+   "qid": "Q920281",
+   "venue": "Stadion Tuško Polje",
+   "city": "Tuzi"
+  },
+  {
+   "name": "FK Jedinstvo Bijelo Polje",
+   "qid": "Q1164490",
+   "venue": "Gradski stadion",
+   "city": "Bijelo Polje"
+  },
+  {
+   "name": "FK Jezero",
+   "qid": "Q685260",
+   "venue": "Stadion Pod Racinom",
+   "city": "Plav"
+  },
+  {
+   "name": "FK Mornar",
+   "qid": "Q521202",
+   "venue": "Stadion Topolica",
+   "city": "Bar"
+  },
+  {
+   "name": "FK Sutjeska Nikšić",
+   "qid": "Q431139",
+   "venue": "Stadion kraj Bistrice",
+   "city": "Nikšić"
+  },
+  {
+   "name": "OFK Mladost Donja Gorica",
+   "qid": "Q96397011",
+   "venue": "DG Arena",
+   "city": "Podgorica"
+  },
+  {
+   "name": "OFK Petrovac",
+   "qid": "Q537560",
+   "venue": "Stadion Mitar Mićo Goliš",
+   "city": "Petrovac"
+  }
+ ],
+ "nireland": [
+  {
+   "name": "Ballymena United F.C.",
+   "qid": "Q805429",
+   "venue": "The Showgrounds",
+   "city": "Ballymena"
+  },
+  {
+   "name": "Bangor F.C.",
+   "qid": "Q806549",
+   "venue": "Clandeboye Park",
+   "city": "Bangor"
+  },
+  {
+   "name": "Carrick Rangers F.C.",
+   "qid": "Q2541808",
+   "venue": "Loughshore Hotel Arena",
+   "city": "Carrickfergus"
+  },
+  {
+   "name": "Cliftonville F.C.",
+   "qid": "Q779835",
+   "venue": "Solitude",
+   "city": "Belfast"
+  },
+  {
+   "name": "Coleraine F.C.",
+   "qid": "Q1108181",
+   "venue": "The Showgrounds",
+   "city": "Coleraine"
+  },
+  {
+   "name": "Crusaders F.C.",
+   "qid": "Q840567",
+   "venue": "Seaview",
+   "city": "Belfast"
+  },
+  {
+   "name": "Dungannon Swifts F.C.",
+   "qid": "Q1265680",
+   "venue": "Stangmore Park",
+   "city": "Dungannon"
+  },
+  {
+   "name": "Glentoran F.C.",
+   "qid": "Q249533",
+   "venue": "The Oval",
+   "city": "Belfast"
+  },
+  {
+   "name": "Larne F.C.",
+   "qid": "Q2373463",
+   "venue": "Inver Park",
+   "city": "Larne"
+  },
+  {
+   "name": "Limavady United F.C.",
+   "qid": "Q1929359",
+   "venue": "The Showgrounds",
+   "city": "Limavady"
+  },
+  {
+   "name": "Linfield F.C.",
+   "qid": "Q244472",
+   "venue": "Windsor Park",
+   "city": "Belfast"
+  },
+  {
+   "name": "Portadown F.C.",
+   "qid": "Q168660",
+   "venue": "Shamrock Park",
+   "city": "Portadown"
+  }
+ ],
+ "sanmarino": [
+  {
+   "name": "A.C. Juvenes/Dogana",
+   "qid": "Q430931",
+   "venue": "Campo Sportivo di Dogana",
+   "city": "Dogana"
+  },
+  {
+   "name": "A.C. Libertas",
+   "qid": "Q289343",
+   "venue": "Campo Sportivo di Borgo Maggiore",
+   "city": "Borgo Maggiore"
+  },
+  {
+   "name": "A.C. Virtus",
+   "qid": "Q917145",
+   "venue": "Campo Sportivo di Acquaviva",
+   "city": "Acquaviva"
+  },
+  {
+   "name": "F.C. Domagnano",
+   "qid": "Q913906",
+   "venue": "Campo Sportivo di Domagnano",
+   "city": "Domagnano"
+  },
+  {
+   "name": "F.C. Fiorentino",
+   "qid": "Q387224",
+   "venue": "Campo Sportivo di Fiorentino",
+   "city": "Fiorentino"
+  },
+  {
+   "name": "gil paja",
+   "qid": "Q704857",
+   "venue": "Campo Sportivo di Fonte dell'Ovo",
+   "city": "San Marino"
+  },
+  {
+   "name": "S.C. Faetano",
+   "qid": "Q542103",
+   "venue": "Campo Sportivo di Faetano",
+   "city": "Faetano"
+  },
+  {
+   "name": "S.P. Cailungo",
+   "qid": "Q775924",
+   "venue": "Campo Sportivo di Fonte dell'Ovo",
+   "city": "Cailungo"
+  },
+  {
+   "name": "S.P. La Fiorita",
+   "qid": "Q918146",
+   "venue": "Campo Sportivo di Montegiardino",
+   "city": "Montegiardino"
+  },
+  {
+   "name": "S.S. Cosmos",
+   "qid": "Q926582",
+   "venue": "San Marino Stadium",
+   "city": "Serravalle"
+  },
+  {
+   "name": "S.S. Folgore Falciano Calcio",
+   "qid": "Q690787",
+   "venue": "Campo Sportivo di Serravalle B",
+   "city": "Falciano"
+  },
+  {
+   "name": "S.S. Murata",
+   "qid": "Q525573",
+   "venue": "Campo Sportivo di Montecchio",
+   "city": "Murata"
+  },
+  {
+   "name": "S.S. Pennarossa",
+   "qid": "Q746206",
+   "venue": "Campo Sportivo di Chiesanuova",
+   "city": "Chiesanuova"
+  },
+  {
+   "name": "S.S. San Giovanni",
+   "qid": "Q1077477",
+   "venue": "Campo Sportivo di San Giovanni",
+   "city": "San Giovanni sotto le Penne"
+  },
+  {
+   "name": "Tre Fiori Football Club",
+   "qid": "Q506224",
+   "venue": "Campo Sportivo di Fiorentino",
+   "city": "Fiorentino"
+  }
+ ],
+ "wales": [
+  {
+   "name": "Airbus UK Broughton F.C.",
+   "qid": "Q553732",
+   "venue": "The Airfield",
+   "city": "Broughton"
+  },
+  {
+   "name": "Ammanford A.F.C.",
+   "qid": "Q4747150",
+   "venue": "The Recreation Ground",
+   "city": "Ammanford"
+  },
+  {
+   "name": "Barry Town F.C.",
+   "qid": "Q809114",
+   "venue": "Jenner Park",
+   "city": "Barry"
+  },
+  {
+   "name": "Briton Ferry Llansawel A.F.C.",
+   "qid": "Q4971508",
+   "venue": "Old Road",
+   "city": "Briton Ferry"
+  },
+  {
+   "name": "Caernarfon Town F.C.",
+   "qid": "Q950480",
+   "venue": "The Oval",
+   "city": "Caernarfon"
+  },
+  {
+   "name": "Cambrian United F.C.",
+   "qid": "Q2934688",
+   "venue": "M&P Group 3G",
+   "city": "Clydach Vale"
+  },
+  {
+   "name": "Cardiff Metropolitan University F.C.",
+   "qid": "Q2096167",
+   "venue": "Cyncoed Campus",
+   "city": "Cyncoed"
+  },
+  {
+   "name": "Colwyn Bay F.C.",
+   "qid": "Q2479641",
+   "venue": "Llanelian Road",
+   "city": "Old Colwyn"
+  },
+  {
+   "name": "Flint Town United F.C.",
+   "qid": "Q3073748",
+   "venue": "Cae-y-Castell",
+   "city": "Flint"
+  },
+  {
+   "name": "Gap Connah's Quay F.C.",
+   "qid": "Q1526049",
+   "venue": "Cae-y-Castell, at Flint",
+   "city": "Connah's Quay"
+  },
+  {
+   "name": "Haverfordwest County A.F.C.",
+   "qid": "Q941152",
+   "venue": "Bridge Meadow",
+   "city": "Haverfordwest"
+  },
+  {
+   "name": "Holywell Town F.C.",
+   "qid": "Q5887222",
+   "venue": "Halkyn Road",
+   "city": "Holywell"
+  },
+  {
+   "name": "Llandudno F.C.",
+   "qid": "Q6661255",
+   "venue": "Maesdu Park",
+   "city": "Llandudno"
+  },
+  {
+   "name": "Pen-y-Bont FC",
+   "qid": "Q16847437",
+   "venue": "Bryntirion Park",
+   "city": "Bridgend"
+  },
+  {
+   "name": "The New Saints F.C.",
+   "qid": "Q390183"
+  },
+  {
+   "name": "Trefelin BGC",
+   "qid": "Q24183338",
+   "venue": "Ynys Park",
+   "city": "Port Talbot"
+  }
+ ],
+ "paraguay": [
+  {
+   "name": "Cerro Porteño",
+   "qid": "Q914086",
+   "venue": "General Pablo Rojas",
+   "city": "Asunción"
+  },
+  {
+   "name": "Club Guaraní",
+   "qid": "Q605044",
+   "venue": "La Arboleda",
+   "city": "Asunción"
+  },
+  {
+   "name": "Club Nacional",
+   "qid": "Q603101",
+   "venue": "Arsenio Erico",
+   "city": "Asunción"
+  },
+  {
+   "name": "Club Olimpia",
+   "qid": "Q604589",
+   "venue": "Erico Galeano",
+   "city": "Capiatá"
+  },
+  {
+   "name": "Club Rubio Ñu",
+   "qid": "Q603085",
+   "venue": "La Arboleda",
+   "city": "Asunción"
+  },
+  {
+   "name": "Club Sportivo 2 de Mayo",
+   "qid": "Q1926287",
+   "venue": "Río Parapití",
+   "city": "Pedro Juan Caballero"
+  },
+  {
+   "name": "Club Sportivo San Lorenzo",
+   "qid": "Q2980003",
+   "venue": "Gunther Vogel",
+   "city": "San Lorenzo"
+  },
+  {
+   "name": "Deportivo Recoleta",
+   "qid": "Q1637661",
+   "venue": "Ricardo Gregor",
+   "city": "Asunción"
+  },
+  {
+   "name": "Sportivo Ameliano",
+   "qid": "Q15294976",
+   "venue": "Ameliano Villeta",
+   "city": "Villeta"
+  },
+  {
+   "name": "Sportivo Luqueño",
+   "qid": "Q602515",
+   "venue": "Erico Galeano",
+   "city": "Capiatá"
+  },
+  {
+   "name": "Sportivo Trinidense",
+   "qid": "Q2980011",
+   "venue": "Martín Torres",
+   "city": "Asunción"
+  }
+ ],
+ "jamaica": [
+  {
+   "name": "Arnett Gardens F.C.",
+   "qid": "Q2180767",
+   "venue": "Anthony Spaulding Sports Complex",
+   "city": "Kingston"
+  },
+  {
+   "name": "Cavalier F.C.",
+   "qid": "Q5054768",
+   "venue": "Stadium East",
+   "city": "Kingston"
+  },
+  {
+   "name": "Chapelton Maroons F.C.",
+   "qid": "Q124250052",
+   "venue": "Anthony Spaulding Sports Complex",
+   "city": "Chapelton"
+  },
+  {
+   "name": "Dunbeholden F.C.",
+   "qid": "Q65119211",
+   "venue": "Dunbeholden Sports Complex",
+   "city": "Portmore"
+  },
+  {
+   "name": "Harbour View F.C.",
+   "qid": "Q1584959",
+   "venue": "Harbour View Stadium",
+   "city": "Kingston"
+  },
+  {
+   "name": "Humble Lions F.C.",
+   "qid": "Q2296121"
+  },
+  {
+   "name": "Molynes United F.C.",
+   "qid": "Q28225540",
+   "venue": "Jasceria Park Recreational Center",
+   "city": "Kingston"
+  },
+  {
+   "name": "Montego Bay United F.C.",
+   "qid": "Q3174704",
+   "venue": "Catherine Hall Sports Complex",
+   "city": "Montego Bay"
+  },
+  {
+   "name": "Mount Pleasant Football Academy",
+   "qid": "Q60751382",
+   "venue": "Draxhall Sports Complex",
+   "city": "Runaway Bay"
+  },
+  {
+   "name": "Portmore United F.C.",
+   "qid": "Q1340514",
+   "venue": "Ferdie Neita Sports Complex",
+   "city": "Portmore"
+  },
+  {
+   "name": "Tivoli Gardens F.C.",
+   "qid": "Q1455997",
+   "venue": "Edward Seaga Sports Complex",
+   "city": "Kingston"
+  },
+  {
+   "name": "Treasure Beach F.C.",
+   "qid": "Q124250050",
+   "venue": "STEHS",
+   "city": "Treasure Beach"
+  },
+  {
+   "name": "Vere United F.C.",
+   "qid": "Q65119215"
+  },
+  {
+   "name": "Waterhouse F.C.",
+   "qid": "Q2209984",
+   "venue": "Waterhouse Mini Stadium",
+   "city": "Kingston"
+  }
+ ],
+ "kenya": [
+  {
+   "name": "A.F.C. Leopards",
+   "qid": "Q2156138",
+   "venue": "Nyayo Stadium",
+   "city": "Nairobi"
+  },
+  {
+   "name": "Administration Police F.C.",
+   "qid": "Q18350250",
+   "venue": "Police Sacco Stadium",
+   "city": "Nairobi"
+  },
+  {
+   "name": "Bandari F.C.",
+   "qid": "Q608810",
+   "venue": "Mbaraki Sports Club",
+   "city": "Mombasa"
+  },
+  {
+   "name": "Bidco United F.C.",
+   "qid": "Q17150538",
+   "venue": "Thika Municipal Stadium",
+   "city": "Thika"
+  },
+  {
+   "name": "Gor Mahia F.C.",
+   "qid": "Q579931",
+   "venue": "MISC Kasarani",
+   "city": "Nairobi"
+  },
+  {
+   "name": "Kakamega Homeboyz F.C.",
+   "qid": "Q6349199",
+   "venue": "Bukhungu Stadium",
+   "city": "Kakamega"
+  },
+  {
+   "name": "Kariobangi Sharks",
+   "qid": "Q16842558"
+  },
+  {
+   "name": "Kenya Commercial Bank",
+   "qid": "Q3782341",
+   "venue": "SportPesa Arena",
+   "city": "Nairobi"
+  },
+  {
+   "name": "Mara Sugar",
+   "qid": "Q130547521"
+  },
+  {
+   "name": "Mathare United F.C.",
+   "qid": "Q2510217",
+   "venue": "Dandora Stadium",
+   "city": "Nairobi"
+  },
+  {
+   "name": "Nairobi United",
+   "qid": "Q136457283",
+   "venue": "Kasarani Annex",
+   "city": "Nairobi"
+  },
+  {
+   "name": "Posta Rangers F.C.",
+   "qid": "Q3399756",
+   "venue": "Kenyatta Stadium",
+   "city": "Nairobi"
+  },
+  {
+   "name": "Shabana Kisii",
+   "qid": "Q7460029"
+  },
+  {
+   "name": "Sofapaka F.C.",
+   "qid": "Q582277",
+   "venue": "Kenyatta Stadium",
+   "city": "Nairobi"
+  },
+  {
+   "name": "Tusker F.C.",
+   "qid": "Q2365084",
+   "venue": "Kenyatta Stadium",
+   "city": "Nairobi"
+  },
+  {
+   "name": "Ulinzi Stars F.C.",
+   "qid": "Q1968027",
+   "venue": "Ulinzi Sports Complex",
+   "city": "Nairobi"
+  }
+ ],
+ "tanzania": [
+  {
+   "name": "Azam F.C.",
+   "qid": "Q4058100",
+   "venue": "Chamazi Stadium",
+   "city": "Dar es Salaam (Chamazi)"
+  },
+  {
+   "name": "Coastal Union",
+   "qid": "Q2981112",
+   "venue": "Mkwakwani Stadium",
+   "city": "Tanga"
+  },
+  {
+   "name": "Dodoma Jiji FC",
+   "qid": "Q97332718",
+   "venue": "Jamhuri Stadium Dodoma",
+   "city": "Dodoma"
+  },
+  {
+   "name": "JKT Ruvu Stars",
+   "qid": "Q3156913",
+   "venue": "Major General Isamuhyo Stadium",
+   "city": "Dar es Salaam (Mbweni)"
+  },
+  {
+   "name": "Kinondoni Municipal Council F. C.",
+   "qid": "Q48816994",
+   "venue": "KMC Complex",
+   "city": "Dar es Salaam (Mwenge)"
+  },
+  {
+   "name": "Mbeya City F.C.",
+   "qid": "Q16844781",
+   "venue": "Sokoine Stadium",
+   "city": "Mbeya"
+  },
+  {
+   "name": "Mtibwa Sugar F.C.",
+   "qid": "Q3327307",
+   "venue": "Jamhuri Stadium Morogoro",
+   "city": "Morogoro (Turiani)"
+  },
+  {
+   "name": "Namungo FC",
+   "qid": "Q105833209",
+   "venue": "Majaliwa Stadium",
+   "city": "Lindi"
+  },
+  {
+   "name": "Pamba Sports Club",
+   "qid": "Q16847133",
+   "venue": "CCM Kirumba Stadium",
+   "city": "Mwanza"
+  },
+  {
+   "name": "Prisons FC (Tanzania)",
+   "qid": "Q511327",
+   "venue": "Sokoine Stadium",
+   "city": "Mbeya"
+  },
+  {
+   "name": "Simba Sports Club",
+   "qid": "Q1514387",
+   "venue": "KMC Complex",
+   "city": "Dar es Salaam (Kariakoo)"
+  },
+  {
+   "name": "Singida Black Stars FC",
+   "qid": "Q135117094",
+   "venue": "Liti Stadium",
+   "city": "Singida (Mtipa)"
+  },
+  {
+   "name": "Singida Fountain Gate F.C.",
+   "qid": "Q121600183",
+   "venue": "Tanzanite Kwaraa",
+   "city": "Manyara (Babati)"
+  },
+  {
+   "name": "Tabora United",
+   "qid": "Q115807202",
+   "venue": "Ali Hassan Mwinyi Stadium",
+   "city": "Tabora"
+  },
+  {
+   "name": "Young Africans S.C.",
+   "qid": "Q1630751",
+   "venue": "Benjamin Mkapa Stadium",
+   "city": "Dar es Salaam (Kariakoo)"
+  }
+ ],
+ "uganda": [
+  {
+   "name": "BUL FC",
+   "qid": "Q16837082",
+   "venue": "Kakindu Municipal Stadium"
+  },
+  {
+   "name": "Express F.C.",
+   "qid": "Q960312",
+   "venue": "Nakivubo Stadium"
+  },
+  {
+   "name": "Gaddafi FC",
+   "qid": "Q124314015",
+   "venue": "Buggonga Fisheries Ground"
+  },
+  {
+   "name": "KCCA FC",
+   "qid": "Q2311898",
+   "venue": "Lugogo Stadium"
+  },
+  {
+   "name": "Kitara FC",
+   "qid": "Q123046119",
+   "venue": "Hoima City Stadium"
+  },
+  {
+   "name": "Maroons FC",
+   "qid": "Q15979884",
+   "venue": "Luzira Prisons Stadium"
+  },
+  {
+   "name": "Mbarara City F.C.",
+   "qid": "Q28447659",
+   "venue": "Kakyeka Stadium"
+  },
+  {
+   "name": "NEC FC",
+   "qid": "Q123061462",
+   "venue": "MTN Omondi Stadium"
+  },
+  {
+   "name": "Police FC",
+   "qid": "Q1895698",
+   "venue": "Kavumba Recreation Centre"
+  },
+  {
+   "name": "SC Villa",
+   "qid": "Q659324",
+   "venue": "FUFA Kadiba Stadium"
+  },
+  {
+   "name": "Simba F.C. (Uganda)",
+   "qid": "Q982587"
+  },
+  {
+   "name": "Uganda Revenue Authority SC",
+   "qid": "Q672826",
+   "venue": "Lugazi Stadium"
+  },
+  {
+   "name": "Vipers SC",
+   "qid": "Q2928157",
+   "venue": "St. Mary's Stadium-Kitende"
+  }
+ ],
+ "zambia": [
+  {
+   "name": "Green Buffaloes F.C.",
+   "qid": "Q1544590",
+   "venue": "Woodlands Stadium",
+   "city": "Lusaka"
+  },
+  {
+   "name": "Green Eagles",
+   "qid": "Q16840199",
+   "venue": "Choma Independence Stadium",
+   "city": "Choma"
+  },
+  {
+   "name": "Kabwe Warriors F.C.",
+   "qid": "Q1547606",
+   "venue": "Godfrey Chitalu Stadium",
+   "city": "Kabwe"
+  },
+  {
+   "name": "Kansanshi Dynamos F.C.",
+   "qid": "Q70115593",
+   "venue": "Kansanshi Stadium",
+   "city": "Solwezi"
+  },
+  {
+   "name": "Konkola Blades F.C.",
+   "qid": "Q1514695",
+   "venue": "Konkola Stadium",
+   "city": "Chililabombwe"
+  },
+  {
+   "name": "Maestro United Zambia F.C.",
+   "qid": "Q118396835",
+   "venue": "Nakambala Stadium",
+   "city": "Mazabuka"
+  },
+  {
+   "name": "Mines United F.C.",
+   "qid": "Q135458279",
+   "venue": "President Stadium",
+   "city": "Kabwe"
+  },
+  {
+   "name": "Mufulira Wanderers F.C.",
+   "qid": "Q3327459",
+   "venue": "Shinde Stadium",
+   "city": "Mufulira"
+  },
+  {
+   "name": "Mutondo Stars Football Club",
+   "qid": "Q122212700",
+   "venue": "Levy Mwanawasa Stadium (temporary)",
+   "city": "Kitwe"
+  },
+  {
+   "name": "NAPSA Stars F.C.",
+   "qid": "Q16845511",
+   "venue": "Woodlands Stadium",
+   "city": "Lusaka"
+  },
+  {
+   "name": "Nchanga Rangers F.C.",
+   "qid": "Q1535349",
+   "venue": "Nchanga Stadium",
+   "city": "Chingola"
+  },
+  {
+   "name": "Nkana F.C.",
+   "qid": "Q598339",
+   "venue": "Nkana Stadium",
+   "city": "Kitwe"
+  },
+  {
+   "name": "Nkwazi F.C.",
+   "qid": "Q1144376",
+   "venue": "Edwin Imboela Stadium",
+   "city": "Lusaka"
+  },
+  {
+   "name": "Power Dynamos F.C.",
+   "qid": "Q546889",
+   "venue": "Arthur Davies Stadium",
+   "city": "Kitwe"
+  },
+  {
+   "name": "Prison Leopards F.C.",
+   "qid": "Q114493512",
+   "venue": "Godfrey Chitalu Stadium",
+   "city": "Kabwe"
+  },
+  {
+   "name": "Red Arrows F.C.",
+   "qid": "Q1858435",
+   "venue": "Nkoloma Stadium",
+   "city": "Lusaka"
+  },
+  {
+   "name": "Zanaco F.C.",
+   "qid": "Q146063",
+   "venue": "Sunset Stadium",
+   "city": "Lusaka"
+  },
+  {
+   "name": "ZESCO United F.C.",
+   "qid": "Q136056",
+   "venue": "Levy Mwanawasa Stadium",
+   "city": "Ndola"
+  }
+ ],
+ "angola": [
+  {
+   "name": "Académica Petróleos do Lobito",
+   "qid": "Q2526034",
+   "venue": "Estádio do Buraco",
+   "city": "Lobito"
+  },
+  {
+   "name": "Atlético Petróleos Luanda",
+   "qid": "Q757462",
+   "venue": "Estádio 11 de Novembro",
+   "city": "Talatona"
+  },
+  {
+   "name": "C.D. Huíla",
+   "qid": "Q2980346",
+   "venue": "Estádio do Ferroviário da Huíla",
+   "city": "Lubango"
+  },
+  {
+   "name": "C.D. Lunda Sul",
+   "qid": "Q108415764",
+   "venue": "Estádio das Mangueiras",
+   "city": "Saurimo"
+  },
+  {
+   "name": "C.D. São Salvador",
+   "qid": "Q25428348",
+   "venue": "Estádio Álvaro Buta",
+   "city": "Zaire"
+  },
+  {
+   "name": "C.R.D. Libolo",
+   "qid": "Q583772",
+   "venue": "Estádio Municipal de Calulo",
+   "city": "Calulo"
+  },
+  {
+   "name": "Clube Desportivo Primeiro de Agosto",
+   "qid": "Q1023214",
+   "venue": "Estádio França Ndalu",
+   "city": "Luanda"
+  },
+  {
+   "name": "Estrela Clube Primeiro de Maio",
+   "qid": "Q1305651",
+   "venue": "Estádio Municipal Edelfride Palhares da Costa",
+   "city": "Benguela"
+  },
+  {
+   "name": "F.C. Onze Bravos",
+   "qid": "Q1914928",
+   "venue": "Estádio Mundunduleno",
+   "city": "Luena"
+  },
+  {
+   "name": "G.D. Interclube",
+   "qid": "Q762006",
+   "venue": "Estádio 22 de Junho",
+   "city": "Luanda"
+  },
+  {
+   "name": "G.D. Sagrada Esperança",
+   "qid": "Q1920431",
+   "venue": "Estádio Sagrada Esperança",
+   "city": "Dundo"
+  },
+  {
+   "name": "Kabuscorp S.C.",
+   "qid": "Q693297",
+   "venue": "Estádio dos Coqueiros",
+   "city": "Luanda"
+  },
+  {
+   "name": "Wiliete S.C.",
+   "qid": "Q65074134",
+   "venue": "Estádio Nacional de Ombaka",
+   "city": "Benguela"
+  }
+ ],
+ "botswana": [
+  {
+   "name": "Black Lions F.C.",
+   "qid": "Q137369666",
+   "city": "Gaborone"
+  },
+  {
+   "name": "Botswana Defence Force XI FC",
+   "qid": "Q2191985",
+   "city": "Gaborone"
+  },
+  {
+   "name": "Extension Gunners FC",
+   "qid": "Q859887",
+   "city": "Lobatse"
+  },
+  {
+   "name": "Gaborone United S.C.",
+   "qid": "Q616060",
+   "city": "Gaborone"
+  },
+  {
+   "name": "Jwaneng Galaxy F.C.",
+   "qid": "Q24648854",
+   "city": "Jwaneng"
+  },
+  {
+   "name": "Matebele FC",
+   "qid": "Q124820044",
+   "city": "Matebeleng"
+  },
+  {
+   "name": "Mochudi Centre Chiefs",
+   "qid": "Q615992",
+   "city": "Mochudi"
+  },
+  {
+   "name": "Morupule Wanderers FC",
+   "qid": "Q85786385",
+   "city": "Palapye"
+  },
+  {
+   "name": "Nico United",
+   "qid": "Q2003179",
+   "city": "Selebi-Phikwe"
+  },
+  {
+   "name": "Orapa United FC",
+   "qid": "Q16943613",
+   "city": "Orapa"
+  },
+  {
+   "name": "Police XI",
+   "qid": "Q1944080",
+   "city": "Gaborone"
+  },
+  {
+   "name": "Sua Flamingoes FC",
+   "qid": "Q117791542"
+  },
+  {
+   "name": "TAFIC F.C.",
+   "qid": "Q3064520",
+   "city": "Francistown"
+  },
+  {
+   "name": "Township Rollers F.C.",
+   "qid": "Q616065",
+   "city": "Gaborone"
+  }
+ ],
+ "bangladesh": [
+  {
+   "name": "Abahani Limited Dhaka",
+   "qid": "Q304792",
+   "venue": "Shaheed Dhirendranath Datta Stadium",
+   "city": "Cumilla"
+  },
+  {
+   "name": "Arambagh Krira Sangha",
+   "qid": "Q4783997",
+   "venue": "Shaheed Miraj–Tapan Stadium",
+   "city": "Manikganj"
+  },
+  {
+   "name": "Bangladesh Police AC",
+   "qid": "Q27962503",
+   "venue": "Shaheed Barkat Stadium",
+   "city": "Gazipur"
+  },
+  {
+   "name": "Bashundhara Kings",
+   "qid": "Q30115963",
+   "venue": "Bashundhara Kings Arena",
+   "city": "Dhaka"
+  },
+  {
+   "name": "Brothers Union",
+   "qid": "Q990835",
+   "venue": "Munshiganj Stadium",
+   "city": "Munshiganj"
+  },
+  {
+   "name": "Fakirerpool Young Men’s Club",
+   "qid": "Q85760385",
+   "venue": "Shaheed Miraj–Tapan Stadium",
+   "city": "Manikganj"
+  },
+  {
+   "name": "Fortis FC",
+   "qid": "Q105580777",
+   "venue": "Bashundhara Kings Arena",
+   "city": "Dhaka"
+  },
+  {
+   "name": "Mohammedan SC",
+   "qid": "Q532236",
+   "venue": "Shaheed Dhirendranath Datta Stadium",
+   "city": "Cumilla"
+  },
+  {
+   "name": "PWD Sports Club",
+   "qid": "Q124683140",
+   "venue": "Shaheed Barkat Stadium",
+   "city": "Gazipur"
+  },
+  {
+   "name": "Rahmatganj MFS",
+   "qid": "Q7283530",
+   "venue": "Munshiganj Stadium",
+   "city": "Munshiganj"
+  }
+ ],
+ "cambodia": [
+  {
+   "name": "Angkor Tiger F.C.",
+   "qid": "Q25350264",
+   "venue": "Akihiro Kato Stadium",
+   "city": "Siem Reap Province"
+  },
+  {
+   "name": "Boeung Ket F.C.",
+   "qid": "Q4937261"
+  },
+  {
+   "name": "Cambodian Army Association F.C.",
+   "qid": "Q1976596"
+  },
+  {
+   "name": "ISI Dangkor Senchey FC",
+   "qid": "Q109973819",
+   "venue": "ISI Park",
+   "city": "Phnom Penh"
+  },
+  {
+   "name": "Kirivong Sok Sen Chey F.C.",
+   "qid": "Q2107955"
+  },
+  {
+   "name": "Life FC",
+   "qid": "Q125503762",
+   "venue": "Life Stadium",
+   "city": "Sihanoukville"
+  },
+  {
+   "name": "Ministry of Interior FA",
+   "qid": "Q122878658",
+   "venue": "Visakha Stadium",
+   "city": "Sihanoukville"
+  },
+  {
+   "name": "Naga World F.C.",
+   "qid": "Q2343076",
+   "venue": "Kampong Speu Stadium",
+   "city": "Kampong Speu Province"
+  },
+  {
+   "name": "Phnom Penh Crown F.C.",
+   "qid": "Q1808462",
+   "venue": "Phnom Penh Crown Stadium",
+   "city": "Phnom Penh"
+  },
+  {
+   "name": "Preah Khan Reach Svay Rieng F.C.",
+   "qid": "Q15533609",
+   "venue": "Morodok Techo National Stadium",
+   "city": "Svay Rieng Province"
+  },
+  {
+   "name": "Visakha AFC",
+   "qid": "Q48815667",
+   "venue": "Visakha Stadium",
+   "city": "Phnom Penh"
+  }
+ ],
+ "philippines": [
+  {
+   "name": "ADT F.C.",
+   "qid": "Q85738884"
+  },
+  {
+   "name": "Davao Aguilas F.C.",
+   "qid": "Q30115814",
+   "city": "Makati, Metro Manila"
+  },
+  {
+   "name": "Dynamic Herb Cebu F.C.",
+   "qid": "Q108195979",
+   "city": "Talisay, Cebu"
+  },
+  {
+   "name": "Kaya F.C.",
+   "qid": "Q1277198",
+   "city": "Iloilo City, Iloilo"
+  },
+  {
+   "name": "Maharlika Manila F.C.",
+   "qid": "Q104452048"
+  },
+  {
+   "name": "Manila Digger F.C.",
+   "qid": "Q120498793",
+   "city": "Taguig, Metro Manila"
+  },
+  {
+   "name": "Mendiola FC 1991",
+   "qid": "Q2949397",
+   "city": "Valenzuela, Metro Manila"
+  },
+  {
+   "name": "Philippine Army F.C.",
+   "qid": "Q7184964",
+   "city": "Taguig, Metro Manila"
+  },
+  {
+   "name": "Stallion–Laguna F.C.",
+   "qid": "Q1442716",
+   "city": "Biñan, Laguna"
+  },
+  {
+   "name": "Tuloy F.C.",
+   "qid": "Q56282088",
+   "city": "Muntinlupa, Metro Manila"
+  }
+ ],
+ "singapore": [
+  {
+   "name": "Albirex Niigata FC",
+   "qid": "Q1608208"
+  },
+  {
+   "name": "Balestier Khalsa FC",
+   "qid": "Q804912"
+  },
+  {
+   "name": "Geylang United FC",
+   "qid": "Q545174"
+  },
+  {
+   "name": "Hougang United FC",
+   "qid": "Q1631307"
+  },
+  {
+   "name": "Lion City Sailors F.C.",
+   "qid": "Q1140598"
+  },
+  {
+   "name": "Tampines Rovers FC",
+   "qid": "Q1536543"
+  },
+  {
+   "name": "Tanjong Pagar United FC",
+   "qid": "Q1029258"
+  },
+  {
+   "name": "Young Lions",
+   "qid": "Q2036086"
+  }
+ ],
+ "hongkong": [
+  {
+   "name": "Eastern District SA",
+   "qid": "Q5330112"
+  },
+  {
+   "name": "Eastern FC",
+   "qid": "Q1278130"
+  },
+  {
+   "name": "HKFC Soccer Section",
+   "qid": "Q1186068"
+  },
+  {
+   "name": "Hong Kong Rangers FC",
+   "qid": "Q2049635"
+  },
+  {
+   "name": "Kowloon City District SA",
+   "qid": "Q121590593"
+  },
+  {
+   "name": "Lee Man FC",
+   "qid": "Q33124133"
+  },
+  {
+   "name": "Northern District Football Club",
+   "qid": "Q44712"
+  },
+  {
+   "name": "Shatin SA",
+   "qid": "Q867710"
+  },
+  {
+   "name": "Southern District FC",
+   "qid": "Q4352372"
+  },
+  {
+   "name": "Tai Po FC",
+   "qid": "Q1210621"
+  }
+ ],
+ "mongolia": [
+  {
+   "name": "Deren FC",
+   "qid": "Q21162333",
+   "city": "Deren"
+  },
+  {
+   "name": "Erchim",
+   "qid": "Q494422",
+   "city": "Ulaanbaatar"
+  },
+  {
+   "name": "FC Ulaanbaatar",
+   "qid": "Q5425212"
+  },
+  {
+   "name": "Hunters FC",
+   "qid": "Q129260987",
+   "city": "Ulaanbaatar"
+  },
+  {
+   "name": "Khangarid",
+   "qid": "Q23924",
+   "city": "Erdenet"
+  },
+  {
+   "name": "Khoromkhon",
+   "qid": "Q6402386",
+   "city": "Ulaanbaatar"
+  },
+  {
+   "name": "Khovd FC",
+   "qid": "Q106854795",
+   "city": "Khovd"
+  },
+  {
+   "name": "Selenge Press",
+   "qid": "Q44879",
+   "city": "Ulaanbaatar"
+  },
+  {
+   "name": "Tuv Buganuud",
+   "qid": "Q106854797"
+  }
+ ],
+ "jordan": [
+  {
+   "name": "Al-Arabi",
+   "qid": "Q4702214"
+  },
+  {
+   "name": "Al-Baqa'a SC",
+   "qid": "Q287510"
+  },
+  {
+   "name": "Al-Faisaly SC",
+   "qid": "Q285702"
+  },
+  {
+   "name": "Al-Hussein SC",
+   "qid": "Q2829355"
+  },
+  {
+   "name": "Al-Jazeera",
+   "qid": "Q4702627"
+  },
+  {
+   "name": "Al-Ramtha SC",
+   "qid": "Q2829403"
+  },
+  {
+   "name": "Al-Salt SC",
+   "qid": "Q56064018"
+  },
+  {
+   "name": "Al-Wehdat SC",
+   "qid": "Q285649"
+  },
+  {
+   "name": "Doqarah SC",
+   "qid": "Q130467142"
+  },
+  {
+   "name": "Shabab Al-Ordon Club",
+   "qid": "Q3174223"
+  }
+ ],
+ "lebanon": [
+  {
+   "name": "AC Tripoli",
+   "qid": "Q1784300",
+   "venue": "Tripoli Municipal Stadium",
+   "city": "Tripoli"
+  },
+  {
+   "name": "Akhaa Ahli Aley FC",
+   "qid": "Q4702169",
+   "venue": "Amin AbdelNour Stadium",
+   "city": "Aley"
+  },
+  {
+   "name": "Al Ahed FC",
+   "qid": "Q812779",
+   "venue": "Al Ahed Stadium",
+   "city": "Beirut (Ouzai)"
+  },
+  {
+   "name": "Al Ansar FC",
+   "qid": "Q169327",
+   "venue": "Al Ansar Stadium",
+   "city": "Beirut (Tariq el-Jdideh)"
+  },
+  {
+   "name": "Al Mabarra FC",
+   "qid": "Q264548",
+   "venue": "Mabarra Field",
+   "city": "Beirut (Tariq el-Matar)"
+  },
+  {
+   "name": "Al Riyadi Al Abbasiyah Club",
+   "qid": "Q133802751",
+   "venue": "Abbas Kazem Nasser Stadium",
+   "city": "Abbassiyeh"
+  },
+  {
+   "name": "Jwaya SC",
+   "qid": "Q135511323",
+   "venue": "Mohamad Said Saad Stadium",
+   "city": "Jwaya"
+  },
+  {
+   "name": "Nejmeh SC",
+   "qid": "Q812738",
+   "venue": "Rafic Hariri Stadium",
+   "city": "Beirut (Ras Beirut)"
+  },
+  {
+   "name": "Safa SC",
+   "qid": "Q1318240",
+   "venue": "Safa Stadium",
+   "city": "Beirut (Wata el-Msaytbeh)"
+  },
+  {
+   "name": "Sagesse SC",
+   "qid": "Q5133276",
+   "venue": "Fouad Chehab Stadium",
+   "city": "Beirut (Achrafieh)"
+  },
+  {
+   "name": "Shabab Al Sahel FC",
+   "qid": "Q7459993",
+   "venue": "Shabab Al Sahel Stadium",
+   "city": "Beirut (Haret Hreik)"
+  },
+  {
+   "name": "Tadamon Sour SC",
+   "qid": "Q1470436",
+   "venue": "Sour Municipal Stadium",
+   "city": "Tyre"
+  }
+ ],
+ "kuwait": [
+  {
+   "name": "Al Jahra SC",
+   "qid": "Q2096473",
+   "venue": "Mubarak Al-Aiar Stadium",
+   "city": "Jahra"
+  },
+  {
+   "name": "Al Nasr Sporting Club",
+   "qid": "Q2829387"
+  },
+  {
+   "name": "Al-Arabi SC",
+   "qid": "Q425270",
+   "venue": "Sabah Al Salem Stadium",
+   "city": "Mansouria"
+  },
+  {
+   "name": "Al-Fahaheel FC",
+   "qid": "Q4165220",
+   "venue": "Nayef Al-Dabbous Stadium",
+   "city": "Fahaheel"
+  },
+  {
+   "name": "Al-Salmiya SC",
+   "qid": "Q126301"
+  },
+  {
+   "name": "Al-Shabab SC",
+   "qid": "Q2081317",
+   "venue": "Al-Ahmadi Stadium",
+   "city": "Al Ahmadi"
+  },
+  {
+   "name": "Al-Tadamon SC",
+   "qid": "Q2719437",
+   "venue": "Farwaniya Stadium",
+   "city": "Farwaniya"
+  },
+  {
+   "name": "Kazma Sporting Club",
+   "qid": "Q1689756",
+   "venue": "Al-Sadaqua Walsalam Stadium",
+   "city": "Adiliya"
+  },
+  {
+   "name": "Kuwait SC",
+   "qid": "Q812716",
+   "venue": "Jaber Al-Mubarak Al-Hamad Stadium",
+   "city": "Sulaibikhat"
+  },
+  {
+   "name": "Qadsia SC",
+   "qid": "Q812732",
+   "venue": "Mohammed Al-Hamad Stadium",
+   "city": "Hawalli"
+  }
+ ],
+ "bahrain": [
+  {
+   "name": "A'Ali SC",
+   "qid": "Q130417188",
+   "city": "A'ali"
+  },
+  {
+   "name": "Al Hala SC",
+   "qid": "Q250921",
+   "city": "Muharraq"
+  },
+  {
+   "name": "Al-Ahli Club",
+   "qid": "Q286659"
+  },
+  {
+   "name": "Al-Khaldiya SC",
+   "qid": "Q110269072",
+   "city": "Hamad Town"
+  },
+  {
+   "name": "Al-Muharraq SC",
+   "qid": "Q152572",
+   "city": "Muharraq"
+  },
+  {
+   "name": "Al-Najma",
+   "qid": "Q310713",
+   "city": "Manama"
+  },
+  {
+   "name": "Al-Shabab Club",
+   "qid": "Q3916642",
+   "city": "Manama"
+  },
+  {
+   "name": "Bahrain SC",
+   "qid": "Q211587",
+   "city": "Muharraq"
+  },
+  {
+   "name": "Budaiya Club",
+   "qid": "Q55606076",
+   "city": "Budaiya"
+  },
+  {
+   "name": "Hidd SCC",
+   "qid": "Q3916564"
+  },
+  {
+   "name": "Malkiya Club",
+   "qid": "Q3916641",
+   "city": "Malkiya"
+  },
+  {
+   "name": "Riffa S.C.",
+   "qid": "Q803643",
+   "city": "Riffa"
+  },
+  {
+   "name": "Sitra Club",
+   "qid": "Q3480681",
+   "city": "Sitra"
+  }
+ ],
+ "yemen": [
+  {
+   "name": "Al-Ahli Club Sana'a",
+   "qid": "Q2638893",
+   "venue": "Al-Tharafi Stadium",
+   "city": "Sanaa"
+  },
+  {
+   "name": "Al-Hilal Al-Sahili",
+   "qid": "Q2829348",
+   "venue": "Al Olofi Stadium",
+   "city": "Hodeidah"
+  },
+  {
+   "name": "Al-Oruba",
+   "qid": "Q4115309",
+   "venue": "Al-Tharafi Stadium",
+   "city": "Sanaa"
+  },
+  {
+   "name": "Al-Saqr",
+   "qid": "Q2473883"
+  },
+  {
+   "name": "Al-Shaab Hadramaut",
+   "qid": "Q2017014",
+   "venue": "Baradem Stadium",
+   "city": "Mukalla"
+  },
+  {
+   "name": "Al-Tadamun Hadramaut",
+   "qid": "Q137217189",
+   "venue": "Baradem Stadium",
+   "city": "Mukalla"
+  },
+  {
+   "name": "Al-Tali'aa Taizz",
+   "qid": "Q12247596"
+  },
+  {
+   "name": "Al-Wehda SCC",
+   "qid": "Q3607468",
+   "venue": "Al-Tharafi Stadium",
+   "city": "Sanaa"
+  },
+  {
+   "name": "Fahman Abyan",
+   "qid": "Q113471274",
+   "venue": "Fahman Stadium",
+   "city": "Mudiyah"
+  },
+  {
+   "name": "Shaab Ibb SCC",
+   "qid": "Q2474451"
+  }
+ ],
+ "kyrgyzstan": [
+  {
+   "name": "Asiagoal Bishkek",
+   "qid": "Q133521556",
+   "venue": "Dolen Omurzakov Stadium",
+   "city": "Bishkek"
+  },
+  {
+   "name": "FC Abdish-Ata Kant",
+   "qid": "Q308224"
+  },
+  {
+   "name": "FC Alay",
+   "qid": "Q2594277",
+   "venue": "Suyumbayev Stadion",
+   "city": "Osh"
+  },
+  {
+   "name": "FC Alga Bishkek",
+   "qid": "Q582393",
+   "venue": "Dolen Omurzakov Stadium",
+   "city": "Bishkek"
+  },
+  {
+   "name": "FC Bars Karakol",
+   "qid": "Q132353980"
+  },
+  {
+   "name": "FC Bishkek City",
+   "qid": "Q132573343",
+   "venue": "Dolen Omurzakov Stadium",
+   "city": "Bishkek"
+  },
+  {
+   "name": "FC Dordoi Bishkek",
+   "qid": "Q38395",
+   "venue": "Dolen Omurzakov Stadium",
+   "city": "Bishkek"
+  },
+  {
+   "name": "FC Dostuk Uzgen",
+   "qid": "Q5424898",
+   "venue": "Red Petroleum Arena",
+   "city": "Özgön"
+  },
+  {
+   "name": "FC Kyrgyzaltyn",
+   "qid": "Q2356277",
+   "venue": "Stadion Manas Kara-Balta",
+   "city": "Kara-Balta"
+  },
+  {
+   "name": "FC Neftchi Kochkor-Ata",
+   "qid": "Q2579592",
+   "venue": "Stadion Neftyannik Kochkor-Ata",
+   "city": "Kochkor-Ata"
+  },
+  {
+   "name": "FC Talant",
+   "qid": "Q111165334",
+   "venue": "Sport City Stadion",
+   "city": "Besh-Küngöy"
+  },
+  {
+   "name": "Ilbirs Bishkek FC",
+   "qid": "Q57614283",
+   "venue": "Stadium FC FFKR",
+   "city": "Bishkek"
+  },
+  {
+   "name": "Muras United FC",
+   "qid": "Q117317506",
+   "venue": "Kurmanbek Stadium",
+   "city": "Jalal-Abad"
+  }
+ ],
+ "tajikistan": [
+  {
+   "name": "CSKA Pomir Dushanbe",
+   "qid": "Q1580314",
+   "venue": "CSKA Stadium",
+   "city": "Dushanbe"
+  },
+  {
+   "name": "Energetik Dushanbe",
+   "qid": "Q5376840",
+   "venue": "Central Stadium",
+   "city": "Hisar"
+  },
+  {
+   "name": "Eskhata Khujand",
+   "qid": "Q106515041",
+   "venue": "Bistsolagii Istiqloliyati Stadium",
+   "city": "Khujand"
+  },
+  {
+   "name": "FK Istaravshan",
+   "qid": "Q5426166",
+   "venue": "Istaravshan-Arena",
+   "city": "Istaravshan"
+  },
+  {
+   "name": "FK Khujand",
+   "qid": "Q4502088",
+   "venue": "Bistsolagii Istiqloliyati Stadium",
+   "city": "Khujand"
+  },
+  {
+   "name": "Istiqlol Dushanbe",
+   "qid": "Q2350395",
+   "venue": "Central Republican Stadium",
+   "city": "Dushanbe"
+  },
+  {
+   "name": "Khatlon Qurghonteppa",
+   "qid": "Q1627564",
+   "venue": "Stadium Vakhsh",
+   "city": "Bokhtar"
+  },
+  {
+   "name": "Khosilot Farkhor",
+   "qid": "Q6402511",
+   "venue": "Central Stadium",
+   "city": "Farkhor"
+  },
+  {
+   "name": "Parvoz Bobojon Ghafurov",
+   "qid": "Q7141380",
+   "venue": "Furudgoh Stadium",
+   "city": "Khujand"
+  },
+  {
+   "name": "Ravshan Kulob",
+   "qid": "Q766742",
+   "venue": "Kulob-Arena",
+   "city": "Kulob"
+  },
+  {
+   "name": "Regar-TadAZ Tursunzoda",
+   "qid": "Q766469",
+   "venue": "TALCO Arena",
+   "city": "Tursunzoda"
+  }
+ ],
+ "turkmenistan": [
+  {
+   "name": "FC Ahal",
+   "qid": "Q4072902",
+   "venue": "Ashgabat Stadium · Babarap Sport Complex",
+   "city": "Anau (Ahal Region)"
+  },
+  {
+   "name": "FC Altyn Asyr",
+   "qid": "Q2603717"
+  },
+  {
+   "name": "FC Aşgabat",
+   "qid": "Q606103",
+   "venue": "Ashgabat Stadium · Babarap Sport Complex",
+   "city": "Ashgabat"
+  },
+  {
+   "name": "FC Balkan",
+   "qid": "Q2370462",
+   "venue": "Balkanabat Sport Complex",
+   "city": "Balkanabat (Balkan Region)"
+  },
+  {
+   "name": "FC Merw",
+   "qid": "Q2578529",
+   "venue": "Mary Sport Complex",
+   "city": "Mary (Mary Region)"
+  },
+  {
+   "name": "FC Şagadam",
+   "qid": "Q2578534",
+   "venue": "Şagadam Stadium · Balkanabat Sport Complex",
+   "city": "Türkmenbaşy (Balkan Region)"
+  },
+  {
+   "name": "FK Arkadag",
+   "qid": "Q118435445",
+   "venue": "Nusaý Stadium · Arkadag Stadium",
+   "city": "Arkadag"
+  },
+  {
+   "name": "Köpetdag Aşgabat",
+   "qid": "Q1302085",
+   "venue": "Köpetdag Stadium",
+   "city": "Ashgabat"
+  }
+ ],
+ "bhutan": [
+  {
+   "name": "Paro FC",
+   "qid": "Q16962745",
+   "venue": "Woochu Sports Arena",
+   "city": "Paro"
+  },
+  {
+   "name": "Samtse FC",
+   "qid": "Q7410661",
+   "venue": "Samtse Dzongkhag Ground",
+   "city": "Samtse"
+  },
+  {
+   "name": "Tensung F.C.",
+   "qid": "Q30115811",
+   "venue": "MTC Ground",
+   "city": "Wangdue Phodrang"
+  },
+  {
+   "name": "Thimphu City FC",
+   "qid": "Q8072111",
+   "venue": "Changlimithang Stadium",
+   "city": "Thimphu"
+  },
+  {
+   "name": "Transport United",
+   "qid": "Q1854982",
+   "venue": "Changlimithang Stadium",
+   "city": "Thimphu"
+  },
+  {
+   "name": "Ugyen Academy F.C.",
+   "qid": "Q7877950",
+   "venue": "Ugyen Academy Ground",
+   "city": "Punakha"
+  }
+ ],
+ "maldives": [
+  {
+   "name": "Buru Sports Club",
+   "qid": "Q123845710",
+   "venue": "National Football Stadium",
+   "city": "Machchangolhi, Malé"
+  },
+  {
+   "name": "Club Eagles",
+   "qid": "Q5136230",
+   "venue": "National Football Stadium",
+   "city": "Maafannu, Malé"
+  },
+  {
+   "name": "Maziya S&RC",
+   "qid": "Q1834746",
+   "venue": "National Football Stadium",
+   "city": "West Maafannu, Malé"
+  },
+  {
+   "name": "New Radiant S.C.",
+   "qid": "Q1961592",
+   "venue": "National Football Stadium",
+   "city": "Henveiru, Malé"
+  },
+  {
+   "name": "Odi Sports Club",
+   "qid": "Q126870358",
+   "venue": "National Football Stadium",
+   "city": "Galolhu, Malé"
+  },
+  {
+   "name": "T.C. Sports Club",
+   "qid": "Q19578010",
+   "venue": "National Football Stadium",
+   "city": "Henveiru, Malé"
+  },
+  {
+   "name": "Victory Sports Club",
+   "qid": "Q2304817",
+   "venue": "National Football Stadium",
+   "city": "Galolhu, Malé"
+  }
+ ],
+ "fiji": [
+  {
+   "name": "Ba F.C.",
+   "qid": "Q636797",
+   "venue": "Govind Park",
+   "city": "Ba"
+  },
+  {
+   "name": "Labasa F.C.",
+   "qid": "Q1557366",
+   "venue": "Subrail Park",
+   "city": "Labasa"
+  },
+  {
+   "name": "Lautoka F.C.",
+   "qid": "Q1808718",
+   "venue": "Churchill Park",
+   "city": "Lautoka"
+  },
+  {
+   "name": "Nadi F.C.",
+   "qid": "Q1963282",
+   "venue": "Prince Charles Park",
+   "city": "Nadi"
+  },
+  {
+   "name": "Nadroga F.C.",
+   "qid": "Q826810",
+   "venue": "Lawaqa Park",
+   "city": "Sigatoka"
+  },
+  {
+   "name": "Nasinu F.C.",
+   "qid": "Q5946213",
+   "venue": "Nasinu Park",
+   "city": "Nasinu"
+  },
+  {
+   "name": "Navua F.C.",
+   "qid": "Q1772619",
+   "venue": "Thomson Park",
+   "city": "Navua"
+  },
+  {
+   "name": "Rewa F.C.",
+   "qid": "Q1138548",
+   "venue": "Ratu Cakobau Park",
+   "city": "Nausori"
+  },
+  {
+   "name": "Suva F.C.",
+   "qid": "Q3075653",
+   "venue": "HFC Bank Stadium",
+   "city": "Suva"
+  },
+  {
+   "name": "Tailevu/Naitasiri F.C.",
+   "qid": "Q7676098",
+   "venue": "Ratu Cakobau Park",
+   "city": "Nausori"
+  },
+  {
+   "name": "Tavua F.C.",
+   "qid": "Q1340394",
+   "venue": "Garvey Park",
+   "city": "Tavua"
+  }
+ ],
+ "gibraltar": [
+  {
+   "name": "College 1975 F.C.",
+   "qid": "Q22097750"
+  },
+  {
+   "name": "Europa FC",
+   "qid": "Q15732501"
+  },
+  {
+   "name": "Europa Point F.C.",
+   "qid": "Q18411591"
+  },
+  {
+   "name": "F.C. Hound Dogs",
+   "qid": "Q19577056"
+  },
+  {
+   "name": "F.C. Magpies",
+   "qid": "Q19577058"
+  },
+  {
+   "name": "Glacis United F.C.",
+   "qid": "Q3108385"
+  },
+  {
+   "name": "Lincoln Red Imps F.C.",
+   "qid": "Q3241301"
+  },
+  {
+   "name": "Lions Gibraltar F.C.",
+   "qid": "Q15926443"
+  },
+  {
+   "name": "Lynx F.C.",
+   "qid": "Q13423234"
+  },
+  {
+   "name": "Manchester 62 F.C.",
+   "qid": "Q17317546"
+  },
+  {
+   "name": "Mons Calpe S.C.",
+   "qid": "Q19577311"
+  },
+  {
+   "name": "St Joseph's F.C.",
+   "qid": "Q3463910"
+  }
+ ],
+ "moldova": [
+  {
+   "name": "CSF Spartanii Selemet",
+   "qid": "Q93147456"
+  },
+  {
+   "name": "FC Bălți",
+   "qid": "Q782989"
+  },
+  {
+   "name": "FC Dacia Buiucani",
+   "qid": "Q5424880"
+  },
+  {
+   "name": "FC Milsami",
+   "qid": "Q423115"
+  },
+  {
+   "name": "FC Petrocub Hîncești",
+   "qid": "Q3063100"
+  },
+  {
+   "name": "FC Politehnica Chișinău",
+   "qid": "Q3063142"
+  },
+  {
+   "name": "FC Sheriff Tiraspol",
+   "qid": "Q210768"
+  },
+  {
+   "name": "FC Zimbru Chișinău",
+   "qid": "Q203513"
+  }
+ ],
+ "macedonia": [
+  {
+   "name": "FC Struga",
+   "qid": "Q30115933"
+  },
+  {
+   "name": "FK Arsimi",
+   "qid": "Q17070649"
+  },
+  {
+   "name": "FK Bashkimi",
+   "qid": "Q16826776"
+  },
+  {
+   "name": "FK Bregalnica",
+   "qid": "Q2001956"
+  },
+  {
+   "name": "FK Shkëndija",
+   "qid": "Q1129387"
+  },
+  {
+   "name": "FK Shkëndija Aračinovo",
+   "qid": "Q12911263"
+  },
+  {
+   "name": "FK Sileks",
+   "qid": "Q933213"
+  },
+  {
+   "name": "FK Skopje",
+   "qid": "Q995132"
+  },
+  {
+   "name": "FK Vardar",
+   "qid": "Q335190"
+  },
+  {
+   "name": "GFK Tikveš",
+   "qid": "Q2412557"
+  }
+ ],
+ "guatemala": [
+  {
+   "name": "Antigua GFC",
+   "qid": "Q2853237",
+   "venue": "Pensativo",
+   "city": "Antigua Guatemala"
+  },
+  {
+   "name": "Aurora F.C.",
+   "qid": "Q777289",
+   "venue": "Guillermo Slowing",
+   "city": "Amatitlán"
+  },
+  {
+   "name": "C.S.D. Municipal",
+   "qid": "Q1024341",
+   "venue": "El Trébol",
+   "city": "Guatemala City"
+  },
+  {
+   "name": "C.S.D. Xelajú MC",
+   "qid": "Q868872",
+   "venue": "Mario Camposeco",
+   "city": "Quetzaltenango"
+  },
+  {
+   "name": "Club Deportivo Malacateco",
+   "qid": "Q3023492",
+   "venue": "Santa Lucía",
+   "city": "Malacatán"
+  },
+  {
+   "name": "Cobán Imperial",
+   "qid": "Q930748"
+  },
+  {
+   "name": "Comunicaciones F.C.",
+   "qid": "Q1024337",
+   "venue": "Cementos Progreso",
+   "city": "Guatemala City"
+  },
+  {
+   "name": "Deportivo Achuapa",
+   "qid": "Q5260719"
+  },
+  {
+   "name": "Deportivo Guastatoya",
+   "qid": "Q5260735"
+  },
+  {
+   "name": "Deportivo Marquense",
+   "qid": "Q2421570",
+   "venue": "Estadio Marquesa de la Ensenada",
+   "city": "San Marcos"
+  },
+  {
+   "name": "Deportivo Mictlán",
+   "qid": "Q5260746",
+   "venue": "Estadio La Asunción",
+   "city": "Asunción Mita"
+  },
+  {
+   "name": "Deportivo Mixco",
+   "qid": "Q16838270",
+   "venue": "Santo Domingo de Guzmán",
+   "city": "Mixco"
+  }
+ ],
+ "nicaragua": [
+  {
+   "name": "ART Municipal Jalapa",
+   "qid": "Q16833972"
+  },
+  {
+   "name": "Club Deportivo Walter Ferretti",
+   "qid": "Q2539720"
+  },
+  {
+   "name": "Club Sport Sebaco",
+   "qid": "Q109424657"
+  },
+  {
+   "name": "Diriangén Fútbol Club",
+   "qid": "Q2181225"
+  },
+  {
+   "name": "FC San Marcos",
+   "qid": "Q2042729"
+  },
+  {
+   "name": "Junior manda",
+   "qid": "Q16844721"
+  },
+  {
+   "name": "Managua F.C.",
+   "qid": "Q6746748"
+  },
+  {
+   "name": "Rancho Santana F.C.",
+   "qid": "Q126709280"
+  },
+  {
+   "name": "Real Estelí F.C.",
+   "qid": "Q2419817"
+  },
+  {
+   "name": "UNAN Managua",
+   "qid": "Q16958902"
+  }
+ ],
+ "cameroon": [
+  {
+   "name": "AS Fortuna",
+   "qid": "Q111207346"
+  },
+  {
+   "name": "Canon Yaoundé",
+   "qid": "Q527947"
+  },
+  {
+   "name": "Colombe Sportive du Dja-et-Lobo",
+   "qid": "Q30915649"
+  },
+  {
+   "name": "Coton Sport FC de Garoua",
+   "qid": "Q1051164"
+  },
+  {
+   "name": "Panthère du Ndé",
+   "qid": "Q2426277"
+  },
+  {
+   "name": "PWD Bamenda",
+   "qid": "Q3359909"
+  },
+  {
+   "name": "Victoria United FC",
+   "qid": "Q120068968"
+  }
+ ],
+ "zimbabwe": [
+  {
+   "name": "Agama F.C.",
+   "qid": "Q138683946"
+  },
+  {
+   "name": "Bulawayo Chiefs F.C.",
+   "qid": "Q60766588"
+  },
+  {
+   "name": "CAPS United F.C.",
+   "qid": "Q2075858"
+  },
+  {
+   "name": "Chicken Inn F.C.",
+   "qid": "Q16837419"
+  },
+  {
+   "name": "Dynamos F.C.",
+   "qid": "Q1269138"
+  },
+  {
+   "name": "F.C. Hunters",
+   "qid": "Q138755361"
+  },
+  {
+   "name": "FC Platinum",
+   "qid": "Q599206"
+  },
+  {
+   "name": "Hardrock F.C.",
+   "qid": "Q138717131"
+  },
+  {
+   "name": "Herentals F.C.",
+   "qid": "Q60766205"
+  },
+  {
+   "name": "Highlanders F.C.",
+   "qid": "Q1617971"
+  },
+  {
+   "name": "Manica Diamonds F.C.",
+   "qid": "Q60770968"
+  },
+  {
+   "name": "MWOS F.C.",
+   "qid": "Q134396602"
+  },
+  {
+   "name": "Ngezi Platinum F.C.",
+   "qid": "Q29597675"
+  },
+  {
+   "name": "Scottland F.C.",
+   "qid": "Q133461772"
+  },
+  {
+   "name": "Simba Bhora F.C.",
+   "qid": "Q133286106"
+  },
+  {
+   "name": "TelOne F.C.",
+   "qid": "Q134413040"
+  },
+  {
+   "name": "Triangle United",
+   "qid": "Q16852735"
+  },
+  {
+   "name": "ZPC Kariba",
+   "qid": "Q18390610"
+  }
+ ],
+ "myanmar": [
+  {
+   "name": "Ayeyawady United F.C.",
+   "qid": "Q3269948"
+  },
+  {
+   "name": "Dagon FC",
+   "qid": "Q20807292"
+  },
+  {
+   "name": "Dagon Port F.C.",
+   "qid": "Q124283599"
+  },
+  {
+   "name": "Hanthawaddy United F.C.",
+   "qid": "Q7082076"
+  },
+  {
+   "name": "I.S.P.E F.C.",
+   "qid": "Q85768008"
+  },
+  {
+   "name": "Kanbawza F.C.",
+   "qid": "Q3277623"
+  },
+  {
+   "name": "Rakhine United FC",
+   "qid": "Q2947614"
+  },
+  {
+   "name": "Sagaing United F.C.",
+   "qid": "Q48967209"
+  },
+  {
+   "name": "Thitsar Arman F.C.",
+   "qid": "Q136658910"
+  },
+  {
+   "name": "Yadanarbon F.C.",
+   "qid": "Q169340"
+  },
+  {
+   "name": "Yangon United F.C.",
+   "qid": "Q3267086"
+  },
+  {
+   "name": "Yarmanya United F.C.",
+   "qid": "Q135915773"
+  }
+ ],
+ "laos": [
+  {
+   "name": "Champasak United F.C.",
+   "qid": "Q20720595",
+   "venue": "Champasak Stadium",
+   "city": "Champasak Province"
+  },
+  {
+   "name": "Ezra F.C.",
+   "qid": "Q5423350",
+   "venue": "New Laos National Stadium (outside field)",
+   "city": "Vientiane"
+  },
+  {
+   "name": "Lao Army F.C.",
+   "qid": "Q6487757",
+   "venue": "Army Stadium Km5",
+   "city": "Vientiane"
+  },
+  {
+   "name": "Lao Toyota F.C.",
+   "qid": "Q16843014",
+   "venue": "TBD",
+   "city": "Vientiane"
+  },
+  {
+   "name": "Mazda GB F.C.",
+   "qid": "Q138993691",
+   "venue": "New Laos National Stadium (outside field)",
+   "city": "Vientiane"
+  },
+  {
+   "name": "Q71833830",
+   "qid": "Q71833830",
+   "venue": "New Laos National Stadium (outside field)",
+   "city": "Vientiane"
+  },
+  {
+   "name": "Salavan United F.C.",
+   "qid": "Q140128742",
+   "venue": "Salavan Province Stadium",
+   "city": "Salavan Province"
+  },
+  {
+   "name": "Savannakhet F.C.",
+   "qid": "Q7427904",
+   "venue": "Savannakhet Stadium",
+   "city": "Savannakhet Province"
+  },
+  {
+   "name": "Young Elephants FC",
+   "qid": "Q76508260"
+  }
+ ],
+ "newzealand": [
+  {
+   "name": "Auckland City FC",
+   "qid": "Q630544",
+   "venue": "Kiwitea Street",
+   "city": "Sandringham, Auckland"
+  },
+  {
+   "name": "Auckland FC",
+   "qid": "Q123717355"
+  },
+  {
+   "name": "Auckland FC Reserves",
+   "qid": "Q132820868",
+   "venue": "Fred Taylor Park",
+   "city": "Whenuapai, Auckland"
+  },
+  {
+   "name": "Auckland United FC",
+   "qid": "Q107176250",
+   "venue": "Keith Hay Park",
+   "city": "Mount Roskill, Auckland"
+  },
+  {
+   "name": "Birkenhead United",
+   "qid": "Q4916450",
+   "venue": "Shepherds Park",
+   "city": "Beach Haven, Auckland"
+  },
+  {
+   "name": "Cashmere Technical",
+   "qid": "Q5048768",
+   "venue": "Garrick Memorial Park",
+   "city": "Woolston, Christchurch"
+  },
+  {
+   "name": "Eastern Suburbs AFC",
+   "qid": "Q3046573",
+   "venue": "Madills Farm",
+   "city": "Kohimarama, Auckland"
+  },
+  {
+   "name": "Ferrymead Bays",
+   "qid": "Q5445544",
+   "venue": "Ferrymead Park",
+   "city": "Ferrymead,Christchurch"
+  },
+  {
+   "name": "Miramar Rangers",
+   "qid": "Q1542203",
+   "venue": "David Farrington Park",
+   "city": "Miramar, Wellington"
+  },
+  {
+   "name": "Napier City Rovers",
+   "qid": "Q3178058",
+   "venue": "Bluewater Stadium",
+   "city": "Poraiti, Napier"
+  },
+  {
+   "name": "Wellington Olympic AFC",
+   "qid": "Q3559228",
+   "venue": "Wakefield Park",
+   "city": "Island Bay, Wellington"
+  },
+  {
+   "name": "Wellington Phoenix FC",
+   "qid": "Q815890"
+  },
+  {
+   "name": "Wellington Phoenix FC Reserves",
+   "qid": "Q18397899",
+   "venue": "Fraser Park",
+   "city": "Taitā, Lower Hutt"
   }
  ]
 }
