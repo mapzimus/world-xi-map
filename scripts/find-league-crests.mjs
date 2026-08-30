@@ -112,6 +112,51 @@ const noteNear = (league, club, name, url, score) => {
   report.push(`wpsl: ${hit} of ${want("wpsl").length} clubs matched`);
 }
 
+/* -------------------------------------------------------------------- MWPL */
+{
+  // The league site's seven division pages carry each club's crest as a
+  // WordPress upload whose file name is the club's name — "TOLEDO-VILLA-FC.png"
+  // — the same self-proving shape as the WPSL's region pages. League graphics
+  // live under different names (MWPL-logo, season banners with "IG" in them)
+  // and are excluded before matching rather than trusted to lose.
+  const pages = [
+    "/gateway-conference-east-division/", "/gateway-conference-west-division/",
+    "/great-lakes-conference-east-division/", "/great-lakes-conference-west-division/",
+    "/heartland-conference-division-1/", "/heartland-conference-division-2-group-a/",
+    "/heartland-conference-division-2-group-b/",
+  ];
+  const crests = new Map();
+  for (const p of pages) {
+    const html = await get(`https://www.midwestpl.com${p}`);
+    if (!html) { report.push(`mwpl: ${p} unreachable`); continue; }
+    for (const m of html.matchAll(/https:\/\/www\.midwestpl\.com\/wp-content\/uploads\/[^"')\s?]+\.(?:png|jpg|jpeg|webp)/gi)) {
+      const url = m[0];
+      const file = decodeURIComponent(url.split("/").pop())
+        .replace(/\.[a-z]+$/i, "")
+        // gallery furniture, not club identity — the same class of prefix as
+        // the WPSL asset host's content hash
+        .replace(/^Club-Logos-with-Square-/i, "")
+        .replace(/-(SQUARE|LOGO|CREST|BADGE)$/i, "")
+        .replace(/-\d$/, "");
+      if (/MWPL|-IG-|SportsEngine|banner|schedule|recap|preview|champion/i.test(file)) continue;
+      crests.set(file.replace(/-/g, " "), url);
+    }
+    await nap(700);
+  }
+  report.push(`mwpl: ${crests.size} candidate crest files across ${pages.length} pages`);
+  let hit = 0;
+  for (const club of want("mwpl")) {
+    let best = null, bestName = "", score = 0;
+    for (const [name, url] of crests) {
+      const s = sameClub(club.name, name);
+      if (s > score) { score = s; best = url; bestName = name; }
+    }
+    if (best && score >= 1) { additions[club.id] = { url: best, how: "midwestpl.com division page, matched on the crest's file name" }; hit++; }
+    else noteNear("mwpl", club, bestName, best, score);
+  }
+  report.push(`mwpl: ${hit} of ${want("mwpl").length} clubs matched`);
+}
+
 /* -------------------------------------------------------------------- APSL */
 {
   const home = await get("https://apslsoccer.com/");
