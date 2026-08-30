@@ -192,6 +192,8 @@ const LEAGUES = [
   { key: "wales", label: "Cymru Premier", country: "Wales", gender: "men", color: "#d16252", bbox: [-5.6, 51.1, -2.4, 53.7], group: "eu" },
   { key: "paraguay", label: "Primera División", country: "Paraguay", gender: "men", color: "#5ede93", bbox: [-62.9, -27.9, -54, -19], group: "americas" },
   { key: "jamaica", label: "Jamaica Premier League", country: "Jamaica", gender: "men", color: "#c56de9", bbox: [-78.7, 17.4, -75.9, 18.8], group: "americas" },
+  { key: "puertorico", label: "Liga Puerto Rico Pro", country: "Puerto Rico", gender: "men", color: "#4dd0b1", bbox: [-67.5, 17.6, -65.1, 18.6], group: "americas" },
+  { key: "usvi", label: "USVISF Premier League", country: "U.S. Virgin Islands", gender: "men", color: "#ffab91", bbox: [-65.2, 17.6, -64.5, 18.5], group: "americas" },
   { key: "kenya", label: "Kenyan Premier League", country: "Kenya", gender: "men", color: "#cccc3e", bbox: [33.6, -5, 42.1, 4.9], group: "africa" },
   { key: "tanzania", label: "NBC Premier League", country: "Tanzania", gender: "men", color: "#49b0da", bbox: [29.1, -12, 40.7, -0.7], group: "africa" },
   { key: "uganda", label: "Uganda Premier League", country: "Uganda", gender: "men", color: "#e65692", bbox: [29.3, -1.7, 35.2, 4.5], group: "africa" },
@@ -963,6 +965,10 @@ function buildPlaces() {
   for (const [code, bbox] of Object.entries(stateBounds)) {
     const name = US_STATE_NAMES[code];
     if (!name) continue;
+    // Puerto Rico is both a US territory and a FIFA nation with its own league,
+    // so it would otherwise appear twice under the same name with two different
+    // counts. The nation row is the one that belongs on a football map.
+    if (places.some((pl) => pl.kind === "country" && pl.name === name)) continue;
     const count = countIn(bbox);
     if (!count) continue;
     places.push({ name, kind: "state", bbox, count });

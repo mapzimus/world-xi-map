@@ -355,6 +355,35 @@ console.log("\nThe default view is every nation's top flight, with places to fly
   ok("and its clubs are visible", jp.country === "Japan" && jp.visible.length > 0,
      `visible=${jp.visible.join(",")}`);
 
+  // Alaska, Hawaii and Puerto Rico read as empty on the map until you look:
+  // Alaska's two UPSL clubs are absent from the league article that feeds the
+  // roster, and Puerto Rico is a FIFA nation whose league was never carried.
+  // These assert the map now answers for all three rather than silently not.
+  const outposts = await page.evaluate(() => {
+    const inBox = ([w, s, e, n]) => window.__worldxi.features()
+      .filter((f) => { const [x, y] = f.geometry.coordinates; return x >= w && x <= e && y >= s && y <= n; });
+    return {
+      alaska: inBox([-180, 51, -129, 71.6]).map((f) => f.properties.name),
+      hawaii: inBox([-160.6, 18.5, -154.5, 22.5]).length,
+      pr: inBox([-67.5, 17.6, -65.1, 18.6]).length,
+      prLeague: window.__worldxi.leagues.find((l) => l.country === "Puerto Rico"),
+      usvi: window.__worldxi.leagues.find((l) => l.country === "U.S. Virgin Islands"),
+      placeNames: window.__worldxi.places.filter((pl) => ["Alaska", "Puerto Rico", "Hawaii"].includes(pl.name))
+        .map((pl) => `${pl.name}/${pl.kind}:${pl.count}`),
+    };
+  });
+  ok("Alaska has clubs", outposts.alaska.length >= 2, outposts.alaska.join(", "));
+  ok("Hawaii still has its NCAA programmes", outposts.hawaii >= 7, `${outposts.hawaii} clubs`);
+  ok("Puerto Rico has its own top flight", !!outposts.prLeague?.topFlight && outposts.pr >= 10,
+     `${outposts.pr} clubs in the box, league=${outposts.prLeague?.label}`);
+  ok("the US Virgin Islands are on the map", !!outposts.usvi, outposts.usvi?.label ?? "absent");
+  // Puerto Rico is a US territory and a nation; it must not be offered twice.
+  ok("Puerto Rico is offered once, as a nation",
+     outposts.placeNames.filter((n) => n.startsWith("Puerto Rico")).length === 1,
+     outposts.placeNames.join(", "));
+  ok("Alaska is offered as a place to fly to",
+     outposts.placeNames.some((n) => n.startsWith("Alaska/state")), outposts.placeNames.join(", "));
+
   ok("no page errors", pageErrors.length === 0, pageErrors[0] ?? "");
   await ctx.close();
 }

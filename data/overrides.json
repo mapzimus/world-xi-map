@@ -626,5 +626,314 @@
    4.17408
   ],
   "capacity": 11850
+ },
+ "Q125867024": {
+  "note": "Inter Lagos: Wikidata has no venue; the article names Mobolaji Johnson Arena inside Onikan Stadium (wd:Q673598)",
+  "venue": "Mobolaji Johnson Arena",
+  "coord": [
+   3.40219,
+   6.44247
+  ],
+  "source": "wikidata"
+ },
+ "Q107739748": {
+  "note": "Al-Jolan SC: Wikidata has no venue coordinate; the article names Al-Fallujah Stadium",
+  "venue": "Al-Fallujah Stadium",
+  "coord": [
+   43.81104,
+   33.35136
+  ],
+  "source": "osm"
+ },
+ "Q105484053": {
+  "note": "Libertad FC: Wikidata has no venue coordinate; the article names Estadio Federativo Reina del Cisne in Loja",
+  "venue": "Estadio Federativo Reina del Cisne",
+  "coord": [
+   -79.19654,
+   -4.00102
+  ],
+  "source": "osm"
+ },
+ "Q123925120": {
+  "note": "San Antonio Bulo Bulo: Wikidata has no venue coordinate; the article names Estadio Dr. Carlos Villegas at Entre Ríos, Cochabamba",
+  "venue": "Estadio Dr. Carlos Villegas",
+  "coord": [
+   -64.5426,
+   -17.20282
+  ],
+  "source": "osm"
+ },
+ "Q5054768": {
+  "note": "Cavalier FC: Wikidata has no venue coordinate; the article names Stadium East, the training ground beside the National Stadium in Kingston",
+  "venue": "Stadium East",
+  "coord": [
+   -76.77263,
+   18.00142
+  ],
+  "source": "osm"
+ },
+ "Q3327307": {
+  "note": "Mtibwa Sugar: Wikidata has no venue statement; the article names Manungu Stadium at Turiani (wd:Q6753167)",
+  "venue": "Manungu Stadium",
+  "coord": [
+   37.59874,
+   -6.14977
+  ],
+  "source": "wikidata"
+ },
+ "Q44712": {
+  "note": "North District FC: Wikidata has no venue coordinate; the article names North District Sports Ground (wd:Q7055137)",
+  "venue": "North District Sports Ground",
+  "coord": [
+   114.13049,
+   22.50622
+  ],
+  "source": "wikidata"
+ },
+ "Q121590593": {
+  "note": "Kowloon City District SA: the article names the Kai Tak Youth Sports Ground, whose own item carries no coordinate — this is Kai Tak Sports Park's (wd:Q6347500)",
+  "venue": "Kai Tak Youth Sports Ground",
+  "coord": [
+   114.19689,
+   22.32194
+  ],
+  "source": "wikidata"
+ },
+ "Q12911263": {
+  "note": "KF Shkëndija Haraçinë: based in Aračinovo but the article gives Čair Stadium in Skopje as its ground",
+  "venue": "Čair Stadium",
+  "coord": [
+   21.4445,
+   42.01543
+  ],
+  "source": "osm"
+ },
+ "Q130467142": {
+  "note": "Doqara SC: Wikidata has no venue coordinate; the article names Prince Hashim Stadium in Ar-Ramtha (wd:Q18344576)",
+  "venue": "Prince Hashim Stadium",
+  "coord": [
+   36.0194,
+   32.5406
+  ],
+  "source": "wikidata"
+ },
+ "Q107466898": {
+  "note": "FC Livyi Bereh Kyiv: Arena Livyi Bereh is not mapped; placed on Kyiv",
+  "venue": "Arena Livyi Bereh",
+  "coord": [
+   30.52414,
+   50.45003
+  ],
+  "precision": "city",
+  "source": "osm"
+ },
+ "Q43032630": {
+  "note": "Al Bataeh Club: Al Bataeh Stadium is not mapped; placed on Al Batayeh, Sharjah (wd:Q85740409)",
+  "venue": "Al Bataeh Stadium",
+  "coord": [
+   55.73639,
+   25.27194
+  ],
+  "precision": "city",
+  "source": "wikidata"
+ },
+ "Q123575473": {
+  "note": "ADC Juan Pablo II College: its Complejo Juan Pablo II is not mapped; placed on Chongoyape",
+  "venue": "Estadio Complejo Juan Pablo II",
+  "coord": [
+   -79.38513,
+   -6.6435
+  ],
+  "precision": "city",
+  "source": "osm"
+ },
+ "Q65119211": {
+  "note": "Dunbeholden FC: the Dunbeholden Sports Complex is not mapped; placed on Dunbeholden, Portmore",
+  "venue": "Dunbeholden Sports Complex",
+  "coord": [
+   -76.92893,
+   17.95741
+  ],
+  "precision": "city",
+  "source": "osm"
+ },
+ "Q65119215": {
+  "note": "Vere United: ground unmapped, placed on Hayes, Clarendon. The club article calls it relegated in 2024; the 2025-26 Jamaica Premier League article, which is our roster source, lists it",
+  "coord": [
+   -77.24007,
+   17.87511
+  ],
+  "precision": "city",
+  "source": "osm"
+ },
+ "Q130547521": {
+  "note": "Mara Sugar: the article gives Awendo Green Stadium in Migori as its ground though the club is based in Narok; the ground is not mapped, so placed on Awendo",
+  "venue": "Awendo Green Stadium",
+  "coord": [
+   34.53172,
+   -0.90798
+  ],
+  "precision": "city",
+  "source": "osm"
+ },
+ "Q16837082": {
+  "note": "BUL Jinja FC: Kyabazinga Stadium is not mapped; placed on Bugembe, Jinja",
+  "venue": "Kyabazinga Stadium",
+  "coord": [
+   33.23444,
+   0.47972
+  ],
+  "precision": "city",
+  "source": "osm"
+ },
+ "Q123061462": {
+  "note": "NEC FC: MTN Omondi Stadium is not mapped; placed on Lugogo, Kampala",
+  "venue": "MTN Omondi Stadium",
+  "coord": [
+   32.6036,
+   0.32719
+  ],
+  "precision": "city",
+  "source": "osm"
+ },
+ "Q93147456": {
+  "note": "CSF Spartanii Sportul: from Selemet, playing at Real Succes in Chișinău, which is not mapped; placed on Chișinău",
+  "venue": "Stadionul Real Succes",
+  "coord": [
+   28.83229,
+   47.02451
+  ],
+  "precision": "city",
+  "source": "osm"
+ },
+ "Q17070649": {
+  "note": "KF Arsimi: from Čegrane, playing at City Stadium Gostivar, which is not mapped; placed on Gostivar",
+  "venue": "City Stadium Gostivar",
+  "coord": [
+   20.90817,
+   41.79202
+  ],
+  "precision": "city",
+  "source": "osm"
+ },
+ "Q5260719": {
+  "note": "CD Achuapa: Estadio Winston Pineda is not mapped; placed on Guastatoya, the seat of El Progreso",
+  "venue": "Estadio Winston Pineda",
+  "coord": [
+   -90.06872,
+   14.85467
+  ],
+  "precision": "city",
+  "source": "osm"
+ },
+ "Q109424657": {
+  "note": "Club Sport Sébaco: Estadio Municipal El Colosal is not mapped; placed on Sébaco",
+  "venue": "Estadio Municipal El Colosal",
+  "coord": [
+   -86.09331,
+   12.92065
+  ],
+  "precision": "city",
+  "source": "osm"
+ },
+ "Q16844721": {
+  "note": "Matagalpa FC: the 2026-27 Liga Primera table renders its name as \"Junior manda\", a garbled cell; Estadio Carlos Fonseca is not mapped, so placed on Matagalpa City (wd:Q3851689)",
+  "name": "Matagalpa FC",
+  "venue": "Estadio Carlos Fonseca",
+  "coord": [
+   -85.93551,
+   12.89675
+  ],
+  "precision": "city",
+  "source": "wikidata"
+ },
+ "Q126709280": {
+  "note": "Rancho Santana FC: Campo Fun Limón is not mapped; placed on Tola, Rivas",
+  "venue": "Campo Fun Limón",
+  "coord": [
+   -86.11915,
+   11.3692
+  ],
+  "precision": "city",
+  "source": "osm"
+ },
+ "Q124283599": {
+  "note": "Dagon Port FC: Dagon Port Stadium is not mapped; placed on Dagon Seikkan Township, Yangon (wd:Q5208634)",
+  "venue": "Dagon Port Stadium",
+  "coord": [
+   96.28278,
+   16.85667
+  ],
+  "precision": "city",
+  "source": "wikidata"
+ },
+ "Q136658910": {
+  "note": "Thitsar Arman FC: the article names no ground; placed on Dagon Township, Yangon (wd:Q4153965)",
+  "coord": [
+   96.1475,
+   16.79056
+  ],
+  "precision": "city",
+  "source": "wikidata"
+ },
+ "Q16573114": {
+  "note": "Guayama FC: the Pista de Atletismo Dr. Roberto Monroig is not mapped; placed on Guayama",
+  "venue": "Pista de Atletismo Dr. Roberto Monroig",
+  "coord": [
+   -66.1465,
+   18.01796
+  ],
+  "precision": "city",
+  "source": "osm"
+ },
+ "Q134722408": {
+  "note": "Ponce FC: the Los Caobos sports centre is not mapped; placed on Ponce",
+  "venue": "Ciudad Deportiva Millito Navarro (Los Caobos)",
+  "coord": [
+   -66.61396,
+   18.01156
+  ],
+  "precision": "city",
+  "source": "osm"
+ },
+ "Q135287282": {
+  "note": "CAPA: from Saint Croix, playing at the unmapped Bethlehem Soccer Stadium; placed on Bethlehem",
+  "venue": "Bethlehem Soccer Stadium",
+  "coord": [
+   -64.78926,
+   17.70854
+  ],
+  "precision": "city",
+  "source": "osm"
+ },
+ "Q16574298": {
+  "note": "Helenites SC: Grove Place Park is not mapped; placed on Grove Place, Saint Croix",
+  "venue": "Grove Place Park",
+  "coord": [
+   -64.8212,
+   17.7256
+  ],
+  "precision": "city",
+  "source": "osm"
+ },
+ "Q107292915": {
+  "note": "Castaways SC (LRVI FC): Castaways Park at Sapphire Beach is not mapped; placed on Smith Bay, Saint Thomas",
+  "venue": "Castaways Park",
+  "coord": [
+   -64.86484,
+   18.34202
+  ],
+  "precision": "city",
+  "source": "osm"
+ },
+ "Q19577705": {
+  "note": "Rovers SC: from Christiansted, playing at the unmapped Bethlehem Soccer Stadium; placed on Christiansted",
+  "venue": "Bethlehem Soccer Stadium",
+  "coord": [
+   -64.70798,
+   17.74395
+  ],
+  "precision": "city",
+  "source": "osm"
  }
 }

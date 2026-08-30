@@ -66,7 +66,11 @@ const TEAMS_SECTION = /^(teams|clubs|participating|stadium|stadia|venues|grounds
 // ...and Zimbabwe's article has no club listing at all, only a standings
 // table, so the standings are the second-to-last resort: their Team column
 // links the clubs, and the Wikidata vetting strips the rest.
-const FALLBACK_SECTION = /^(personnel|standings|league_table)/i;
+// "Divisions" is the same case one level up: the USVISF Premier League article
+// has no clubs section, only "Divisions" holding a standings table per island.
+// It only ever fires on an article that offered nothing better, which is what
+// keeps a word this generic safe here rather than in TEAMS_SECTION.
+const FALLBACK_SECTION = /^(personnel|standings|league_table|divisions?)/i;
 // ...and which never do, at any depth. "Team changes" is the trap: it matches
 // any loose "team" rule and lists the promoted and relegated sides, which is
 // how a first pass returned 14 clubs for a 24-club division.
