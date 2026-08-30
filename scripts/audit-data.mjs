@@ -168,7 +168,7 @@ const KNOWN_SOURCES = new Set(["wikidata", "wikipedia", "osm", "census", "overri
 const base = (id) => String(id).split("@")[0];
 const traced = (table, id, src) => table[id]?.source === src || table[base(id)]?.source === src;
 for (const f of features) {
-  if (!["venue", "city", "campus"].includes(prop(f).precision)) flag("precision", `${prop(f).name}: precision "${prop(f).precision}"`);
+  if (!["venue", "city", "campus", "club"].includes(prop(f).precision)) flag("precision", `${prop(f).name}: precision "${prop(f).precision}"`);
   if (!KNOWN_SOURCES.has(prop(f).source)) flag("provenance", `${prop(f).name}: source "${prop(f).source}"`);
   // an OSM-derived point is the ODbL part of this dataset; it must be listed in
   // data/osm-venues.json so the attribution can be traced back to a feature
@@ -209,7 +209,7 @@ const counts = (key) => features.reduce((n, f) => n + (prop(f)[key] ? 1 : 0), 0)
 const byPrecision = (p) => features.filter((f) => prop(f).precision === p).length;
 if (!quiet) {
   console.log(`${features.length} clubs · ${leagues.length} leagues · generated ${data.metadata.generated}`);
-  console.log(`  ${byPrecision("venue")} on their ground, ${byPrecision("campus")} on a campus, ${byPrecision("city")} on their town`);
+  console.log(`  ${byPrecision("venue")} on their ground, ${byPrecision("campus")} on a campus, ${byPrecision("city")} on their town, ${byPrecision("club")} on their own point`);
   console.log(`  ${counts("capacity")} with a capacity, ${counts("crest")} with a crest, ` +
               `${features.filter((f) => !prop(f).qid).length} with no Wikidata item`);
   const bySource = {};

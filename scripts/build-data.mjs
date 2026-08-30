@@ -235,6 +235,23 @@ for (const g of GROUPS) {
 }
 if (new Set(LEAGUES.map((l) => l.key)).size !== LEAGUES.length) throw new Error("duplicate league key");
 
+// The default view is every nation's top flight; anything below it — second
+// tiers, the US lower pyramid, college and amateur leagues — waits behind a
+// toggle. This names the exceptions rather than the rule so a newly added
+// nation's top flight is on by default without anyone remembering a flag.
+// NWSL and the USL Super League are both sanctioned Division I, so both count.
+const LOWER_TIERS = new Set([
+  "championship", "efl1", "efl2", "natlge",
+  "bundesliga2", "serieb", "laliga2", "ligue2", "eerste",
+  "uslc", "mlsnp", "usl1", "usl2", "npsl", "wleague",
+  "upsl", "apsl", "wpsl", "uws", "uws2", "mwpl", "gcpl",
+  "ncaad1m", "ncaad1w", "ncaad2m", "ncaad2w", "ncaad3m", "ncaad3w",
+]);
+for (const k of LOWER_TIERS) {
+  if (!LEAGUES.some((l) => l.key === k)) throw new Error(`LOWER_TIERS names unknown league "${k}"`);
+}
+for (const lg of LEAGUES) lg.topFlight = !LOWER_TIERS.has(lg.key);
+
 const args = new Set(process.argv.slice(2));
 const refresh = args.has("--refresh");
 const checkOnly = args.has("--check");
@@ -262,7 +279,7 @@ async function sparql(name, query) {
 }
 
 function detailsQuery(qids) {
-  return `SELECT ?club ?venue ?venueLabel ?coord ?capacity ?logo ?colorLabel ?article WHERE {
+  return `SELECT ?club ?venue ?venueLabel ?coord ?capacity ?logo ?colorLabel ?article ?clubCoord ?hqCoord WHERE {
   VALUES ?club { ${qids.map((q) => `wd:${q}`).join(" ")} }
   OPTIONAL { ?article schema:about ?club ; schema:isPartOf <https://en.wikipedia.org/> . }
   OPTIONAL {
@@ -275,6 +292,8 @@ function detailsQuery(qids) {
   }
   OPTIONAL { ?club wdt:P154 ?logo . }
   OPTIONAL { ?club wdt:P6364 ?color . }
+  OPTIONAL { ?club wdt:P625 ?clubCoord . }
+  OPTIONAL { ?club wdt:P159 ?hq . ?hq wdt:P625 ?hqCoord . }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 }`;
 }
@@ -294,10 +313,12 @@ function collect(rows) {
     const qid = qidOf(b.club.value);
     let c = clubs.get(qid);
     if (!c) {
-      c = { qid, venues: [], colors: new Set(), logo: null };
+      c = { qid, venues: [], colors: new Set(), logo: null, coord: null, hqCoord: null };
       clubs.set(qid, c);
     }
     if (b.logo && !c.logo) c.logo = b.logo.value;
+    if (b.clubCoord && !c.coord) c.coord = parsePoint(b.clubCoord.value);
+    if (b.hqCoord && !c.hqCoord) c.hqCoord = parsePoint(b.hqCoord.value);
     if (b.article && !c.article) c.article = decodeURIComponent(b.article.value.replace("https://en.wikipedia.org/wiki/", "")).replaceAll("_", " ");
     if (b.colorLabel) c.colors.add(b.colorLabel.value);
     if (b.venue) {
@@ -647,10 +668,26 @@ for (const league of LEAGUES) {
       // handful the league table got wrong.
       if (groundHit.venue && !o.venue) venueName = groundHit.venue;
     }
+    // Wikidata sometimes pins the club itself (P625) or its headquarters
+    // town (P159) even when the venue statement carries nothing. These are
+    // the last mechanical fallbacks before a club is dropped for want of a
+    // point: the club's own coordinate lands closer than any town centroid
+    // but does not claim to be the ground, and the headquarters coordinate
+    // is exactly a town placement.
+    if (!coord && club.coord) {
+      coord = club.coord;
+      precision = "club";
+      source = "wikidata";
+    }
     if (!coord && townCoord) {
       coord = townCoord.coord;
       precision = "city";
       source = townCoord.source;
+    }
+    if (!coord && club.hqCoord) {
+      coord = club.hqCoord;
+      precision = "city";
+      source = "wikidata";
     }
     if (!coord) {
       problems.push(`${league.label} / ${name} (${id}): no coordinate (venue: ${venueName ?? "none"})`);
@@ -823,6 +860,125 @@ if (cityPlaced.length) {
 }
 saveGeoCache();
 
+// --- places: quick geographic focus targets --------------------------------
+// The app's search box and country picker fly to these. Continents and metros
+// are hand-set boxes; country boxes are computed from the clubs we actually
+// placed; US state boxes come from data/us-state-bounds.json, which is
+// deliberately generous — fine for framing a camera, useless for boundaries.
+// Counts are by bbox containment, so neighbours double-count a border club;
+// they order the list and set expectations, nothing else.
+const CONTINENTS = [
+  // Priority order for counting: first box containing the club claims it.
+  { name: "Oceania",       bbox: [110, -48, 180, -5] },
+  { name: "South America", bbox: [-82, -56, -34, 13] },
+  { name: "North America", bbox: [-170, 5, -50, 72] },
+  { name: "Africa",        bbox: [-18, -35, 52, 38] },
+  { name: "Europe",        bbox: [-25, 34, 45, 72] },
+  { name: "Asia",          bbox: [25, -11, 180, 56] },
+];
+const METROS = [
+  { name: "Greater London",         bbox: [-0.51, 51.28, 0.33, 51.69] },
+  { name: "Greater Manchester",     bbox: [-2.73, 53.33, -1.91, 53.69] },
+  { name: "Merseyside",             bbox: [-3.11, 53.31, -2.73, 53.58] },
+  { name: "Paris (Île-de-France)",  bbox: [1.9, 48.5, 2.8, 49.1] },
+  { name: "Madrid",                 bbox: [-4.1, 40.1, -3.3, 40.7] },
+  { name: "Barcelona",              bbox: [1.8, 41.2, 2.4, 41.6] },
+  { name: "Milan",                  bbox: [8.9, 45.3, 9.5, 45.7] },
+  { name: "Rome",                   bbox: [12.2, 41.7, 12.8, 42.1] },
+  { name: "Berlin",                 bbox: [13.0, 52.3, 13.8, 52.7] },
+  { name: "Munich",                 bbox: [11.3, 47.9, 11.9, 48.3] },
+  { name: "Istanbul",               bbox: [28.5, 40.8, 29.5, 41.3] },
+  { name: "Lisbon",                 bbox: [-9.5, 38.5, -8.9, 38.9] },
+  { name: "Glasgow & Clyde",        bbox: [-4.6, 55.7, -3.9, 56.0] },
+  { name: "Buenos Aires",           bbox: [-58.9, -35.0, -58.2, -34.3] },
+  { name: "São Paulo",              bbox: [-47.1, -24.0, -46.2, -23.2] },
+  { name: "Rio de Janeiro",         bbox: [-43.8, -23.1, -42.9, -22.6] },
+  { name: "Mexico City",            bbox: [-99.4, 19.1, -98.8, 19.7] },
+  { name: "New York metro",         bbox: [-74.6, 40.3, -73.4, 41.2] },
+  { name: "Greater Los Angeles",    bbox: [-118.9, 33.4, -117.1, 34.4] },
+  { name: "San Francisco Bay Area", bbox: [-122.8, 36.9, -121.6, 38.4] },
+  { name: "Chicagoland",            bbox: [-88.5, 41.3, -87.3, 42.3] },
+  { name: "Dallas–Fort Worth",      bbox: [-97.6, 32.4, -96.4, 33.3] },
+  { name: "Greater Boston",         bbox: [-71.6, 42.0, -70.6, 42.7] },
+  { name: "Seattle–Tacoma",         bbox: [-122.7, 47.0, -121.9, 47.9] },
+  { name: "Greater Toronto",        bbox: [-80.0, 43.3, -78.9, 44.1] },
+  { name: "Tokyo",                  bbox: [139.2, 35.3, 140.2, 35.9] },
+  { name: "Seoul",                  bbox: [126.6, 37.2, 127.3, 37.8] },
+  { name: "Greater Cairo",          bbox: [31.0, 29.8, 31.6, 30.3] },
+  { name: "Johannesburg–Pretoria",  bbox: [27.7, -26.5, 28.5, -25.5] },
+  { name: "Greater Sydney",         bbox: [150.5, -34.2, 151.4, -33.4] },
+  { name: "Greater Melbourne",      bbox: [144.5, -38.2, 145.5, -37.5] },
+];
+const US_STATE_NAMES = {
+  AL: "Alabama", AK: "Alaska", AZ: "Arizona", AR: "Arkansas", CA: "California",
+  CO: "Colorado", CT: "Connecticut", DE: "Delaware", DC: "Washington, D.C.",
+  FL: "Florida", GA: "Georgia", HI: "Hawaii", ID: "Idaho", IL: "Illinois",
+  IN: "Indiana", IA: "Iowa", KS: "Kansas", KY: "Kentucky", LA: "Louisiana",
+  ME: "Maine", MD: "Maryland", MA: "Massachusetts", MI: "Michigan",
+  MN: "Minnesota", MS: "Mississippi", MO: "Missouri", MT: "Montana",
+  NE: "Nebraska", NV: "Nevada", NH: "New Hampshire", NJ: "New Jersey",
+  NM: "New Mexico", NY: "New York", NC: "North Carolina", ND: "North Dakota",
+  OH: "Ohio", OK: "Oklahoma", OR: "Oregon", PA: "Pennsylvania",
+  PR: "Puerto Rico", RI: "Rhode Island", SC: "South Carolina",
+  SD: "South Dakota", TN: "Tennessee", TX: "Texas", UT: "Utah", VT: "Vermont",
+  VA: "Virginia", WA: "Washington", WV: "West Virginia", WI: "Wisconsin",
+  WY: "Wyoming",
+};
+function buildPlaces() {
+  const places = [];
+  const contains = ([lng, lat], [w, so, e, n]) => lng >= w && lng <= e && lat >= so && lat <= n;
+  const countIn = (bbox) => features.reduce((k, f) => k + (contains(f.geometry.coordinates, bbox) ? 1 : 0), 0);
+  const claimed = new Map();
+  for (const f of features) {
+    const c = CONTINENTS.find((x) => contains(f.geometry.coordinates, x.bbox));
+    if (c) claimed.set(c.name, (claimed.get(c.name) ?? 0) + 1);
+  }
+  for (const c of CONTINENTS) {
+    places.push({ name: c.name, kind: "continent", bbox: c.bbox, count: claimed.get(c.name) ?? 0 });
+  }
+  // Country boxes come from the clubs themselves, padded half a degree so the
+  // outermost dot is not pinned to the viewport edge. A country whose clubs
+  // straddle the antimeridian (Fiji would) gets its east edge pushed past 180
+  // rather than a box spanning the planet — MapLibre accepts that.
+  const byCountry = new Map();
+  for (const f of features) {
+    const k = f.properties.country;
+    if (!byCountry.has(k)) byCountry.set(k, []);
+    byCountry.get(k).push(f.geometry.coordinates);
+  }
+  for (const [country, coords] of [...byCountry.entries()].sort((a, b) => a[0].localeCompare(b[0]))) {
+    let lngs = coords.map((c) => c[0]);
+    const lats = coords.map((c) => c[1]);
+    if (Math.max(...lngs) - Math.min(...lngs) > 180) lngs = lngs.map((x) => (x < 0 ? x + 360 : x));
+    const pad = 0.5;
+    places.push({
+      name: country, kind: "country", count: coords.length,
+      bbox: [
+        Math.round((Math.min(...lngs) - pad) * 100) / 100, Math.round((Math.min(...lats) - pad) * 100) / 100,
+        Math.round((Math.max(...lngs) + pad) * 100) / 100, Math.round((Math.max(...lats) + pad) * 100) / 100,
+      ],
+    });
+  }
+  const stateBounds = JSON.parse(fs.readFileSync(path.join(root, "data", "us-state-bounds.json"), "utf8")).bounds;
+  for (const [code, bbox] of Object.entries(stateBounds)) {
+    const name = US_STATE_NAMES[code];
+    if (!name) continue;
+    const count = countIn(bbox);
+    if (!count) continue;
+    places.push({ name, kind: "state", bbox, count });
+  }
+  for (const m of METROS) {
+    const count = countIn(m.bbox);
+    if (!count) {
+      warnings.push(`metro "${m.name}" frames no clubs — check its bbox`);
+      continue;
+    }
+    places.push({ name: m.name, kind: "metro", bbox: m.bbox, count });
+  }
+  return places;
+}
+const places = buildPlaces();
+
 for (const w of warnings) console.warn(`WARN ${w}`);
 for (const p of problems) console.error(`FAIL ${p}`);
 
@@ -842,8 +998,9 @@ if (!checkOnly) {
                    "is distributed under ODbL. Grounds marked source \"census\" were geocoded " +
                    "with the US Census Bureau geocoder (public domain).",
       groups: GROUPS,
-      leagues: LEAGUES.map(({ key, label, country, gender, color, group, tier }) => ({
-        key, label, country, gender, color, group, ...(tier ? { tier } : {}),
+      places,
+      leagues: LEAGUES.map(({ key, label, country, gender, color, group, tier, topFlight }) => ({
+        key, label, country, gender, color, group, topFlight, ...(tier ? { tier } : {}),
         count: features.filter((f) => f.properties.leagueKey === key).length,
       })),
     },
