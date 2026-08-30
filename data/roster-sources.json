@@ -1,46 +1,299 @@
 {
- "efl1":       { "article": "2026–27 EFL League One" },
- "efl2":       { "article": "2026–27 EFL League Two" },
- "natlge":     { "article": "2026–27 National League" },
- "bundesliga2":{ "article": "2026–27 2. Bundesliga" },
- "serieb":     { "article": "2026–27 Serie B" },
- "laliga2":    { "article": "2026–27 Segunda División" },
- "ligue2":     { "article": "2026–27 Ligue 2" },
- "eerste":     { "article": "2026–27 Eerste Divisie" },
- "poland":     { "article": "2026–27 Ekstraklasa" },
- "czech":      { "article": "2026–27 Czech First League" },
- "croatia":    { "article": "2026–27 Croatian Football League" },
- "serbia":     { "article": "2026–27 Serbian SuperLiga" },
- "romania":    { "article": "2026–27 Liga I" },
- "ukraine":    { "article": "2026–27 Ukrainian Premier League" },
- "russia":     { "article": "2026–27 Russian Premier League" },
- "hungary":    { "article": "2026–27 Nemzeti Bajnokság I" },
- "bulgaria":   { "article": "2026–27 First Professional Football League (Bulgaria)" },
- "slovakia":   { "article": "2026–27 Slovak First Football League" },
- "slovenia":   { "article": "2025–26 Slovenian PrvaLiga" },
- "finland":    { "article": "2026 Veikkausliiga" },
- "ireland":    { "article": "2026 League of Ireland Premier Division" },
- "morocco":    { "article": "2026–27 Botola Pro" },
- "nigeria":    { "article": "2026–27 Nigeria Premier Football League" },
- "algeria":    { "article": "2026–27 Algerian Ligue Professionnelle 1" },
- "tunisia":    { "article": "2026–27 Tunisian Ligue Professionnelle 1" },
- "ghana":      { "article": "2025–26 Ghana Premier League" },
- "iran":       { "article": "2026–27 Persian Gulf Pro League" },
- "thailand":   { "article": "2026–27 Thai League 1" },
- "indonesia":  { "article": "2026–27 Super League (Indonesia)" },
- "uzbekistan": { "article": "2026 Uzbekistan Super League" },
- "uae":        { "article": "2025–26 UAE Pro League" },
- "qatar":      { "article": "2025–26 Qatar Stars League" },
- "vietnam":    { "article": "2026–27 V.League 1" },
- "malaysia":   { "article": "2026–27 Malaysia Super League" },
- "iraq":       { "article": "2026–27 Iraq Stars League" },
- "canada":     { "article": "2026 Canadian Premier League season" },
- "costarica":  { "article": "2025–26 Liga FPD" },
- "colombia":   { "article": "2026 Liga DIMAYOR" },
- "chile":      { "article": "2026 Liga de Primera" },
- "uruguay":    { "article": "2026 Liga AUF Uruguaya" },
- "peru":       { "article": "2026 Liga 1 (Peru)" },
- "ecuador":    { "article": "2026 LigaPro Serie A" },
- "bolivia":    { "article": "2026 FBF División Profesional" },
- "venezuela":  { "article": "2026 Liga FUTVE" }
+ "efl1": {
+  "article": "2026–27 EFL League One"
+ },
+ "efl2": {
+  "article": "2026–27 EFL League Two"
+ },
+ "natlge": {
+  "article": "2026–27 National League"
+ },
+ "bundesliga2": {
+  "article": "2026–27 2. Bundesliga"
+ },
+ "serieb": {
+  "article": "2026–27 Serie B"
+ },
+ "laliga2": {
+  "article": "2026–27 Segunda División"
+ },
+ "ligue2": {
+  "article": "2026–27 Ligue 2"
+ },
+ "eerste": {
+  "article": "2026–27 Eerste Divisie"
+ },
+ "poland": {
+  "article": "2026–27 Ekstraklasa"
+ },
+ "czech": {
+  "article": "2026–27 Czech First League"
+ },
+ "croatia": {
+  "article": "2026–27 Croatian Football League"
+ },
+ "serbia": {
+  "article": "2026–27 Serbian SuperLiga"
+ },
+ "romania": {
+  "article": "2026–27 Liga I"
+ },
+ "ukraine": {
+  "article": "2026–27 Ukrainian Premier League"
+ },
+ "russia": {
+  "article": "2026–27 Russian Premier League"
+ },
+ "hungary": {
+  "article": "2026–27 Nemzeti Bajnokság I"
+ },
+ "bulgaria": {
+  "article": "2026–27 First Professional Football League (Bulgaria)"
+ },
+ "slovakia": {
+  "article": "2026–27 Slovak First Football League"
+ },
+ "slovenia": {
+  "article": "2025–26 Slovenian PrvaLiga"
+ },
+ "finland": {
+  "article": "2026 Veikkausliiga"
+ },
+ "ireland": {
+  "article": "2026 League of Ireland Premier Division"
+ },
+ "morocco": {
+  "article": "2026–27 Botola Pro"
+ },
+ "nigeria": {
+  "article": "2026–27 Nigeria Premier Football League"
+ },
+ "algeria": {
+  "article": "2026–27 Algerian Ligue Professionnelle 1"
+ },
+ "tunisia": {
+  "article": "2026–27 Tunisian Ligue Professionnelle 1"
+ },
+ "ghana": {
+  "article": "2025–26 Ghana Premier League"
+ },
+ "iran": {
+  "article": "2026–27 Persian Gulf Pro League"
+ },
+ "thailand": {
+  "article": "2026–27 Thai League 1"
+ },
+ "indonesia": {
+  "article": "2026–27 Super League (Indonesia)"
+ },
+ "uzbekistan": {
+  "article": "2026 Uzbekistan Super League"
+ },
+ "uae": {
+  "article": "2025–26 UAE Pro League"
+ },
+ "qatar": {
+  "article": "2025–26 Qatar Stars League"
+ },
+ "vietnam": {
+  "article": "2026–27 V.League 1"
+ },
+ "malaysia": {
+  "article": "2026–27 Malaysia Super League"
+ },
+ "iraq": {
+  "article": "2026–27 Iraq Stars League"
+ },
+ "canada": {
+  "article": "2026 Canadian Premier League season"
+ },
+ "costarica": {
+  "article": "2025–26 Liga FPD"
+ },
+ "colombia": {
+  "article": "2026 Liga DIMAYOR"
+ },
+ "chile": {
+  "article": "2026 Liga de Primera"
+ },
+ "uruguay": {
+  "article": "2026 Liga AUF Uruguaya"
+ },
+ "peru": {
+  "article": "2026 Liga 1 (Peru)"
+ },
+ "ecuador": {
+  "article": "2026 LigaPro Serie A"
+ },
+ "bolivia": {
+  "article": "2026 FBF División Profesional"
+ },
+ "venezuela": {
+  "article": "2026 Liga FUTVE"
+ },
+ "albania": {
+  "article": "2026–27 Kategoria Superiore"
+ },
+ "andorra": {
+  "article": "2025–26 Primera Divisió"
+ },
+ "armenia": {
+  "article": "2026–27 Armenian Premier League"
+ },
+ "azerbaijan": {
+  "article": "2026–27 Azerbaijan Premier League"
+ },
+ "belarus": {
+  "article": "2026 Belarusian Premier League"
+ },
+ "bosnia": {
+  "article": "2026–27 Premier League of Bosnia and Herzegovina"
+ },
+ "cyprus": {
+  "article": "2026–27 Cypriot First Division"
+ },
+ "estonia": {
+  "article": "2026 Meistriliiga"
+ },
+ "faroe": {
+  "article": "2025 Faroe Islands Premier League"
+ },
+ "georgia": {
+  "article": "2026 Erovnuli Liga"
+ },
+ "iceland": {
+  "article": "2026 Besta deild karla"
+ },
+ "israel": {
+  "article": "2026–27 Israeli Premier League"
+ },
+ "kazakhstan": {
+  "article": "2026 Kazakhstan Premier League"
+ },
+ "kosovo": {
+  "article": "2026–27 Football Superleague of Kosovo"
+ },
+ "latvia": {
+  "article": "2026 Latvian Higher League"
+ },
+ "lithuania": {
+  "article": "2025 A Lyga"
+ },
+ "luxembourg": {
+  "article": "2026–27 Luxembourg National Division"
+ },
+ "malta": {
+  "article": "2025–26 Maltese Premier League"
+ },
+ "montenegro": {
+  "article": "2025–26 Montenegrin First League"
+ },
+ "nireland": {
+  "article": "2026–27 NIFL Premiership"
+ },
+ "sanmarino": {
+  "article": "2025–26 Campionato Sammarinese di Calcio"
+ },
+ "wales": {
+  "article": "2026–27 Cymru Premier"
+ },
+ "paraguay": {
+  "article": "2026 Copa de Primera"
+ },
+ "jamaica": {
+  "article": "2025–26 Jamaica Premier League"
+ },
+ "kenya": {
+  "article": "2025–26 Kenyan Premier League"
+ },
+ "tanzania": {
+  "article": "2025–26 Tanzanian Premier League"
+ },
+ "uganda": {
+  "article": "2025–26 Uganda Premier League"
+ },
+ "zambia": {
+  "article": "2025–26 Zambia Super League"
+ },
+ "angola": {
+  "article": "2025–26 Girabola"
+ },
+ "botswana": {
+  "article": "2025–26 Botswana Premier League"
+ },
+ "bangladesh": {
+  "article": "2025–26 Bangladesh Football League"
+ },
+ "cambodia": {
+  "article": "2025–26 Cambodian Premier League"
+ },
+ "philippines": {
+  "article": "2026–27 Philippines Football League"
+ },
+ "singapore": {
+  "article": "2026–27 Singapore Premier League"
+ },
+ "hongkong": {
+  "article": "2026–27 Hong Kong Premier League"
+ },
+ "mongolia": {
+  "article": "2025–26 Mongolian Premier League"
+ },
+ "jordan": {
+  "article": "2026–27 Jordanian Pro League"
+ },
+ "lebanon": {
+  "article": "2026–27 Lebanese Premier League"
+ },
+ "kuwait": {
+  "article": "2025–26 Kuwaiti Premier League"
+ },
+ "bahrain": {
+  "article": "2025–26 Bahraini Premier League"
+ },
+ "yemen": {
+  "article": "2025–26 Yemeni League"
+ },
+ "kyrgyzstan": {
+  "article": "2026 Kyrgyz Premier League"
+ },
+ "tajikistan": {
+  "article": "2026 Tajikistan Higher League"
+ },
+ "turkmenistan": {
+  "article": "2026 Ýokary Liga"
+ },
+ "bhutan": {
+  "article": "2025 Bhutan Premier League"
+ },
+ "maldives": {
+  "article": "2026–27 Dhivehi Premier League"
+ },
+ "newzealand": {
+  "article": "2026 New Zealand National League"
+ },
+ "fiji": {
+  "article": "2025 Fiji Premier League"
+ },
+ "gibraltar": {
+  "article": "2025–26 Gibraltar Football League"
+ },
+ "moldova": {
+  "article": "2025–26 Moldovan Liga"
+ },
+ "macedonia": {
+  "article": "2026–27 Macedonian First Football League"
+ },
+ "guatemala": {
+  "article": "2025–26 Liga Bantrab"
+ },
+ "nicaragua": {
+  "article": "2026–27 Liga Primera"
+ },
+ "myanmar": {
+  "article": "2025–26 Myanmar National League"
+ },
+ "laos": {
+  "article": "2026–27 Lao League 1"
+ }
 }

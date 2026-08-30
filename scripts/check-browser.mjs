@@ -150,7 +150,10 @@ console.log("\nThe gender and country facets narrow the list and the map togethe
     window.__worldxi.leagues.forEach((l) => window.__worldxi.setLeague(l.key, true)));
 
   const countries = await page.evaluate(() => window.__worldxi.countries.map((c) => c.name));
-  ok("every country in the data is offered", countries.length === 65, `${countries.length} countries`);
+  // against the data itself, not a count that goes stale every expansion
+  const distinct = await page.evaluate(() => new Set(window.__worldxi.leagues.map((l) => l.country)).size);
+  ok("every country in the data is offered", countries.length === distinct && countries.length >= 65,
+     `${countries.length} offered, ${distinct} in the data`);
   ok("the country list is in the select", await page.locator("#country-filter option").count() === countries.length + 1);
 
   await setAll();

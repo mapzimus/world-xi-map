@@ -599,5 +599,32 @@
  "Q1153841": {
   "note": "AS Saint-Étienne Women: the women's side plays under the club crest and has none of its own",
   "crest": "https://upload.wikimedia.org/wikipedia/en/thumb/2/25/AS_Saint-%C3%89tienne_logo.svg/250px-AS_Saint-%C3%89tienne_logo.svg.png"
+ },
+ "Q123845710": {
+  "note": "Buru Sports Club: every Dhivehi Premier League side plays at the National Football Stadium in Malé; Wikidata/geocoding resolved \"National Football Stadium\" to Port Moresby's, 8,300 km away, and the bbox guard refused it",
+  "venue": "National Football Stadium (Malé)",
+  "coord": [
+   73.51308,
+   4.17408
+  ],
+  "capacity": 11850
+ },
+ "Q5136230": {
+  "note": "Club Eagles: every Dhivehi Premier League side plays at the National Football Stadium in Malé; Wikidata/geocoding resolved \"National Football Stadium\" to Port Moresby's, 8,300 km away, and the bbox guard refused it",
+  "venue": "National Football Stadium (Malé)",
+  "coord": [
+   73.51308,
+   4.17408
+  ],
+  "capacity": 11850
+ },
+ "Q126870358": {
+  "note": "Odi Sports Club: every Dhivehi Premier League side plays at the National Football Stadium in Malé; Wikidata/geocoding resolved \"National Football Stadium\" to Port Moresby's, 8,300 km away, and the bbox guard refused it",
+  "venue": "National Football Stadium (Malé)",
+  "coord": [
+   73.51308,
+   4.17408
+  ],
+  "capacity": 11850
  }
 }

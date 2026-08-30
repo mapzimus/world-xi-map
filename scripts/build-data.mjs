@@ -38,7 +38,7 @@ const GROUPS = [
   { key: "eu",       label: "Europe" },
   { key: "usa",      label: "United States & Canada" },
   { key: "ncaa",     label: "NCAA college soccer" },
-  { key: "americas", label: "Latin America" },
+  { key: "americas", label: "Latin America & Caribbean" },
   { key: "asia",     label: "Asia & Pacific" },
   { key: "africa",   label: "Africa" },
 ];
@@ -164,6 +164,65 @@ const LEAGUES = [
   { key: "ecuador",    label: "LigaPro Serie A",                 country: "Ecuador",       gender: "men",   color: "#ffb300", bbox: [-92.1, -5.0, -75.2, 1.7], group: "americas" },
   { key: "bolivia",    label: "División Profesional",            country: "Bolivia",       gender: "men",   color: "#66bb6a", bbox: [-69.7, -22.9, -57.5, -9.7], group: "americas" },
   { key: "venezuela",  label: "Liga FUTVE",                      country: "Venezuela",     gender: "men",   color: "#8e24aa", bbox: [-73.4, 0.6, -59.8, 12.2], group: "americas" },
+  // ---- the rest of the world's top flights: every nation whose current
+  // season has a Wikipedia article the roster reader can walk. The nations
+  // missing from this list are missing because no such article exists — the
+  // probe that decided that is scripts/probe-world-leagues.mjs.
+  { key: "albania", label: "Kategoria Superiore", country: "Albania", gender: "men", color: "#cc3e3e", bbox: [18.8, 39.3, 21.5, 43], group: "eu" },
+  { key: "andorra", label: "Primera Divisió", country: "Andorra", gender: "men", color: "#49da73", bbox: [1.2, 42.2, 2, 42.9], group: "eu" },
+  { key: "armenia", label: "Armenian Premier League", country: "Armenia", gender: "men", color: "#aa56e6", bbox: [43, 38.5, 47, 41.6], group: "eu" },
+  { key: "azerbaijan", label: "Azerbaijan Premier League", country: "Azerbaijan", gender: "men", color: "#dccf7a", bbox: [44.4, 38, 51.2, 42.2], group: "eu" },
+  { key: "belarus", label: "Belarusian Premier League", country: "Belarus", gender: "men", color: "#34bad5", bbox: [22.8, 51, 33.1, 56.5], group: "eu" },
+  { key: "bosnia", label: "Premier League BiH", country: "Bosnia & Herzegovina", gender: "men", color: "#e24098", bbox: [15.4, 42.3, 19.9, 45.6], group: "eu" },
+  { key: "cyprus", label: "Cypriot First Division", country: "Cyprus", gender: "men", color: "#82d666", bbox: [32, 34.2, 34.9, 36], group: "eu" },
+  { key: "estonia", label: "Meistriliiga", country: "Estonia", gender: "men", color: "#7873e2", bbox: [21.4, 57.2, 28.5, 60], group: "eu" },
+  { key: "faroe", label: "Betri deildin", country: "Faroe Islands", gender: "men", color: "#df662a", bbox: [-8, 61.1, -5.9, 62.7], group: "eu" },
+  { key: "georgia", label: "Erovnuli Liga", country: "Georgia", gender: "men", color: "#52d1a1", bbox: [39.7, 40.8, 47, 43.9], group: "eu" },
+  { key: "iceland", label: "Besta deild karla", country: "Iceland", gender: "men", color: "#d35ede", bbox: [-24.8, 63, -13.2, 66.9], group: "eu" },
+  { key: "israel", label: "Israeli Premier League", country: "Israel", gender: "men", color: "#cfe96d", bbox: [34, 29.2, 36.1, 33.6], group: "eu" },
+  { key: "kazakhstan", label: "Kazakhstan Premier League", country: "Kazakhstan", gender: "men", color: "#3e85cc", bbox: [46.2, 40.3, 87.6, 55.7], group: "eu" },
+  { key: "kosovo", label: "Superleague of Kosovo", country: "Kosovo", gender: "men", color: "#da4967", bbox: [19.8, 41.6, 22, 43.5], group: "eu" },
+  { key: "latvia", label: "Virslīga", country: "Latvia", gender: "men", color: "#56e662", bbox: [20.7, 55.4, 28.5, 58.3], group: "eu" },
+  { key: "lithuania", label: "A Lyga", country: "Lithuania", gender: "men", color: "#9f7adc", bbox: [20.7, 53.6, 27.1, 56.7], group: "eu" },
+  { key: "luxembourg", label: "National Division", country: "Luxembourg", gender: "men", color: "#d5a034", bbox: [5.5, 49.2, 6.8, 50.4], group: "eu" },
+  { key: "malta", label: "Maltese Premier League", country: "Malta", gender: "men", color: "#40e2dc", bbox: [13.9, 35.5, 14.8, 36.3], group: "eu" },
+  { key: "montenegro", label: "Montenegrin First League", country: "Montenegro", gender: "men", color: "#d666ba", bbox: [18.2, 41.6, 20.6, 43.8], group: "eu" },
+  { key: "nireland", label: "NIFL Premiership", country: "Northern Ireland", gender: "men", color: "#a6e273", bbox: [-8.4, 53.8, -5.2, 55.6], group: "eu" },
+  { key: "sanmarino", label: "Campionato Sammarinese", country: "San Marino", gender: "men", color: "#2a48df", bbox: [12.1, 43.6, 12.8, 44.2], group: "eu" },
+  { key: "wales", label: "Cymru Premier", country: "Wales", gender: "men", color: "#d16252", bbox: [-5.6, 51.1, -2.4, 53.7], group: "eu" },
+  { key: "paraguay", label: "Primera División", country: "Paraguay", gender: "men", color: "#5ede93", bbox: [-62.9, -27.9, -54, -19], group: "americas" },
+  { key: "jamaica", label: "Jamaica Premier League", country: "Jamaica", gender: "men", color: "#c56de9", bbox: [-78.7, 17.4, -75.9, 18.8], group: "americas" },
+  { key: "kenya", label: "Kenyan Premier League", country: "Kenya", gender: "men", color: "#cccc3e", bbox: [33.6, -5, 42.1, 4.9], group: "africa" },
+  { key: "tanzania", label: "NBC Premier League", country: "Tanzania", gender: "men", color: "#49b0da", bbox: [29.1, -12, 40.7, -0.7], group: "africa" },
+  { key: "uganda", label: "Uganda Premier League", country: "Uganda", gender: "men", color: "#e65692", bbox: [29.3, -1.7, 35.2, 4.5], group: "africa" },
+  { key: "zambia", label: "Zambia Super League", country: "Zambia", gender: "men", color: "#86dc7a", bbox: [21.7, -18.3, 33.9, -8], group: "africa" },
+  { key: "angola", label: "Girabola", country: "Angola", gender: "men", color: "#4f34d5", bbox: [11.4, -18.3, 24.3, -4.1], group: "africa" },
+  { key: "botswana", label: "Botswana Premier League", country: "Botswana", gender: "men", color: "#e28b40", bbox: [19.7, -27.2, 29.6, -17.5], group: "africa" },
+  { key: "bangladesh", label: "Bangladesh Football League", country: "Bangladesh", gender: "men", color: "#66d6ba", bbox: [87.8, 20.3, 92.9, 26.9], group: "asia" },
+  { key: "cambodia", label: "Cambodian Premier League", country: "Cambodia", gender: "men", color: "#e273de", bbox: [102.1, 10.2, 107.9, 14.9], group: "asia" },
+  { key: "philippines", label: "Philippines Football League", country: "Philippines", gender: "men", color: "#a3df2a", bbox: [116.7, 4.3, 126.8, 21.4], group: "asia" },
+  { key: "singapore", label: "Singapore Premier League", country: "Singapore", gender: "men", color: "#5281d1", bbox: [103.4, 1, 104.3, 1.7], group: "asia" },
+  { key: "hongkong", label: "Hong Kong Premier League", country: "Hong Kong", gender: "men", color: "#de5e69", bbox: [113.6, 21.9, 114.7, 22.8], group: "asia" },
+  { key: "mongolia", label: "Mongolian Premier League", country: "Mongolia", gender: "men", color: "#6de987", bbox: [87.5, 41.3, 120.1, 52.4], group: "asia" },
+  { key: "jordan", label: "Jordanian Pro League", country: "Jordan", gender: "men", color: "#853ecc", bbox: [34.7, 28.9, 39.6, 33.6], group: "asia" },
+  { key: "lebanon", label: "Lebanese Premier League", country: "Lebanon", gender: "men", color: "#dabc49", bbox: [34.8, 32.8, 36.9, 34.9], group: "asia" },
+  { key: "kuwait", label: "Kuwait Premier League", country: "Kuwait", gender: "men", color: "#56dae6", bbox: [46.3, 28.3, 48.7, 30.3], group: "asia" },
+  { key: "bahrain", label: "Bahraini Premier League", country: "Bahrain", gender: "men", color: "#dc7ab7", bbox: [50.1, 25.5, 51, 26.6], group: "asia" },
+  { key: "yemen", label: "Yemeni League", country: "Yemen", gender: "men", color: "#6ad534", bbox: [42.3, 11.8, 54.8, 19.2], group: "asia" },
+  { key: "kyrgyzstan", label: "Kyrgyz Premier League", country: "Kyrgyzstan", gender: "men", color: "#4047e2", bbox: [69, 38.9, 80.5, 43.5], group: "asia" },
+  { key: "tajikistan", label: "Tajikistan Higher League", country: "Tajikistan", gender: "men", color: "#d68266", bbox: [67.1, 36.4, 75.4, 41.3], group: "asia" },
+  { key: "turkmenistan", label: "Ýokary Liga", country: "Turkmenistan", gender: "men", color: "#73e2af", bbox: [52.2, 34.9, 66.9, 43], group: "asia" },
+  { key: "bhutan", label: "Bhutan Premier League", country: "Bhutan", gender: "men", color: "#c12adf", bbox: [88.5, 26.5, 92.4, 28.6], group: "asia" },
+  { key: "maldives", label: "Dhivehi Premier League", country: "Maldives", gender: "men", color: "#c1d152", bbox: [72.4, -1, 74, 7.4], group: "asia" },
+  { key: "newzealand", label: "New Zealand National League", country: "New Zealand", gender: "men", color: "#5ea9de", bbox: [166.2, -47.6, 178.8, -34.1], group: "asia" },
+  { key: "fiji", label: "Fiji Premier League", country: "Fiji", gender: "men", color: "#e96d91", bbox: [176.3, -19.5, 180, -15.8], group: "asia" },
+  { key: "gibraltar", label: "Gibraltar Football League", country: "Gibraltar", gender: "men", color: "#3ecc3e", bbox: [-5.6, 35.8, -5.1, 36.4], group: "eu" },
+  { key: "moldova", label: "Moldovan Liga", country: "Moldova", gender: "men", color: "#7349da", bbox: [26.4, 45.2, 30.4, 48.7], group: "eu" },
+  { key: "macedonia", label: "Macedonian First League", country: "North Macedonia", gender: "men", color: "#e6aa56", bbox: [20.2, 40.6, 23.3, 42.6], group: "eu" },
+  { key: "guatemala", label: "Liga Nacional", country: "Guatemala", gender: "men", color: "#7adccf", bbox: [-92.5, 13.4, -87.9, 18.1], group: "americas" },
+  { key: "nicaragua", label: "Liga Primera", country: "Nicaragua", gender: "men", color: "#d534ba", bbox: [-87.9, 10.5, -82.4, 15.3], group: "americas" },
+  { key: "myanmar", label: "Myanmar National League", country: "Myanmar", gender: "men", color: "#e27873", bbox: [92, 9.3, 101.4, 28.8], group: "asia" },
+  { key: "laos", label: "Lao League 1", country: "Laos", gender: "men", color: "#2adf66", bbox: [99.8, 13.7, 107.9, 22.7], group: "asia" },
 ];
 
 // A league in no group would never be listed, and an empty group is a heading
@@ -597,8 +656,23 @@ for (const league of LEAGUES) {
       problems.push(`${league.label} / ${name} (${id}): no coordinate (venue: ${venueName ?? "none"})`);
       continue;
     }
+    // A coordinate outside the league's own country is not a warning, it is a
+    // wrong placement: Wikidata handed the Zambian Green Buffaloes Shreveport's
+    // Independence Stadium and Botswana's Mochudi Centre Chiefs the University
+    // at *Buffalo*'s ground, and three Maldivian clubs geocoded onto Port
+    // Moresby's National Football Stadium. Warn-and-ship buried those among
+    // 1,900 warnings and put five clubs on the wrong continent. Discard the
+    // coordinate, fall back to the club's town, and failing that exclude the
+    // club by name — a missing dot is honest, a transplanted one is not.
     if (!inBbox(coord, league.bbox)) {
-      warnings.push(`${league.label} / ${name} (${id}): coordinate ${coord} outside ${league.country} bbox`);
+      const rescue = entry.city ? await geocode(entry.city) : null;
+      if (rescue && inBbox(rescue.coord, league.bbox)) {
+        warnings.push(`${league.label} / ${name} (${id}): "${venueName}" at ${coord} is outside ${league.country} — placed on ${entry.city} instead`);
+        coord = rescue.coord; precision = "city"; source = rescue.source; venueName = null;
+      } else {
+        problems.push(`${league.label} / ${name} (${id}): resolved outside ${league.country} (${coord}) and the town could not rescue it`);
+        continue;
+      }
     }
     if (!capacity && precision !== "campus") warnings.push(`${league.label} / ${name} (${id}): no capacity`);
     // A crest committed under data/crests wins: those are the clubs Wikipedia
