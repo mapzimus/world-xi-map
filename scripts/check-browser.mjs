@@ -324,8 +324,11 @@ console.log("\nThe default view is every nation's top flight, with places to fly
   const kinds = await page.evaluate(() => new Set(window.__worldxi.places.map((pl) => pl.kind)).size);
   ok("places carry all four kinds", kinds === 4, `${kinds} kinds`);
   await page.fill("#club-search", "greater london");
-  await page.waitForTimeout(400);
-  const placeRow = await page.locator(".search-place").count();
+  // The suggestion list renders on an animation frame, so a fixed wait races
+  // it — that raced once and reported "0 rows" for a list that was about to
+  // appear. Wait for the row itself.
+  const placeRow = await page.waitForSelector(".search-place", { timeout: 5000 })
+    .then(() => page.locator(".search-place").count()).catch(() => 0);
   ok("searching a place offers a place row", placeRow > 0, `${placeRow} rows`);
   const pre = await page.evaluate(() => ({ on: window.__worldxi.state.on.length, tiers: window.__worldxi.state.tiers }));
   await page.evaluate(() => {
@@ -339,7 +342,10 @@ console.log("\nThe default view is every nation's top flight, with places to fly
   ok("flying to Greater London lands on London",
      after.center && Math.abs(after.center[0] - -0.1) < 1.5 && Math.abs(after.center[1] - 51.5) < 1.5,
      JSON.stringify(after.center));
-  ok("a place never touches the filters", after.on === pre.on && after.tiers === pre.tiers);
+  // Greater London's clubs are top-flight and already drawn, so focusing it
+  // must leave every filter exactly as it was.
+  ok("a place you can already see never touches the filters",
+     after.on === pre.on && after.tiers === pre.tiers);
 
   // The country picker is the exception by design: it frames the country and
   // makes sure something of it is visible.
@@ -354,6 +360,76 @@ console.log("\nThe default view is every nation's top flight, with places to fly
      JSON.stringify(jp.center));
   ok("and its clubs are visible", jp.country === "Japan" && jp.visible.length > 0,
      `visible=${jp.visible.join(",")}`);
+
+  // Alaska, Hawaii and Puerto Rico read as empty on the map until you look:
+  // Alaska's two UPSL clubs are absent from the league article that feeds the
+  // roster, and Puerto Rico is a FIFA nation whose league was never carried.
+  // These assert the map now answers for all three rather than silently not.
+  const outposts = await page.evaluate(() => {
+    const inBox = ([w, s, e, n]) => window.__worldxi.features()
+      .filter((f) => { const [x, y] = f.geometry.coordinates; return x >= w && x <= e && y >= s && y <= n; });
+    return {
+      alaska: inBox([-180, 51, -129, 71.6]).map((f) => f.properties.name),
+      hawaii: inBox([-160.6, 18.5, -154.5, 22.5]).length,
+      pr: inBox([-67.5, 17.6, -65.1, 18.6]).length,
+      prLeague: window.__worldxi.leagues.find((l) => l.country === "Puerto Rico"),
+      usvi: window.__worldxi.leagues.find((l) => l.country === "U.S. Virgin Islands"),
+      placeNames: window.__worldxi.places.filter((pl) => ["Alaska", "Puerto Rico", "Hawaii"].includes(pl.name))
+        .map((pl) => `${pl.name}/${pl.kind}:${pl.count}`),
+    };
+  });
+  ok("Alaska has clubs", outposts.alaska.length >= 2, outposts.alaska.join(", "));
+  ok("Hawaii still has its NCAA programmes", outposts.hawaii >= 7, `${outposts.hawaii} clubs`);
+  ok("Puerto Rico has its own top flight", !!outposts.prLeague?.topFlight && outposts.pr >= 10,
+     `${outposts.pr} clubs in the box, league=${outposts.prLeague?.label}`);
+  ok("the US Virgin Islands are on the map", !!outposts.usvi, outposts.usvi?.label ?? "absent");
+  // Puerto Rico is a US territory and a nation; it must not be offered twice.
+  ok("Puerto Rico is offered once, as a nation",
+     outposts.placeNames.filter((n) => n.startsWith("Puerto Rico")).length === 1,
+     outposts.placeNames.join(", "));
+  ok("Alaska is offered as a place to fly to",
+     outposts.placeNames.some((n) => n.startsWith("Alaska/state")), outposts.placeNames.join(", "));
+
+  // The panels float over the map. Framing Alaska once put both its clubs
+  // behind the legend — the readout counted two, the map appeared to show
+  // none — so assert the frame actually leaves them visible.
+  await page.evaluate(() => {
+    window.__worldxi.setFacet({ tiers: "all" });
+    window.__worldxi.flyToPlace(window.__worldxi.places.find((p) => p.name === "Alaska"));
+  });
+  await page.waitForTimeout(3000);
+  const framed = await page.evaluate(() => {
+    const panel = document.querySelector("#legend").getBoundingClientRect();
+    const pts = window.__worldxi.features()
+      .filter((f) => /Alaska|MatSu/.test(f.properties.name))
+      .map((f) => window.__worldxi.project(f.geometry.coordinates));
+    return pts.map((p) => ({
+      onScreen: p.x > 0 && p.x < innerWidth && p.y > 0 && p.y < innerHeight,
+      underPanel: p.x >= panel.left && p.x <= panel.right && p.y >= panel.top && p.y <= panel.bottom,
+    }));
+  });
+  ok("Alaska's clubs are framed clear of the panels",
+     framed.length >= 2 && framed.every((p) => p.onScreen && !p.underPanel), JSON.stringify(framed));
+
+  // Being in frame is not the same as being on the map. Alaska's two clubs are
+  // UPSL — a lower tier, off by default — so the first version of this framed
+  // an empty state perfectly and the check above still passed. Assert what the
+  // map is drawing, and that reaching for a place says what it switched on.
+  const drawn = await page.evaluate(() => {
+    const shown = new Set(window.__worldxi.state.visible);
+    const pl = window.__worldxi.places.find((p) => p.name === "Alaska");
+    const [w, s, e, n] = pl.bbox;
+    return {
+      here: window.__worldxi.features().filter((f) => {
+        const [x, y] = f.geometry.coordinates;
+        return x >= w && x <= e && y >= s && y <= n && shown.has(f.properties.leagueKey);
+      }).length,
+      readout: document.querySelector("#readout").textContent.trim(),
+    };
+  });
+  ok("and they are actually drawn, not just in shot", drawn.here >= 2, `${drawn.here} drawn · "${drawn.readout}"`);
+  ok("the readout says what focusing Alaska switched on",
+     /switched on/i.test(drawn.readout), drawn.readout);
 
   ok("no page errors", pageErrors.length === 0, pageErrors[0] ?? "");
   await ctx.close();

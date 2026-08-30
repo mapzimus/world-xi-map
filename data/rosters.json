@@ -16314,6 +16314,13 @@
    "venue": "Scheel's Stryker Sports Complex Stadium"
   },
   {
+   "name": "Alaska Timbers",
+   "id": "upsl:alaska-timbers",
+   "city": "Anchorage, Alaska",
+   "venue": "ConocoPhillips Stadium",
+   "qid": "Q97356086"
+  },
+  {
    "name": "Albion SC Atlanta U23",
    "id": "upsl:albion-sc-atlanta-u23",
    "city": "Hampton, Georgia",
@@ -18276,6 +18283,13 @@
    "id": "upsl:matias-almeyda-fc",
    "city": "Houston, Texas",
    "venue": null
+  },
+  {
+   "name": "MatSu United FC",
+   "id": "upsl:matsu-united-fc",
+   "city": "Palmer, Alaska",
+   "venue": "Meadow Lakes Park",
+   "qid": "Q55603517"
   },
   {
    "name": "Metro Detroit Wheels FC",
@@ -29940,6 +29954,98 @@
    "qid": "Q18397899",
    "venue": "Fraser Park",
    "city": "Taitā, Lower Hutt"
+  }
+ ],
+ "puertorico": [
+  {
+   "name": "Academia Quintana",
+   "qid": "Q4671088",
+   "venue": "Estadio Benjamín Martínez González",
+   "city": "San Juan"
+  },
+  {
+   "name": "Caguas Sporting FC",
+   "qid": "Q24890454",
+   "venue": "Parque Villa del Rey",
+   "city": "Caguas"
+  },
+  {
+   "name": "DS Edusoccer Puerto Rico",
+   "qid": "Q138544058",
+   "venue": "Estadio Centroamericano",
+   "city": "Mayagüez"
+  },
+  {
+   "name": "Guayama FC",
+   "qid": "Q16573114"
+  },
+  {
+   "name": "Guaynabo FC",
+   "qid": "Q138544222",
+   "venue": "Guaynabo FC Soccer Field",
+   "city": "Guaynabo"
+  },
+  {
+   "name": "Mayagüez FC",
+   "qid": "Q4117750"
+  },
+  {
+   "name": "Metropolitan FA",
+   "qid": "Q24890564",
+   "venue": "Parque Reparto Metropolitano",
+   "city": "San Juan"
+  },
+  {
+   "name": "Ponce FC",
+   "qid": "Q134722408",
+   "venue": "Polideportivo Los Caobos",
+   "city": "Ponce"
+  },
+  {
+   "name": "Puerto Rico Surf SC",
+   "qid": "Q106777985",
+   "venue": "Complejo Deportivo Torrimar",
+   "city": "Guaynabo"
+  },
+  {
+   "name": "San Juan FC",
+   "qid": "Q138306645",
+   "venue": "Estadio Sixto Escobar",
+   "city": "San Juan"
+  }
+ ],
+ "usvi": [
+  {
+   "name": "CAPA",
+   "qid": "Q135287282"
+  },
+  {
+   "name": "Helenites",
+   "qid": "Q16574298"
+  },
+  {
+   "name": "LRVI FC",
+   "qid": "Q107292915"
+  },
+  {
+   "name": "Massey SA",
+   "qid": "Q135687823"
+  },
+  {
+   "name": "New Vibes",
+   "qid": "Q5677543"
+  },
+  {
+   "name": "Prankton United",
+   "qid": "Q7238389"
+  },
+  {
+   "name": "Raymix",
+   "qid": "Q21055442"
+  },
+  {
+   "name": "Rovers FC",
+   "qid": "Q19577705"
   }
  ]
 }

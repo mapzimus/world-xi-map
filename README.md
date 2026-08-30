@@ -1,10 +1,10 @@
 # World XI
 
-Every club of 158 leagues in 120 nations, plotted at its home stadium on an interactive 3D
+Every club of 160 leagues in 122 nations, plotted at its home stadium on an interactive 3D
 globe — club crests on league-coloured markers, searchable, filterable, and
 backed by a reproducible data pipeline.
 
-**5,094 clubs across 158 leagues in 120 countries — including the whole United
+**5,140 clubs across 160 leagues in 122 countries — including the whole United
 States pyramid from MLS down through the open amateur tiers, and 1,634 NCAA
 soccer programmes across Divisions I, II and III, men's and women's.**
 
@@ -120,7 +120,7 @@ Japan's first autumn-spring 2026-27 season.
   league on and flies to it.
 - **Numbers** lists the biggest and smallest grounds, every shared stadium, and
   average capacity per league; each row flies to the club. The figures cover all
-  158 leagues regardless of what is filtered, so they stay put as you toggle —
+  160 leagues regardless of what is filtered, so they stay put as you toggle —
   and double as a way into leagues you have not turned on.
 - **Click any marker** for stadium, capacity, that club's capacity rank within
   its league, and the nearest other club in the dataset by great-circle

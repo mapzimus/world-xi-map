@@ -14,6 +14,14 @@
 // and placed 3 (a standings-only article names no grounds and no towns), and
 // Cameroon placed 3 of 7. Both were dropped after the build rather than
 // shipped as half-leagues — re-probe them when a new season article appears.
+//
+// Two territories that are FIFA nations in their own right are now in, found
+// by hand rather than by this list because neither is a sovereign state:
+// Puerto Rico (Liga Puerto Rico Pro) and the US Virgin Islands (USVISF Premier
+// League). Hawaii has no equivalent: it fields no club in any league this
+// project carries and has no league article of its own, so its only presence
+// is its NCAA programmes. That is the honest answer until a source appears,
+// not a gap to be filled by guessing.
 import fs from "node:fs";
 
 const UA = { "User-Agent": "WorldXIMap/0.1 (https://github.com/mapzimus/world-xi-map)" };

@@ -192,6 +192,8 @@ const LEAGUES = [
   { key: "wales", label: "Cymru Premier", country: "Wales", gender: "men", color: "#d16252", bbox: [-5.6, 51.1, -2.4, 53.7], group: "eu" },
   { key: "paraguay", label: "Primera División", country: "Paraguay", gender: "men", color: "#5ede93", bbox: [-62.9, -27.9, -54, -19], group: "americas" },
   { key: "jamaica", label: "Jamaica Premier League", country: "Jamaica", gender: "men", color: "#c56de9", bbox: [-78.7, 17.4, -75.9, 18.8], group: "americas" },
+  { key: "puertorico", label: "Liga Puerto Rico Pro", country: "Puerto Rico", gender: "men", color: "#4dd0b1", bbox: [-67.5, 17.6, -65.1, 18.6], group: "americas" },
+  { key: "usvi", label: "USVISF Premier League", country: "U.S. Virgin Islands", gender: "men", color: "#ffab91", bbox: [-65.2, 17.6, -64.5, 18.5], group: "americas" },
   { key: "kenya", label: "Kenyan Premier League", country: "Kenya", gender: "men", color: "#cccc3e", bbox: [33.6, -5, 42.1, 4.9], group: "africa" },
   { key: "tanzania", label: "NBC Premier League", country: "Tanzania", gender: "men", color: "#49b0da", bbox: [29.1, -12, 40.7, -0.7], group: "africa" },
   { key: "uganda", label: "Uganda Premier League", country: "Uganda", gender: "men", color: "#e65692", bbox: [29.3, -1.7, 35.2, 4.5], group: "africa" },
@@ -927,7 +929,29 @@ const US_STATE_NAMES = {
 function buildPlaces() {
   const places = [];
   const contains = ([lng, lat], [w, so, e, n]) => lng >= w && lng <= e && lat >= so && lat <= n;
-  const countIn = (bbox) => features.reduce((k, f) => k + (contains(f.geometry.coordinates, bbox) ? 1 : 0), 0);
+  const inside = (bbox) => features.filter((f) => contains(f.geometry.coordinates, bbox));
+  // A place's box is drawn around the clubs it holds, not around the region:
+  // Alaska's own bounds run from the Aleutians to the panhandle, and framing
+  // all 51° of that to show two clubs in Anchorage and Palmer is a camera move
+  // that appears to do nothing. Half a degree of padding keeps the outermost
+  // dot off the viewport edge; the minimum span stops a lone club zooming to
+  // rooftop level. A group straddling the antimeridian gets its east edge
+  // pushed past 180 rather than a box wrapping the planet.
+  const boxOf = (coords, { pad = 0.5, min = 0.3 } = {}) => {
+    let lngs = coords.map((c) => c[0]);
+    const lats = coords.map((c) => c[1]);
+    if (Math.max(...lngs) - Math.min(...lngs) > 180) lngs = lngs.map((x) => (x < 0 ? x + 360 : x));
+    const grow = (lo, hi) => {
+      const short = Math.max(0, min - (hi - lo)) / 2;
+      return [lo - pad - short, hi + pad + short];
+    };
+    const [w, e] = grow(Math.min(...lngs), Math.max(...lngs));
+    const [so, n] = grow(Math.min(...lats), Math.max(...lats));
+    return [w, so, e, n].map((v) => Math.round(v * 100) / 100);
+  };
+
+  // Continents keep their authored boxes: they are meant to show the whole
+  // region, empty ocean included, not to crop to wherever clubs happen to be.
   const claimed = new Map();
   for (const f of features) {
     const c = CONTINENTS.find((x) => contains(f.geometry.coordinates, x.bbox));
@@ -936,10 +960,7 @@ function buildPlaces() {
   for (const c of CONTINENTS) {
     places.push({ name: c.name, kind: "continent", bbox: c.bbox, count: claimed.get(c.name) ?? 0 });
   }
-  // Country boxes come from the clubs themselves, padded half a degree so the
-  // outermost dot is not pinned to the viewport edge. A country whose clubs
-  // straddle the antimeridian (Fiji would) gets its east edge pushed past 180
-  // rather than a box spanning the planet — MapLibre accepts that.
+
   const byCountry = new Map();
   for (const f of features) {
     const k = f.properties.country;
@@ -947,33 +968,39 @@ function buildPlaces() {
     byCountry.get(k).push(f.geometry.coordinates);
   }
   for (const [country, coords] of [...byCountry.entries()].sort((a, b) => a[0].localeCompare(b[0]))) {
-    let lngs = coords.map((c) => c[0]);
-    const lats = coords.map((c) => c[1]);
-    if (Math.max(...lngs) - Math.min(...lngs) > 180) lngs = lngs.map((x) => (x < 0 ? x + 360 : x));
-    const pad = 0.5;
-    places.push({
-      name: country, kind: "country", count: coords.length,
-      bbox: [
-        Math.round((Math.min(...lngs) - pad) * 100) / 100, Math.round((Math.min(...lats) - pad) * 100) / 100,
-        Math.round((Math.max(...lngs) + pad) * 100) / 100, Math.round((Math.max(...lats) + pad) * 100) / 100,
-      ],
-    });
+    places.push({ name: country, kind: "country", count: coords.length, bbox: boxOf(coords) });
   }
+
+  // The state and metro boxes below decide which clubs belong to the place;
+  // what gets framed is then drawn around those clubs.
   const stateBounds = JSON.parse(fs.readFileSync(path.join(root, "data", "us-state-bounds.json"), "utf8")).bounds;
   for (const [code, bbox] of Object.entries(stateBounds)) {
     const name = US_STATE_NAMES[code];
     if (!name) continue;
-    const count = countIn(bbox);
-    if (!count) continue;
-    places.push({ name, kind: "state", bbox, count });
+    // Puerto Rico is both a US territory and a FIFA nation with its own league,
+    // so it would otherwise appear twice under the same name with two different
+    // counts. The nation row is the one that belongs on a football map.
+    if (places.some((pl) => pl.kind === "country" && pl.name === name)) continue;
+    const held = inside(bbox);
+    if (!held.length) continue;
+    places.push({ name, kind: "state", count: held.length, bbox: boxOf(held.map((f) => f.geometry.coordinates)) });
   }
   for (const m of METROS) {
-    const count = countIn(m.bbox);
-    if (!count) {
+    const held = inside(m.bbox);
+    if (!held.length) {
       warnings.push(`metro "${m.name}" frames no clubs — check its bbox`);
       continue;
     }
-    places.push({ name: m.name, kind: "metro", bbox: m.bbox, count });
+    places.push({ name: m.name, kind: "metro", count: held.length, bbox: boxOf(held.map((f) => f.geometry.coordinates), { pad: 0.08, min: 0.12 }) });
+  }
+
+  // MapLibre's fitBounds silently does nothing when the west edge sits exactly
+  // on -180 — no throw, no warning, the camera simply stays put, which is how
+  // Alaska read as an empty frame. Nothing here needs to touch the antimeridian
+  // exactly, so hold every box a hair inside it.
+  for (const pl of places) {
+    pl.bbox[0] = Math.max(pl.bbox[0], -179.99);
+    pl.bbox[2] = Math.min(pl.bbox[2], 179.99);
   }
   return places;
 }

@@ -186,6 +186,37 @@ for (const list of Object.values(out)) {
   }
 }
 
+// Clubs the league article's own member tables leave out. The UPSL runs a Last
+// Frontier Division in Alaska — two clubs with their own Wikipedia articles,
+// each naming the UPSL as its league — but the league article lists no Alaskan
+// club and never mentions the division, so a harvest of that article alone
+// reports Alaska as having no soccer at all. That is a gap in the source, not a
+// fact about Alaska, so it is closed here where it stays visible and survives
+// the next regeneration. Each entry is a club whose *own* article states
+// current membership and whose Wikidata item carries no dissolution date; drop
+// one the moment either stops being true. (Alaska Arctic Rush appears in UPSL
+// scheduling for 2026 but has no Wikipedia article, and the league's own site
+// sits behind a bot challenge, so it stays out until a citable source exists.)
+const SUPPLEMENT = {
+  upsl: [
+    { name: "Alaska Timbers", id: "upsl:alaska-timbers", city: "Anchorage, Alaska",
+      venue: "ConocoPhillips Stadium", qid: "Q97356086" },
+    { name: "MatSu United FC", id: "upsl:matsu-united-fc", city: "Palmer, Alaska",
+      venue: "Meadow Lakes Park", qid: "Q55603517" },
+  ],
+};
+for (const [key, extra] of Object.entries(SUPPLEMENT)) {
+  const list = out[key];
+  if (!list) continue;
+  for (const e of extra) {
+    // If the article ever starts listing them, the harvest wins and this no-ops.
+    if (list.some((x) => x.id === e.id || x.qid === e.qid)) continue;
+    list.push({ ...e });
+    notes.push(`${key}: added ${e.name} — in the league by its own article, absent from the league's`);
+  }
+  list.sort((a, b) => a.name.localeCompare(b.name, "en"));
+}
+
 notes.forEach((n) => console.log(n));
 console.log("");
 for (const [key, list] of Object.entries(out)) {
