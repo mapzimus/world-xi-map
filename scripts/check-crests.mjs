@@ -57,4 +57,28 @@ process.stderr.write("\n");
 if (!broken.length) { console.log("every crest resolves"); process.exit(0); }
 console.log(`\n${broken.length} unreachable:`);
 for (const b of broken) console.log(`  ${String(b.status).padEnd(14)}${b.leagueKey.padEnd(14)}${b.name}`);
+
+// A dead URL is usually still sitting in the crest cache, and crestForArticle
+// returns a cached hit without re-checking it — so every rebuild would ship the
+// same dead link. Peterborough United's badge was deleted from Commons, its
+// Wikidata P154 went with it, and the cache kept handing back the 404 while the
+// article had named a perfectly good replacement all along.
+//
+// Misses are deliberately never cached (Hibernian's crest was frozen out for a
+// release by a null that never expired). This is the same lesson from the other
+// side: a *hit* can rot too. Evicting the dead entries here means the next build
+// re-resolves them rather than needing anyone to remember this file exists.
+const cachePath = path.join(root, ".cache", "crests.json");
+if (fs.existsSync(cachePath)) {
+  const cache = JSON.parse(fs.readFileSync(cachePath, "utf8"));
+  const dead = new Set(broken.map((b) => b.crest));
+  const evicted = Object.keys(cache).filter((k) => dead.has(cache[k]));
+  if (evicted.length) {
+    for (const k of evicted) delete cache[k];
+    fs.writeFileSync(cachePath, JSON.stringify(cache));
+    console.log(`\nevicted ${evicted.length} dead entr${evicted.length === 1 ? "y" : "ies"} ` +
+                `from the crest cache — rebuild to re-resolve:`);
+    for (const k of evicted) console.log(`  ${k}`);
+  }
+}
 process.exit(1);
