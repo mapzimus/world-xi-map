@@ -44,6 +44,32 @@ const GROUPS = [
 ];
 
 const LEAGUES = [
+  // Added when the map went looking for what it was still missing: seven
+  // women's top flights, and the second and third tiers of leagues whose top
+  // division was already here. The tiers sit in LOWER_TIERS below, so none of
+  // them changes the opening view.
+  { key: "brasa1", label: "Brasileirão Feminino Série A1", country: "Brazil", gender: "women", color: "#ffd166", bbox: [-58, -31, -34, 0], group: "americas" },
+  { key: "toppserien", label: "Toppserien", country: "Norway", gender: "women", color: "#ef476f", bbox: [4, 57.5, 31.5, 71.5], group: "eu" },
+  { key: "portugalfem", label: "Campeonato Nacional Feminino", country: "Portugal", gender: "women", color: "#06d6a0", bbox: [-31.5, 32.4, -6, 42.3], group: "eu" },
+  { key: "wkleague", label: "WK League", country: "South Korea", gender: "women", color: "#c77dff", bbox: [124, 33, 131, 39], group: "asia" },
+  { key: "nsl", label: "Northern Super League", country: "Canada", gender: "women", color: "#ff9f80", bbox: [-141, 41.7, -52.6, 70], group: "americas" },
+  { key: "czechfem", label: "Czech Women's First League", country: "Czechia", gender: "women", color: "#a5d8a0", bbox: [12.1, 48.5, 18.9, 51.1], group: "eu" },
+  { key: "ligaportugal2", label: "Liga Portugal 2", country: "Portugal", gender: "men", color: "#4c9a7a", bbox: [-31.5, 32.4, -6, 42.3], group: "eu", tier: "D2" },
+  { key: "scotchamp", label: "Scottish Championship", country: "Scotland", gender: "men", color: "#6f86c4", bbox: [-7.8, 54.5, 0, 58.8], group: "eu", tier: "D2" },
+  { key: "challengerpro", label: "Challenger Pro League", country: "Belgium", gender: "men", color: "#d47ca6", bbox: [2.4, 49.4, 6.5, 51.6], group: "eu", tier: "D2" },
+  { key: "brasb", label: "Brasileirão Série B", country: "Brazil", gender: "men", color: "#d4b13a", bbox: [-58, -31, -34, 0], group: "americas", tier: "D2" },
+  { key: "primeranac", label: "Primera Nacional", country: "Argentina", gender: "men", color: "#6fa8c4", bbox: [-69.5, -38.5, -56, -24], group: "americas", tier: "D2" },
+  { key: "kleague2", label: "K League 2", country: "South Korea", gender: "men", color: "#7fbf9f", bbox: [124, 33, 131, 39], group: "asia", tier: "D2" },
+  { key: "swisschall", label: "Swiss Challenge League", country: "Switzerland", gender: "men", color: "#c46a6a", bbox: [5.8, 45.7, 10.6, 47.9], group: "eu", tier: "D2" },
+  { key: "denmark1", label: "Danish 1st Division", country: "Denmark", gender: "men", color: "#c98a5a", bbox: [7.8, 54.5, 15.3, 57.8], group: "eu", tier: "D2" },
+  { key: "superettan", label: "Superettan", country: "Sweden", gender: "men", color: "#7a9ec4", bbox: [10.5, 55, 24.5, 69.5], group: "eu", tier: "D2" },
+  { key: "iliga", label: "I liga", country: "Poland", gender: "men", color: "#b07fc4", bbox: [14.1, 49, 24.2, 54.9], group: "eu", tier: "D2" },
+  { key: "czechfnl", label: "Czech National Football League", country: "Czechia", gender: "men", color: "#7fc4b0", bbox: [12.1, 48.5, 18.9, 51.1], group: "eu", tier: "D2" },
+  { key: "greece2", label: "Super League Greece 2", country: "Greece", gender: "men", color: "#8fa5d4", bbox: [19.3, 34.7, 28.3, 41.8], group: "eu", tier: "D2" },
+  { key: "j2", label: "J2 League", country: "Japan", gender: "men", color: "#d48fa5", bbox: [128, 31, 142, 44], group: "asia", tier: "D2" },
+  { key: "seriec", label: "Serie C", country: "Italy", gender: "men", color: "#bf7a5a", bbox: [6.6, 35.4, 18.6, 47.1], group: "eu", tier: "D3" },
+  { key: "liga3", label: "3. Liga", country: "Germany", gender: "men", color: "#bfa05a", bbox: [5.5, 47.2, 15.1, 55.1], group: "eu", tier: "D3" },
+  { key: "primerafed", label: "Primera Federación", country: "Spain", gender: "men", color: "#c4855a", bbox: [-18.5, 27.5, 4.5, 44], group: "eu", tier: "D3" },
   { key: "epl",        label: "Premier League",                 country: "England",       gender: "men",   color: "#7c5cff", bbox: [-7, 49.8, 2.1, 56], group: "top" },
   { key: "laliga",     label: "La Liga",                        country: "Spain",         gender: "men",   color: "#ff5a3c", bbox: [-18.5, 27.5, 4.5, 44], group: "top" },
   { key: "bundesliga", label: "Bundesliga",                     country: "Germany",       gender: "men",   color: "#f0c23a", bbox: [5.5, 47.2, 15.1, 55.1], group: "top" },
@@ -248,6 +274,7 @@ const LOWER_TIERS = new Set([
   "uslc", "mlsnp", "usl1", "usl2", "npsl", "wleague",
   "upsl", "apsl", "wpsl", "uws", "uws2", "mwpl", "gcpl",
   "ncaad1m", "ncaad1w", "ncaad2m", "ncaad2w", "ncaad3m", "ncaad3w",
+  "ligaportugal2", "scotchamp", "challengerpro", "brasb", "primeranac", "kleague2", "swisschall", "denmark1", "superettan", "iliga", "czechfnl", "greece2", "j2", "seriec", "liga3", "primerafed",
 ]);
 for (const k of LOWER_TIERS) {
   if (!LEAGUES.some((l) => l.key === k)) throw new Error(`LOWER_TIERS names unknown league "${k}"`);
@@ -362,12 +389,37 @@ async function wikiApi(params) {
 // A club's crest in an infobox is not always a bare filename. Some articles
 // wrap it — Hanoi FC's is `image = {{Switcher|[[File:HN FC Logo.svg|200px]]|…`
 // — so look inside a [[File:…]] link first and fall back to the bare value.
+//
+// The bare value used to be anchored to end of line, which quietly cost 21 of
+// the 53 crests this project was missing outside its US blocks. Plenty of
+// infoboxes put several parameters on one line, so `| image = Foo logo.svg |
+// image_size = 150px` never matched and the club shipped without a crest. A
+// parameter value ends at the next pipe, not at the newline.
+//
+// That anchor was doing real work, though: without it the pattern would happily
+// return "150px", or whatever `ground =` held. An extension test replaces it —
+// a filename ends in an image extension and a stray token does not.
+const IMAGE_FILE = /\.(?:svg|png|jpe?g|gif|webp)$/i;
+const CREST_NAME = /logo|crest|badge|escudo|emblem|shield/i;
+
 function infoboxImage(wt) {
-  const line = /\|[^\S\n]*image[^\S\n]*=[^\n]*/i.exec(wt)?.[0] ?? "";
-  const linked = /\[\[\s*(?:File|Image):([^|\]]+)/i.exec(line);
-  if (linked) return linked[1].trim();
-  const bare = /\|\s*image\s*=\s*(?:File:|Image:)?([^|\]\n{}]+?)\s*$/i.exec(line);
-  return bare?.[1]?.trim() || null;
+  // Only the infobox: a File: link further down the article is as likely to be
+  // a kit diagram or a photograph of the ground as it is the crest.
+  const box = wt.slice(0, wt.indexOf("\n}}") + 1 || 4000);
+  for (const m of box.matchAll(/\|\s*(?:image|logo|crest|badge)\s*=\s*([^|\n}]*)/gi)) {
+    const value = m[1].trim();
+    const linked = /\[\[\s*(?:File|Image):([^|\]]+)/i.exec(value)?.[1]?.trim();
+    if (linked && IMAGE_FILE.test(linked)) return linked;
+    const bare = value.replace(/^(?:File|Image):/i, "").trim();
+    if (IMAGE_FILE.test(bare)) return bare;
+  }
+  // A `{{Switcher}}` or similar wrapper can push the file out of the value the
+  // scan above sees; take a crest-shaped File: link from the infobox instead.
+  for (const m of box.matchAll(/\[\[\s*(?:File|Image):([^|\]]+)/gi)) {
+    const file = m[1].trim();
+    if (IMAGE_FILE.test(file) && CREST_NAME.test(file)) return file;
+  }
+  return null;
 }
 
 async function crestForArticle(article) {

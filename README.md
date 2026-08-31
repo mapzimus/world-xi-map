@@ -1,10 +1,10 @@
 # World XI
 
-Every club of 160 leagues in 122 nations, plotted at its home stadium on an interactive 3D
+Every club of 182 leagues in 122 nations, plotted at its home stadium on an interactive 3D
 globe — club crests on league-coloured markers, searchable, filterable, and
 backed by a reproducible data pipeline.
 
-**5,140 clubs across 160 leagues in 122 countries — including the whole United
+**5,522 clubs across 182 leagues in 122 countries — including the whole United
 States pyramid from MLS down through the open amateur tiers, and 1,634 NCAA
 soccer programmes across Divisions I, II and III, men's and women's.**
 
@@ -120,7 +120,7 @@ Japan's first autumn-spring 2026-27 season.
   league on and flies to it.
 - **Numbers** lists the biggest and smallest grounds, every shared stadium, and
   average capacity per league; each row flies to the club. The figures cover all
-  160 leagues regardless of what is filtered, so they stay put as you toggle —
+  182 leagues regardless of what is filtered, so they stay put as you toggle —
   and double as a way into leagues you have not turned on.
 - **Click any marker** for stadium, capacity, that club's capacity rank within
   its league, and the nearest other club in the dataset by great-circle
@@ -152,8 +152,8 @@ and released again when a league is switched off.
 - **Crests** come from two places. Most are resolved from each club's English
   Wikipedia infobox (falling back to Wikidata P154) and hotlinked from
   `upload.wikimedia.org`. The lower US pyramid is not on Wikipedia at all, so
-  126 crests are committed under `data/crests/` and addressed relative to the
-  data file — see below. 3,192 of 4,182 clubs have one; the rest render as
+  448 crests are committed under `data/crests/` and addressed relative to the
+  data file — see below. 4,660 of 5,522 clubs have one; the rest render as
   league-coloured dots. Crests remain the trademarks of their clubs.
 - **Hand fixes** live in `data/overrides.json`, keyed by club id with a `note`
   explaining each one. They are merged last, so they survive regeneration. An
@@ -211,7 +211,7 @@ visibly — rather than being padded out with guesses.
 
 Most of the lower US pyramid is missing from Wikidata, no NCAA programme has an
 item of its own, and neither does most of the amateur pyramid:
-**2,567 of the 4,182 clubs have no Wikidata item at all**, and many that do have no home venue on it. Three
+**2,810 of the 5,522 clubs have no Wikidata item at all**, and many that do have no home venue on it. Three
 consequences are baked into the schema rather than hidden:
 
 - **`id` is the club's identity, not `qid`.** It is the Wikidata QID where one
@@ -231,9 +231,10 @@ consequences are baked into the schema rather than hidden:
 - **`source` says where each coordinate came from** — `wikidata`, `wikipedia`,
   `osm`, `census` or `override` — so the ODbL-licensed subset of this dataset
   can be identified without guessing.
-- **`precision` says how exact each point is.** 2,285 of the 4,182 sit on their
-  own ground (`"venue"`). 1,260 NCAA programmes sit on their campus (`"campus"`)
-  — see below. 637 are placed on their town (`"city"`): 623 of those are the
+- **`precision` says how exact each point is.** 3,172 of the 5,522 sit on their
+  own ground (`"venue"`). 1,415 NCAA programmes sit on their campus (`"campus"`)
+  — see below. 917 are placed on their town (`"city"`), 18 on the club's own map
+  point (`"club"`) where Wikidata has that and nothing else: of the town-placed,
   open amateur tiers, where Wikipedia leaves the stadium column blank, and the
   other 14 are Ghanaian, Moroccan, Serbian,
   Iranian and Uzbek grounds that OpenStreetMap does not map and that
@@ -488,7 +489,7 @@ out.
 P2669) on every club in the dataset that has an item, rather than trusting a
 roster to have aged out on its own.
 
-Run across all 4,182 clubs it flags 8, and **none of them is defunct**. Every
+Run across all 5,522 clubs it flags 13, and **none of them is defunct**. Every
 one folded and came back — Galway United, Calcio Padova, AZ Alkmaar Vrouwen,
 FC Utrecht Women, Whitecaps FC 2, Hornchurch, Central Coast Mariners Women,
 Tianjin Jinmen Tiger — and Wikidata keeps both phases on a single item. Since
@@ -500,8 +501,8 @@ dissolution within the last two years, which is the window in which a stale
 roster could plausibly still be carrying a club that is genuinely gone. A
 permanently red check is one nobody reads.
 
-Its reach is limited and the output says so: 1,615 of the 4,182 clubs have a
-Wikidata item. For the other 2,567 — the amateur tiers and every college
+Its reach is limited and the output says so: 2,735 of the 5,522 clubs have a
+Wikidata item. For the other 2,810 — the amateur tiers and every college
 programme — the guard is the extractors refusing a former-members table
 instead.
 
@@ -577,6 +578,15 @@ league's own, rejects duplicate league keys, ignores placeholder venues such as
 missing capacity and every shared stadium.
 
 ### Refreshing for a new season
+
+Every league's season article is now recorded in `data/roster-sources.json`,
+including the top flights that used to be pinned by hand — `node
+scripts/build-rosters-intl.mjs` diffs all of them and `--write` applies. Eight
+clubs still appear in two tiers of one country, which `npm run audit` prints
+every run: those leagues' top flights are pinned to an older season than the
+tier below them (Scotland, Belgium, Czechia, Greece), or are a reserve side
+whose Wikidata item is the parent club's. Both are roster work, not code.
+
 
 Rosters go stale twice a year: **early August**, when European promotion and
 relegation settle, and **early February** for the calendar-year leagues (MLS,

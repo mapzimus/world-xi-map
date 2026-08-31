@@ -48,6 +48,11 @@ for (const id of new Set(ids.filter((v, i) => ids.indexOf(v) !== i))) {
   flag("identity", `duplicate id ${id} — the frontend keys every index by it, so one marker overwrites the other`);
 }
 for (const f of features) if (!prop(f).id) flag("identity", `${prop(f).name}: no id`);
+// A name that is just a Wikidata identifier means a label lookup fell through;
+// it reached the map once, as "Q582342" beside a perfectly good crest.
+for (const f of features) {
+  if (/^Q\d+$/.test(prop(f).name)) flag("identity", `${prop(f).id}: name is a bare Wikidata id, not a club name`);
+}
 for (const [key, fs_] of byLeague) {
   const names = fs_.map((f) => prop(f).name);
   for (const n of new Set(names.filter((v, i) => names.indexOf(v) !== i))) {
@@ -63,6 +68,43 @@ for (const l of leagues) {
 }
 const groupKeys = new Set(data.metadata.groups.map((g) => g.key));
 for (const l of leagues) if (!groupKeys.has(l.group)) flag("metadata", `${l.key}: unknown group "${l.group}"`);
+
+// --- a club plays in one league per country ---------------------------------
+// One Wikidata item in two men's leagues of the same country means a roster is
+// wrong: either a season stale, or an extractor that swept up a table it should
+// not have. That is exactly how a location map put six extra clubs into
+// Superettan and a pivoted stadium table put three into the Scottish
+// Championship — invisible to every other check here, since each club placed
+// fine and drew a crest.
+//
+// A men's and a women's league legitimately share an item: most women's sides
+// have no separate item, so the club's own is used for both. Pairs differing
+// only by gender are therefore not a conflict.
+// A US club really can enter a USL League Two side and a UPSL one in the same
+// summer, so the open amateur tiers are excluded — there the pairing is a fact
+// about American soccer, not a defect.
+const OPEN_TIERS = new Set(["upsl", "npsl", "apsl", "wpsl", "uws", "uws2", "mwpl", "gcpl", "usl2", "wleague"]);
+const tierClash = [];
+{
+  const byQid = new Map();
+  for (const f of features) {
+    const p = prop(f);
+    if (!p.qid) continue;
+    if (!byQid.has(p.qid)) byQid.set(p.qid, []);
+    byQid.get(p.qid).push(p);
+  }
+  for (const [qid, entries] of byQid) {
+    const seen = new Map();
+    for (const e of entries) {
+      if (OPEN_TIERS.has(e.leagueKey)) continue;
+      const k = `${e.country}|${e.gender}`;
+      if (seen.has(k) && seen.get(k) !== e.league) {
+        tierClash.push(`${e.name} (${qid}) — ${e.country}, ${e.gender}: ${seen.get(k)} and ${e.league}`);
+      }
+      seen.set(k, e.league);
+    }
+  }
+}
 
 // --- geometry -------------------------------------------------------------
 const R_KM = 6371;
@@ -251,6 +293,16 @@ if (!quiet) {
     if (d > 0.801) flag("spread", `${prop(f).name} sits ${Math.round(d * 1000)} m from its town centre, past the 800 m ring`);
   }
   if (spread.length) console.log(`  ${spread.length} town-placed clubs spread off a shared centre`);
+}
+
+// A club in two tiers of one country means a roster is out of date, not that
+// the data is malformed — and the leagues it still catches are pinned to an
+// older season than the tier below them, which is a backlog to work through
+// rather than a reason to refuse the build. It is reported every run so it
+// cannot quietly grow.
+if (tierClash.length) {
+  console.log(`\n${tierClash.length} club(s) in two tiers of one country — a roster is a season behind:`);
+  for (const c of tierClash) console.log(`  ${c}`);
 }
 
 if (!issues.length) {
