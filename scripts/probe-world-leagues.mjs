@@ -15,6 +15,13 @@
 // Cameroon placed 3 of 7. Both were dropped after the build rather than
 // shipped as half-leagues — re-probe them when a new season article appears.
 //
+// Re-probed after the top-flight completion pass: 49 of 113 addable, and every
+// one of those already sourced. Zimbabwe now has a 2026 article but still no
+// teams table; Cameroon's newest is 2025-26 and likewise; the Dominican
+// Republic's only hit remains a cup, not a league. The 64 that are out are out
+// because the source does not exist, so re-probing is cheap and worth repeating
+// each season rather than assuming.
+//
 // Two territories that are FIFA nations in their own right are now in, found
 // by hand rather than by this list because neither is a sovereign state:
 // Puerto Rico (Liga Puerto Rico Pro) and the US Virgin Islands (USVISF Premier

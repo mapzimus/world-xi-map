@@ -71,6 +71,9 @@ const TEAMS_SECTION = /^(teams|clubs|participating|stadium|stadia|venues|grounds
 // It only ever fires on an article that offered nothing better, which is what
 // keeps a word this generic safe here rather than in TEAMS_SECTION.
 const FALLBACK_SECTION = /^(personnel|standings|league_table|divisions?)/i;
+// A parent section named for a group — "Group A (North)", "Girone B",
+// "Grupo 1" — holds one slice of a single division, not a division of its own.
+const GROUP_PARENT = /^(group|girone|grupo|groupe|gruppe)[_\s]?[a-z0-9]/i;
 // ...and which never do, at any depth. "Team changes" is the trap: it matches
 // any loose "team" rule and lists the promoted and relegated sides, which is
 // how a first pass returned 14 clubs for a 24-club division.
@@ -85,10 +88,21 @@ function teamTables(html) {
   // covering several divisions at once — the National League page carries all
   // three tiers — so take only the *first* matching subsection, which is the
   // division the page is named for.
+  //
+  // Unless those parents are the *groups of one division*. Serie C runs as
+  // Group A, B and C and Primera Federación as Group 1 and 2, each with its own
+  // "Stadia and locations"; first-subsection-only read 20 clubs of Serie C's 60
+  // and called it a league. A parent named for a group is not another tier, so
+  // there every matching subsection counts. The name is the whole test, which
+  // is what keeps the National League — whose parents are named for the tiers
+  // themselves — reading exactly as before.
   let tops = heads.filter((h) => h.level === 2 && eligible(h, TEAMS_SECTION));
   if (!tops.length) {
-    const sub = heads.find((h) => h.level === 3 && eligible(h, TEAMS_SECTION));
-    if (sub) tops = [sub];
+    const subs = heads.filter((h) => h.level === 3 && eligible(h, TEAMS_SECTION));
+    const parentOf = (h) => heads.filter((x) => x.level === 2 && x.at < h.at).pop();
+    const grouped = subs.filter((h) => GROUP_PARENT.test(parentOf(h)?.id ?? ""));
+    if (grouped.length > 1) tops = grouped;
+    else if (subs.length) tops = [subs[0]];
   }
   const owner = (at) => heads.filter((h) => h.at < at).pop();  // nearest heading above
   const collect = (sections) => {
@@ -118,7 +132,30 @@ function teamTables(html) {
         tables.push(m[0]);
       }
     }
-    return tables;
+    // Not everything under a Teams heading is a roster. Superettan's section
+    // carries a location map — a table with no data rows, only pin markers
+    // linking each club — and read 22 clubs for a 16-club league; Super League
+    // Greece 2 read 25 for 15 the same way. The Scottish Championship's stadium
+    // table is pivoted, the clubs themselves as column headers, and read 13 for
+    // 10. Both put clubs into leagues they are not in, which no placement or
+    // crest check can catch, and which only showed up as one club appearing in
+    // two tiers of the same country.
+    //
+    // These exclude what those tables *are*, not what they lack: an earlier
+    // attempt kept only tables declaring a "Team" column and quietly cost
+    // Puerto Rico and Brazil real clubs whose tables label the column something
+    // else. A table is skipped only on positive evidence it is not a roster.
+    return tables.filter((t) => {
+      const rows = (t.match(/<tr/g) ?? []).length;
+      if (rows < 2) return false;                       // a location map, not a list
+      // Only the first row can be a header row. A standings table marks every
+      // team cell `<th scope="row">` with a link in it, so testing every <th>
+      // on the page called the league tables pivoted and emptied them.
+      const firstRow = /<tr[\s\S]*?<\/tr>/.exec(t)?.[0] ?? "";
+      const hdrs = [...firstRow.matchAll(/<th[^>]*>([\s\S]*?)<\/th>/g)].map((h) => h[1]);
+      const linked = hdrs.filter((h) => /<a href="\/wiki\//.test(h)).length;
+      return !(hdrs.length > 2 && linked > hdrs.length / 2);   // pivoted: clubs as headers
+    });
   };
 
   let tables = tops.length ? collect(tops) : [];
@@ -294,7 +331,11 @@ async function qidsForTitles(titles) {
       // "sport" pointing at itself with an occupant list, so exclude venues by
       // their own marker instead
       if (ent.claims?.P1083 && !ent.claims?.P118) continue;   // has capacity, no league: a ground
-      out.set(qid, ent.labels?.en?.value ?? qid);
+      // Not every club item carries an English label — Cultural y Deportiva
+      // Leonesa has six languages and no "en" — and falling straight through to
+      // the QID put a club called "Q582342" on the map. The article title this
+      // came in under is a better name than its own identifier.
+      out.set(qid, ent.labels?.en?.value ?? ent.sitelinks?.enwiki?.title ?? qid);
       // remember the article this came in as, so a redirect still finds the
       // ground the table printed under the pre-redirect name
       const site = ent.sitelinks?.enwiki?.title;
