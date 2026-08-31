@@ -435,6 +435,78 @@ console.log("\nThe default view is every nation's top flight, with places to fly
   await ctx.close();
 }
 
+// ------------------------------------------------------- crest memory
+// Each crest is a 128px RGBA texture. Residency used to follow the leagues
+// switched on, so "include lower tiers" plus All loaded all 4,660 — 305 MB of
+// pixels, enough to kill a phone tab, and all of it below the zoom where
+// icon-opacity even draws a crest. Residency follows the viewport now; these
+// hold that line, and hold the crests to actually appearing.
+console.log("\nCrest textures stay bounded, and still show up");
+{
+  const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } });
+  await ctx.route(/tiles\.openfreemap\.org/i, (r) => /styles?\//.test(r.request().url())
+    ? r.fulfill({ status: 200, contentType: "application/json", headers: { "access-control-allow-origin": "*" },
+        body: JSON.stringify({ version: 8, sources: {}, layers: [{ id: "bg", type: "background", paint: { "background-color": "#101828" } }] }) })
+    : r.fulfill({ status: 204, headers: { "access-control-allow-origin": "*" }, body: "" }));
+  await ctx.route(/upload\.wikimedia\.org/i, (r) =>
+    r.fulfill({ status: 200, contentType: "image/png", headers: { "access-control-allow-origin": "*" }, body: PNG }));
+  const page = await ctx.newPage();
+  const pageErrors = [];
+  page.on("pageerror", (e) => pageErrors.push(String(e)));
+  await page.goto(base, { waitUntil: "domcontentloaded", timeout: 60000 });
+  await page.waitForFunction(() => !!window.__worldxi?.leagues?.length, null, { timeout: 30000 });
+  await page.waitForTimeout(4000);
+
+  const look = () => page.evaluate(() => ({
+    resident: window.__worldxi.crestsResident(),
+    budget: window.__worldxi.crestBudget(),
+    failures: window.__worldxi.crestFailures(),
+  }));
+
+  // The opening view is below the zoom at which crests are drawn at all.
+  const opening = await look();
+  ok("nothing is loaded at the opening zoom, where crests are invisible",
+     opening.resident === 0, `${opening.resident} resident`);
+
+  await page.evaluate(() => {
+    window.__worldxi.setFacet({ tiers: "all", gender: "all", country: "" });
+    window.__worldxi.leagues.forEach((l) => window.__worldxi.setLeague(l.key, true));
+  });
+  await page.waitForTimeout(6000);
+  const all = await look();
+  ok("switching every league on loads no crests at world zoom",
+     all.resident === 0, `${all.resident} resident with ${await page.evaluate(() => window.__worldxi.shownClubCount())} clubs shown`);
+
+  // ...but zooming in must still produce crests, or this is just a broken map.
+  await page.evaluate(() => window.__worldxi.flyToPlace(
+    window.__worldxi.places.find((p) => p.name === "Greater London")));
+  await page.waitForTimeout(8000);
+  const london = await look();
+  ok("zooming in loads the crests in view", london.resident > 0, `${london.resident} resident`);
+  ok("and stays inside the texture budget",
+     london.resident <= london.budget, `${london.resident}/${london.budget}`);
+  ok("no crest failed to decode", london.failures.length === 0, london.failures[0] ?? "");
+
+  // Every crest committed under data/crests is 128px on its long edge, which
+  // took a code path handing an ImageBitmap to a function that reads pixels.
+  // It threw, the catch swallowed it, and all 448 rendered as plain dots.
+  const local = await page.evaluate(async () => {
+    const f = window.__worldxi.features().find((x) => String(x.properties.crest || "").startsWith("crests/"));
+    if (!f) return null;
+    window.__worldxi.setLeague(f.properties.leagueKey, true);
+    window.__worldxi.selectClub(f.properties.id, { zoom: 11 });
+    return f.properties.name;
+  });
+  await page.waitForTimeout(9000);
+  const after = await look();
+  ok(`a committed 128px crest renders (${local})`,
+     after.resident > 0 && after.failures.length === 0,
+     `${after.resident} resident, ${after.failures.length} failed`);
+
+  ok("no page errors", pageErrors.length === 0, pageErrors[0] ?? "");
+  await ctx.close();
+}
+
 // ---------------------------------------------------------------- mobile
 // The sheet used to be closable only by pressing the same pill again — no
 // header, no close button, nothing dismissing it — while covering 59% of a
