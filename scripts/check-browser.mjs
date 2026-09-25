@@ -18,6 +18,7 @@
 import http from "node:http";
 import fs from "node:fs";
 import path from "node:path";
+import zlib from "node:zlib";
 import { fileURLToPath } from "node:url";
 import { chromium } from "playwright-core";
 
@@ -40,6 +41,29 @@ const base = `http://127.0.0.1:${server.address().port}/`;
 const PNG = Buffer.from(
   "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==",
   "base64");
+
+// A solid 128px magenta square, built here rather than committed: no crest in
+// the data is that colour, so counting magenta pixels in a screenshot says
+// whether crests are actually being *painted* — which the resident count
+// cannot, since it is the page's own bookkeeping. That gap is how the map
+// shipped a refresh call that was a no-op and never drew a single crest.
+function solidPng(w, h, [r, g, b, a]) {
+  const table = new Int32Array(256).map((_, n) => { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1; return c; });
+  const crc = (buf) => { let c = -1; for (const x of buf) c = table[(c ^ x) & 255] ^ (c >>> 8); return (c ^ -1) >>> 0; };
+  const chunk = (type, data) => {
+    const len = Buffer.alloc(4); len.writeUInt32BE(data.length);
+    const td = Buffer.concat([Buffer.from(type), data]);
+    const c = Buffer.alloc(4); c.writeUInt32BE(crc(td));
+    return Buffer.concat([len, td, c]);
+  };
+  const ihdr = Buffer.alloc(13);
+  ihdr.writeUInt32BE(w, 0); ihdr.writeUInt32BE(h, 4); ihdr[8] = 8; ihdr[9] = 6;
+  const raw = Buffer.alloc((w * 4 + 1) * h);
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) raw.set([r, g, b, a], y * (w * 4 + 1) + 1 + x * 4);
+  return Buffer.concat([Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]),
+    chunk("IHDR", ihdr), chunk("IDAT", zlib.deflateSync(raw)), chunk("IEND", Buffer.alloc(0))]);
+}
+const CREST_PNG = solidPng(128, 128, [255, 0, 255, 255]);
 
 let failures = 0;
 const ok = (name, cond, detail = "") => {
@@ -448,8 +472,10 @@ console.log("\nCrest textures stay bounded, and still show up");
     ? r.fulfill({ status: 200, contentType: "application/json", headers: { "access-control-allow-origin": "*" },
         body: JSON.stringify({ version: 8, sources: {}, layers: [{ id: "bg", type: "background", paint: { "background-color": "#101828" } }] }) })
     : r.fulfill({ status: 204, headers: { "access-control-allow-origin": "*" }, body: "" }));
-  await ctx.route(/upload\.wikimedia\.org/i, (r) =>
-    r.fulfill({ status: 200, contentType: "image/png", headers: { "access-control-allow-origin": "*" }, body: PNG }));
+  // every hotlinked crest comes back as the magenta square; the committed ones
+  // under data/crests are served as themselves
+  await ctx.route(/upload\.wikimedia\.org|commons\.wikimedia\.org/i, (r) =>
+    r.fulfill({ status: 200, contentType: "image/png", headers: { "access-control-allow-origin": "*" }, body: CREST_PNG }));
   const page = await ctx.newPage();
   const pageErrors = [];
   page.on("pageerror", (e) => pageErrors.push(String(e)));
@@ -457,6 +483,24 @@ console.log("\nCrest textures stay bounded, and still show up");
   await page.waitForFunction(() => !!window.__worldxi?.leagues?.length, null, { timeout: 30000 });
   await page.waitForTimeout(4000);
 
+  // Magenta pixels in a screenshot of the page. The screenshot is decoded in
+  // the page itself, which saves this script a PNG decoder.
+  const painted = async () => {
+    const b64 = (await page.screenshot({ type: "png" })).toString("base64");
+    return page.evaluate(async (b64) => {
+      const img = new Image();
+      img.src = "data:image/png;base64," + b64;
+      await img.decode();
+      const c = document.createElement("canvas");
+      c.width = img.width; c.height = img.height;
+      const g = c.getContext("2d");
+      g.drawImage(img, 0, 0);
+      const d = g.getImageData(0, 0, c.width, c.height).data;
+      let n = 0;
+      for (let i = 0; i < d.length; i += 4) if (d[i] > 200 && d[i + 1] < 80 && d[i + 2] > 200) n++;
+      return n;
+    }, b64);
+  };
   const look = () => page.evaluate(() => ({
     resident: window.__worldxi.crestsResident(),
     budget: window.__worldxi.crestBudget(),
@@ -486,6 +530,38 @@ console.log("\nCrest textures stay bounded, and still show up");
   ok("and stays inside the texture budget",
      london.resident <= london.budget, `${london.resident}/${london.budget}`);
   ok("no crest failed to decode", london.failures.length === 0, london.failures[0] ?? "");
+  // Loaded is not painted. A symbol tile resolves its icons when it is laid
+  // out, and nothing re-laid it out when a crest arrived: the refresh that was
+  // meant to was a no-op, and every one of the crests counted above stayed
+  // invisible until a filter change happened to reload the tile.
+  const londonPx = await painted();
+  ok("and the crests are actually painted", londonPx > 1000, `${londonPx} crest pixels on screen`);
+
+  // Once full, the budget has to empty again. It used to evict only when the
+  // count *exceeded* the budget, which a loader that stops at the budget never
+  // did — so the first dense view got crests and every view after it got dots.
+  // Forty is small enough that Manchester alone overflows it.
+  await page.evaluate(() => window.__worldxi.setCrestBudget(40));
+  await page.waitForTimeout(3000);
+  const squeezed = await look();
+  ok("a smaller budget hands textures back", squeezed.resident <= 40, `${squeezed.resident} resident`);
+  await page.evaluate(() => window.__worldxi.flyToPlace(
+    window.__worldxi.places.find((p) => p.name === "Greater Manchester")));
+  await page.waitForTimeout(9000);
+  const manc = await look();
+  const mancPx = await painted();
+  const mancIds = new Set(await page.evaluate(() => window.__worldxi.crestResidentIds()));
+  const mancHere = await page.evaluate(() => {
+    const [w, s, e, n] = window.__worldxi.places.find((p) => p.name === "Greater Manchester").bbox;
+    return window.__worldxi.features()
+      .filter((f) => { const [x, y] = f.geometry.coordinates; return x >= w && x <= e && y >= s && y <= n && f.properties.crest; })
+      .map((f) => f.properties.id);
+  });
+  const mancResident = mancHere.filter((id) => mancIds.has(id)).length;
+  ok("moving on with a full budget still loads the new view's crests",
+     mancResident > 0 && manc.resident <= 40, `${mancResident} of Manchester's resident, ${manc.resident}/40`);
+  ok("and paints them", mancPx > 1000, `${mancPx} crest pixels on screen`);
+  await page.evaluate(() => window.__worldxi.setCrestBudget(null));
 
   // Every crest committed under data/crests is 128px on its long edge, which
   // took a code path handing an ImageBitmap to a function that reads pixels.
