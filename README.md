@@ -133,8 +133,9 @@ Plain HTML/CSS/JS — no build step, no dependencies.
 renders the globe over the [OpenFreeMap](https://openfreemap.org/) dark
 basemap. `data/clubs.geojson` is the frontend's single source of truth; `app.js`
 builds its indexes, search table, capacity ranks and nearest-club table from it
-at load. Crests are fetched per league, only for leagues actually switched on,
-and released again when a league is switched off.
+at load. Crests are fetched for the clubs in view, at zooms where a crest is
+drawn at all, held to a budget the device sets (see below), and handed back
+when the camera moves on or a league is switched off.
 
 ## Data
 
@@ -306,6 +307,49 @@ The fill only ever spreads inward from the border, so white enclosed *by* the
 logo is safe. Measured over every crest in the dataset: 17 de-boxed, and the
 other 750-odd untouched — including the 81 whose own artwork is more than half
 white, which is also why a white backing plate was rejected as the fix.
+
+### Crests that loaded and never painted
+
+Two bugs in the frontend, both invisible until the map carried enough data to
+hit them, and both found by asking the page for a screenshot rather than its
+own bookkeeping:
+
+- **A crest that arrives after its tile is laid out never paints.** MapLibre
+  reloads a tile when an image it *depends on* changes, and an image that was
+  missing at layout time is not a dependency. Every crest is missing at layout
+  time, because they stream in after the tile. The code re-set the layer's
+  `icon-image` expression to itself to force a re-layout, and that call is a
+  no-op: `setLayoutProperty` deep-compares the old and new values and returns
+  early when they match. Not one crest ever painted that way. They showed up
+  when a filter change or a zoom past a tile boundary happened to reload the
+  tile, which made the map look fine on a stroll and broken the moment
+  everything was switched on. `refreshIcons()` now nudges `icon-padding`, a
+  property with no visible effect on a layer whose collision detection is off,
+  between two values — a real change, and one reload for a burst of crests.
+- **Once the budget filled, it never emptied.** Eviction ran only when the
+  resident count *exceeded* the budget, and a loader that stops at the budget
+  never exceeds it. The first dense view with everything on filled the 900,
+  and every view after it got plain dots for as long as the tab lived. Room is
+  now made before loading, cold crests first, and the crests that get the
+  budget in a view that holds more than it are the ones nearest the centre,
+  not the first 900 in file order.
+
+The budget itself is no longer one number. Each tile packs the crests it draws
+into an atlas of its own, one texture that has to fit the GPU's maximum texture
+size — 4096px on most phones and plenty of laptops, room for about 960 padded
+128px crests and not one more; past that the upload fails and the tile draws
+no icons at all. The ceiling is read from the WebGL context at boot, cut to 300
+on a phone, halved if the context is ever lost, and scaled down below zoom 6.5,
+where a crest is drawn at 43px or less and a dense view is soup whichever
+crests are in it. The browser check now paints the crests as a solid colour and
+counts pixels, forces a budget of 40 and moves the camera on, and fails if
+either the painting or the eviction stops working.
+
+One more that grew with the data: the nearest-club table was built for every
+club at idle, ~210k great-circle pairs for the 650 clubs the map opened with.
+At 5,522 clubs it is 15 million pairs and a second and a half of blocked main
+thread on a desktop, several on a phone, a few seconds after every load. It is
+now computed for one club when its card opens, under half a millisecond.
 
 ### Grounds from OpenStreetMap
 
@@ -621,7 +665,7 @@ Then rebuild and check:
 node scripts/build-data.mjs --refresh   # --refresh ignores the cached SPARQL
 npm run audit                           # data invariants; must report no issues
 npm run check-defunct                   # a club that folded and came back is fine
-npm run check-browser                   # 40 checks across five browser boots
+npm run check-browser                   # the headless browser suite, crest painting included
 ```
 
 Re-check the per-league counts against the season articles, then mirror
